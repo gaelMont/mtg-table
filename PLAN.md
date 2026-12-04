@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 26 514 automatisées sur 32 659 (81,2 %), 2 559 partielles, 3 585 à la main (v0.27.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 26 840 automatisées sur 32 659 (82,2 %), 2 455 partielles, 3 363 à la main (v0.28.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,21 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.28.0 (suite de la septième demande : remplacements facultatifs, formats, autocollants)
+
+- Remplacements facultatifs (614.1a, Pulmonic Sliver) : le choix est maintenant posé dans tous les cas, y compris pendant le paiement d'un coût ou une action du joueur (l'action est rejouée avec la réponse). Plus aucune application « par défaut ».
+- Formats : Commander (40 PV), Construit (20 PV) et Limité / draft (20 PV). La réserve (sideboard) des listes est gardée hors de la partie (400.11a) ; en Commander elle n'est pas utilisée et les effets qui vont chercher d'autres cartes hors de la partie ne fonctionnent pas (règle 11 du Commander). Import Moxfield et Archidekt : réserve reconnue, « maybeboard » ignoré.
+- Cartes « hors de la partie » : souhaits (Burning Wish, Living Wish, Golden Wish, Glittering Wish, Death Wish, Cunning Wish, Wish), Karn, the Great Creator, Vivien, Arkbow Ranger, Coax from the Blind Eternities, Research // Development, Frontier Explorer, etc. (une quinzaine de cartes passées automatisées).
+- Cartes de draft (Conspiracy) : étape « avant de mélanger ton deck » en Limité pour Volatile Chimera, Arcane Savant, Caller of the Untamed (les cartes exilées sont marquées et retrouvées par leurs capacités).
+- Autocollants (123, Unfinity) : 48 feuilles traduites (noms, illustrations, capacités, force et endurance), trois feuilles au hasard par joueur (123.2a), marqueurs ticket, coût en tickets, position du mot dans le nom (123.6b), couche 3 pour les noms, couche 6 pour les capacités, couche 7b pour la force et l'endurance, autocollants perdus en zone cachée et gardés en zone publique (123.5), non copiés (123.1). 38 des 41 cartes à autocollants sont automatisées (dont Clandestine Chameleon). Restent : Costume Shop et Command Performance (attractions, non gérées), « Name Sticker » Goblin (version MTGO). 6 autocollants de capacité sur 98 restent à appliquer à la main.
+- Bug caché corrigé : « chaque fois que tu lances un sort qui cible ... » (Héroïque et une centaine de cartes) se déclenchait pour n'importe quel sort, la cible n'était pas vérifiée.
+- Combos de Miirym (page EDHREC, 100 combos) : les jetons créés par copie et une dizaine d'autres effets (myriade, incubation, embaumer, Rite of Replication...) ignoraient Parallel Lives, Doubling Season, Chatterfang, Divine Visitation. Tous passent maintenant par les remplacements de création de jetons (111.1, 614.1a). Limite de table pour les combos exponentiels : 64 jetons par création et 400 permanents, le journal donne le vrai nombre.
+- Les 14 cartes non automatisées de ces 100 combos le sont maintenant : Rite of Replication, Devastating Onslaught (nombre de copies variable), Cloudstone Curio, Food Chain (exiler un permanent comme coût), Dracogenesis et Squee (permissions sur plusieurs zones), Phantasmal Image, Machine God's Effigy, Evil Twin (copies avec capacités ajoutées), Vrondiss (lancers de dés), Wrathful Red Dragon (source des blessures, dernière information connue), Dragonhawk (« jusqu'à ta prochaine étape de fin »), Mechanized Production, Swashbuckler Extraordinaire, Marang River Regent (cartes présage, 721).
+- Bug caché corrigé : les capacités de mana à quantité variable produisaient un seul mana (Gaea's Cradle, Cabal Coffers, Urza's Tower, Soldevi Adnate...). Environ 190 capacités concernées ; 8 cartes repassent à la main faute de traduction exacte.
+- Bug caché corrigé : un déclenchement différé « ces cartes » (RememberObjects) ne retrouvait pas les cartes déplacées.
+- Filtres « nommée X » et « points de vie » ajoutés : environ 180 cartes passent automatisées (Squadron Hawk, Plague Rats, Death Wish, Doomsday...).
+- Bug caché corrigé : les filtres « carte que tu possèdes + autre propriété » dans les cimetières, l'exil, la main et la réserve perdaient leur séparateur.
 
 ### Fait en v0.27.0 (septième demande du suivi des cartes : 124 cartes, groupe terminé)
 

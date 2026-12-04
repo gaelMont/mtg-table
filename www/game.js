@@ -25,7 +25,7 @@ function parseList(txt){
   if(!l){if(blocks[blocks.length-1].length)blocks.push([]);continue;}
   const h=l.replace(/^(\/\/|#)\s*/,'').replace(/:$/,'').trim().toLowerCase();
   if(/^(\/\/|#)/.test(l)||/^(commander|commanders|commandant|commandants|deck|main|mainboard|maindeck|sideboard|maybeboard|considering|companion|tokens|about)$/.test(h)){
-   if(/command/.test(h))sec='cmd';else if(/side|maybe|consider|companion|token|about/.test(h))sec='side';else if(/deck|main/.test(h))sec='main';continue;}
+   if(/command/.test(h))sec='cmd';else if(/side|companion/.test(h))sec='side';else if(/maybe|consider|token|about/.test(h))sec='skip';else if(/deck|main/.test(h))sec='main';continue;}
   if(/^name\s+/i.test(l)){out.name=l.replace(/^name\s+/i,'').trim();continue;}
   const m=l.match(/^(\d+)\s*x?\s+(.+)$/i);let q=1,rest=l;if(m){q=+m[1];rest=m[2];}
   let cat='';rest=rest.replace(/\s*\[([^\]]*)\]/g,(_,c)=>{cat+=','+c;return'';});
@@ -34,8 +34,10 @@ function parseList(txt){
   let set=null,num=null;const sm=rest.match(/^(.+?)\s+\(([A-Za-z0-9]{2,6})\)(?:\s+([A-Za-z0-9★\-]+))?$/);
   if(sm){rest=sm[1];set=sm[2].toLowerCase();num=sm[3]||null;}
   const isCmd=sec==='cmd'||flagCmd||/(^|,)\s*commander/i.test(cat);
-  const isSide=!isCmd&&(sec==='side'||/(^|,)\s*(maybeboard|sideboard|considering)/i.test(cat));
-  const row={q,n:rest.trim(),set,num};if(!row.n)continue;
+  // réserve (sideboard) : cartes hors de la partie (400.11a) ; « maybeboard », jetons, etc. : ignorés
+  const isSkip=!isCmd&&(sec==='skip'||/(^|,)\s*(maybeboard|considering)/i.test(cat));
+  const isSide=!isCmd&&!isSkip&&(sec==='side'||/(^|,)\s*sideboard/i.test(cat));
+  const row={q,n:rest.trim(),set,num};if(!row.n||isSkip)continue;
   (isCmd?out.cmd:isSide?out.side:out.main).push(row);if(!isCmd&&!isSide)blocks[blocks.length-1].push(row);
  }
  // MTGO : sans section, le commandant est souvent le dernier bloc séparé par une ligne vide (1 ou 2 cartes)
@@ -47,7 +49,7 @@ const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[�
 let NAMEMAP=null;
 async function nameMap(){if(NAMEMAP)return NAMEMAP;const ix=await dbIndex();NAMEMAP=new Map();for(const r of ix){NAMEMAP.set(norm(r[0]),r);}try{for(const [a,real] of Object.entries(DBALIAS||{})){const r=NAMEMAP.get(norm(real));if(r&&!NAMEMAP.has(norm(a)))NAMEMAP.set(norm(a),r);}}catch(e){}return NAMEMAP;}
 async function resolveName(n){const M=await nameMap();const tries=[n,n.split(/\s*\/\/\s*/)[0],n.split(/\s*\/\s*/)[0],n.replace(/^A-/,'')];for(const t of tries){const r=M.get(norm(t));if(r)return r;}return null;}
-async function checkList(p){const bad=[],ok=[];for(const sec of ['cmd','main']){for(const row of p[sec]){const r=await resolveName(row.n);if(r)ok.push({...row,name:r[0],type:r[2],cov:r[3],sec});else bad.push(row.n);}}return{ok,bad};}
+async function checkList(p){const bad=[],ok=[];for(const sec of ['cmd','main','side']){for(const row of p[sec]){const r=await resolveName(row.n);if(r)ok.push({...row,name:r[0],type:r[2],cov:r[3],sec});else bad.push(row.n);}}return{ok,bad};}
 
 /* ---------- Import par lien (app Android : requête native, sans blocage CORS) ---------- */
 async function nativeGet(url){
@@ -61,13 +63,13 @@ async function importLink(u){
   const excl=new Set((j.categories||[]).filter(c=>c&&c.includedInDeck===false).map(c=>c.name));
   for(const x of j.cards||[]){const c=x.card||{};const nm=c.oracleCard?.name||c.name||x.name;if(!nm)continue;const cats=x.categories||[];
    const set=c.edition?.editioncode||c.edition?.editionCode;const num=c.collectorNumber;
-   const tag=cats.includes('Commander')?' [Commander]':cats.some(k=>excl.has(k))?' [Maybeboard]':'';
+   const tag=cats.includes('Commander')?' [Commander]':cats.includes('Sideboard')?' [Sideboard]':cats.some(k=>excl.has(k))?' [Maybeboard]':'';
    out.push(`${x.quantity||1} ${nm}${set?` (${set})${num?' '+num:''}`:''}${tag}`);}
   if(!out.length)throw new Error("la réponse ne contient aucune carte");return{name:j.name||'Deck Archidekt',text:out.join('\n')};}
  m=u.match(/moxfield\.com\/decks\/([\w-]+)/i);
  if(m){const j=await nativeGet(`https://api2.moxfield.com/v3/decks/all/${m[1]}`);const out=[];
   const B=j.boards||{commanders:{cards:j.commanders||{}},mainboard:{cards:j.mainboard||{}}};
-  for(const [bn,tag] of [['commanders',' [Commander]'],['companions',' [Maybeboard]'],['mainboard','']]){const cards=B[bn]?.cards||{};for(const k in cards){const e=cards[k];const c=e.card||{};const nm=c.name||k;out.push(`${e.quantity||1} ${nm}${c.set?` (${c.set})${c.cn?' '+c.cn:''}`:''}${tag}`);}}
+  for(const [bn,tag] of [['commanders',' [Commander]'],['companions',' [Sideboard]'],['mainboard',''],['sideboard',' [Sideboard]']]){const cards=B[bn]?.cards||{};for(const k in cards){const e=cards[k];const c=e.card||{};const nm=c.name||k;out.push(`${e.quantity||1} ${nm}${c.set?` (${c.set})${c.cn?' '+c.cn:''}`:''}${tag}`);}}
   if(!out.length)throw new Error("la réponse ne contient aucune carte");return{name:j.name||'Deck Moxfield',text:out.join('\n')};}
  throw new Error("lien non reconnu (Archidekt ou Moxfield attendu)");
 }
@@ -84,15 +86,39 @@ const alive=()=>S.players.filter(p=>!p.out);
 function nextAlive(pid){const L=S.players;const i=L.findIndex(p=>p.id===pid);for(let k=1;k<=L.length;k++){const q=L[(i+k)%L.length];if(!q.out)return q.id;}return pid;}
 async function startGame(seats,fmt){
  G.busy='Chargement des cartes…';renderGame();
- const life=fmt==='duel'?20:40;const D=decks();
- S=fresh();S.players=seats.map((s,i)=>({id:'p'+(i+1),name:s.name||('Joueur '+(i+1)),life,zones:{hand:[],library:[],graveyard:[],exile:[],command:[]}}));
+ const cmdF=fmt==='cmd';const life=cmdF?40:20;const D=decks();
+ S=fresh();S.players=seats.map((s,i)=>({id:'p'+(i+1),name:s.name||('Joueur '+(i+1)),life,zones:{hand:[],library:[],graveyard:[],exile:[],command:[],sideboard:[]}}));
  S.vars.maxHand=7;S.format=fmt;
  for(let i=0;i<seats.length;i++){const pid='p'+(i+1);const dk=D.find(d=>d.id===seats[i].deck);if(!dk)continue;
-  for(const row of dk.cards){const c=await dbCard(row.name);if(!c)continue;for(let k=0;k<row.q;k++){const e=putCard(pid,row.sec==='cmd'&&fmt!=='duel'?'command':'library',c,{noPrompt:true});e.card.imgSet=row.set||null;e.card.imgNum=row.num||null;if(row.sec==='cmd'&&fmt!=='duel')e.card.isCommander=true;}}
-  if(fmt==='duel')for(const row of dk.cards.filter(r=>r.sec==='cmd'))logm(`${row.name} est ajouté à la bibliothèque (pas de zone de commandement en duel classique).`);
-  shuffleLib(pid);}
+  for(const row of dk.cards){if(row.sec==='side'&&cmdF)continue;const c=await dbCard(row.name);if(!c)continue;for(let k=0;k<row.q;k++){const z=row.sec==='side'?'sideboard':row.sec==='cmd'&&cmdF?'command':'library';const e=putCard(pid,z,c,{noPrompt:true});e.card.imgSet=row.set||null;e.card.imgNum=row.num||null;if(row.sec==='cmd'&&cmdF)e.card.isCommander=true;}}
+  if(!cmdF)for(const row of dk.cards.filter(r=>r.sec==='cmd'))logm(`${row.name} est ajouté à la bibliothèque (pas de zone de commandement hors Commander).`);
+  const nS=dk.cards.filter(r=>r.sec==='side').reduce((a,r)=>a+r.q,0);
+  if(nS)logm(cmdF?`${pname(pid)} : la réserve (${nS} cartes) n'est pas utilisée en Commander ; les effets qui vont chercher d'autres cartes hors de la partie n'y fonctionnent pas (règle 11 du Commander).`:`${pname(pid)} : ${nS} carte${nS>1?'s':''} en réserve, hors de la partie (400.11a)${fmt==='lim'?" : en Limité, ce sont les cartes draftées ou ouvertes qui ne sont pas dans le deck":''}.`);}
+ // 103.2b / cartes de draft (Conspiracy) : « avant de mélanger ton deck pour commencer la partie »
+ const Q=[];if(fmt==='lim')for(const p of S.players){const seen=new Set();for(const e of Z(p.id,'library')){const pg=e.card.pregame;if(!pg||seen.has(e.card.name+'|'+e.id))continue;seen.add(e.card.name+'|'+e.id);Q.push({pid:p.id,id:e.id,name:e.card.name,pg});}}
+ G.pre=Q.length?{q:Q,i:0,sel:[],step:'reveal'}:null;G.preLife=life;
+ if(G.pre){G.on=true;G.view='pre';G.busy='';G.focus=Q[0].pid;render();return;}
+ finishStart();
+}
+function preCands(it){const pg=it.pg;return Z(it.pid,'sideboard').filter(e=>!e.card.unknown&&(!pg.filter||!Object.keys(pg.filter).length||match(cardAsObj(e.card,it.pid),pg.filter,R.X,{controller:it.pid})));}
+function preHTML(){const P=G.pre,it=P.q[P.i];const C=preCands(it);const pg=it.pg;const mn=pg.min||1,mx=pg.max||1;
+ return`<div class="g-page"><h2>Avant la partie : ${esc(pname(it.pid))}</h2><p class="g-sub">${esc(it.name)} : ${esc(pg.text||'')}</p>
+ ${C.length<mn?`<p class="g-note">Pas assez de cartes admissibles en réserve (${C.length}, il en faut au moins ${mn}).</p>`:`<p class="g-sub">Choisis ${mn===mx?mn:`au moins ${mn}`} carte${mx>1?'s':''} de ta réserve à exiler (${P.sel.length} choisie${P.sel.length>1?'s':''}).</p>
+ <div class="g-hand">${C.map(e=>`<button class="g-h ${P.sel.includes(e.id)?'sel':''}" data-g="psel" data-c="${e.id}">${cardFace(e.card,null,'','normal')}</button>`).join('')}</div>`}
+ <div class="g-row"><button class="gbtn pri" data-g="pok" ${P.sel.length>=mn&&P.sel.length<=mx&&C.length>=mn?'':'disabled'}>Révéler ${esc(it.name)} et exiler</button><button class="gbtn" data-g="pskip">Ne pas utiliser</button></div></div>`;}
+function preAct(a,id){const P=G.pre,it=P.q[P.i];const mx=it.pg.max||1;
+ if(a==='sel'){const k=P.sel.indexOf(id);if(k>=0)P.sel.splice(k,1);else if(P.sel.length<mx)P.sel.push(id);render();return;}
+ if(a==='ok'){const names=[];for(const cid of P.sel){const L=Z(it.pid,'sideboard');const k=L.findIndex(e=>e.id===cid);if(k<0)continue;const [e]=L.splice(k,1);e.notedFor=it.pg.note||it.name;Z(it.pid,'exile').push(e);names.push(e.card.name);}
+  logm(`${pname(it.pid)} révèle ${it.name} de son deck et exile ${names.join(', ')} de sa réserve (cartes draftées hors du deck), avant de mélanger.`);}
+ else logm(`${pname(it.pid)} n'utilise pas ${it.name} avant la partie.`);
+ P.i++;P.sel=[];if(P.i<P.q.length){G.focus=P.q[P.i].pid;render();return;}
+ G.pre=null;finishStart();}
+function finishStart(){const fmt=S.format,life=G.preLife;const cmdF=fmt==='cmd';
+ // 123.2 : un joueur dont le deck met des autocollants révèle trois feuilles tirées au hasard
+ for(const p of S.players)if([...Z(p.id,'library'),...Z(p.id,'command')].some(e=>e.card.usesStickers))stkSheetsOf(p.id);
+ for(const p of S.players)shuffleLib(p.id);
  const st=S.players[Math.floor(Math.random()*S.players.length)].id;S.active=st;S.turn=1;S.phase='upkeep';
- logm(`Début de partie : ${pname(st)} est désigné au hasard pour commencer (103.1). Chaque joueur mélange (103.3)${fmt==='duel'?'':', les commandants sont dans la zone de commandement (903.6)'}, ${life} points de vie (${fmt==='duel'?'103.4':'903.7'}) et sept cartes en main (103.5).`);
+ logm(`Début de partie : ${pname(st)} est désigné au hasard pour commencer (103.1). Chaque joueur mélange (103.3)${cmdF?', les commandants sont dans la zone de commandement (903.6)':''}, ${life} points de vie (${cmdF?'903.7':'103.4'}) et sept cartes en main (103.5).`);
  for(const p of S.players)Z(p.id,'hand').push(...Z(p.id,'library').splice(0,7));
  const order=apnap();G.mull={order,i:0,n:Object.fromEntries(order.map(x=>[x,0])),bottom:0,sel:[]};
  G.skipDraw=S.players.length===2?st:null;G.on=true;G.view='mull';G.focus=order[0];G.prio=st;G.passes=0;G.lastStack=0;G.detail=null;G.busy='';
@@ -135,7 +161,7 @@ function renderGame(){
  if(S.stack.length>G.lastStack)G.passes=0;G.lastStack=S.stack.length;
  const v=$g('#g-view');
  if(G.busy){v.innerHTML=`<div class="g-page"><p class="g-big">${esc(G.busy)}</p></div>`;sheet();return;}
- v.innerHTML=G.view==='home'?homeHTML():G.view==='decks'?decksHTML():G.view==='setup'?setupHTML():G.view==='mull'?mullHTML():tableHTML();
+ v.innerHTML=G.view==='home'?homeHTML():G.view==='decks'?decksHTML():G.view==='setup'?setupHTML():G.view==='mull'?mullHTML():G.view==='pre'&&G.pre?preHTML():tableHTML();
  sheet();gsave();
 }
 function sheet(){const sh=$g('#g-sheet');const labBusy=['picker','pendZone','combatZone','sba'].some(id=>document.getElementById(id).innerHTML.trim());const stackOpen=G.detail==='stack';
@@ -148,16 +174,16 @@ function homeHTML(){const D=decks();return`<div class="g-page"><h1 class="g-titl
  <div class="g-menu">${G.on?'<button class="gbtn pri big" data-g="resume">Reprendre la partie</button>':''}<button class="gbtn ${G.on?'':'pri'} big" data-g="setup">Nouvelle partie</button><button class="gbtn big" data-g="decks">Mes decks (${D.length})</button><button class="gbtn big" data-g="lab">Laboratoire des règles</button></div>
  ${G.msg?`<p class="g-msg">${esc(G.msg)}</p>`:''}<p class="g-note">Images des cartes : Scryfall. Données de règles : moteur local, hors ligne.</p></div>`;}
 function decksHTML(){const D=decks();const e=G.edit||{};return`<div class="g-page"><div class="g-bar2"><button class="gbtn sm" data-g="home">← Menu</button><h2>Mes decks</h2></div>
- ${D.map(d=>`<div class="g-deck"><div><b>${esc(d.name)}</b><small>${d.cards.reduce((a,r)=>a+r.q,0)} cartes · commandant : ${esc(d.cards.filter(r=>r.sec==='cmd').map(r=>r.name).join(' + ')||'aucun')}</small></div><button class="gbtn sm" data-g="dedit" data-id="${d.id}">Modifier</button><button class="gbtn sm dang" data-g="ddel" data-id="${d.id}">Suppr.</button></div>`).join('')||'<p class="g-note">Aucun deck pour l\'instant.</p>'}
+ ${D.map(d=>`<div class="g-deck"><div><b>${esc(d.name)}</b><small>${d.cards.filter(r=>r.sec!=='side').reduce((a,r)=>a+r.q,0)} cartes${d.cards.some(r=>r.sec==='side')?` + ${d.cards.filter(r=>r.sec==='side').reduce((a,r)=>a+r.q,0)} en réserve`:''} · commandant : ${esc(d.cards.filter(r=>r.sec==='cmd').map(r=>r.name).join(' + ')||'aucun')}</small></div><button class="gbtn sm" data-g="dedit" data-id="${d.id}">Modifier</button><button class="gbtn sm dang" data-g="ddel" data-id="${d.id}">Suppr.</button></div>`).join('')||'<p class="g-note">Aucun deck pour l\'instant.</p>'}
  <h3>${e.id?'Modifier le deck':'Ajouter un deck'}</h3>
  <label class="g-lab">Nom<input id="g-dname" value="${esc(e.name||'')}" placeholder="Smaug"></label>
  <label class="g-lab">Lien Archidekt ou Moxfield (facultatif)<div class="g-row"><input id="g-durl" value="${esc(e.url||'')}" placeholder="https://archidekt.com/decks/…"><button class="gbtn sm" data-g="dfetch">Importer</button></div></label>
  <label class="g-lab">Liste (texte exporté depuis Archidekt, Moxfield, Arena ou MTGO)<textarea id="g-dtext" rows="10" placeholder="Commander\n1 Smaug the Impenetrable (ltc) 2\n\nDeck\n1 Sol Ring (c21) 263\n…">${esc(e.text||'')}</textarea></label>
  <div class="g-row"><button class="gbtn pri" data-g="dcheck">Vérifier la liste</button>${e.id?'<button class="gbtn" data-g="dnew">Nouveau deck</button>':''}</div>
  <div id="g-dres">${G.check?checkResHTML():''}</div>${G.msg?`<p class="g-msg">${esc(G.msg)}</p>`:''}</div>`;}
-function checkResHTML(){const c=G.check;const n=c.ok.reduce((a,r)=>a+r.q,0);const cmd=c.ok.filter(r=>r.sec==='cmd');const leg=c.ok.filter(r=>r.sec!=='cmd'&&/Legendary/.test(r.type)&&/Creature|Planeswalker/.test(r.type));
+function checkResHTML(){const c=G.check;const n=c.ok.filter(r=>r.sec!=='side').reduce((a,r)=>a+r.q,0);const nS=c.ok.filter(r=>r.sec==='side').reduce((a,r)=>a+r.q,0);const cmd=c.ok.filter(r=>r.sec==='cmd');const leg=c.ok.filter(r=>r.sec!=='cmd'&&/Legendary/.test(r.type)&&/Creature|Planeswalker/.test(r.type));
  const cov=[0,0,0];for(const r of c.ok)cov[r.cov]+=r.q;
- return`<div class="g-check"><p><b>${n}</b> cartes reconnues${c.bad.length?`, <b class="bad">${c.bad.length} introuvable${c.bad.length>1?'s':''}</b>`:''}. Automatisation : ${cov[2]} automatiques, ${cov[1]} manuelles, ${cov[0]} partielles.</p>
+ return`<div class="g-check"><p><b>${n}</b> cartes reconnues${nS?` (plus ${nS} en réserve)`:''}${c.bad.length?`, <b class="bad">${c.bad.length} introuvable${c.bad.length>1?'s':''}</b>`:''}. Automatisation : ${cov[2]} automatiques, ${cov[1]} manuelles, ${cov[0]} partielles.</p>
  ${c.bad.length?`<p class="bad">Introuvables : ${esc(c.bad.join(', '))}</p>`:''}
  <p>Commandant : ${cmd.length?esc(cmd.map(r=>r.name).join(' + '))+(c.guess?' (deviné : dernier bloc de la liste)':''):'<b class="bad">aucun détecté</b>'}</p>
  ${leg.length?`<details${cmd.length?'':' open'}><summary>Choisir un autre commandant</summary>${leg.map(r=>`<button class="gbtn sm" data-g="dcmd" data-n="${esc(r.name)}">${esc(r.name)}</button>`).join(' ')}</details>`:''}
@@ -167,7 +193,7 @@ function setupHTML(){const D=decks();const st=G.setup||(G.setup={n:4,fmt:'cmd',s
  return`<div class="g-page"><div class="g-bar2"><button class="gbtn sm" data-g="home">← Menu</button><h2>Nouvelle partie</h2></div>
  ${D.length?'':'<p class="g-msg">Ajoute d\'abord un deck dans « Mes decks ».</p>'}
  <div class="g-seg">${[2,3,4].map(n=>`<button class="${st.n===n?'on':''}" data-g="sn" data-n="${n}">${n} joueurs</button>`).join('')}</div>
- <div class="g-seg">${[['cmd','Commander (40 PV)'],['duel','Duel classique (20 PV)']].map(([k,n])=>`<button class="${st.fmt===k?'on':''}" data-g="sf" data-f="${k}">${n}</button>`).join('')}</div>
+ <div class="g-seg">${[['cmd','Commander (40 PV)'],['duel','Construit (20 PV)'],['lim','Limité / draft (20 PV)']].map(([k,n])=>`<button class="${st.fmt===k?'on':''}" data-g="sf" data-f="${k}">${n}</button>`).join('')}</div>
  ${st.seats.slice(0,st.n).map((s,i)=>`<div class="g-seat"><input data-gs="name" data-i="${i}" value="${esc(s.name)}"><select data-gs="deck" data-i="${i}">${D.map(d=>`<option value="${d.id}" ${d.id===s.deck?'selected':''}>${esc(d.name)}</option>`).join('')}</select></div>`).join('')}
  <button class="gbtn pri big" data-g="start" ${D.length?'':'disabled'}>Mélanger et distribuer</button>
  ${G.on?'<p class="g-note">Une partie est en cours : elle sera remplacée.</p>':''}</div>`;}
@@ -183,7 +209,7 @@ function permTile(p,small){const o=R.X.objs[p.uid];if(!o)return'';const atk=S.co
 function groups(pid){const mine=S.perms.filter(p=>R.X.objs[p.uid]?.controller===pid&&!p.phasedOut).sort((a,b)=>a.ts-b.ts);const T=p=>R.X.objs[p.uid].types||[];
  return{cre:mine.filter(p=>T(p).includes('Creature')),land:mine.filter(p=>T(p).includes('Land')&&!T(p).includes('Creature')),oth:mine.filter(p=>!T(p).includes('Creature')&&!T(p).includes('Land'))};}
 function tableHTML(){const F=G.focus||S.active;const pl=P_(F)||S.players[0];const g=groups(pl.id);const ap=S.active;
- const seats=S.players.map(p=>`<button class="g-seatchip ${p.id===F?'on':''} ${p.out?'out':''}" data-g="focus" data-p="${p.id}"><span class="g-sn">${p.id===ap?'▶ ':''}${esc(p.name)}</span><span class="g-life">${p.life??40}</span><span class="g-mini">✋${Z(p.id,'hand').length} 📚${Z(p.id,'library').length}${(()=>{try{const X=R.X;const ok=rulesOf(X,['mayLook']).some(({r,src})=>r.zone==='libraryTop'&&(r.own==='any'||(r.own==='you'?src.controller===p.id:src.controller!==p.id))&&(!r.condition||cond(r.condition,X,{src:src.uid,controller:src.controller})));const t=ok&&Z(p.id,'library')[0];return t?' 👁 '+escH(t.card.name):'';}catch(e){return'';}})()}${p.poison?' ☠'+p.poison:''}${p.speed?' 🏁'+p.speed:''}</span>${G.prio===p.id&&!p.out?'<span class="g-prio">priorité</span>':''}${playerKws(p.id).length?`<span class="g-pkw">${esc(playerKws(p.id).map(k=>/everything/i.test(k)?'protection totale':/hexproof/i.test(k)?'défense talismanique':/shroud/i.test(k)?'linceul':k).join(', '))}</span>`:''}</button>`).join('');
+ const seats=S.players.map(p=>`<button class="g-seatchip ${p.id===F?'on':''} ${p.out?'out':''}" data-g="focus" data-p="${p.id}"><span class="g-sn">${p.id===ap?'▶ ':''}${esc(p.name)}</span><span class="g-life">${p.life??40}</span><span class="g-mini">✋${Z(p.id,'hand').length} 📚${Z(p.id,'library').length}${(()=>{try{const X=R.X;const ok=rulesOf(X,['mayLook']).some(({r,src})=>r.zone==='libraryTop'&&(r.own==='any'||(r.own==='you'?src.controller===p.id:src.controller!==p.id))&&(!r.condition||cond(r.condition,X,{src:src.uid,controller:src.controller})));const t=ok&&Z(p.id,'library')[0];return t?' 👁 '+escH(t.card.name):'';}catch(e){return'';}})()}${p.poison?' ☠'+p.poison:''}${p.speed?' 🏁'+p.speed:''}${p.energy?' ⚡'+p.energy:''}${p.ticket?' 🎟'+p.ticket:''}</span>${G.prio===p.id&&!p.out?'<span class="g-prio">priorité</span>':''}${playerKws(p.id).length?`<span class="g-pkw">${esc(playerKws(p.id).map(k=>/everything/i.test(k)?'protection totale':/hexproof/i.test(k)?'défense talismanique':/shroud/i.test(k)?'linceul':k).join(', '))}</span>`:''}</button>`).join('');
  const st=S.stack.slice().reverse();
  const others=S.players.filter(p=>p.id!==pl.id&&!p.out).map(p=>{const q=groups(p.id);const all=[...q.cre,...q.oth,...q.land];return`<div class="g-opp"><button class="g-oppn" data-g="focus" data-p="${p.id}">${esc(p.name)} · ${p.life??40} PV · ${all.length} permanent${all.length>1?'s':''}</button><div class="g-strip">${all.map(x=>permTile(x,true)).join('')||'<span class="g-note">rien</span>'}</div></div>`;}).join('');
  const cmdZ=Z(pl.id,'command');const H=Z(pl.id,'hand');const hidden=G.hide&&G.shown!==pl.id;
@@ -215,13 +241,13 @@ function detailHTML(){const d=G.detail;
   ${p.faceDown&&p.turnUp?`<button class="gbtn sm" data-act="turnup" data-u="${p.uid}">Retourner face visible</button>`:''}
   <div class="g-acts"><button class="gbtn sm" data-g="tapman" data-u="${p.uid}">${p.tapped?'Dégager':'Engager'} (manuel)</button><button class="gbtn sm" data-g="layers" data-u="${p.uid}">Voir les layers</button></div></div></div>`;}
  if(d.t==='card'){const l=locate(d.c);if(!l)return'';const c=l.e.card;const isL=(c.types||[]).includes('Land');const pr=G.prio===l.pid;const fb=(c.abilities||[]).some(a=>a.kind==='keyword'&&/^flashback/i.test(a.name||''));
-  const can=l.z==='hand'||l.z==='command'||(l.z==='graveyard'&&fb)||(l.z==='exile'&&!!permission(c,l.e.id,'exile',l.pid));const oh=l.z==='hand'&&c.openingHand&&(S.turn||1)<=1&&!(S.ts?.spells&&Object.values(S.ts.spells).some(v=>v));
+  const can=l.z==='hand'||l.z==='command'||(l.z==='graveyard'&&fb)||(l.z==='exile'&&!!permission(c,l.e.id,'exile',l.pid))||(l.z==='sideboard'&&!!permission(c,l.e.id,'sideboard',l.pid));const oh=l.z==='hand'&&c.openingHand&&(S.turn||1)<=1&&!(S.ts?.spells&&Object.values(S.ts.spells).some(v=>v));
   return`<div class="g-det">${cardFace(c,null,'zoom','normal')}<div class="g-dinfo"><h3>${esc(c.name)} <small>${esc(c.cost||'')}</small></h3><p>${esc((c.types||[]).join(' '))}${(c.sub||[]).length?' - '+esc(c.sub.join(' ')):''}${c.p!=null?` · ${c.p}/${c.t}`:''}</p><p class="g-oracle">${esc(c.oracle||'').replace(/\n/g,'<br>')}</p>
   ${c.back?`<p class="g-small"><b>Verso : ${esc(c.back.name)}</b><br>${esc(c.back.oracle||'')}</p>`:''}
   <div class="g-acts">${can?(isL&&l.z==='hand'?`<button class="gbtn pri" data-act="zplay" data-c="${l.e.id}" ${pr?'':'disabled'}>Jouer le terrain</button>`:`<button class="gbtn pri" data-act="zcast" data-c="${l.e.id}" ${pr?'':'disabled'}>${l.z==='graveyard'?'Flashback':'Lancer'}</button>`):''}${oh?`<button class="gbtn" data-act="openhand" data-c="${l.e.id}">Depuis la main de départ (103.6)</button>`:''}</div>
   ${can&&!pr?`<p class="g-small">${esc(pname(l.pid))} n'a pas la priorité (117.1).</p>`:''}<p class="g-small">Automatisation : ${['partielle','manuelle','automatique'][c.cov??2]||''}</p></div></div>`;}
  if(d.t==='player'){const pl=P_(d.p);return`<div class="g-dinfo"><h3>${esc(pl.name)}</h3><div class="g-acts"><button class="gbtn" data-act="life" data-p="${pl.id}" data-d="-1">−1 PV</button><b class="g-big">${pl.life??40}</b><button class="gbtn" data-act="life" data-p="${pl.id}" data-d="1">+1 PV</button><button class="gbtn" data-act="life" data-p="${pl.id}" data-d="-5">−5</button><button class="gbtn" data-act="life" data-p="${pl.id}" data-d="5">+5</button></div>
-  ${Object.entries(pl.cmdDmg||{}).filter(([,v])=>v).map(([k,v])=>`<p class="g-small">Blessures de ${esc(k)} : ${v}/21</p>`).join('')}
+  ${Object.entries(pl.cmdDmg||{}).filter(([,v])=>v).map(([k,v])=>`<p class="g-small">Blessures de ${esc(k)} : ${v}/21</p>`).join('')}${[pl.poison?`${pl.poison} poison`:'',pl.energy?`${pl.energy} {E}`:'',pl.experience?`${pl.experience} expérience`:'',pl.ticket?`${pl.ticket} {TK}`:''].filter(Boolean).map(t=>`<p class="g-small">${esc(t)}</p>`).join('')}${pl.stkSheets?`<p class="g-small">Feuilles d'autocollants : ${esc(pl.stkSheets.join(', '))}</p>`:''}
   <div class="g-zones">${zonesHTML(pl)}</div><button class="gbtn sm dang" data-g="concede" data-p="${pl.id}">${esc(pl.name)} abandonne</button></div>`;}
  if(d.t==='log')return`<div class="g-dinfo"><h3>Journal</h3><ol class="g-log">${S.log.slice().reverse().map(m=>`<li>${esc(m)}</li>`).join('')}</ol></div>`;
  if(d.t==='menu')return`<div class="g-dinfo"><h3>Menu</h3><div class="g-menu"><button class="gbtn" data-g="home">Menu principal</button><button class="gbtn" data-g="lab">Voir la partie dans le labo</button><button class="gbtn" data-act="endturn">Fin du tour (aller à l'étape de fin)</button><label class="g-lab2"><input type="checkbox" data-g="hide" ${G.hide?'checked':''}> Cacher la main quand la vue change de joueur</label></div></div>`;
@@ -246,7 +272,7 @@ document.addEventListener('click',async ev=>{const b=ev.target.closest('[data-g]
  case'dcheck':{keepEdit();const p=parseList(G.edit.text);if(!G.edit.name&&p.name)G.edit.name=p.name;G.msg='Vérification…';renderGame();const r=await checkList(p);G.check={...r,guess:!!p.cmdGuess};G.msg='';break;}
  case'dcmd':{const c=G.check;for(const r of c.ok)if(r.sec==='cmd')r.sec='main';const r=c.ok.find(x=>x.name===d.n);if(r)r.sec='cmd';c.guess=false;break;}
  case'dsave':{keepEdit();const c=G.check;const L=decks();const id=G.edit.id||('d'+Date.now());const dk={id,name:G.edit.name||(c.ok.find(r=>r.sec==='cmd')?.name)||'Deck',url:G.edit.url||'',text:G.edit.text,cards:c.ok.map(r=>({q:r.q,name:r.name,set:r.set,num:r.num,sec:r.sec}))};const i=L.findIndex(x=>x.id===id);if(i>=0)L[i]=dk;else L.push(dk);saveDecks(L);G.edit=null;G.check=null;G.msg=`Deck « ${dk.name} » enregistré.`;break;}
- case'mkeep':mullAct('keep');return;case'mmull':mullAct('mull');return;case'mbottom':mullAct('bottom');return;
+ case'psel':preAct('sel',d.c);return;case'pok':preAct('ok');return;case'pskip':preAct('skip');return;case'mkeep':mullAct('keep');return;case'mmull':mullAct('mull');return;case'mbottom':mullAct('bottom');return;
  case'msel':{const M=G.mull;const i=M.sel.indexOf(d.c);if(i>=0)M.sel.splice(i,1);else if(M.sel.length<M.bottom)M.sel.push(d.c);break;}
  case'zoomh':break;
  case'focus':G.focus=d.p;G.detail=null;break;
