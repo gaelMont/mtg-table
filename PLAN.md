@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 27 129 automatisées sur 32 659 (83,1 %), 2 334 partielles, 3 195 à la main (v0.31.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 27 221 automatisées sur 32 659 (83,3 %), 2 268 partielles, 3 169 à la main (v0.32.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,14 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.32.0 (vers 100 % : quatrième lot)
+
+- Correction : « exile la carte ciblée et retiens-la » ne retenait rien (26 cartes automatisées concernées, dont Dimir Doppelganger, Dead Reckoning, Emperor of Bones, Cauldron Dance, Liliana, Heretical Healer).
+- Attractions (717, 701.51, 701.52) : paquet d'Attractions à part dans la zone de commandement (rangé automatiquement à l'import du deck, mélangé, nombre minimum signalé), ouvrir une Attraction, jet pour visiter au début de la phase principale précombat, capacités « Visite », casse des Attractions (717.6). Numéros allumés : ceux de la première version connue de chaque carte. Prix (« claim the prize ») pas encore géré.
+- Déclenchements supplémentaires façon Panharmonicon : mort d'une créature (Drivnod), gain de PV (Dr. Beverly Crusher), pioche, blessures, ciblage, capacités d'un type de permanent (Delney, Chief of the Wilds, Clara Oswald, Annie Joins Up...).
+- Capacités de mana déclenchées avec choix de couleur, couleur choisie ou quantité variable : Fertile Ground, Utopia Sprawl, Gauntlet of Power, Elvish Guidance, Verdant Haven...
+- « Devient une copie, sauf qu'elle a cette capacité » (707.9b) : Dimir Doppelganger, Cryptoplasm, Cemetery Puca... et copies qui gagnent des capacités ou des déclencheurs.
 
 ### Fait en v0.31.0 (vers 100 % : troisième lot)
 

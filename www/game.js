@@ -69,7 +69,7 @@ async function importLink(u){
  m=u.match(/moxfield\.com\/decks\/([\w-]+)/i);
  if(m){const j=await nativeGet(`https://api2.moxfield.com/v3/decks/all/${m[1]}`);const out=[];
   const B=j.boards||{commanders:{cards:j.commanders||{}},mainboard:{cards:j.mainboard||{}}};
-  for(const [bn,tag] of [['commanders',' [Commander]'],['companions',' [Sideboard]'],['mainboard',''],['sideboard',' [Sideboard]']]){const cards=B[bn]?.cards||{};for(const k in cards){const e=cards[k];const c=e.card||{};const nm=c.name||k;out.push(`${e.quantity||1} ${nm}${c.set?` (${c.set})${c.cn?' '+c.cn:''}`:''}${tag}`);}}
+  for(const [bn,tag] of [['commanders',' [Commander]'],['companions',' [Sideboard]'],['mainboard',''],['sideboard',' [Sideboard]'],['attractions','']]){const cards=B[bn]?.cards||{};for(const k in cards){const e=cards[k];const c=e.card||{};const nm=c.name||k;out.push(`${e.quantity||1} ${nm}${c.set?` (${c.set})${c.cn?' '+c.cn:''}`:''}${tag}`);}}
   if(!out.length)throw new Error("la réponse ne contient aucune carte");return{name:j.name||'Deck Moxfield',text:out.join('\n')};}
  throw new Error("lien non reconnu (Archidekt ou Moxfield attendu)");
 }
@@ -87,11 +87,12 @@ function nextAlive(pid){const L=S.players;const i=L.findIndex(p=>p.id===pid);for
 async function startGame(seats,fmt){
  G.busy='Chargement des cartes…';renderGame();
  const cmdF=fmt==='cmd';const life=cmdF?40:20;const D=decks();
- S=fresh();S.players=seats.map((s,i)=>({id:'p'+(i+1),name:s.name||('Joueur '+(i+1)),life,zones:{hand:[],library:[],graveyard:[],exile:[],command:[],sideboard:[]}}));
+ S=fresh();S.players=seats.map((s,i)=>({id:'p'+(i+1),name:s.name||('Joueur '+(i+1)),life,zones:{hand:[],library:[],graveyard:[],exile:[],command:[],sideboard:[],attractions:[],junkyard:[]}}));
  S.vars.maxHand=7;S.format=fmt;
  for(let i=0;i<seats.length;i++){const pid='p'+(i+1);const dk=D.find(d=>d.id===seats[i].deck);if(!dk)continue;
-  for(const row of dk.cards){if(row.sec==='side'&&cmdF)continue;const c=await dbCard(row.name);if(!c)continue;for(let k=0;k<row.q;k++){const z=row.sec==='side'?'sideboard':row.sec==='cmd'&&cmdF?'command':'library';const e=putCard(pid,z,c,{noPrompt:true});e.card.imgSet=row.set||null;e.card.imgNum=row.num||null;if(row.sec==='cmd'&&cmdF)e.card.isCommander=true;}}
+  for(const row of dk.cards){const c=await dbCard(row.name);if(!c)continue;if(row.sec==='side'&&cmdF&&!c.astrotorium)continue;for(let k=0;k<row.q;k++){const z=c.astrotorium?'attractions':row.sec==='side'?'sideboard':row.sec==='cmd'&&cmdF?'command':'library';/* 717.2 : les Attractions forment un paquet à part, dans la zone de commandement */const e=putCard(pid,z,c,{noPrompt:true});e.card.imgSet=row.set||null;e.card.imgNum=row.num||null;if(row.sec==='cmd'&&cmdF)e.card.isCommander=true;}}
   if(!cmdF)for(const row of dk.cards.filter(r=>r.sec==='cmd'))logm(`${row.name} est ajouté à la bibliothèque (pas de zone de commandement hors Commander).`);
+  {const AT=Z(pid,'attractions');if(AT.length){for(let i=AT.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[AT[i],AT[j]]=[AT[j],AT[i]];}const mn=fmt==='lim'?3:10;const dup=fmt!=='lim'&&new Set(AT.map(e=>e.card.name)).size<AT.length;logm(`${pname(pid)} : paquet d'Attractions de ${AT.length} carte${AT.length>1?'s':''}, mélangé, dans la zone de commandement (717.2)${AT.length<mn?` ; attention, il en faut au moins ${mn} (717.2${fmt==='lim'?'b':'a'})`:''}${dup?' ; attention, en Construit chaque Attraction doit avoir un nom différent (717.2a)':''}. Numéros allumés : ceux de la première version connue de chaque carte.`);}}
   const nS=dk.cards.filter(r=>r.sec==='side').reduce((a,r)=>a+r.q,0);
   if(nS)logm(cmdF?`${pname(pid)} : la réserve (${nS} cartes) n'est pas utilisée en Commander ; les effets qui vont chercher d'autres cartes hors de la partie n'y fonctionnent pas (règle 11 du Commander).`:`${pname(pid)} : ${nS} carte${nS>1?'s':''} en réserve, hors de la partie (400.11a)${fmt==='lim'?" : en Limité, ce sont les cartes draftées ou ouvertes qui ne sont pas dans le deck":''}.`);}
  // 103.2b / cartes de draft (Conspiracy) : « avant de mélanger ton deck pour commencer la partie »
@@ -181,9 +182,9 @@ function decksHTML(){const D=decks();const e=G.edit||{};return`<div class="g-pag
  <label class="g-lab">Liste (texte exporté depuis Archidekt, Moxfield, Arena ou MTGO)<textarea id="g-dtext" rows="10" placeholder="Commander\n1 Smaug the Impenetrable (ltc) 2\n\nDeck\n1 Sol Ring (c21) 263\n…">${esc(e.text||'')}</textarea></label>
  <div class="g-row"><button class="gbtn pri" data-g="dcheck">Vérifier la liste</button>${e.id?'<button class="gbtn" data-g="dnew">Nouveau deck</button>':''}</div>
  <div id="g-dres">${G.check?checkResHTML():''}</div>${G.msg?`<p class="g-msg">${esc(G.msg)}</p>`:''}</div>`;}
-function checkResHTML(){const c=G.check;const n=c.ok.filter(r=>r.sec!=='side').reduce((a,r)=>a+r.q,0);const nS=c.ok.filter(r=>r.sec==='side').reduce((a,r)=>a+r.q,0);const cmd=c.ok.filter(r=>r.sec==='cmd');const leg=c.ok.filter(r=>r.sec!=='cmd'&&/Legendary/.test(r.type)&&/Creature|Planeswalker/.test(r.type));
+function checkResHTML(){const c=G.check;const n=c.ok.filter(r=>r.sec!=='side'&&!/Attraction/.test(r.type||'')).reduce((a,r)=>a+r.q,0);const nAt=c.ok.filter(r=>/Attraction/.test(r.type||'')).reduce((a,r)=>a+r.q,0);const nS=c.ok.filter(r=>r.sec==='side').reduce((a,r)=>a+r.q,0);const cmd=c.ok.filter(r=>r.sec==='cmd');const leg=c.ok.filter(r=>r.sec!=='cmd'&&/Legendary/.test(r.type)&&/Creature|Planeswalker/.test(r.type));
  const cov=[0,0,0];for(const r of c.ok)cov[r.cov]+=r.q;
- return`<div class="g-check"><p><b>${n}</b> cartes reconnues${nS?` (plus ${nS} en réserve)`:''}${c.bad.length?`, <b class="bad">${c.bad.length} introuvable${c.bad.length>1?'s':''}</b>`:''}. Automatisation : ${cov[2]} automatiques, ${cov[1]} manuelles, ${cov[0]} partielles.</p>
+ return`<div class="g-check"><p><b>${n}</b> cartes reconnues${nS?` (plus ${nS} en réserve)`:''}${nAt?` (plus ${nAt} Attraction${nAt>1?'s':''} : paquet d'Attractions à part, 717.2)`:''}${c.bad.length?`, <b class="bad">${c.bad.length} introuvable${c.bad.length>1?'s':''}</b>`:''}. Automatisation : ${cov[2]} automatiques, ${cov[1]} manuelles, ${cov[0]} partielles.</p>
  ${c.bad.length?`<p class="bad">Introuvables : ${esc(c.bad.join(', '))}</p>`:''}
  <p>Commandant : ${cmd.length?esc(cmd.map(r=>r.name).join(' + '))+(c.guess?' (deviné : dernier bloc de la liste)':''):'<b class="bad">aucun détecté</b>'}</p>
  ${leg.length?`<details${cmd.length?'':' open'}><summary>Choisir un autre commandant</summary>${leg.map(r=>`<button class="gbtn sm" data-g="dcmd" data-n="${esc(r.name)}">${esc(r.name)}</button>`).join(' ')}</details>`:''}
