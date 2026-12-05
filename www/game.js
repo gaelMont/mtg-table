@@ -206,12 +206,16 @@ function mullHTML(){const M=G.mull;const pid=M.order[M.i];const H=Z(pid,'hand');
 function permTile(p,small){const o=R.X.objs[p.uid];if(!o)return'';const atk=S.combat?.attackers?.[p.uid];const blk=S.combat?.blockers?.[p.uid];const cnt=Object.entries(p.counters||{}).filter(([k,v])=>v&&k!=='loyalty');
  const c=p.faceDown?{name:'Face cachée',unknown:1}:(p.transformed&&p.card.back?{...p.card.back,imgSet:p.card.imgSet,imgNum:p.card.imgNum,imgName:p.card.name,__back:1}:p.card);
  return`<button class="g-p ${p.tapped?'tap':''} ${atk?'atk':''} ${blk?'blk':''} ${small?'sm':''}" data-g="perm" data-u="${p.uid}">${cardFace(c,o,'',small?'small':'normal')}${cnt.length?`<span class="g-cnt">${cnt.map(([k,v])=>`${v} ${esc(k)}`).join(' · ')}</span>`:''}${o.counters?.loyalty!=null||p.counters.loyalty!=null?`<span class="g-loy">${p.counters.loyalty??0}</span>`:''}${p.damage?`<span class="g-dmg">${p.damage}</span>`:''}${p.attachedTo?'<span class="g-att">⛓</span>':''}${p.prepared?'<span class="g-prep">préparé</span>':''}</button>`;}
+// permanents identiques regroupés en une pile « ×N » (jetons d'un combo, terrains de base) : un plateau lisible et rapide
+function stackKey(p){const o=R.X.objs[p.uid];if(!o||p.attachedTo||S.perms.some(q=>q.attachedTo===p.uid)||S.combat?.attackers?.[p.uid]||S.combat?.blockers?.[p.uid]||p.damage||p.faceDown)return null;return JSON.stringify([p.controller,o.name,!!p.card.token,!!p.tapped,!!p.transformed,o.p,o.t,o.types,(o.abilities||[]).length,p.counters,p.enteredTurn===S.turn,p.card.imgSet||'',p.card.imgNum||'']);}
+function tilesOf(L,small){const out=[],idx={};for(const p of L){const k=stackKey(p);if(k&&idx[k]!=null){out[idx[k]].n++;continue;}if(k)idx[k]=out.length;out.push({p,n:1});}
+ return out.map(({p,n})=>n>1?permTile(p,small).replace(/<\/button>$/,`<span class="g-stk">×${n}</span></button>`):permTile(p,small)).join('');}
 function groups(pid){const mine=S.perms.filter(p=>R.X.objs[p.uid]?.controller===pid&&!p.phasedOut).sort((a,b)=>a.ts-b.ts);const T=p=>R.X.objs[p.uid].types||[];
  return{cre:mine.filter(p=>T(p).includes('Creature')),land:mine.filter(p=>T(p).includes('Land')&&!T(p).includes('Creature')),oth:mine.filter(p=>!T(p).includes('Creature')&&!T(p).includes('Land'))};}
 function tableHTML(){const F=G.focus||S.active;const pl=P_(F)||S.players[0];const g=groups(pl.id);const ap=S.active;
  const seats=S.players.map(p=>`<button class="g-seatchip ${p.id===F?'on':''} ${p.out?'out':''}" data-g="focus" data-p="${p.id}"><span class="g-sn">${p.id===ap?'▶ ':''}${esc(p.name)}</span><span class="g-life">${p.life??40}</span><span class="g-mini">✋${Z(p.id,'hand').length} 📚${Z(p.id,'library').length}${(()=>{try{const X=R.X;const ok=rulesOf(X,['mayLook']).some(({r,src})=>r.zone==='libraryTop'&&(r.own==='any'||(r.own==='you'?src.controller===p.id:src.controller!==p.id))&&(!r.condition||cond(r.condition,X,{src:src.uid,controller:src.controller})));const t=ok&&Z(p.id,'library')[0];return t?' 👁 '+escH(t.card.name):'';}catch(e){return'';}})()}${p.poison?' ☠'+p.poison:''}${p.speed?' 🏁'+p.speed:''}${p.energy?' ⚡'+p.energy:''}${p.ticket?' 🎟'+p.ticket:''}</span>${G.prio===p.id&&!p.out?'<span class="g-prio">priorité</span>':''}${playerKws(p.id).length?`<span class="g-pkw">${esc(playerKws(p.id).map(k=>/everything/i.test(k)?'protection totale':/hexproof/i.test(k)?'défense talismanique':/shroud/i.test(k)?'linceul':k).join(', '))}</span>`:''}</button>`).join('');
  const st=S.stack.slice().reverse();
- const others=S.players.filter(p=>p.id!==pl.id&&!p.out).map(p=>{const q=groups(p.id);const all=[...q.cre,...q.oth,...q.land];return`<div class="g-opp"><button class="g-oppn" data-g="focus" data-p="${p.id}">${esc(p.name)} · ${p.life??40} PV · ${all.length} permanent${all.length>1?'s':''}</button><div class="g-strip">${all.map(x=>permTile(x,true)).join('')||'<span class="g-note">rien</span>'}</div></div>`;}).join('');
+ const others=S.players.filter(p=>p.id!==pl.id&&!p.out).map(p=>{const q=groups(p.id);const all=[...q.cre,...q.oth,...q.land];return`<div class="g-opp"><button class="g-oppn" data-g="focus" data-p="${p.id}">${esc(p.name)} · ${p.life??40} PV · ${all.length} permanent${all.length>1?'s':''}</button><div class="g-strip">${tilesOf(all,true)||'<span class="g-note">rien</span>'}</div></div>`;}).join('');
  const cmdZ=Z(pl.id,'command');const H=Z(pl.id,'hand');const hidden=G.hide&&G.shown!==pl.id;
  const pool=poolText(pl.id);const canAct=G.prio===pl.id;const nxt=nextAlive(G.prio);
  const big=S.stack.length?'Tout le monde passe : résoudre':(S.phase==='cleanup'?'Tour suivant':'Tout le monde passe : étape suivante');
@@ -223,9 +227,9 @@ function tableHTML(){const F=G.focus||S.active;const pl=P_(F)||S.players[0];cons
  ${S.pending.length||pick?`<button class="g-alert" data-g="open">${pick?'Un choix t\'attend':'Capacités déclenchées à mettre sur la pile'} : ouvrir</button>`:''}
  <div class="g-scroll">${others}
  <div class="g-me"><div class="g-meh"><b>${esc(pl.name)}</b> <button class="g-lifebtn" data-g="player" data-p="${pl.id}">${pl.life??40} PV</button>${pool?`<span class="g-pool">Réserve : ${esc(pool)}</span>`:''}<button class="gbtn sm" data-g="player" data-p="${pl.id}">Zones</button></div>
- ${g.oth.length?`<div class="g-row2">${g.oth.map(p=>permTile(p)).join('')}</div>`:''}
- <div class="g-row2 cre">${g.cre.map(p=>permTile(p)).join('')||'<span class="g-note">Aucune créature</span>'}</div>
- <div class="g-row2 land">${g.land.map(p=>permTile(p,true)).join('')||'<span class="g-note">Aucun terrain</span>'}</div></div></div>
+ ${g.oth.length?`<div class="g-row2">${tilesOf(g.oth)}</div>`:''}
+ <div class="g-row2 cre">${tilesOf(g.cre)||'<span class="g-note">Aucune créature</span>'}</div>
+ <div class="g-row2 land">${tilesOf(g.land,true)||'<span class="g-note">Aucun terrain</span>'}</div></div></div>
  <div class="g-hand">${cmdZ.map(e=>`<button class="g-h cmd" data-g="card" data-c="${e.id}">${cardFace(e.card,null,'','normal')}<span class="g-tag">commandement</span></button>`).join('')}${Z(pl.id,'exile').filter(e=>e.prepOf).map(e=>`<button class="g-h cmd" data-g="card" data-c="${e.id}">${cardFace(e.card,null,'','normal')}<span class="g-tag">sort préparé</span></button>`).join('')}${hidden?`<button class="gbtn" data-g="show">Afficher la main (${H.length})</button>`:H.map(e=>`<button class="g-h" data-g="card" data-c="${e.id}">${cardFace(e.card,null,'','normal')}</button>`).join('')}</div>
  <footer class="g-foot"><button class="gbtn" data-g="pass" ${G.won?'disabled':''}>Passer${alive().length>1?` → ${esc(pname(nxt))}`:''}</button><button class="gbtn pri" data-g="allpass" ${G.won?'disabled':''}>${big}</button></footer>
  ${canAct?'':`<p class="g-hint">Tu regardes ${esc(pl.name)} : c'est ${esc(pname(G.prio))} qui a la priorité.</p>`}</div>`;}
@@ -299,7 +303,7 @@ function keepEdit(){G.edit=G.edit||{};const v=id=>document.getElementById(id)?.v
 function leaveToLab(){unroot();document.body.classList.remove('g-on');G.inLab=true;gsave();if(!$g('#g-back')){const bk=document.createElement('button');bk.id='g-back';bk.className='gbtn pri';bk.textContent='← Retour à la table';bk.onclick=()=>{bk.remove();G.inLab=false;render();};document.body.appendChild(bk);}render();}
 
 /* ---------- Branchement sur le moteur ---------- */
-const _render=render;render=function(){_render();if(!G.inLab)renderGame();};
+const _render=render;render=function(){window.__labHidden=!!(G.on&&!G.inLab);_render();if(!G.inLab)renderGame();};
 const _drawP=drawP;drawP=function(id,n){if(G.on&&G.skipDraw&&S.turn===1&&S.phase==='draw'&&id===G.skipDraw&&id===S.active){G.skipDraw=null;logm(`${pname(id)} commence en duel : il ne pioche pas à son premier tour (103.8a).`);return 0;}return _drawP(id,n);};
 const _newTurn=newTurn;newTurn=function(){let k=0;do{_newTurn();}while(G.on&&P_(S.active)?.out&&k++<8);G.prio=S.active;G.focus=S.active;G.passes=0;};
 

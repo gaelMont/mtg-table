@@ -196,6 +196,14 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
 
+### Fait en v0.28.1 (optimisation : grands plateaux et combos)
+
+- Application : les permanents identiques sont regroupés en une pile « ×N » (jetons d'un combo, terrains de base). Le laboratoire caché n'est plus redessiné derrière la partie : affichage d'un plateau de 1 000 jetons environ 15 fois plus rapide.
+- Moteur : un seul calcul de l'état par événement, index des capacités statiques par type, valeurs copiables calculées à la demande, jetons créés ensemble annoncés en un seul lot, traces des layers calculées seulement pour l'affichage du laboratoire. Le combo Miirym + Astral Dragon + Parallel Lives passe de plus de 3 minutes à environ 25 secondes dans le banc de test (navigateur réel plus rapide).
+- Laboratoire : listes « attacher à » et « marqueur capacité » remplies à l'ouverture (il y en avait 90 000 options pour 300 permanents).
+- Limite de table relevée : 128 jetons par création, 1 000 permanents.
+- Vérifié en jeu : Kinnan + Basalt Monolith (mana infini), Niv-Mizzet, Parun + Curiosity (boucle pioche / blessure).
+
 ### Fait en v0.28.0 (suite de la septième demande : remplacements facultatifs, formats, autocollants)
 
 - Remplacements facultatifs (614.1a, Pulmonic Sliver) : le choix est maintenant posé dans tous les cas, y compris pendant le paiement d'un coût ou une action du joueur (l'action est rejouée avec la réponse). Plus aucune application « par défaut ».
