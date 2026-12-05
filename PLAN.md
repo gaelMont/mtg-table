@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 26 951 automatisées sur 32 659 (82,5 %), 2 417 partielles, 3 290 à la main (v0.29.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 27 058 automatisées sur 32 659 (82,9 %), 2 363 partielles, 3 237 à la main (v0.30.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,16 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.30.0 (vers 100 % : deuxième lot)
+
+- Blessures excédentaires (120.4a) : Goblin Negotiation, Unleash the Inferno...
+- Passer son tour (500.11, Meditate, Chronatog) et passer une étape ou une phase : prochaine étape de pioche ou de dégagement, toutes les phases de combat du prochain tour (False Peace, Fatespinner, Avizoa, Stonehorn Dignitary...).
+- Durées « tant que tu contrôles ~ » (Dungeon Geists, Shipbreaker Kraken) et « jusqu'à la fin de ton prochain dégagement » (Deep Spawn).
+- Restrictions de combat accordées par un effet continu : « attaque seule », « doit être bloquée », « toutes les créatures capables de la bloquer le font » (Errantry, Tempting Licid...).
+- Éveil (702.113a) : coût alternatif, terrain ciblé avec marqueurs +1/+1 qui devient une créature Élémental 0/0 avec la célérité.
+- Chiffrement (702.99) : le sort s'encode sur une créature ; à chaque blessure de combat infligée à un joueur, copie lançable gratuitement.
+- « Lançable comme s'il avait le flash en payant un coût de plus » (Ghitu Fire, Breaking Wave...).
 
 ### Fait en v0.29.0 (vers 100 % : premier lot de mécanismes généraux)
 
