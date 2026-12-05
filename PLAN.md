@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 27 058 automatisées sur 32 659 (82,9 %), 2 363 partielles, 3 237 à la main (v0.30.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 27 129 automatisées sur 32 659 (83,1 %), 2 334 partielles, 3 195 à la main (v0.31.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,16 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.31.0 (vers 100 % : troisième lot)
+
+- Correction : « jusqu'à une carte ciblée » dans un cimetière exigeait une cible (Pull from the Deep, Retrieve, Fates' Reversal...). La cible est maintenant facultative.
+- Dégagement limité (502.3) : Winter Orb, Smoke, Static Orb, Stoic Angel, Damping Field... Le joueur actif choisit lesquels dégager.
+- « Choisis..., puis sacrifie / détruis le reste » : Cataclysm, Cataclysmic Gearhulk, Global Ruin, Keldon Firebombers, Razia's Purification, Single Combat, Duneblast, Sundering Titan... Un même permanent peut compter pour plusieurs types (règle vérifiée sur Scryfall).
+- Sorts à trois groupes de cibles ou plus (115.1d) : Decimate, Cone of Flame, Incremental Growth, All Suns' Dawn, Reconstruct History... « Une autre cible » est vérifiée sur l'ensemble des groupes.
+- « Assigne ses blessures de combat comme si elle n'était pas bloquée » : Thorn Elemental, Lone Wolf, Deathcoil Wurm, Predatory Focus... (case à cocher dans le panneau des blessures).
+- « Partage un type de créature avec » : Coat of Arms, Alpha Status, Mistform Warchief, Stoneforge Masterwork... (changelin compris).
+- « Chaque joueur choisit » une option, à tour de rôle (Lim-Dûl's Hex).
 
 ### Fait en v0.30.0 (vers 100 % : deuxième lot)
 
