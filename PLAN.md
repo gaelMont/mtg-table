@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 27 221 automatisées sur 32 659 (83,3 %), 2 268 partielles, 3 169 à la main (v0.32.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 27 270 automatisées sur 32 659 (83,5 %), 2 243 partielles, 3 145 à la main (v0.33.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,14 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.33.0 (vers 100 % : cinquième lot)
+
+- Correction : les filtres « avec tel mot-clé » ne reconnaissaient pas les mots-clés à paramètre (Morph {2}{W}{W}, Cycling {2}, Toxic 1...). 35 cartes concernées (Backslide, Weaver of Lies, les cartes « créature avec la toxicité »...).
+- Plusieurs jetons différents créés par le même effet : Wurmcoil Engine, Bestial Menace, Reckoner Bankbuster, Wurmcoil Larva...
+- « Devient la cible » étendu : toi ou tes permanents (Leyline of Combustion, Amulet of Safekeeping, Dormant Gomazoa), créature enchantée ou équipée (Fractured Loyalty), « une ou plusieurs fois » (un seul déclenchement par sort), capacités seulement, contrôleur du sort qui cible (Unsettled Mariner, Diffusion Sliver).
+- Retourner face cachée / face visible par un effet (708.2, 708.8) : Backslide, Break Open, Weaver of Lies, Ixidor, Master of the Veil...
+- Marqueurs supplémentaires en quantité variable à l'arrivée (Bloodspore Thrinax).
 
 ### Fait en v0.32.0 (vers 100 % : quatrième lot)
 
