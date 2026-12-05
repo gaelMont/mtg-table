@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 26 840 automatisées sur 32 659 (82,2 %), 2 455 partielles, 3 363 à la main (v0.28.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 26 951 automatisées sur 32 659 (82,5 %), 2 417 partielles, 3 290 à la main (v0.29.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,17 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.29.0 (vers 100 % : premier lot de mécanismes généraux)
+
+- Marqueurs bouclier (122.1c) : ils n'avaient aucun effet. Ils empêchent maintenant les blessures et la destruction ; des blessures de combat simultanées ne retirent qu'un marqueur.
+- « Les blessures ne peuvent pas être prévenues » (Flaring Pain, Stomp, Whippoorwill...) : bouclier, protection et effets de prévention ignorés.
+- Apprendre (701.48a) : Leçon prise dans la réserve, ou défausser puis piocher (aucune carte hors de la partie en Commander).
+- Terrains de stockage et batteries de mana : X choisi en retirant des marqueurs.
+- « Arrive avec des marqueurs et [mot-clé] si kické » (Benalish Lancer, Kavu Titan...).
+- « Tant que ~ reste engagé » (Phyrexian Gremlins, Ice Floe...), « ne se dégage pas » posé par un effet.
+- « Le joueur ciblé ne peut pas lancer de sorts » (Orim's Chant), « chaque fois que tu défausses une ou plusieurs cartes » (Inti).
+- Valeurs : nombre de forces différentes (Golden Ratio, coven), force totale dans les conditions (Mosswort Bridge), valeur de mana du sort contrecarré (Overwhelming Intellect).
 
 ### Fait en v0.28.1 (optimisation : grands plateaux et combos)
 
