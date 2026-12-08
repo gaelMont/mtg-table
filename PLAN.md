@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 27 381 automatisées sur 32 659 (83,8 %), 2 222 partielles, 3 055 à la main (v0.37.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 27 654 automatisées sur 32 659 (84,7 %), 2 093 partielles, 2 911 à la main (v0.38.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,15 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.38.0 (vers 100 % : dixième lot, premier lot en parallèle)
+
+- Effets : défausse de tout ce qui correspond dans une main révélée (Amnesia, Persecute), capacités statiques accordées par animation, suspecter (701.60), mana « reflété » avec filtre (Chrome Mox, Plaza).
+- Mots-clés et coûts : réplique et escouade à coût non-mana, conspiration (702.95), aide (702.132a), équiper à coût non-mana, « dépenser N » (700.14), taxes d'attaque variables et phyrexianes, flashback, rappel et rebond accordés, mots-clés paramétrés accordés (toxique, afterlife, entretien cumulatif...).
+- Choix et mémoire : main révélée mémorisée (Inquisition, Brain Pry), cibles joueur sous condition, nombre de cibles variable (Battlefront), nombre de cartes à choisir variable ou au hasard, « joueur que tu choisis contrôle », conditions « ou ».
+- Conditions et statiques : puissance totale (Formidable) et puissances différentes (Coven), redirections de blessures (614.9), sort renvoyé en main sans être contrecarré, piles de permanents (700.3), « sauf si n'importe quel joueur paie ».
+- Corrections de cartes déjà comptées automatisées : Gray Merchant, Kokusho, Exsanguinate (« vie perdue de cette façon » valait 0), Mind Funeral et Balustrade Spy (carte trouvée envoyée en main), 14 cartes « regarde le dessus » (reste au fond au lieu de la main), Persecute et Void (couleur ou nombre choisi ignoré), Wand of Denial, Rhystic Tutor et une vingtaine de « sauf si » qui s'appliquaient à l'envers, Gisa (exilait aussi tes créatures), filtre « non mémorisé » qui n'excluait rien.
+- Repassées honnêtement en manuel ou partiel (effet jusqu'ici ignoré) : Idol of Endurance, Storm of Souls, Death in Heaven, Jaya Ballard, Quintorius, Glimpse the Cosmos, Eelectrocute, Kumano's Blessing.
 
 ### Fait en v0.37.0 (vers 100 % : neuvième lot)
 
