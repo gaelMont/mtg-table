@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 27 381 automatisées sur 32 659 (83,8 %), 2 222 partielles, 3 055 à la main (v0.36.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 27 381 automatisées sur 32 659 (83,8 %), 2 222 partielles, 3 055 à la main (v0.37.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,14 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.37.0 (vers 100 % : neuvième lot)
+
+- « Au début de la prochaine étape de fin, exile / sacrifie / renvoie-le » générique (603.7) : Goryo's Vengeance, Sneak Attack, Through the Breach, Puppeteer Clique, Coalstoke Gearhulk... Ces cartes étaient comptées automatisées alors que l'effet différé était ignoré : il est maintenant réellement appliqué.
+- « Au début de TA prochaine étape de fin » distingué de la prochaine étape de fin de n'importe qui (Come Back Wrong, Haunted House).
+- Correction : une créature détruite puis ramenée (« si une carte est mise au cimetière de cette façon ») n'était pas retrouvée ; le message indique maintenant sous quel contrôle elle revient.
+- Les permanents mis sur le champ de bataille depuis la main ou le cimetière sont suivis comme nouveaux objets (400.7) pour les effets différés.
+- Interne : kit de développement (scripts silencieux, aide-mémoire, base de régression) pour travailler par lots parallèles.
 
 ### Fait en v0.36.0 (vers 100 % : huitième lot)
 
