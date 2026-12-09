@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 27 654 automatisées sur 32 659 (84,7 %), 2 093 partielles, 2 911 à la main (v0.38.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 27 882 automatisées sur 32 659 (85,4 %), 1 971 partielles, 2 805 à la main (v0.39.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,13 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.39.0 (vers 100 % : onzième lot, deuxième vague parallèle)
+
+- Valeurs et conditions : marqueurs d'expérience et de poison comme valeur, regard et surveillance variables (701.22b), attaquants comptés selon le filtre du déclencheur, condition « vide », permanent sacrifié pour payer le coût, conditions sur les adversaires (plus petite ou plus grande valeur, pièges), choix d'un type de carte, choix génériques et « à moins que » demandés pendant la résolution.
+- Statiques et mots-clés : traversée ignorée, interdiction de jouer des terrains, provocation statique, détention, une carte par catégorie parmi les cartes regardées, course libre, flash avec sacrifice au nettoyage, fendre, mettre ou retirer un marqueur, protection décrite par un filtre, changement de texte (Alter Reality), mots-clés de joueur dans les effets durables.
+- Corrections de cartes déjà comptées automatisées : conditions de mana dépensé ignorées (Firespout et une vingtaine d'autres), sacrifice « tu peux » fait d'office, « tu peux mettre une carte de ta main » sans question, coûts « sacrifie un permanent non-terrain » qui ignoraient la restriction, protections à filtre jusqu'ici sans effet.
+- Repassées honnêtement en manuel : Ogre Savant, Steamcore Weird (condition de mana dans un déclenchement).
 
 ### Fait en v0.38.0 (vers 100 % : dixième lot, premier lot en parallèle)
 
