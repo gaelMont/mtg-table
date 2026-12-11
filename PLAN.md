@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 27 882 automatisées sur 32 659 (85,4 %), 1 971 partielles, 2 805 à la main (v0.39.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 28 048 automatisées sur 32 659 (85,9 %), 1 859 partielles, 2 751 à la main (v0.40.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,15 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.40.0 (vers 100 % : douzième lot, troisième vague parallèle)
+
+- Mots-clés : fusion (702.102), hanter (702.55), cycle Chain (Chain Lightning et apparentées), flash pour les capacités d'équipement et de loyauté, « descendu ce tour » (700.11), « doit attaquer » un joueur précis.
+- Valeurs et filtres : PV perdus par les adversaires ce tour, permanents sacrifiés ce tour, « n'a pas attaqué ce tour », surnoms (NICKNAME), équipe traitée comme « tu contrôles », regarder un nombre variable de cartes.
+- Prévention : « la prochaine fois qu'une source t'infligerait des blessures » (y compris en combat), prévention suivie du retrait d'un marqueur (les Phantom, Phyrexian Hydra, Unbreathing Horde).
+- Remplacements et statiques : pioche remplacée par un effet durable (Words of Worship, Plagiarize), cartes en cimetière non ciblables (Ground Seal), coût pour bloquer (Hipparion, Heat Wave), défausse causée par un adversaire (Psychic Purge et les autres), renvoi en main d'un sort ou d'un permanent ciblé (Venser, Unsubstantiate).
+- Correction : Cloud of Faeries et apparentées dégageaient leur propre source au lieu des terrains.
+- Repassées honnêtement en manuel (une partie de l'effet était ignorée) : Temper, Test of Faith, Candles' Glow, Sacred Boon, Scars of the Veteran, Acolyte's Reward, Wojek Apothecary, Shriekwood Devourer.
 
 ### Fait en v0.39.0 (vers 100 % : onzième lot, deuxième vague parallèle)
 
