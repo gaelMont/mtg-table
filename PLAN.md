@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 28 048 automatisées sur 32 659 (85,9 %), 1 859 partielles, 2 751 à la main (v0.40.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 28 467 automatisées sur 32 659 (87,2 %), 1 711 partielles, 2 480 à la main (v0.41.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,15 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.41.0 (vers 100 % : treizième lot, missions courtes en parallèle)
+
+- Choix et modes : modes à nombre variable ou à joueurs distincts, mot-clé lié à une couleur ou un type choisi, choix générique à effet continu, dilemme du conseil (VoteNum), choix du méchant (701.55), vote pour des cartes (Council's Judgment), charmes réflexifs, offres tentantes (Tempt with...).
+- Coûts et permissions : coûts alternatifs conditionnels ou accordés (Fist of Suns, Defilers), jouer les cartes exilées par une source, gagner suspend, « paie pour dégager » (Magnetic Mountain), sacrifice de la source du déclenchement, « ne peut pas être lancé » selon le joueur, conversion de mana, mana à déclencheur quand il est dépensé (106.12), mana dépensé pour lancer (Prossh, Jeleva), mana de Trésor dépensé, crime commis (700.13).
+- Mécanismes : phasing généralisé, recruter, provoquer, conjurer, radiation (728.1), donjons terminés, aventures, détention de contrôle de tous les objets d'un joueur, contrôle rendu ou distribué au hasard (Scrambleverse), Intuition et Gifts Ungiven, position dans la bibliothèque (dessous, N-ième, Terminus).
+- Statiques et remplacements : statiques actives depuis le cimetière (Valor, Wonder, Anger), force comptée autrement pour l'équipage, remplacements accordés par animation, « exil à la place de mourir », marqueurs d'arrivée conditionnels (Adamant), remplacements d'arrivée depuis le cimetière (Dearly Departed), retourner face cachée, boucliers « la prochaine fois » durables, prévention suivie d'un marqueur.
+- Corrections de cartes déjà comptées automatisées : « quand tu lances ce sort » ne se déclenchait jamais (Kozilek, Butcher of Truth), déclencheurs « bloquée par » qui ignoraient le bloqueur (Wall of Frost et une trentaine), « jusqu'à N » et défausses facultatives traitées comme obligatoires, filtres « cette carte ou un autre X » qui se déclenchaient sur n'importe quoi, Smoldering Egg qui se transformait trop tôt, Illusory Angel, le mana d'un déclencheur ajouté deux fois, Path to Exile (c'est bien le contrôleur ciblé qui cherche).
+- Repassées honnêtement en manuel : une quarantaine de cartes dont une partie de l'effet était ignorée (Coercive Portal, Glacierwood Siege, Blizzard Specter, Dragonlord Kolaghan, Gonti, Apple of Eden, Chandra Awakened Inferno...).
 
 ### Fait en v0.40.0 (vers 100 % : douzième lot, troisième vague parallèle)
 
