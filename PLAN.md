@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 28 467 automatisées sur 32 659 (87,2 %), 1 711 partielles, 2 480 à la main (v0.41.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 28 563 automatisées sur 32 659 (87,5 %), 1 678 partielles, 2 417 à la main (v0.42.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,13 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.42.0 (vers 100 % : quatorzième lot, cartes populaires une par une)
+
+- Cartes très réimprimées : Balance (et Balancing Act, Restore Balance), Animate Dead, Path of Ancestry, Power Sink, Arcane Denial, Mishra's Factory, Windfall, Return to Dust, Krosan Verge, Dragon Whelp, Black Vise, Channel, Steel Hellkite, Whirling Dervish, Duplicant, Mana Short, Nether Shadow, Opal Palace, Terastodon, Rakdos Charm, Instill Energy, Fog Bank, Idol of Oblivion, Berserk, Syr Konrad, Spinerock Knoll, Simulacrum, Personal Incarnation, Library of Leng, Corrupt.
+- Mécanismes : nombre de cibles fixé à l'annonce (601.2c), cibles joueur conditionnelles, « choisis l'un des permanents ciblés » (Cannibalize, Barrin's Spite), recherche « une carte par critère », remplacements d'arrivée des sorts lancés (Runadi, Dark Intimations), « arrive sous ton contrôle » (Gather Specimens), imprint par exil depuis la main (Masked Bandits), Aven Mindcensor, Thick-Skinned Goblin, pioches « jusqu'à N », mana limité à l'identité du commandant (Command Tower), défausse remplacée (Library of Leng), blessures subies ce tour.
+- Corrections : « sauf si son contrôleur paie » demandait le paiement au lanceur du contre (Mana Leak et apparentées), Portcullis ne rendait jamais la créature, Command Tower produisait toutes les couleurs, les pioches « jusqu'à » étaient forcées.
+- Repassée honnêtement en manuel : Mirrormind Crown.
 
 ### Fait en v0.41.0 (vers 100 % : treizième lot, missions courtes en parallèle)
 
