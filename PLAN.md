@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 28 634 automatisées sur 32 659 (87,7 %), 1 640 partielles, 2 384 à la main (v0.43.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 28 697 automatisées sur 32 659 (87,9 %), 1 614 partielles, 2 347 à la main (v0.44.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,13 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.44.0 (vers 100 % : seizième lot, cartes populaires une par une)
+
+- Cartes : Time Vault, Vigor, Together Forever, Sulfuric Vortex, Sword of War and Peace, Skullwinder, Plaguecrafter, Pariah, Second Harvest, Rubinia Soulsinger, Millikin, Narset Parter of Veils, Leovold, Nicol Bolas Planeswalker, Meren of Clan Nel Toth, Lethal Scheme, Anger of the Gods, Banefire, Adeline, Xenagos et les dieux bicolores de Theros (dévotion à deux couleurs), Chandra's Ignition, Collective Effort, Elixir of Immortality, Earthbind.
+- Mécanismes : sauter son tour (Time Vault, 614.10), « ne gagne pas de PV », limite de pioche par tour (121.2), coût « meule N », défausse à défaut de sacrifice (701.21a), redirection vers la créature enchantée (614.9), durées « tant que la source reste engagée » (Vedalken Shackles, Helm of Possession), connive avec choix de la carte défaussée (701.50a), créatures ayant convoqué, X seuil rendant un sort incontrable et ses blessures non prévenables (Banefire), exil des créatures blessées qui mourraient (Anger of the Gods), créature ciblée comme source des blessures, escalade payée en engageant des créatures.
+- Corrections : bonus « +X/+X, X = force de la cible » qui se recalculait (Xenagos donnait +3/+6), connive défaussait toujours la dernière carte piochée, une capacité de mana ciblée n'est pas une capacité de mana (605.1a).
+- Repassées honnêtement en manuel : Evangelize, Preacher (choix de la cible par l'adversaire ignoré), Radiant Lotus, The Warring Triad (mana ciblé).
 
 ### Fait en v0.43.0 (vers 100 % : quinzième lot, cartes populaires une par une)
 
