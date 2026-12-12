@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) : 28 563 automatisées sur 32 659 (87,5 %), 1 678 partielles, 2 417 à la main (v0.42.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) : 28 634 automatisées sur 32 659 (87,7 %), 1 640 partielles, 2 384 à la main (v0.43.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -195,6 +195,13 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Manifester (701.40) : créature 2/2 face cachée, retournable pour son coût si c'est une carte de créature, ou pour son coût de mue ou de déguisement.
 - Jetons créés attachés à une cible ou à un objet retenu (Auras et Équipements jetons).
 - Corrigé : « toutes les créatures deviennent… » (AnimateAll) ignorait sans le dire les capacités, déclencheurs, couleurs, pertes de capacités et retraits de mots-clés. Tout est maintenant traduit ou signalé.
+
+### Fait en v0.43.0 (vers 100 % : quinzième lot, cartes populaires une par une)
+
+- Cartes très réimprimées : Primal Clay, Power Surge, Power Leak, Fastbond, Invigorate, Heirloom Blade, Mystic Confluence, Cavern of Souls, Yuriko, Winds of Rath, Coveted Jewel, Hurkyl's Recall, Veteran Bodyguard, Rock Hydra, Worship, Erg Raiders, The Mimeoplasm, Reins of the Vinesteed, Skyclave Apparition, Oreskos Explorer, Oblivion Stone, Kazuul, Mangara, Mana Drain, Juniper Order Ranger, Corpse Augur.
+- Mécanismes : terrains illimités (305.2), coûts « un adversaire gagne N PV » (119.7), mana « ce sort ne peut pas être contré », ninjutsu du commandant, plancher de points de vie (Worship, Angel's Grace), Auras qui reviennent attachées à un hôte légal (303.4f), redirection vers soi tant que dégagée, retrait de marqueurs par blessure prévenue, paliers de niveau à marqueurs, attaques visant toi ou tes planeswalkers, mana différé à la prochaine phase principale.
+- Corrections : « ajoute X mana » avec X = 0 ajoutait 1 mana ; la condition « compte » sur la carte elle-même ignorait ses autres critères (Erg Raiders) ; Angelic Destiny ne retrouvait pas son Aura au cimetière.
+- Repassées honnêtement en manuel (Aura revenant sans hôte) : Eagle's Rescue, Gryff's Boon, Gift of Immortality, Next of Kin.
 
 ### Fait en v0.42.0 (vers 100 % : quatorzième lot, cartes populaires une par une)
 
