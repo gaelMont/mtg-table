@@ -1,0 +1,4 @@
+avant p1 10 PV : Grizzly Bears,Llanowar Elves ; p2 5 PV : Grizzly Bears,Llanowar Elves
+ questions : p1 maximum 2
+ questions : p2 maximum 1
+après X=4 p1 2 PV : Grizzly Bears,Llanowar Elves ; p2 1 PV : Grizzly Bears

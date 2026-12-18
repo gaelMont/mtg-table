@@ -1,0 +1,3 @@
+aucune créature 0
+1 chez moi, 2 chez l'adversaire (artefact exclu) 2
+3 chez moi 3

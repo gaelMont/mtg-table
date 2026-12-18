@@ -1,0 +1,5 @@
+dégagé pile Lightning Bolt ; marqueurs 0
+engagé, déclencheur posé pile Lightning Bolt,Kalamax, the Stormsire : déclenchement ; marqueurs 0
+après copie pile Lightning Bolt,Lightning Bolt (copie),Kalamax, the Stormsire : déclenchement ; marqueurs 0
+après compteur pile Lightning Bolt,Lightning Bolt (copie) ; marqueurs 1
+2e instantané pile Lightning Bolt,Lightning Bolt (copie),Lightning Bolt ; marqueurs 1

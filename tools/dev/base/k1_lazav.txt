@@ -1,0 +1,5 @@
+avant Lazav, the Multifarious 1/3 Legendary Creature Shapeshifter act=1
+légalité mv 2, X=2 true 
+légalité mv 2, X=3 false ne correspond pas : il faut Creature
+après X=2 Lazav, the Multifarious 2/2 Legendary Creature Bear act=1
+capacité activée conservée 1

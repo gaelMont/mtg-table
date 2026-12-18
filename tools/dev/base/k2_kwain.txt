@@ -1,0 +1,13 @@
+départ p1 : main 0 PV 40 ; p2 : main 0 PV 40
+ question : p1
+ question : p2
+les deux piochent p1 : main 1 PV 41 ; p2 : main 1 PV 41
+ question : p1
+ question : p2
+seul p1 pioche p1 : main 2 PV 42 ; p2 : main 1 PV 41
+ question : p1
+ question : p2
+personne p1 : main 2 PV 42 ; p2 : main 1 PV 41
+ question : p1
+ question : p2
+p2 veut piocher, bibliothèque vide : pas de gain p1 : main 2 PV 42 ; p2 : main 1 PV 41

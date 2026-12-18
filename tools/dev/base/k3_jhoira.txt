@@ -1,0 +1,4 @@
+Hill Giant : exil temps 4 suspendue (suspension acquise) main 2
+Rift Bolt : exil temps 4 suspendue (suspension native) main 1
+terrain en main non exilable 1
+à venir Hill Giant (suspendue):4 ; Rift Bolt (suspendue):4

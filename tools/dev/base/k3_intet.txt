@@ -1,0 +1,8 @@
+en attente 1 pile 0
+pile Intet, the Dreamer : déclenchement
+question Intet, the Dreamer : déclenchement : « Whenever Intet, the D
+question Intet, the Dreamer : déclenchement : payer {2}{U} ? (118.12)
+exil Hill Giant bibliothèque 0
+jouable sans payer oui (gratuit)
+Intet sur le champ false
+après départ d'Intet non

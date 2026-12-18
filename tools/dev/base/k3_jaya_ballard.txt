@@ -1,0 +1,4 @@
+réserve {R}×3 (pour un éphémère ou un rituel) loyauté 9
+emblèmes Emblem — Jaya Ballard loyauté 0
+Bolt depuis le cimetière oui ; Ours non
+vie p2 17 cimetière Grizzly Bears,Jaya Ballard exil Lightning Bolt

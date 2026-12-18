@@ -1,0 +1,7 @@
+A aucune Plaine
+  champ Bello, Bard of the Brambles,Gilded Lotus,Lightning Greaves,Rhystic Study,Smothering Tithe ; cimetière Kjeldoran Outpost ; pile 0 ; pick false
+B on refuse de sacrifier
+ choix proposés : Plains
+  champ Bello, Bard of the Brambles,Forest,Gilded Lotus,Lightning Greaves,Plains,Rhystic Study,Smothering Tithe ; cimetière Kjeldoran Outpost,Kjeldoran Outpost ; pile 0 ; pick false
+C on sacrifie la Plaine
+  champ Bello, Bard of the Brambles,Forest,Gilded Lotus,Kjeldoran Outpost,Lightning Greaves,Rhystic Study,Smothering Tithe ; cimetière Kjeldoran Outpost,Kjeldoran Outpost,Plains ; pile 0 ; pick false

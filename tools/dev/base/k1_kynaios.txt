@@ -1,0 +1,3 @@
+terrains p1:Forest
+main de p1 0
+main de p2 1

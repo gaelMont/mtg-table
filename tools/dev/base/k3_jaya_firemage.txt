@@ -1,0 +1,8 @@
+autre source rouge vers joueur : PV p2 17
+source verte : PV p2 18
+Jaya elle-même : PV p2 18
+source rouge vers créature : dégâts 2
+source rouge adverse : PV p1 18
+source rouge vers soi : PV p1 17
+Embermaw Hellion elle-même : PV p2 18
+Embermaw : autre source rouge : PV p2 17
