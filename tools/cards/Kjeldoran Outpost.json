@@ -1,0 +1,46 @@
+{
+ "name": "Kjeldoran Outpost",
+ "mv": 0,
+ "types": [
+  "Land"
+ ],
+ "oracle": "If Kjeldoran Outpost would enter, sacrifice a Plains instead. If you do, put Kjeldoran Outpost onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add {W}.\n{1}{W}, {T}: Create a 1/1 white Soldier creature token.",
+ "activations": [
+  {
+   "label": "{1}{W}{T} : Create a 1/1 white Soldier creature token.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:w_1_1_soldier",
+     "n": 1
+    }
+   ],
+   "mana": "{1}{W}",
+   "tap": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "mana",
+   "text": "{T}: Add {W}."
+  },
+  {
+   "kind": "activated",
+   "text": "{1}{W}{T}: Create a 1/1 white Soldier creature token."
+  },
+  {
+   "kind": "other",
+   "text": "If Kjeldoran Outpost would enter, sacrifice a Plains instead. If you do, put Kjeldoran Outpost onto the battlefield. If you don't, put it into its owner's graveyard."
+  }
+ ],
+ "cov": "full",
+ "etbSacInstead": {
+  "filter": {
+   "subtypes": [
+    "Plains"
+   ]
+  }
+ }
+}

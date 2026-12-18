@@ -1,0 +1,73 @@
+{
+ "name": "Kalamax, the Stormsire",
+ "cost": "{1}{G}{U}{R}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elemental",
+  "Dinosaur"
+ ],
+ "colors": [
+  "U",
+  "R",
+  "G"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Whenever you cast your first instant spell each turn, if Kalamax, the Stormsire is tapped, copy that spell. You may choose new targets for the copy.\nWhenever you copy an instant spell, put a +1/+1 counter on Kalamax.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you cast your first instant spell each turn, if Kalamax, the Stormsire is tapped, copy that spell. You may choose new targets for the copy.",
+   "if": {
+    "selfIs": {
+     "tapped": 1
+    }
+   },
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "nth": 1,
+    "filter": {
+     "types": [
+      "Instant"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "copySpell",
+     "to": "eventSpell",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you copy an instant spell, put a +1/+1 counter on Kalamax.",
+   "on": {
+    "event": "spellCopied",
+    "who": "you",
+    "filter": {
+     "types": [
+      "Instant"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

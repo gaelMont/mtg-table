@@ -1,0 +1,51 @@
+{
+ "name": "Kwain, Itinerant Meddler",
+ "cost": "{W}{U}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Rabbit",
+  "Wizard"
+ ],
+ "colors": [
+  "W",
+  "U"
+ ],
+ "p": 1,
+ "t": 3,
+ "oracle": "{T}: Each player may draw a card, then each player who drew a card this way gains 1 life.",
+ "activations": [
+  {
+   "label": "{T} : Each player may draw a card, then each player who drew a card this way gains 1 life.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "draw",
+     "who": "all",
+     "n": 1,
+     "upto": 1,
+     "remDrawn": 1
+    },
+    {
+     "do": "gainLife",
+     "who": "remDrawnBy",
+     "n": 1
+    }
+   ],
+   "tap": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{T}: Each player may draw a card, then each player who drew a card this way gains 1 life."
+  }
+ ],
+ "cov": "full"
+}
