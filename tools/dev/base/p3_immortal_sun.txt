@@ -1,0 +1,3 @@
+sans Soleil : p1 null p2 null
+avec Soleil, loyauté : p1 The Immortal Sun p2 The Immortal Sun
+avec Soleil, autre capacité du planeswalker : null

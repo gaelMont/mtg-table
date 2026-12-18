@@ -1,0 +1,2 @@
+attaquante provoquée : PV perdus par son contrôleur 1
+attaquante non provoquée : PV perdus 0

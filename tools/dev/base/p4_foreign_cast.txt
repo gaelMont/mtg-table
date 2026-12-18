@@ -1,0 +1,19 @@
+pile : Xanathar, Guild Kingpin : déclenchement thisAb,remembered,effSrc,uid,kind,name,text,card,controller,src,srcUid,perm,units,params,ev,may,ifCond
+effets : Xanathar, Guild Kingpin ["P:p2"] p1
+dessus : Forest : p1 {"why":"Xanathar, Guild Kingpin (jusqu'à la fin du tour, zone de Adversaire)","foreign":1,"anyMana":1} ; p2 null ; lanceur p1
+jouer le terrain :
+  lanceur p1 zone library
+  terrain sur le champ de bataille de p1 propriétaire p2
+dessus : Lightning Bolt : p1 {"why":"Xanathar, Guild Kingpin (jusqu'à la fin du tour, zone de Adversaire)","foreign":1,"anyMana":1} ; p2 null ; lanceur p1
+  lanceur p1 zone library
+pile : Lightning Bolt p1 ; bibliothèque p2 : 0
+cimetière p2 : Lightning Bolt ; cimetière p1 : vide
+Sen : effets Sen Triplets p1 ["P:p2"]
+  lanceur de la main de p2 : p1 ; permission p1 true ; permission p2 false
+  p2 ne peut pas activer : true ; p1 peut : true
+jouer le terrain de la main de p2 :
+  lanceur p1 zone hand
+  terrain : p1 propriétaire p2
+  lanceur p1 zone hand
+pile : Lightning Bolt p1
+cimetière p2 : Lightning Bolt ; cimetière p1 : vide

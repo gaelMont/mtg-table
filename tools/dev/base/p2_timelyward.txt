@@ -1,0 +1,4 @@
+sans cible : interdit
+cible non commandant : interdit
+cible commandant : autorisé
+à son tour, sans cible : autorisé

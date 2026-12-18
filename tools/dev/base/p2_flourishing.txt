@@ -1,0 +1,6 @@
+permanent avec X : Walking Ballista X=4
+permanent sans X : Grizzly Bears X=0
+éphémère avec X : Fireball X=3 | Fireball (copie) X=3
+même sort, sans X dans le coût : Fireball X=3
+capacité avec {X} : Capacité test X=2 | Capacité test (copie) X=2
+capacité sans {X} : Capacité test X=2

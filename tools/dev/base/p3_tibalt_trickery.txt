@@ -1,0 +1,4 @@
+bibliothèque p2 Mountain,Island,Forest,Grizzly Bears,Giant Growth,Swamp
+pile 0 cimetière p2 Grizzly Bears,Mountain,Island
+exil p2 Giant Growth*
+bibliothèque p2 Forest,Grizzly Bears,Swamp

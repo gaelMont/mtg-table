@@ -1,0 +1,4 @@
+-4 : loyauté 2 p1 garde Grizzly Bears ; p2 garde Hill Giant
++1 : exilée, délai créé 1 sur le champ false
+ fin de tour de p1 : retour 0 créature(s) p2 ; délai restant 1
+ fin de tour de p2 : créatures p2 1 délai restant 0

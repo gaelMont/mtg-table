@@ -1,0 +1,5 @@
+avant tout blessure : p2 PV 40 ; p3 PV - ; loyauté Jace3/Chan4
+upkeep sans historique : p2 PV 40 ; p3 PV - ; loyauté Jace3/Chan4
+après blessures (2 au joueur, 1 à un Jace) : p2 PV 38 ; p3 PV - ; loyauté Jace2/Chan4
+upkeep : 1 au joueur et au Jace blessé : p2 PV 37 ; p3 PV - ; loyauté Jace1/Chan4
+upkeep adverse : rien p2 PV 37 ; p3 PV - ; loyauté Jace1/Chan4
