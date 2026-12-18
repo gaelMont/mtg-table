@@ -1,0 +1,3 @@
+avant contrôleur p2, engagé true, célérité false
+après sort contrôleur p1, engagé false, célérité true délayés 1
+après étape de fin absent ; cimetière p2 1

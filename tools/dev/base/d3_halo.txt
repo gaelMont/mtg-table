@@ -1,0 +1,6 @@
+p1 ciblé par Lightning Bolt refusé
+p1 ciblé par Shock ok
+p2 ciblé par Lightning Bolt ok
+dégâts de Lightning Bolt prévenus sur p1 true
+dégâts de Shock prévenus sur p1 false
+p2 sans protection false

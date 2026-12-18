@@ -1,0 +1,2 @@
+questions : kp Grizzly Bears (2)/Grizzly Bears (2)/Hill Giant (3) max4 ; kp Hill Giant (3)/Grizzly Bears (2) max4
+reste : p1:Grizzly Bears, p1:Grizzly Bears, p2:Hill Giant

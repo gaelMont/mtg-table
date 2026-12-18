@@ -1,0 +1,4 @@
+A edict adverse
+  p1:Grizzly Bears, p1:Sigarda, Host of Herons
+B edict de Sigarda elle-même (contrôleur)
+  p1:Grizzly Bears

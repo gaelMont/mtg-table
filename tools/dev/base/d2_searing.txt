@@ -1,0 +1,4 @@
+A sans landfall cible valide Ces cibles doivent appartenir au joueur ciblé (ou être contrôlées par lui).
+  PV p2 39 | dégâts ours 1
+B landfall
+  PV p2 36 | dégâts ours 4

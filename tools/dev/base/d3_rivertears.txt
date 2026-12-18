@@ -1,0 +1,4 @@
+aucun terrain joué U
+l'adversaire a joué un terrain U
+p1 a joué un terrain B
+nouveau tour U

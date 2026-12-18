@@ -1,0 +1,3 @@
+en attente 1 0 null
+en attente apres 0 0 null
+permanents de p2 perdus 2

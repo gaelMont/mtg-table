@@ -1,0 +1,4 @@
+stangg entrée Stangg,Stangg Twin
+stangg après départ  | exil 0 | cimetière Stangg
+jeton entrée Stangg,Stangg Twin
+jeton après départ  | exil 0 | cimetière Stangg,Stangg

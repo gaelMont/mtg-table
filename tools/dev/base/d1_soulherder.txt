@@ -1,0 +1,3 @@
+départ 0
+après exil adverse 1
+après mort (pas exil) 1

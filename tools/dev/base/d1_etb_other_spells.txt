@@ -1,0 +1,3 @@
+lancé, seul sort 0
+lancé, après 2 autres sorts 2
+entré sans être lancé, 2 sorts 2
