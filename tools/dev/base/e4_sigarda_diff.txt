@@ -5,4 +5,4 @@ B meme chose, sacrificeRem
 C effet de p1 lui-meme (fate sac)
   p1:Sigarda, Host of Herons
 D sans Sigarda, effet adverse
-  
+  p1:Grizzly Bears

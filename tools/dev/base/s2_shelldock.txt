@@ -1,0 +1,5 @@
+bibliothèques (aucune <= 20) : 30/30
+bibliothèques : 30/30
+21 cartes partout : carte exilée : rien
+bibliothèques : 30/20
+une bibliothèque à 20 : carte exilée : lancement gratuit permis (608.2g)

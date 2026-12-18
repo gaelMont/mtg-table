@@ -1,0 +1,6 @@
+pile après attaque : 1 : Savior of Ollenbock : déclenchement
+marqueurs : 1
+déclencheur en attente : 1
+Grizzly adverse sur le champ : false ; en exil p2 : 1
+après départ : exil p2 0 ; Grizzly p2 sur le champ 1
+cimetière p2 : 0 ; exil p2 : 1

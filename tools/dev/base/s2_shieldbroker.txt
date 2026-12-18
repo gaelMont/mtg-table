@@ -1,0 +1,5 @@
+créature ordinaire ciblable true
+commandant ciblable false
+après ETB : p1 marqueurs bouclier=1
+après blessures (marqueur retiré à la place, contrôle encore non revérifié) : p1 marqueurs bouclier=0
+contrôle rendu : p2 marqueurs bouclier=0

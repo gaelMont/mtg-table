@@ -1,0 +1,11 @@
+types proposés Artifact,Battle,Creature,Enchantment,Instant,Kindred,Land,Planeswalker,Sorcery
+type retenu Creature
+créature de p1 contre créature true
+créature de p1 contre éphémère false
+Emissary contre créature true
+créature de p2 contre créature false
+joueur p1 contre créature true
+joueur p1 contre éphémère false
+après choix Instant : créature contre créature false
+après choix Instant : créature contre éphémère true
+après choix Instant : joueur contre éphémère true

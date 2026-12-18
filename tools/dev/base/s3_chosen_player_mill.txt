@@ -1,0 +1,4 @@
+choix proposé p1,p2
+départ choisi p2 ; 3/3 ; gy p2 3 ; lib p2 34 ; lib p1 34
+p2 lance un sort choisi p2 ; 4/4 ; gy p2 4 ; lib p2 33 ; lib p1 34
+p1 lance un sort choisi p2 ; 4/4 ; gy p2 4 ; lib p2 33 ; lib p1 34

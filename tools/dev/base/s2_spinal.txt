@@ -1,0 +1,5 @@
+A avant : champ, contrôleur p2 engagée PV 20
+A après le sort : champ, contrôleur p1 dégagée PV 20
+A étape de fin : cimetière p2 PV 23
+B contrôle volé par p3 : champ, contrôleur p3 dégagée
+B étape de fin : champ, contrôleur p3 dégagée PV 20

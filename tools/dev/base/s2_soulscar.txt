@@ -1,0 +1,6 @@
+non combat 2 vers créature adverse : dmg=0 m1=2
+combat 1 vers créature adverse : dmg=1 m1=0
+non combat vers sa créature : dmg=2 m1=0
+non combat vers joueur adverse : PV 18
+source adverse vers sa créature : dmg=1 m1=2
+3e marqueur : créature dmg=1 m1=3

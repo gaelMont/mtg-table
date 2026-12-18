@@ -1,0 +1,5 @@
+capacité différée : 1 num 0
+après 3 blessures : dégâts 0 ; différé num 3
+après 6 de plus : dégâts 2 ; différé num 7
+marqueurs avant la fin du tour : {}
+marqueurs après l'étape de fin : {"+0/+1":7} ; endurance 9 ; différés restants 0

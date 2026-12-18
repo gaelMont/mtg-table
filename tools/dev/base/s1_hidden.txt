@@ -1,0 +1,8 @@
+Frost Breath : ours engagé true
+1er dégagement de p2 : engagé true ; effets 0
+2e dégagement de p2 : engagé false
+Heelcutter attaque : le Grizzly ciblé bloque illégal
+Craw Wurm avant 6/4
+après Transmutation 4/6
+Emergent Growth : aucun bloqueur illégal ; un bloqueur légal
+Taunting Challenge : un seul bloqueur illégal ; les deux légal

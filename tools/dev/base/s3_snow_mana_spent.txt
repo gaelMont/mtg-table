@@ -1,0 +1,7 @@
+{2}{W} : 2 terrains de neige + 1 normal mana de neige 2
+{W} : seulement une Plaine normale mana de neige 0
+candidats ["Elspeth Conquers Death | Isamaru, Hound of Konda | Snow-Covered Forest"]
+PV gagnés pour 2 mana de neige 2
+en main 1
+candidats ["Elspeth Conquers Death | Snow-Covered Forest"]
+PV gagnés pour 0 mana de neige 0
