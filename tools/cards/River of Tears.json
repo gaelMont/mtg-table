@@ -1,0 +1,1 @@
+{"name": "River of Tears", "mv": 0, "types": ["Land"], "oracle": "{T}: Add {U}. If you played a land this turn, add {B} instead.", "abilities": [{"kind": "mana", "text": "{T}: Add {U}. If you played a land this turn, add {B} instead."}], "cov": "full"}
