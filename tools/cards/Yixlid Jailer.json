@@ -1,0 +1,1 @@
+{"name": "Yixlid Jailer", "cost": "{1}{B}", "mv": 2, "types": ["Creature"], "sub": ["Zombie", "Wizard"], "colors": ["B"], "p": 2, "t": 1, "oracle": "Cards in graveyards lose all abilities.", "abilities": [{"kind": "static", "text": "Cards in graveyards lose all abilities.", "rule": {"type": "gyNoAbilities"}}], "cov": "full"}
