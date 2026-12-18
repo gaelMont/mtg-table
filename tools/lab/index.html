@@ -470,7 +470,8 @@ function ev(e,X,ctx){if(e==null)return null;if(typeof e!=='object')return e;if(A
  if('tgtMv' in e){const t=(S._resolving?.units||[])[0]?.targets?.[0];if(!t)return 0;if(isZT(t)){const l=locate(t.slice(2));return l?.e?.card?.mv??0;}if(isST(t)){const q=S.stack.find(x=>x.uid===t.slice(2));return q?.card?.mv??0;}return X.objs[t]?.mv??0;}
  if('srcDmgTurn' in e)return +((typeof S!=='undefined'&&S.ts?.dmgBySrc||{})[ctx.src]||0);
  if('oppCount' in e)return S.players.filter(p=>!p.lost&&p.id!==ctx.controller).length;
- if('gate' in e){const [x,op,k,a,b]=e.gate;const v=+ev(x,X,ctx)||0;const ok=op==='GE'?v>=k:op==='LE'?v<=k:op==='EQ'?v===k:op==='GT'?v>k:v<k;return ok?a:b;}
+ if('gate' in e){const [x,op,k,a,b]=e.gate;const v=+ev(x,X,ctx)||0;const ok=op==='GE'?v>=k:op==='LE'?v<=k:op==='EQ'?v===k:op==='GT'?v>k:v<k;return ev(ok?a:b,X,ctx);}
+ if('tgtStat' in e){/* force ou endurance actuelle de la première cible, lue à la résolution (608.2b) */const t=(S._resolving?.units||[])[0]?.targets?.[0];return t&&X.objs[t]?(+X.objs[t][e.tgtStat]||0):0;}
  if('nCastTargets' in e)return new Set(S._costTg||[]).size;
  if('castTgtMatch' in e)return [...new Set(S._costTg||[])].filter(t=>X.objs[t]&&match(X.objs[t],e.castTgtMatch,X,ctx)).length;
  if('castTgtCtlGy' in e)return Math.max(0,...[...new Set(S._costTg||[])].filter(t=>X.objs[t]).map(t=>Z(X.objs[t].controller,'graveyard').length));
@@ -2240,7 +2241,7 @@ function canBlock(bp,bo,ao,X){const r=[];if(!bo.types.includes('Creature'))r.pus
  if(hasKw(ao,'Fear')&&!bo.types.includes('Artifact')&&!bo.colors.includes('B'))r.push(`${ao.name} a la peur : seules les créatures artefacts ou noires peuvent la bloquer (702.36b)`);
  if(hasKw(ao,'Intimidate')&&!bo.types.includes('Artifact')&&!bo.colors.some(c=>ao.colors.includes(c)))r.push(`${ao.name} a l'intimidation (702.13b)`);
  for(const {r:ru,src,text,remembered:rm} of rulesOf(X,['cantBlock','cantAttackBlock']))if(inRule(ru.affects,src,bo.uid,X,rm))r.push(`${bo.name} ne peut pas bloquer : ${src.name} (509.1b)`);
- for(const {r:ru,src,text,remembered:rm} of rulesOf(X,['cantBlockBy']))if(inRule(ru.attacker,src,ao.uid,X,rm)&&(!ru.greaterPower||(bo.p??0)>(ao.p??0))&&(!ru.blocker||match(bo,ru.blocker,X,{src:src.uid,controller:src.controller,remembered:rm})))r.push(`${src.name} : « ${text.slice(0,70)} » (509.1b)`);
+ for(const {r:ru,src,text,remembered:rm} of rulesOf(X,['cantBlockBy']))if(inRule(ru.attacker,src,ao.uid,X,rm)&&(!ru.greaterPower||(bo.p??0)>(ao.p??0))&&(!ru.lesserPower||(bo.p??0)<(ao.p??0))&&(!ru.blocker||match(bo,ru.blocker,X,{src:src.uid,controller:src.controller,remembered:rm})))r.push(`${src.name} : « ${text.slice(0,70)} » (509.1b)`);
  return r;}
 let atkSel={},blkSel={},enlSel={},exSel={},bandSel={};
 function taxTotal(X){let gen=0;const col=[];const L=[];for(const {r,src,remembered:rm} of rulesOf(X,['attackTax'])){if(r.mode!=='pay')continue;for(const [u,df] of Object.entries(atkSel)){const o=X.objs[u];if(!o)continue;if(r.affects&&!inRule(r.affects,src,u,X,rm))continue;const dp=String(df).startsWith('W:')?X.objs[String(df).slice(2)]?.controller:df;const isW=String(df).startsWith('W:');if(r.defYou&&!(dp===src.controller&&(!isW||r.defPW)))continue;if(r.defYou&&!isW&&r.pwOnly)continue;let c=r.cost||'';if(r.costN!=null){/* coût variable par créature (508.1d, 508.1h) */const v=Math.max(0,+ev(r.costN,X,{src:src.uid,controller:src.controller})||0);c=v?'{'+v+'}':'';if(!v)continue;}for(const t of (c.match(/\{[^}]+\}/g)||[])){const b=t.slice(1,-1);if(/^\d+$/.test(b))gen+=+b;else col.push(t);}L.push(src.name+' ('+o.name+')');}}return{cost:(gen?'{'+gen+'}':'')+col.join(''),L};}
