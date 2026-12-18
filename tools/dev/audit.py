@@ -166,3 +166,6 @@ for cat in CATS:
     for v,(cs,_) in d.items(): cards|=cs
     print(f"[{cat}] valeurs inconnues : {len(d)} ; cartes full touchées : {len(cards)}")
     for v,(cs,ex) in sorted(d.items(),key=lambda kv:-len(kv[1][0]))[:(999 if os.environ.get('AUDIT_ALL') else 10)]: print('  ',repr(v)[:70],len(cs),'carte(s) ex:',ex)
+
+import subprocess,sys
+subprocess.run([sys.executable,R+"/tools/dev/oncecheck.py","--summary"])
