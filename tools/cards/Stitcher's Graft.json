@@ -1,0 +1,84 @@
+{
+ "name": "Stitcher's Graft",
+ "cost": "{1}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature gets +3/+3.\nWhenever equipped creature attacks, it doesn't untap during its controller's next untap step.\nWhenever Stitcher's Graft becomes unattached from a permanent, sacrifice that permanent.\nEquip {2}",
+ "activations": [
+  {
+   "label": "Équiper {2} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{2}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {2}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature gets +3/+3.",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 3,
+      "t": 3
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever equipped creature attacks, it doesn't untap during its controller's next untap step.",
+   "on": {
+    "event": "attacks",
+    "who": {
+     "attachedToSrc": 1
+    }
+   },
+   "do": [
+    {
+     "do": "noUntapNext",
+     "to": "eventObj"
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Stitcher's Graft becomes unattached from a permanent, sacrifice that permanent.",
+   "on": {
+    "event": "unattached"
+   },
+   "do": [
+    {
+     "do": "sacrificeEv"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

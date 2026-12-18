@@ -1,0 +1,33 @@
+{
+ "name": "Stranglehold",
+ "cost": "{3}{R}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Your opponents can't search libraries.\nIf an opponent would begin an extra turn, that player skips that turn instead.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Your opponents can't search libraries.",
+   "rule": {
+    "type": "player",
+    "cantSearch": 1,
+    "who": "opp"
+   }
+  },
+  {
+   "kind": "static",
+   "text": "If an opponent would begin an extra turn, that player skips that turn instead.",
+   "rule": {
+    "type": "player",
+    "skipExtra": 1,
+    "who": "opp"
+   }
+  }
+ ],
+ "cov": "full"
+}
