@@ -1,0 +1,45 @@
+{
+ "name": "Altered Ego",
+ "cost": "{X}{2}{G}{U}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Shapeshifter"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "p": 0,
+ "t": 0,
+ "oracle": "This spell can't be countered.\nYou may have Altered Ego enter as a copy of any creature on the battlefield, except it enters with X additional +1/+1 counters on it.",
+ "etbCopy": {
+  "filter": {
+   "types": [
+    "Creature"
+   ],
+   "other": 1
+  },
+  "optional": true,
+  "extraCounters": {
+   "Creature": [
+    "+1/+1",
+    "X"
+   ]
+  }
+ },
+ "uncounterable": 1,
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Peut arriver comme une copie, avec X marqueurs +1/+1 supplémentaires (707.2, 707.9d)"
+  },
+  {
+   "kind": "other",
+   "text": "This spell can't be countered."
+  }
+ ],
+ "cov": "full"
+}
