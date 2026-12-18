@@ -1,0 +1,50 @@
+{
+ "name": "Crippling Fear",
+ "cost": "{2}{B}{B}",
+ "mv": 4,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Choose a creature type. Creatures that aren't of the chosen type get -3/-3 until end of turn.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "chooseParam",
+    "param": "chosenType",
+    "kind": "type",
+    "typeOf": "Creature"
+   },
+   {
+    "do": "parts",
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "notChosenType": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": -3,
+      "t": -3
+     }
+    ],
+    "duration": "eot"
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Choose a creature type. Creatures that aren't of the chosen type get -3/-3 until end of turn."
+  }
+ ],
+ "cov": "full"
+}
