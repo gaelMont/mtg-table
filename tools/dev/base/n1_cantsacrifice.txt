@@ -1,0 +1,4 @@
+A équipée : survit
+  p1:Assault Suit, p1:Grizzly Bears
+B non équipée : sacrifiée
+  p1:Assault Suit

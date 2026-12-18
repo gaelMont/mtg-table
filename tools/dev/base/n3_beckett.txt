@@ -1,0 +1,4 @@
+deux Pirates ont blesse p2, fin de tour :
+  Forest:p2 Grizzly Bears:p2 | pile 0
+trois Pirates, fin de tour :
+  Forest:p2 Grizzly Bears:p1

@@ -1,0 +1,5 @@
+ -2 : ours p1 marqueur 1 | ours p2 0 | Jace loyauté + 1
+ sans emblème : 5 blessures au joueur 5
+ emblèmes : 1
+ avec emblème : 5 au joueur 1 | 5 au planeswalker 1 | 1 au joueur 1
+ 5 à l'adversaire (non protégé) 5

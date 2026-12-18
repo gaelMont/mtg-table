@@ -1,0 +1,5 @@
+2 attaquants, Archangel dégagé : {2}
+Archangel engagé : aucun
+1 attaquant contre p1 (pas son contrôleur) : aucun
+Archangel n'attaque pas, 2 bloqueurs : []
+Archangel attaque, 2 bloqueurs : ["p1:2"]

@@ -1,0 +1,25 @@
+Chandra, Torch of Defiance | activée | 4 -> 5 | {R}×2
+   2e activation ce tour : refusée
+Koth of the Hammer | activée | 3 -> 1 | {R}×3
+   2e activation ce tour : refusée
+Chandra, Chill of Compliance | activée | 3 -> 4 | {U}×1 (pour un sort non-créature)
+   2e activation ce tour : refusée
+Chandra, Novice Pyromancer | activée | 5 -> 4 | {R}×2
+   2e activation ce tour : refusée
+Ugin, Eye of the Storms | activée | 7 -> 7 | {C}×3
+   2e activation ce tour : refusée
+Sarkhan, Fireblood | activée | 3 -> 4 | {W}×2 (pour lancer un sort Dragon)
+   2e activation ce tour : refusée
+Xenagos, the Reveler | activée | 3 -> 4 | {R}×2
+   2e activation ce tour : refusée
+Lukka, Bound to Ruin | activée | 5 -> 6 | {R}×1 (pour un sort de créature ou activer une capacité de créature), {G}×1 (pour un sort de créature ou activer une capacité de créature)
+   2e activation ce tour : refusée
+Chandra, Bold Pyromancer | activée | 5 -> 6 | {R}×2
+   PV p2 : 38
+The Aetherspark | activée | 12 -> 2 | {W}×10
+   2e activation ce tour : refusée
+Thomil, the Destroyer | activée | 4 -> 4 | {B}×3
+   2e activation ce tour : refusée
+Chandra, Legacy of Fire | activée | 3 -> 4 | {R}×2
+   2e activation ce tour : refusée
+hors phase principale : refusée

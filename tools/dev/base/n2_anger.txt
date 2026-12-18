@@ -1,0 +1,2 @@
+ puissance/endurance 3/2 piétinement:true | cartes en main 1
+ puissance/endurance 6/2 piétinement:true | cartes en main 1

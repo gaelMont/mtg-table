@@ -1,0 +1,4 @@
+ avant : 0/- 0/- 0/-
+ q : c:N.N:pN
+ q : c:N.N:pN
+ apres (marqueurs/provocateur) : 2/p1 2/p1 0/-

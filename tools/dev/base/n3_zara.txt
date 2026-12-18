@@ -1,0 +1,3 @@
+ q : z:N.N:pN
+ apres attaque : p1 T att=p2 | main p2 : Island
+ fin de tour : aucune | main p2 : Hill Giant,Island

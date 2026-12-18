@@ -1,0 +1,3 @@
+départ PV p1=40 main p1=1
+A recherche adverse PV p1=41 main p1=2
+B recherche de p1 (pas de gain) PV p1=41 main p1=3
