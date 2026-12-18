@@ -1,0 +1,36 @@
+{
+ "name": "Killing Wave",
+ "cost": "{X}{B}",
+ "mv": 1,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "For each creature, its controller sacrifices it unless they pay X life.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "sacUnlessPayLife",
+    "filter": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "n": {
+     "xPaid": 1
+    }
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "For each creature, its controller sacrifices it unless they pay X life."
+  }
+ ],
+ "cov": "full"
+}
