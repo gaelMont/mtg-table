@@ -1,0 +1,113 @@
+{
+ "name": "Aminatou, the Fateshifter",
+ "cost": "{W}{U}{B}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Planeswalker"
+ ],
+ "sub": [
+  "Aminatou"
+ ],
+ "colors": [
+  "W",
+  "U",
+  "B"
+ ],
+ "loyalty": 3,
+ "oracle": "[+1]: Draw a card, then put a card from your hand on top of your library.\n[-1]: Exile another target permanent you own, then return it to the battlefield under your control.\n[-6]: Choose left or right. Each player gains control of all nonland permanents other than Aminatou, the Fateshifter controlled by the next player in the chosen direction.\nAminatou, the Fateshifter can be your commander.",
+ "activations": [
+  {
+   "label": "+1 : Draw a card, then put a card from your hand on top of your library.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    },
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "hand"
+     ],
+     "who": "you",
+     "filter": {},
+     "n": 1,
+     "dest": "library",
+     "shuffle": false,
+     "pos": "top",
+     "exact": 1
+    }
+   ],
+   "loyalty": 1
+  },
+  {
+   "label": "-1 : Exile another target permanent you own, then return it to the battlefi",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "exile",
+     "to": "target",
+     "remember": 1
+    },
+    {
+     "do": "returnMoved",
+     "from": [
+      "exile"
+     ],
+     "dest": "battlefield",
+     "gainCtl": 1
+    }
+   ],
+   "target": {
+    "other": 1,
+    "owner": "you",
+    "notTypes": [
+     "Instant",
+     "Sorcery"
+    ]
+   },
+   "loyalty": -1
+  },
+  {
+   "label": "-6 : Choose left or right. Each player gains control of all nonland permane",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "rotateControl",
+     "filter": {
+      "notTypes": [
+       "Land"
+      ]
+     }
+    }
+   ],
+   "loyalty": -6
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "[+1] : Draw a card, then put a card from your hand on top of your library."
+  },
+  {
+   "kind": "activated",
+   "text": "[-1] : Exile another target permanent you own, then return it to the battlefield under your control."
+  },
+  {
+   "kind": "activated",
+   "text": "[-6] : Choose left or right. Each player gains control of all nonland permanents other than Aminatou, the Fateshifter controlled by the next player in the chosen direction."
+  },
+  {
+   "kind": "other",
+   "text": "Aminatou, the Fateshifter can be your commander."
+  }
+ ],
+ "cov": "full"
+}
