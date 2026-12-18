@@ -1,0 +1,7 @@
+ours + ours Cette cible ne doit partager aucun type de créature avec la première cible.
+ours + géant cible valide
+ours + changelin Cette cible ne doit partager aucun type de créature avec la première cible.
+même cible Cette cible doit être différente des autres cibles du sort ou de la capacité.
+sans première cible Choisis d'abord la première cible.
+après combat : Amoeboid Changeling 0, Hill Giant 2, Runeclaw Bear 0
+cimetière p1 Grizzly Bears, Rivals' Duel

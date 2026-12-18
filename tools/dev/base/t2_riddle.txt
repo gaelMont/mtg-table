@@ -1,0 +1,3 @@
+Serra Angel (5) reste dessus : pv de p2 = 15 ; dessus = Serra Angel
+Serra Angel mis dessous, Grizzly Bears (2) dessus : pv de p2 = 18 ; dessus = Grizzly Bears
+bibliothèque vide : pv de p2 = 20 ; dessus = vide

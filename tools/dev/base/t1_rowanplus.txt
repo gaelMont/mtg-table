@@ -1,0 +1,7 @@
+loyauté initiale 4
+loyauté après +2 6 | effets durables 1 eonext joueur p2
+tour de p1 (créature de p1 non concernée) aucune obligation
+après le nettoyage du tour de p1 1
+tour de p2 Grizzly Bears
+après le nettoyage du tour de p2 0
+tour suivant de p2 aucune obligation

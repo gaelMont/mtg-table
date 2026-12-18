@@ -1,0 +1,2 @@
+cibles légales (blessé / non blessé) true,false
+exil | champ Grizzly Bears|Llanowar Elves

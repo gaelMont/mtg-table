@@ -1,0 +1,5 @@
+choix en cours : choice
+proposition : [["yes","Oui"],["no","Non"]]
+puis : Relic Seeker : déclenchement : « When Relic Seeker becomes r / 
+main : Lightning Greaves ; marqueurs : 1 ; renommée : true
+2e coup, choix : aucun ; marqueurs : 1

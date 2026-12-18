@@ -1,0 +1,7 @@
+avant : Bears p2 autorisé
+effets | main p2 | champ 1|Grizzly Bears,Hill Giant,Grizzly Bears|0
+Bears (p2) lançable interdit
+Hill Giant (p2) autorisé
+Bears (p1, autre joueur) autorisé
+tour de p2 : Bears interdit effets 1
+prochain tour de p1 : Bears autorisé effets 0

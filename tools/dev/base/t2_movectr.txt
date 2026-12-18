@@ -1,0 +1,4 @@
+questions : 4 choix
+source : [["+1/+1",1],["shield",1]] ; destination : [["+1/+1",2]]
+retour d'un marqueur : source [["+1/+1",1]] ; destination [["+1/+1",2],["shield",1]]
+cible disparue : pick non ; source [["+1/+1",2],["shield",1]]

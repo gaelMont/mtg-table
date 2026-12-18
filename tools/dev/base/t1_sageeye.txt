@@ -1,0 +1,7 @@
+avant Craw Wurm, Grizzly Bears, Sage-Eye Avengers | main p2 : 
+  journal : Toi met sur la pile : Sage-Eye Avengers (« Whenever Sage-Eye Avengers attacks, you may return target creature to its owner's hand if its power is less than Sage-Eye Avengers's power. ») en ciblant Gri
+cible force 2 < 4 : Craw Wurm, Sage-Eye Avengers | main p2 : Grizzly Bears
+  journal : Toi met sur la pile : Sage-Eye Avengers (« Whenever Sage-Eye Avengers attacks, you may return target creature to its owner's hand if its power is less than Sage-Eye Avengers's power. ») en ciblant Cra
+cible force 6 > 4 : Craw Wurm, Sage-Eye Avengers | main p2 : Grizzly Bears
+  journal : Toi met sur la pile : Sage-Eye Avengers (« Whenever Sage-Eye Avengers attacks, you may return target creature to its owner's hand if its power is less than Sage-Eye Avengers's power. ») en ciblant Sag
+cible force 4 = 4 : Craw Wurm, Sage-Eye Avengers | main p2 : Grizzly Bears

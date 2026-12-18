@@ -1,0 +1,2 @@
+choix de X : manaX max 3
+réserve {R}×3 marqueurs 1 engagé true

@@ -1,0 +1,9 @@
+avant main Grizzly Bears,Hill Giant | bib 5 | pile 0 | attente 0
+action donnée à la main 1
+  après activation : main Grizzly Bears,Hill Giant,Llanowar Elves | bib 5 | pile 1 | attente 1
+  après déclenchement : main Grizzly Bears,Hill Giant,Llanowar Elves | bib 5 | pile 2 | attente 0
+  après résolution : main Grizzly Bears,Hill Giant,Llanowar Elves,Plains | bib 4 | pile 1 | attente 0
+main avant le 2e ninjutsu du tour (limite 1 par tour) :  Grizzly Bears,Hill Giant,Llanowar Elves,Plains
+  après activation : main Grizzly Bears,Hill Giant,Llanowar Elves,Plains | bib 4 | pile 2 | attente 0
+  après déclenchement : main Grizzly Bears,Hill Giant,Llanowar Elves,Plains | bib 4 | pile 2 | attente 0
+  après résolution : main Grizzly Bears,Llanowar Elves,Plains | bib 4 | pile 1 | attente 0

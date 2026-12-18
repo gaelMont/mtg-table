@@ -1,0 +1,6 @@
+avant p1 main 2 cimetière 0 bib 40 ; p2 main 3 cimetière 0 bib 40
+pile 0 / en attente 1 / pick false
+pile 1 / en attente 0
+question : Toi : défausse-t-il sa main, puis pioche-t-il sept cartes ? (Ruin Grinder : déclenchement)
+question : Adversaire : défausse-t-il sa main, puis pioche-t-il sept cartes ? (Ruin Grinder : déclenc
+après (p1 accepte, p2 refuse) p1 main 7 cimetière 3 bib 33 ; p2 main 3 cimetière 0 bib 40
