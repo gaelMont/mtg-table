@@ -1,0 +1,100 @@
+{
+ "name": "Whip of Erebos",
+ "cost": "{2}{B}{B}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Enchantment",
+  "Artifact"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Creatures you control have lifelink.\n{2}{B}{B}, {T}: Return target creature card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step. If it would leave the battlefield, exile it instead of putting it anywhere else. Activate only as a sorcery.",
+ "activations": [
+  {
+   "label": "{2}{B}{B}{T} : Return target creature card from your graveyard to the battlefield. It",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield",
+     "remember": 1
+    },
+    {
+     "do": "parts",
+     "parts": [
+      {
+       "layer": "6",
+       "op": "addAbility",
+       "ability": {
+        "kind": "keyword",
+        "name": "Haste"
+       }
+      }
+     ],
+     "affects": {
+      "rememberedSel": 1
+     },
+     "duration": "perm"
+    },
+    {
+     "do": "atEotFate",
+     "fate": "exile",
+     "to": "moved"
+    },
+    {
+     "do": "exileIfLeaves",
+     "to": "moved"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "own": "you"
+   },
+   "mana": "{2}{B}{B}",
+   "tap": 1,
+   "sorcery": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Creatures you control have lifelink.",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Lifelink"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "activated",
+   "text": "{2}{B}{B}{T}: Return target creature card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step. If it would leave the battlefield, exile it instead of putting it anywhere else. Activate only as a sorcery."
+  }
+ ],
+ "cov": "full"
+}
