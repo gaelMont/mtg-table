@@ -1,0 +1,2 @@
+coût de la 2e activation : [{"kind":"exileGy","n":2,"filter":{}}]
+cimetière p1 : 2

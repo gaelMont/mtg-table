@@ -1,0 +1,5 @@
+question : Adversaire choisit :
+question : Seize the Spotlight : Toi choisit un permanent contrôlé(s) p
+gloire : Grizzly Bears ctl:p2 engagé | Hill Giant ctl:p1 dégagé hâte
+question : Adversaire choisit :
+fortune : variation de la main (sort lancé, pioche) 2 permanents Treasure

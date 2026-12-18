@@ -1,0 +1,6 @@
+au cimetière : {"+1/+1":3}
+revenu sur le champ : {"+1/+1":3}
+exil : {"+1/+1":3}
+revenu de l'exil : {"+1/+1":3}
+via la main : {}
+cimetière puis main : {}

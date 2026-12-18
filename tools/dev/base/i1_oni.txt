@@ -1,0 +1,4 @@
+lançable : Shock
+zone : p2/hand
+gratuit : true
+pile : Silent-Blade Oni : déclenchement (p1),Shock (p1)

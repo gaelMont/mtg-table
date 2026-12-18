@@ -1,0 +1,4 @@
+Lightning Bolt (mv 1) interdit
+Counterspell (mv 2) lançable
+Grizzly Bears (mv 2) lançable
+Elvish Mystic (créature mv 1) lançable

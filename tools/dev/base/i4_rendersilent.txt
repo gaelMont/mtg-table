@@ -1,0 +1,2 @@
+avant, p2 : autorisé
+pile : 0  | p2 : interdit  | p1 : autorisé

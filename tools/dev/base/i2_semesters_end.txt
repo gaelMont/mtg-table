@@ -1,0 +1,3 @@
+avant : Grizzly Bears +1/+1:0 loyauté:0 | Jace Beleren +1/+1:0 loyauté:3
+après résolution :  exil Grizzly Bears,Jace Beleren
+étape de fin : Grizzly Bears +1/+1:1 loyauté:0 | Jace Beleren +1/+1:0 loyauté:4

@@ -1,0 +1,4 @@
+Ours allié, combat : non prévenable
+Ours allié, hors combat : prévenable
+Ours adverse, combat : prévenable
+Bête, combat : non prévenable

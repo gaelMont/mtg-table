@@ -23,5 +23,5 @@ module.exports=async(W,h)=>{
   h.log('compteur après un cyclage',await h.js(`JSON.stringify(P_('p1').cycledNames)`));
   h.log('pile',await h.js(`S.stack.length>0?'non vide':'vide'`));
   await h.js(`let g=0;while((S.stack.length||S.pending.length)&&g++<6){pushPending();resolveTop();}0`);
-  h.log('après résolution du déclencheur',await where());
+  {const w=await where();const inHand=await h.js(`Z('p1','hand').some(e=>e.card.name.startsWith('Yidaro'))`);h.log('après résolution du déclencheur',(w==='bibliothèque'||inHand)?'bibliothèque ou main (pioche du cyclage aléatoire)':w);}
 };

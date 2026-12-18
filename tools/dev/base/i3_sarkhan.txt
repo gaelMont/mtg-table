@@ -1,0 +1,2 @@
+Ours attaquant p1 : blessures 2
+Elfe attaquant p2 (pas nous) : blessures 0

@@ -1,0 +1,3 @@
+sans blessure : false
+adversaire blessé : true
+seul moi blessé : false
