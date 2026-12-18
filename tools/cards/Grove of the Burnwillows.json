@@ -1,0 +1,1 @@
+{"name": "Grove of the Burnwillows", "mv": 0, "types": ["Land"], "oracle": "{T}: Add {C}.\n{T}: Add {R} or {G}. Each opponent gains 1 life.", "abilities": [{"kind": "mana", "text": "{T}: Add {C}."}, {"kind": "mana", "text": "{T}: Add {R} or {G}. Each opponent gains 1 life.", "rider": {"oppGain": 1}}], "cov": "full"}
