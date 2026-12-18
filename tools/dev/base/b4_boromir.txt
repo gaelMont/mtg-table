@@ -1,0 +1,4 @@
+adversaire, sort payé : pile 1
+adversaire, sort gratuit : pile 2
+ après résolution : pile 0 cimetière p2 Lightning Bolt
+propre sort gratuit : pile 1

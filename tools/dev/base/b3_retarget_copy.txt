@@ -1,0 +1,3 @@
+avant Lightning Bolt -> P:p1 | Wild Ricochet -> S:sb
+après Wild Ricochet Lightning Bolt -> P:p2 | Lightning Bolt (copie) -> P:p1
+PV p1 37 ; p2 37

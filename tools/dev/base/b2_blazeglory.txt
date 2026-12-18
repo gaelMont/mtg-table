@@ -1,0 +1,12 @@
+lancer en main1 interdit
+lancer en bcombat autorisé
+lancer en attack autorisé
+lancer en block interdit
+lancer en end interdit
+cible : créature attaquante de p1 false
+cible : créature de p2 true
+blockExtra de la cible 999 de l'autre 0
+aucun bloc : Serra Angel doit bloquer chaque créature attaquante si possible : il manque Grizzly Bears, Hill Giant (509.1c)
+bloque une seule : Serra Angel doit bloquer chaque créature attaquante si possible : il manque Hill Giant (509.1c)
+bloque les deux : aucun
+l'autre créature n'est pas obligée : aucun

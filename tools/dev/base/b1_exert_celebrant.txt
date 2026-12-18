@@ -1,0 +1,4 @@
+avant Combat:dégagé ; Grizzl:engagé ; Grizzl(p2):engagé ; phases ajoutées 0
+attaque sans épuiser Combat:engagé ; Grizzl:engagé ; Grizzl(p2):engagé ; phases ajoutées 0
+attaque en épuisant Combat:engagé+épuisé ; Grizzl:dégagé ; Grizzl(p2):engagé ; phases ajoutées 1
+2e épuisement le même tour : sans effet Combat:engagé+épuisé ; Grizzl:engagé ; Grizzl(p2):engagé ; phases ajoutées 1

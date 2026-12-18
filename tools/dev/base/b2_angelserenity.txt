@@ -1,0 +1,16 @@
+pile trigger:Angel of Serenity : déclenchement:3
+après ETB
+  Grizzly Bears p2:exile
+  Llanowar Elves p1:exile
+  Hill Giant p2:exile
+  Serra Angel champ de bataille
+  Lightning Bolt p1:graveyard
+pile départ trigger:Angel of Serenity : déclenchement
+après départ de l'Ange (renvoyé en main)
+  Grizzly Bears p2:hand
+  Llanowar Elves p1:hand
+  Hill Giant p2:hand
+  Serra Angel champ de bataille
+  Lightning Bolt p1:graveyard
+carte non créature du cimetière ciblable false
+créature du cimetière ciblable true

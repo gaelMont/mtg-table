@@ -1,0 +1,8 @@
+en attente 1 [] uid,srcUid,srcName,controller,ab,ev,src,sel
+pile 1 Wedding Ring : déclenchement
+permanents p1 ; p2 (jeton)
+p2 pioche à son tour p1 1 ; p2 1
+p2 pioche pendant le tour de p1 p1 1 ; p2 2
+p2 gagne 3 PV à son tour p1 43 ; p2 43
+p2 gagne 2 PV pendant le tour de p1 p1 43 ; p2 45
+sans jeton, p2 pioche à son tour p1 1 ; p2 3

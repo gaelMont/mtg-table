@@ -1,0 +1,3 @@
+départ p1 : 1 créature(s), , bibliothèque 34 | p2 : 2 créature(s), , bibliothèque 34 | p3 : 1 créature(s), , bibliothèque 4
+une cible p1 : 1 créature(s), , bibliothèque 34 | p2 : 1 créature(s), T, bibliothèque 33 | p3 : 1 créature(s), , bibliothèque 4
+surcharge p1 : 1 créature(s), , bibliothèque 34 | p2 : 0 créature(s), TT, bibliothèque 32 | p3 : 0 créature(s), T, bibliothèque 3

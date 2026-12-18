@@ -1,0 +1,6 @@
+avant p2 Grizzly Bears,Llanowar Elves,Serra Angel 40
+après 1 : seule la plus grande force part Grizzly Bears,Llanowar Elves 38
+p1 intact Gilded Lotus,Hill Giant,Smothering Tithe
+après 2 Llanowar Elves 36
+après 3  34
+sans créature, seuls les dégâts  32

@@ -1,0 +1,6 @@
+  question Baral, Chief of Compliance : déclenchement : « Whenever a spell or abi
+  question Baral, Chief of Compliance : déclenchement : payer piocher 1 carte(s) 
+  question Baral, Chief of Compliance : déclenchement : Toi choisit 1 carte(s) qu
+1 contre par p1 main p1 1 cimetière p1 Counterspell,Mountain pile 0
+2 contre par p2 main p1 1 cimetière p1 Counterspell,Lightning Bolt,Mountain pile 0
+3 sort incontrable main p1 1 cimetière p1 Counterspell,Counterspell,Lightning Bolt,Mountain pile 0

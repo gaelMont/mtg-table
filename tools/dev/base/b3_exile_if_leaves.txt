@@ -1,0 +1,5 @@
+après activation champ de bataille, célérité true, exil si part true
+délayés 1
+pile à l'étape de fin 1
+après étape de fin absent ; cimetière 0 exil 1
+après mort absent ; cimetière 0 exil 2

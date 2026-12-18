@@ -1,0 +1,6 @@
+Wild Growth seule Consecrate Land > null ; Wild Growth > Plains
+Consecrate Land arrive Wild Growth est attachée à un objet illégal (Plains : Basic Land - Plains) : mise au cimetière.
+indestructible true
+sort d'Aura : la terre est refusée false Plains ne peut pas être enchanté par Wild Growth : Consecrate Land l'interdit (303.4c)
+autre terre permise true 
+un non-Aura peut la cibler true 
