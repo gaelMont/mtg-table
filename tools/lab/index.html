@@ -735,7 +735,7 @@ function sbas(X){const out=[];const objs=Object.values(X.objs);{/* « tant que ~
    if(cre||o.types.includes('Battle'))out.push({uid:o.uid,rule:'704.5p',act:'unattach',txt:`${nm} est une créature ou une bataille attachée : elle se détache et reste sur le champ de bataille.`});
    else if(isAura&&String(att).startsWith('Z:')){/* aura qui enchante une carte d'un cimetière (Spellweaver Volute, 303.4) */const l_=locate(att.slice(2));const E_=o.enchant||{};if(!l_||l_.z!=='graveyard'||(E_.zoneFilter&&!match(cardAsObj(l_.e.card,l_.pid),E_.zoneFilter,X,{controller:o.controller})))out.push({uid:o.uid,rule:'704.5m',act:'die',txt:`${nm} n'enchante plus une carte légale d'un cimetière : mise au cimetière.`});}
    else if(isAura&&isPT(att)){const pl_=att.slice(2);const E_=o.enchant||{};if(!(E_.playersOnly||E_.players)||!S.players.some(p=>p.id===pl_&&!p.lost)||(E_.oppOnly&&pl_===o.controller))out.push({uid:o.uid,rule:'704.5m',act:'die',txt:`${nm} enchante un joueur illégal : mise au cimetière.`});}
-   else if(isAura){if(!tgt||att===o.uid||(o.enchant&&!match(tgt,o.enchant,X,{src:o.uid,controller:o.controller})))out.push({uid:o.uid,rule:'704.5m',act:'die',txt:`${nm} est attachée à un objet illégal${tgt?` (${tgt.name||'?'} : ${typeLine(tgt)})`:''} : mise au cimetière.`});}
+   else if(isAura){if(!tgt||att===o.uid||(o.enchant&&!match(tgt,o.enchant,X,{src:o.uid,controller:o.controller}))||attachBlock(o,tgt,X))out.push({uid:o.uid,rule:'704.5m',act:'die',txt:`${nm} est attachée à un objet illégal${tgt?` (${tgt.name||'?'} : ${typeLine(tgt)})`:''} : mise au cimetière.`});}
    else if(isEq){const ok=tgt&&(o.sub.includes('Equipment')?tgt.types.includes('Creature'):tgt.types.includes('Land'));if(!ok)out.push({uid:o.uid,rule:'704.5n',act:'unattach',txt:`${nm} est attaché à un permanent illégal${tgt?` (${tgt.name||'?'} n'est plus une créature)`:''} : il se détache et reste sur le champ de bataille.`});}
    else out.push({uid:o.uid,rule:'704.5p',act:'unattach',txt:`${nm} n'est ni une aura ni un équipement mais est attaché : il se détache.`});
    if(isAura&&!tgt)void 0;}
@@ -1272,6 +1272,8 @@ function timing(card,player,mode,act,srcUid){const L=[];let ok=true;const X=R.X;
  return{ok,L};}
 
 // --- cibles
+/* règle « cantAttachTo » (Consecrate Land) : le permanent concerné ne peut pas être enchanté par les Auras décrites (303.4c, 303.4i, 303.4j) ; renvoie la raison ou null */
+function attachBlock(a,tgt,X){if(!a||!tgt)return null;const ao=a.abilities?a:{name:a.name,controller:a.controller,types:a.types||[],sub:a.sub||[],colors:a.colors||[],super:[],abilities:[],counters:{},uid:a.uid};try{for(const {r,src:rs} of rulesOf(X,['cantAttachTo'])){if(r.other&&ao.uid&&ao.uid===rs.uid)continue;if(!inRule(r.affects,rs,tgt.uid,X))continue;if(r.by&&!match(ao,r.by,X,{src:rs.uid,controller:rs.controller}))continue;return `${tgt.name} ne peut pas être enchanté par ${ao.name} : ${rs.name} l'interdit (303.4c)`;}}catch(e){}return null;}
 function protQualities(o){return o.abilities.filter(a=>a.kind==='keyword'&&/^protection from /i.test(a.name||'')).map(a=>{const q=a.name.slice(16).trim().toLowerCase();return a.pfilter?Object.assign(new String(q),{pf:a.pfilter,pc:o.controller,pu:o.uid}):q;});}
 function protects(q,src){if(q&&q.pf)return !!src&&match(src,q.pf,R.X,{controller:q.pc,src:q.pu});if(q==='everything')return true;if(q==='colorless')return !(src.colors||[]).length;/* 702.16 : « protection contre incolore » (objet sans couleur) */const c=CW[q];if(c)return(src.colors||[]).includes(c);if(q==='all colors')return(src.colors||[]).length>0;if(q==='multicolored')return(src.colors||[]).length>1;if(q==='monocolored')return(src.colors||[]).length===1;
  const ty=q.replace(/ies$/,'y').replace(/s$/,'');return(src.types||[]).some(t=>t.toLowerCase()===ty)||(src.name||'').toLowerCase()===q;}
@@ -1287,6 +1289,7 @@ function legalTarget(o,f,src,X){const why=[],notes=[];if(!o)return{ok:false,why:
  if(hasKw(o,'Hexproof')&&o.controller!==src.controller)why.push("a la défense talismanique et c'est un adversaire qui cible (702.11b)");
  if(o.controller!==src.controller)for(const a_ of o.abilities){const hq=a_.kind==='keyword'&&/^hexproof from (.+)$/i.exec(a_.name||'');if(hq&&protects(hq[1].trim().toLowerCase(),src)){why.push(`a la défense talismanique contre ${hq[1]} et la source est concernée (702.11d)`);break;}}
  for(const q of protQualities(o))if(protects(q,src))why.push(`a la protection contre ${q} et la source est concernée (702.16b)`);
+ if((src.sub||[]).includes('Aura')&&(src.types||[]).includes('Enchantment')&&(src.isSpell||!src.uid)){const w_=attachBlock(src,o,X);if(w_)why.push(w_);}
  if(o.abilities.some(a=>/^ward/i.test(a.name||''))&&o.controller!==src.controller)notes.push("a la garde : cibler est légal, mais une capacité déclenchée contrera le sort ou la capacité si le coût n'est pas payé (702.21a)");
  return{ok:!why.length,why,notes};}
 const isPT=u=>typeof u==='string'&&u.startsWith('P:');
@@ -2026,6 +2029,7 @@ case'delayed':{let thenA=a.then||[];if(a.remCtl){const rc=so._remCtl||S._resolvi
     if(isEq&&!(o.sub||[]).includes('Fortification')&&!(tg.types||[]).includes('Creature')){m.push(`${o.name} ne peut pas être attaché à ${tg.name}, qui n'est pas une créature : il ne bouge pas (701.3b).`);continue;}
     if(isAura&&o.enchant&&!match(tg,o.enchant,X,{controller:o.controller,src:u})){m.push(`${o.name} ne peut pas enchanter ${tg.name} : elle ne bouge pas (701.3b).`);continue;}
     if(protQualities(tg).some(q=>protects(q,o))){m.push(`${tg.name} a la protection contre ${o.name} : rien ne bouge (702.16c, 701.3b).`);continue;}
+    if(isAura){const w_=attachBlock(o,tg,X);if(w_){m.push(`${w_} : elle ne bouge pas (303.4j).`);continue;}}
     if(p.attachedTo===t){m.push(`${o.name} est déjà attaché à ${tg.name} : rien ne se passe (701.3b).`);continue;}
     p.attachedTo=t;p.ts=S.nextTs++;if(p.bestowed===false)delete p.bestowed;L.push(o.name);emit({type:'attached',uid:u,to:t},X);}
    if(L.length)m.push(`${L.join(', ')} ${L.length>1?'sont attachés':'est attaché'} à ${X.objs[t].name} (nouveau timestamp, 701.3a, 613.7e).`);break;}

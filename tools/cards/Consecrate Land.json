@@ -1,0 +1,62 @@
+{
+ "name": "Consecrate Land",
+ "cost": "{W}",
+ "mv": 1,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant land\nEnchanted land has indestructible and can't be enchanted by other Auras.",
+ "enchant": {
+  "types": [
+   "Land"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Land"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted land has indestructible.",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Indestructible"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted land can't be enchanted by other Auras.",
+   "rule": {
+    "type": "cantAttachTo",
+    "affects": {
+     "attached": 1
+    },
+    "by": {
+     "subtypes": [
+      "Aura"
+     ]
+    },
+    "other": 1
+   }
+  }
+ ],
+ "cov": "full"
+}
