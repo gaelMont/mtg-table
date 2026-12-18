@@ -1,0 +1,23 @@
+audit statique : 29608 cartes full ; actions inconnues : 0
+[mots-clés] valeurs inconnues : 183 ; cartes full touchées : 1111
+   'Devoid' 121 carte(s) ex: Ghostfire Slice
+   "HIDDEN CARDNAME can't block." 106 carte(s) ex: La'An Noonien-Singh, Security
+   'TypeCycling' 99 carte(s) ex: Landscaper Colos
+   "HIDDEN This card doesn't untap during your next untap step." 91 carte(s) ex: Labyrinth Minotaur
+   'Partner' 49 carte(s) ex: Livio, Oathsworn Sentinel
+   'Firebending' 27 carte(s) ex: Loyal Fire Sage
+   'Soulshift' 26 carte(s) ex: Gibbering Kami
+   "HIDDEN CARDNAME's power and toughness are switched" 26 carte(s) ex: Phantasmal Fiend
+   'Choose a Background' 24 carte(s) ex: Lae'zel, Vlaakith's Champion
+   'Level up' 22 carte(s) ex: Lighthouse Chronologist
+[op des parts] valeurs inconnues : 0 ; cartes full touchées : 0
+[règles statiques (rule.type)] valeurs inconnues : 1 ; cartes full touchées : 61
+   'mayLook' 61 carte(s) ex: Lantern of Insight
+[kind des capacités] valeurs inconnues : 0 ; cartes full touchées : 0
+[kind des coûts supplémentaires] valeurs inconnues : 0 ; cartes full touchées : 0
+[clés de cond] valeurs inconnues : 0 ; cartes full touchées : 0
+[clés de filtres] valeurs inconnues : 1 ; cartes full touchées : 1
+   'attackingYou' 1 carte(s) ex: Flash Foliage
+[événements de déclencheurs (on.event)] valeurs inconnues : 0 ; cartes full touchées : 0
+[who] valeurs inconnues : 0 ; cartes full touchées : 0
+[duration] valeurs inconnues : 0 ; cartes full touchées : 0

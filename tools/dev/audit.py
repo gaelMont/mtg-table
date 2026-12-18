@@ -18,3 +18,92 @@ for f in glob.glob(R+'/www/db/cards_?.json'):
         for d in acc-known: bad[d].append(name)
 print(f"audit statique : {n} cartes full ; actions inconnues : {len(bad)}")
 for d,v in sorted(bad.items(),key=lambda kv:-len(kv[1]))[:15]: print(' ',d,len(v),'; '.join(v[:3]))
+
+# ---- Audit étendu : valeurs de champs que le moteur ne reconnaît pas (cartes full) ----
+# Méthode : pour chaque catégorie, ensemble des valeurs utilisées par les cartes full, puis présence dans le moteur
+# (chaîne littérale, jeton d'une chaîne littérale, ou identifiant pour les clés). Un faux négatif possible : une valeur
+# présente dans le moteur seulement dans un commentaire ou un texte français ; un faux positif possible : une valeur
+# traitée par un mécanisme générique (préfixe, regex construite). Le script ne juge pas, il signale.
+
+LIT=set();TOK=set()
+for m in re.finditer(r"'((?:[^'\\\n]|\\.)*)'|\"((?:[^\"\\\n]|\\.)*)\"|`((?:[^`\\]|\\.)*)`",eng):
+    t=m.group(1) if m.group(1) is not None else (m.group(2) if m.group(2) is not None else m.group(3))
+    LIT.add(t)
+    for x in re.split(r"[^A-Za-z0-9_+\-/.]+",t):
+        if x: TOK.add(x)
+IDS=set(re.findall(r"(?:\.|\?\.|[{,]\s*|['\"`])([A-Za-z_$][A-Za-z0-9_$]*)\s*(?=[\s,:}=)\.;'\"`\]!<>?|&+*-])",eng))|set(re.findall(r"[{,]\s*([A-Za-z_$][A-Za-z0-9_$]*)\s*(?=[,}])",eng))
+ENGL=eng.lower()
+def val_known(v):
+    if v.startswith('ctr:') and "startsWith('ctr:')" in eng: return True  # durée « tant qu'il reste un marqueur » par préfixe
+    return v in LIT or v in TOK or re.search(r"(?<![A-Za-z0-9_])"+re.escape(v)+r"(?![A-Za-z0-9_])",eng) is not None and (v in IDS)
+PARAMW={'Affinity','TypeCycling','Enchant','Equip','Offering','Splice','Champion','Landcycling','Typecycling','Cycling','Ward','Crew','Toxic','Emerge','Bestow','Kicker','Multikicker'}
+def kwbase(n):
+    n=str(n).strip()
+    if n.startswith('HIDDEN'): return n
+    n=re.sub(r'^IfNew\s+','',n)
+    for pre in ('Protection from','Hexproof from'):
+        if n.startswith(pre): return pre
+    n=re.split(r'\s*[{:]|\s+(?=\d)',n)[0].strip()
+    w=n.split(' ')[0]
+    return w if w in PARAMW else n
+def kw_known(b):
+    if b.startswith('HIDDEN'): return False
+    if re.fullmatch(r'(?i)(?:snow )?\w+walk',b) and '/^(?:snow )?(\\w+)walk$/i' in eng: return True  # landwalk générique par regex
+    return re.search(r"(?<![A-Za-z0-9_])"+re.escape(b.lower())+r"(?![A-Za-z0-9_])",ENGL) is not None
+FILT={'filter','affects','target','srcFilter','attFilter','tgtFilter','zoneFilter','objFilter','pfilter','toFilter','attachF','attachedToF','zoneCountF','remCountF','srcF','f','filters','who'}
+COND={'cond','pcond','oppCond','condition'}
+COMB={'any','all','allOf','anyOf','not','and','or','none','one','either'}
+KWK={'addKws':1,'kws':1,'kw':1}
+EXTRA={'extra','castExtra','repCosts','optCosts','addCost'}
+ABK={'abilities','ability','ab','abil','triggers','statics','reps'}
+CATS=['mots-clés','op des parts','règles statiques (rule.type)','kind des capacités','kind des coûts supplémentaires','clés de cond','clés de filtres','événements de déclencheurs (on.event)','who','duration']
+U={c:collections.defaultdict(lambda:[set(),None]) for c in CATS}  # valeur -> [cartes, exemple]
+T={c:set() for c in CATS}  # cartes full touchées par au moins une valeur inconnue
+def rec(cat,v,name,known):
+    if known: return
+    e=U[cat][v];e[0].add(name)
+    if e[1] is None:e[1]=name
+def keys_of(d,acc,depth=0):
+    if depth>6:return
+    if isinstance(d,dict):
+        for k,v in d.items():
+            acc.add(k)
+            if k in COMB: keys_of(v,acc,depth+1)
+    elif isinstance(d,list):
+        for v in d: keys_of(v,acc,depth+1)
+def walk2(o,par,name,seen):
+    if isinstance(o,dict):
+        if o.get('kind')=='keyword' and isinstance(o.get('name'),str):
+            b=kwbase(o['name']);rec('mots-clés',b,name,kw_known(b))
+        for k,v in o.items():
+            if k in('addKws','kws') and isinstance(v,list):
+                for x in v:
+                    if isinstance(x,str): b=kwbase(x);rec('mots-clés',b,name,kw_known(b))
+            elif k=='kw' and isinstance(v,str): b=kwbase(v);rec('mots-clés',b,name,kw_known(b))
+            elif k=='op' and isinstance(v,str): rec('op des parts',v,name,val_known(v))
+            elif k=='rule' and isinstance(v,dict) and isinstance(v.get('type'),str): rec('règles statiques (rule.type)',v['type'],name,val_known(v['type']))
+            elif k=='kind' and isinstance(v,str):
+                if par in ABK: rec('kind des capacités',v,name,val_known(v))
+                elif par in EXTRA: rec('kind des coûts supplémentaires',v,name,val_known(v))
+            elif k=='event' and par=='on' and isinstance(v,str): rec('événements de déclencheurs (on.event)',v,name,val_known(v))
+            elif k in('who','who2') and isinstance(v,str): rec('who',v,name,val_known(v))
+            elif k in('duration','dur','kwDur') and isinstance(v,str): rec('duration',v,name,val_known(v))
+            if k in COND and isinstance(v,(dict,list)):
+                a=set();keys_of(v,a)
+                for x in a:
+                    if x not in COMB: rec('clés de cond',x,name,x in IDS)
+            if k in FILT and k!='who' and isinstance(v,(dict,list)):
+                a=set();keys_of(v,a)
+                for x in a:
+                    if x not in COMB: rec('clés de filtres',x,name,x in IDS)
+            walk2(v,k,name,seen)
+    elif isinstance(o,list):
+        for v in o: walk2(v,par,name,seen)
+for f in glob.glob(R+'/www/db/cards_?.json'):
+    for name,c in json.load(open(f,encoding='utf-8')).items():
+        if c.get('cov')=='full': walk2(c,'',name,None)
+for cat in CATS:
+    d=U[cat];cards=set()
+    for v,(cs,_) in d.items(): cards|=cs
+    print(f"[{cat}] valeurs inconnues : {len(d)} ; cartes full touchées : {len(cards)}")
+    for v,(cs,ex) in sorted(d.items(),key=lambda kv:-len(kv[1][0]))[:10]: print('  ',repr(v)[:70],len(cs),'carte(s) ex:',ex)
