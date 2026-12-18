@@ -1,0 +1,4 @@
+artefact+créature+terrain : ok
+deux terrains : Au plus une cible de chaque sorte : Artifact, Creature, Land.
+deux créatures : Au plus une cible de chaque sorte : Artifact, Creature, Land.
+Sol Ring engagé false | Ours engagé true | Forêt ciblée engagée true | autre Forêt engagée false | PV 22

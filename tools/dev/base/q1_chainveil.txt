@@ -1,0 +1,8 @@
+A aucune activation : fin de tour
+ PV -2
+B +1 : ok loyaute 9
+C 2e activation sans Veil : refus loyaute 9
+D fin de tour apres une activation
+ PV -2
+E apres le Veil : 2e activation ok loyaute 10
+F 3e activation : refus loyaute 10

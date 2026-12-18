@@ -1,0 +1,6 @@
+joueurs 2
+1er combat cible p2 | dernier - | engagée false
+après attaque cible p2 | dernier p2 | engagée false
+2e combat (seul adversaire déjà attaqué) cible - | dernier - | engagée true
+3e combat (n'a pas attaqué au dernier) cible p2 | dernier - | engagée false
+3 joueurs, p2 déjà attaqué cible p3 | dernier - | engagée false

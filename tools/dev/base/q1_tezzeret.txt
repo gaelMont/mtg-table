@@ -1,0 +1,9 @@
+A +1, 2 cartes defaussees : main Mountain,Sol Ring
+ apres 2 cartes, defausse Mountain,Sol Ring
+B +1, une seule carte d artefact : defausse avant 2
+ main 3 -> 4 defausse apres Mountain,Sol Ring,Sol Ring
+C -2 sur Sol Ring : 4/4 Artifact Creature
+D -2 sur Vehicule (Copter) : 3/3 Artifact
+ -> 3/3 Artifact Creature
+E 1re capacite d artefact : {3} -> {1}
+F 2e capacite : {3} -> {3}

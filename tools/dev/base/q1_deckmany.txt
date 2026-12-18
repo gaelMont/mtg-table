@@ -1,0 +1,9 @@
+A d20=3, 3 cartes en main : 3-3=0, main defaussee
+ main - cimetiere Island,Island,Island
+B d20=12, main vide : 12, pioche 2
+ main Forest,Plains
+C d20=5, main vide : 1-9, la seule carte du cimetiere revient
+ main Bog Wraith cimetiere -
+D d20=20, main vide : creature du cimetiere adverse
+ champ p1 1 p2 perd ? false
+ apres la mort : p2 perd ? true p1 perd ? false

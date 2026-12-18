@@ -1,0 +1,2 @@
+champ Giant Spider@p1/p2 | Grizzly Bears@p2/p2 | Hill Giant@p1/p2 | Llanowar Elves@p1/p1 | Tevesh Szat, Doom of Fools@p1/p1
+zones de commandement 0,0

@@ -1,0 +1,5 @@
+1 ni jour ni nuit : nuit night pile 0 pv 0
+2 nuit vers jour day pv 1
+3 jour vers nuit night pv 2
+4 deja nuit night pv 2
+5 pioche puis defausse : PV 3 main 0
