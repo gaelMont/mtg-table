@@ -6,9 +6,6 @@ BANDS="« bands with other legendary creatures » (702.22j) non géré : seul le
 FB="coût de flashback sans mana (%s) non géré : la carte ne peut pas être lancée depuis le cimetière par son flashback (702.34a)"
 D={
 "Cathedral of Serra":BANDS,"Seafarer's Quay":BANDS,"Adventurers' Guildhouse":BANDS,"Unholy Citadel":BANDS,"Mountain Stronghold":BANDS,
-"Aboroth":"entretien cumulatif avec un coût qui n'est pas du mana (poser un marqueur -1/-1 par marqueur d'âge) non géré (702.24a)",
-"Jötun Grunt":"entretien cumulatif avec un coût qui n'est pas du mana (mettre deux cartes d'un même cimetière sous la bibliothèque, par marqueur d'âge) non géré (702.24a)",
-"Keruga, the Macrosage":"compagnon (702.139a) : mise en main depuis l'extérieur de la partie pour {3} non gérée",
 "Escaped Shapeshifter":"les quatre capacités (vol, première frappe, piétinement, protection contre toute couleur) sont accordées sans condition : la condition « si un adversaire contrôle une créature avec cette capacité, autre qu'elle-même » n'est pas modélisée",
 "Slivdrazi Monstrosity":"Devoid accordé aux Slivers par effet : la perte de couleurs (702.114a, couche 5) n'est pas appliquée aux créatures qui le reçoivent",
 "Dread Return":FB%"sacrifier trois créatures",

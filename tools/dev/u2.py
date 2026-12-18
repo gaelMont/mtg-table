@@ -30,7 +30,7 @@ if not any(a.get('kind')=='triggered' for a in av['abilities']):av['abilities'].
 save(av)
 # (c) Entretien cumulatif dont le coût n'est pas payable automatiquement (payCostNow le laisse « à payer à la main ») : carte repassée en partial
 import glob,re
-OK=re.compile(r'^Cumulative upkeep (\{[^}]+\})+$|^Cumulative upkeep (S|PayLife<\d+>|Sac<\d+/[^>]+>|Draw<\d+/You>|Discard<\d+/Card>|GainLife<\d+/Player\.Opponent>|AddMana<\d+/[WUBRGC]>)$')
+OK=re.compile(r'^Cumulative upkeep (\{[^}]+\})+$|^Cumulative upkeep (S|PayLife<\d+>|Sac<\d+/[^>]+>|Draw<\d+/You>|Discard<\d+/Card>|GainLife<\d+/Player\.Opponent>|AddMana<\d+/[WUBRGC]>|AddCounter<\d+/(P1P1|M1M1)(/[^>]*)?>|GainControl<\d+/[^>]*>|PutCardToLibFromSameGrave<[^>]*>)$')
 for f in glob.glob(R+'/www/db/cards_?.json'):
     for n,c in json.load(open(f,encoding='utf-8')).items():
         if not isinstance(c,dict) or c.get('cov')!='full':continue
