@@ -1,0 +1,5 @@
+force de Gnarlid sans Aura : 2
+Elfe 1/1 bloque (force 1 < 2) : 1 problème(s)
+Ours 2/2 bloque (force 2, pas inférieure) : légal
+force de Gnarlid avec une Aura : 3
+Ours 2/2 bloque (force 2 < 3) : 1 problème(s)

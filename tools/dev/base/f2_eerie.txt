@@ -1,0 +1,4 @@
+noms comptés (X) 2
+choix : Grizzly Bears,Grizzly Bears,Llanowar Elves
+Grizzly Bears 1 Llanowar Elves 1
+cimetière p1 Eerie Ultimatum,Grizzly Bears,Lightning Bolt

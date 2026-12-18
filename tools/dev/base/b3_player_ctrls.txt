@@ -1,4 +1,4 @@
-en attente 1 [] uid,srcUid,srcName,controller,ab,ev,src,sel
+en attente 1 [] uid,srcUid,srcName,controller,ab,ev,src,sel,remembered
 pile 1 Wedding Ring : déclenchement
 permanents p1 ; p2 (jeton)
 p2 pioche à son tour p1 1 ; p2 1

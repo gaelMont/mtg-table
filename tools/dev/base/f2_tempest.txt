@@ -1,0 +1,2 @@
+Grizzly Bears restants 0 | Darksteel Colossus (indestructible) reste true
+PV perdus p1 2 p2 1

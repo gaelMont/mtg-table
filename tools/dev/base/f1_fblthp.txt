@@ -1,0 +1,6 @@
+A depuis la main
+ cartes en main : 1 ; sur le champ : 1
+B depuis ta bibliothèque
+ cartes en main : 2 ; sur le champ : 1
+C depuis la bibliothèque adverse
+ cartes en main : 1 ; sur le champ : 1

@@ -1,0 +1,6 @@
+-- meurt
+après arrivée : champ Bears 1 cimetière -
+après : meurt | champ Bears 0 Servitude 0 | main Diabolic Servitude | cimetière - | exil Grizzly Bears
+-- part
+après arrivée : champ Bears 1 cimetière -
+après : part | champ Bears 0 Servitude 0 | main - | cimetière Diabolic Servitude | exil Grizzly Bears

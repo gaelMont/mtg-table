@@ -1,0 +1,10 @@
+A hors étape de blocage : false
+B cible filtrée : créature du défenseur true ; créature de l'attaquant false
+C b3 (seul bloqueur de B), la fait bloquer A
+ B bloqué : false ; A bloquée : true ; b3 bloque : A ; b1 bloque A : true
+D b3 retirée, aucun blocage choisi
+ B bloqué : false ; A bloquée : true ; b3 bloque : rien ; b1 bloque A : true
+E b1 retirée : A reste bloquée (b2 la bloque aussi)
+ B bloqué : true ; A bloquée : true ; b3 bloque : B ; b1 bloque A : false
+F b2 déjà partie, puis b1 retirée : A reste bloquée
+ B bloqué : true ; A bloquée : true ; b3 bloque : B ; b1 bloque A : false

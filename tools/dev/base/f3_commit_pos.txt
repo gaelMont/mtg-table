@@ -1,0 +1,2 @@
+sort : bibliothèque p2 Swamp,Lightning Bolt,Swamp ; cimetière p2 0 ; vie p1 40
+permanent : bibliothèque p2 Swamp,Grizzly Bears,Lightning Bolt ; champ p2 0

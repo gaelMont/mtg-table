@@ -1,0 +1,2 @@
+joueur choisi p2 4 | p1 null
+Null Profusion arrivé après : p2 2

@@ -1,0 +1,7 @@
+A cibles valides
+ p2 champ : Mind Stone ; cimetière p2 : Sol Ring ; cimetière p1 : Millikin
+B carte du cimetière d'un autre joueur : refusée Ces cibles doivent appartenir au joueur ciblé (ou être contrôlées par lui). ; bonne carte : valide
+C la carte du cimetière a disparu : rien ne se passe
+ p2 champ : Sol Ring ; cimetière p2 : vide ; cimetière p1 : Millikin
+D l'artefact a disparu : rien ne se passe
+ p2 champ : rien ; cimetière p2 : Mind Stone,Sol Ring ; cimetière p1 : Millikin

@@ -1,0 +1,4 @@
+modes : 3
+modes 1 : coût {1}{B} ; extra aucun
+modes 2 : coût {1}{B} ; extra discardx1
+modes 3 : coût {1}{B} ; extra discardx2

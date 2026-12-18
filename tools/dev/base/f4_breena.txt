@@ -1,0 +1,7 @@
+départ mains p1/p2/p3 0/0/0 ; marqueurs Ours p1 0, Breena 0
+p1 attaque p2 (30 PV, plus que p3 à 20) : mains p1/p2/p3 1/0/0 ; marqueurs Ours p1 2, Breena 0
+p1 attaque p3 (20 PV, le moins élevé) : mains p1/p2/p3 1/0/0 ; marqueurs Ours p1 2, Breena 0
+p2 attaque p3 (20 PV, pas plus que p2 à 30) : mains p1/p2/p3 1/0/0 ; marqueurs Ours p1 2, Breena 0
+p3 attaque p2 (30 PV > p3 20 PV, l'attaquant compte) : mains p1/p2/p3 1/0/1 ; marqueurs Ours p1 4, Breena 0
+p2 attaque p1 (le contrôleur n'est pas son propre adversaire) : mains p1/p2/p3 1/0/1 ; marqueurs Ours p1 4, Breena 0
+égalité 25/25, p1 attaque p2 : mains p1/p2/p3 1/0/1 ; marqueurs Ours p1 4, Breena 0

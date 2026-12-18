@@ -1,0 +1,10 @@
+A X=3, lance le premier
+lançable : Time Walk
+pile : Epic Experiment,Time Walk
+exil :  | cimetière : Epic Experiment,Plains,Wrath of God
+B X=3, ne lance rien
+lançable : Time Walk
+exil :  | cimetière : Epic Experiment,Plains,Time Walk,Wrath of God
+C X=2 : Wrath of God (VM 4) pas lançable
+lançable : aucune
+exil :  | cimetière : Epic Experiment,Plains,Wrath of God

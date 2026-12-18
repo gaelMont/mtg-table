@@ -1,0 +1,6 @@
+réserve avant : {"G|":1}
+réserve après : {"R|":1}
+Sextant sur le champ de bataille : false
+Sextant au cimetière : true
+capacités différées : 1 ; cartes en main : 0
+après l'entretien suivant : cartes piochées 1 ; différées restantes 0

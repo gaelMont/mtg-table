@@ -1,0 +1,6 @@
+sans Clé : {1}{G}
+choix posé à l'arrivée : Artifact,Creature,Enchantment,Instant,Sorcery
+type retenu : Creature
+Creature, Ours : {G} ; Wrath of God : {2}{W}{W} ; Éclair : {R}
+Ours adverse : {1}{G}
+Sorcery, Ours : {1}{G} ; Wrath of God : {1}{W}{W}
