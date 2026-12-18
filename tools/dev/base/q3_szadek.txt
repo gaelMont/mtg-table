@@ -1,0 +1,4 @@
+combat 5 : PV p2 20 marqueurs 5 meule 5
+hors combat 2 : PV p2 18 marqueurs 5
+combat vers soi : PV p1 20 marqueurs 6
+combat vers créature : dégâts 3 marqueurs 6

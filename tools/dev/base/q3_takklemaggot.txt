@@ -1,0 +1,5 @@
+  question : Takklemaggot : déclenchement : Adversaire choisit la créature que Takklemaggot peut enchan | choix Hill Giant,Llanowar Elves
+A (une créature légale) : Hill Giant,Llanowar Elves,Takklemaggot | sur le champ de bataille, contrôleur p1, Aura true, attachée à Hill Giant (p1), capacités 2
+B (aucune créature) : sur le champ de bataille, contrôleur p1, Aura false, attachée à rien, capacités 3
+  entretien de p1 : PV p2 20 PV p1 20
+  entretien de p2 : PV p2 19 PV p1 20

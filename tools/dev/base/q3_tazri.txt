@@ -1,0 +1,5 @@
+7 terrains, {2/U}{2/B}{2/R}{2/G} non ({2/U})
+8 terrains ok
+4 terrains de couleurs ok
+choix possibles Mardu Hordechief,Mother of Runes
+main Mardu Hordechief,Mother of Runes bibliothèque 5
