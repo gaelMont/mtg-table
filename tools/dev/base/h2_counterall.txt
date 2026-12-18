@@ -1,0 +1,4 @@
+ avant : spell:Lightning Bolt | ability:Capacite test | spell:Summary Dismissal
+ apres : vide
+ exil p2 : Lightning Bolt
+ cimetiere p2 : -

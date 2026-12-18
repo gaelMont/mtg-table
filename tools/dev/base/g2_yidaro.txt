@@ -5,4 +5,4 @@ cyclage n°4 champ de bataille
 exilée avant résolution ailleurs
 compteur après un cyclage {"Yidaro, Wandering Monster":1}
 pile non vide
-après résolution du déclencheur ailleurs
+après résolution du déclencheur bibliothèque

@@ -1,0 +1,5 @@
+ Stormtide Leviathan peut attaquer : oui
+ Grizzly Bears peut attaquer : non (1)
+ Wind Drake peut attaquer : oui
+ Wrexial, the Risen Deep peut attaquer : oui
+ sans Leviathan, Grizzly Bears peut attaquer : oui

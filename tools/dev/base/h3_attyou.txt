@@ -1,0 +1,3 @@
+attaque p1 (p2) true attaque p1 (p3) true attaque son planeswalker false
+cible de p3 (pas le joueur choisi), reste en jeu true
+cible de p2 (joueur choisi), reste en jeu false

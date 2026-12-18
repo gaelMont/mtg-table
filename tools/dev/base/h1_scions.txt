@@ -1,0 +1,4 @@
+main 4 en attente 1 loyauté 1
+dégâts réflexifs 4
+moins de 4 cartes : pas de réflexive
+main 3 en attente 0

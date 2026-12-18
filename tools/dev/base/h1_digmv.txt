@@ -1,0 +1,2 @@
+exil p2 Island:0,Island:0,Sol Ring:1,Colossal Dreadmaw:6,Grizzly Bears:2,Craterhoof Behemoth:8,Plains:0,Craterhoof Behemoth:8
+total MV 25 reste bib 3

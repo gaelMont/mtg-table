@@ -1,0 +1,3 @@
+ vie p2 avant : 40
+ apres 1 activation, vie p2 : 39 | Poupee presente : true
+ apres 2 activations, vie p2 : 38 | blessures sur la poupee : 2

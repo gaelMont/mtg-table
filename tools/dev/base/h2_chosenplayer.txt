@@ -1,0 +1,2 @@
+ p1 : Elf Warrior 1/1 | Elf Warrior 1/1 | Treefolk 2/2
+ p2 : Elf Warrior 1/1 | Elf Warrior 1/1 | Treefolk 2/2

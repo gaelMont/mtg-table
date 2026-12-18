@@ -1,0 +1,3 @@
+champ p1 Grizzly Bears,Tariel, Reckoner of Souls
+cimetière p2 Lightning Bolt,Plains
+tapé true

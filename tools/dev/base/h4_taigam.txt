@@ -1,0 +1,6 @@
+p1 Lightning Bolt : protégé | Lightning Bolt ne peut pas être contré : Taigam, Ojutai Master (101.2)
+p1 Wrath of God : protégé | Wrath of God ne peut pas être contré : Taigam, Ojutai Master (101.2).
+p1 Shivan Dragon : protégé | Shivan Dragon ne peut pas être contré : Taigam, Ojutai Master (101.2).
+p1 Grizzly Bears : contré | Grizzly Bears est contré (701.6a) et va au cimetière.
+p2 Lightning Bolt : contré | Lightning Bolt est contré (701.6a) et va au cimetière.
+p2 Shivan Dragon : contré | Shivan Dragon est contré (701.6a) et va au cimetière.

@@ -1,0 +1,3 @@
+main p1 après Mind Rot adverse Island
+ (cimetière p1 0)
+champ p1 après Diabolic Edict Grizzly Bears,Tamiyo, Collector of Tales
