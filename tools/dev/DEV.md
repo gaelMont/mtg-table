@@ -26,3 +26,12 @@ js (syntaxe du moteur) · audit (actions inconnues) · card "Nom" [long] · forg
 
 ## Publication (coordinateur)
 `dk.sh apply` · `dk.sh sync` · `dk.sh reg` · `dk.sh cov` · couverture du dépôt : `python3 tools/coverage.py <forge/res> www/db 2026-11-19 coverage.json <mj.json>` · PLAN.md (ligne des chiffres et section « Fait en vX ») · version dans package.json · commit, push · republier le labo (tools/lab/index.html + www/db) et l'explorateur.
+
+## Environnement neuf
+`git clone https://github.com/gaelMont/mtg-table /home/claude/mtg-table && bash /home/claude/mtg-table/tools/dev/bootstrap.sh` (scripts Forge, extrait MTGJSON depuis tools/data/mj.json.gz, jsdom, espaces des agents /home/claude/ag/1..4).
+
+## Cycle du coordinateur
+1. `python3 tools/dev/popular.py tmp/cov.json /home/claude/data/mj.json 16` ; préparer 4 missions depuis `tools/dev/MISSION.md` (4 cartes chacune), worktrees remis sur main.
+2. Lancer 4 agents (Sonnet) ; à leur retour : `bash tools/dev/merge.sh ag1 ag2 ag3 ag4`, `dk.sh audit`, `dk.sh reg`, `dk.sh cov`.
+3. `dk.sh regbase` puis `bash tools/dev/release.sh VERSION "titre" "section"` ; mettre à jour l'artefact du labo (tools/lab/index.html + www/db).
+4. Si une limite d'usage arrête les agents : programmer la reprise à l'heure de remise à zéro indiquée.
