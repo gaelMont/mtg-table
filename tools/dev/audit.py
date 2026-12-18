@@ -70,10 +70,23 @@ KW_WL=[
  (r'MustBeBlockedBy.*','MustBeBlockedBy',"engagé : contrôle des blocs dans blockIssues (509.1c)"),
  (r'Flashback Sac<.*','flashback Sac<',"engagé : coût de sacrifice du flashback dans xCosts (702.34a)"),
 ]
+# Liste blanche : mots-clés que l'audit ne retrouve pas par leur nom mais dont l'effet est déjà réalisé autrement (vérifié sur 2 cartes
+# chacun, lot u4). Chaque entrée : (motif, explication). Ne pas y mettre un mot-clé dont l'effet manque vraiment.
+WHITE=[
+ (r'^(Firebending|Soulshift( N)?|Level up|Reconfigure)$','traduit en déclencheur / activation dans la fiche (702.189a, 702.46a, 702.87a, 702.151a)'),
+ (r'^Spree$|^Tiered$','modes avec coût additionnel (modeCost) dans spell.modes (702.172, 702.183a)'),
+ (r'^Transmute$','capacité activée depuis la main : zoneActs de la fiche (702.53a)'),
+ (r"^Doctor's companion$|^Partner (Survivors|Father & Son)$|^Partner$",'règle de construction de deck (702.124), sans effet en partie'),
+ (r'^Partner with ','déclencheur d\'arrivée généré par partnerWith() au chargement (702.124j)'),
+ (r'^Buyback Discard<|^Escape |^Freerunning |^Morph Reveal<|^Escalate |^Evoke','coût alternatif ou additionnel porté par ways / optCosts / escalateExtra dans la fiche'),
+ (r'^Cumulative upkeep PayLife<\d+>$','entretien cumulatif en PV : branche dédiée du moteur (702.24a), test u4_cumulpv'),
+ (r'^Recover PayLife<','déclencheur « Récupération » traduit dans la fiche (702.59a)'),
+]
 def kw_wl(b):
     return any(re.fullmatch(r,b) and (sub is None or sub in eng) for r,sub,_ in KW_WL)
 def kw_known(b):
-    if kw_wl(b): return True
+    if kw_wl(b) or any(re.search(p,b) for p,_ in WHITE): return True
+    if b.startswith('HIDDEN') and ('"'+b+'"') in eng: return True  # clé de HIDDEN_MAP (nom exact, avec CARDNAME)
     if b.startswith('HIDDEN'):  # normalisés au chargement (registerCard) si la phrase figure dans le moteur
         ph=b[6:].strip().rstrip('.').replace('CARDNAME','')
         return len(ph)>8 and ph.lower()[:30] in ENGL

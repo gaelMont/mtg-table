@@ -1,0 +1,68 @@
+{
+ "name": "Firebending Student",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Monk"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 1,
+ "t": 2,
+ "oracle": "Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nFirebending X, where X is this creature's power. (Whenever this creature attacks, add X {R}. This mana lasts until end of combat.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Prowess"
+  },
+  {
+   "kind": "triggered",
+   "text": "Prowess : chaque fois que tu lances un sort non-créature, +1/+1 jusqu'à la fin du tour.",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "notTypes": [
+      "Creature"
+     ]
+    }
+   },
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 1,
+     "t": 1
+    }
+   ]
+  },
+  {
+   "kind": "keyword",
+   "name": "Firebending {X}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Maîtrise du feu X (X = la force de cette créature) : chaque fois que cette créature attaque, ajoute X {R} ; jusqu'à la fin du combat, tu ne perds pas ce mana (702.189a).",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "addMana",
+     "fixed": "R",
+     "n": {
+      "powerOf": "self"
+     },
+     "untilEoc": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

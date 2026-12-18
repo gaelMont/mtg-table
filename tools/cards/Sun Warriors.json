@@ -1,0 +1,69 @@
+{
+ "name": "Sun Warriors",
+ "cost": "{2}{R}{W}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Warrior",
+  "Ally"
+ ],
+ "colors": [
+  "W",
+  "R"
+ ],
+ "p": 3,
+ "t": 5,
+ "oracle": "Firebending X, where X is the number of creatures you control. (Whenever this creature attacks, add X {R}. This mana lasts until end of combat.)\n{5}: Create a 1/1 white Ally creature token.",
+ "activations": [
+  {
+   "label": "{5} : Create a 1/1 white Ally creature token.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:w_1_1_ally",
+     "n": 1
+    }
+   ],
+   "mana": "{5}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Firebending {X}"
+  },
+  {
+   "kind": "activated",
+   "text": "{5}: Create a 1/1 white Ally creature token."
+  },
+  {
+   "kind": "triggered",
+   "text": "Maîtrise du feu X (X = le nombre de créatures que tu contrôles) : chaque fois que cette créature attaque, ajoute X {R} ; jusqu'à la fin du combat, tu ne perds pas ce mana (702.189a).",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "addMana",
+     "fixed": "R",
+     "n": {
+      "count": {
+       "controller": "you",
+       "types": [
+        "Creature"
+       ]
+      }
+     },
+     "untilEoc": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
