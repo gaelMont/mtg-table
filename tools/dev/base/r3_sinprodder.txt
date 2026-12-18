@@ -1,0 +1,2 @@
+refuse main Hill Giant ; cim  ; PV p2 20
+accepte main  ; cim Hill Giant ; PV p2 16

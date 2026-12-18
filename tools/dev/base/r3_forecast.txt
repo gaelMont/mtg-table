@@ -1,0 +1,5 @@
+main1 : timing refusé ; engageables Mulldrifter,Savannah Lions
+  résultat : main Sky Hussar ; engagées 
+upkeep : timing ok ; engageables Mulldrifter,Savannah Lions
+  résultat : main Sky Hussar,Plains ; engagées Mulldrifter,Savannah Lions
+2e fois le même tour : timing refusé

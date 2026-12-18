@@ -1,0 +1,7 @@
+4 îles, 0 fois : marqueurs 0 hors phase 0
+max cibles 1
+4 îles, 1 fois : marqueurs 1 hors phase 1
+max cibles 2
+4 îles, 2 fois : marqueurs 2 hors phase 2
+max cibles 3
+6 îles, 3 fois : marqueurs 3 hors phase 2

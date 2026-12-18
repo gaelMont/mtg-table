@@ -1,0 +1,4 @@
+noté à l'arrivée 20
+PV 20 = noté : main 1 noté 20
+PV 15 < 20 : main 1 noté 15
+PV 15 >= 15 : main 2 noté 15

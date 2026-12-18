@@ -1,0 +1,6 @@
+ pile 1
+ choix c:0.0fp1.0:p1 : Serra Angel
+ choix c:0.0fp2.0:p2 : Serra Angel
+ p1 Colossal Dreadmaw,The Legend of Yangchen
+ p2 Grizzly Bears
+ exil p1  exil p2 Serra Angel

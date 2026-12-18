@@ -1,0 +1,3 @@
++1 : main Colossal Dreadmaw vie adv 6 loyauté 10
+-9 : jetons 12 (plus haut total 12) loyauté 0
+highestLife 30
