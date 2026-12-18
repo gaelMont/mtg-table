@@ -1,0 +1,44 @@
+'Partner' 49 carte(s) ex: Livio, Oathsworn Sentinel
+'Choose a Background' 24 carte(s) ex: Lae'zel, Vlaakith's Champion
+'Escape' 22 carte(s) ex: Loathsome Chimera
+'Living Weapon' 19 carte(s) ex: Lashwrithe
+'Extort' 16 carte(s) ex: Life Insurance
+'Scavenge' 14 carte(s) ex: Golgari Decoy
+'Graft' 12 carte(s) ex: Llanowar Reborn
+'Ravenous' 10 carte(s) ex: Exocrine
+'Partner Character select' 6 carte(s) ex: Leonardo, the Balance
+'Recover' 6 carte(s) ex: Grim Harvest
+'Companion Special' 4 carte(s) ex: Lutri, the Spellchaser
+'Buyback Sac<1/Land>' 3 carte(s) ex: Pegasus Stampede
+'Echo Discard<1/Card>' 2 carte(s) ex: Deepcavern Imp
+'Poisonous' 2 carte(s) ex: Snake Cult Initiation
+'Landwalk Swamp.Snow' 1 carte(s) ex: Legions of Lim-Dûl
+'Absorb' 1 carte(s) ex: Lymph Sliver
+'Evoke ExileFromHand<1/Card.Black+Other/black card>' 1 carte(s) ex: Grief
+'Cumulative upkeep Sac<1/Creature>' 1 carte(s) ex: Phyrexian Soulgorger
+'Flashback tapXType<1/Creature.White/white creature>' 1 carte(s) ex: Prismatic Strands
+'Morph Discard<1/Zombie>' 1 carte(s) ex: Putrid Raptor
+'Morph Reveal<1/Card.White/white>' 1 carte(s) ex: Watcher of the Roost
+'Hexproof Planeswalker' 1 carte(s) ex: Eradicator Valkyrie
+'Replicate tapXType<1/Dalek>' 1 carte(s) ex: Exterminate!
+'Landwalk ChosenType' 1 carte(s) ex: Camato Scout
+'Escalate Discard<1/Card>' 1 carte(s) ex: Collective Brutality
+'Hexproof Creature' 1 carte(s) ex: Nevinyrral, Urborg Tyrant
+'Partner with Frodo, Adventurous Hobbit' 1 carte(s) ex: Sam, Loyal Attendant
+'Morph Sac<2/Mountain>' 1 carte(s) ex: Skirk Volcanist
+'Entwine Sac<2/Land>' 1 carte(s) ex: Solar Tide
+'Hexproof Blue' 1 carte(s) ex: Sporeweb Weaver
+'Morph PayLife<5>' 1 carte(s) ex: Zombie Cutthroat
+'Entwine Sac<3/Land>' 1 carte(s) ex: Betrayal of Flesh
+'Partner with Shabraz, the Skyshark' 1 carte(s) ex: Brallin, Skyshark Rider
+'Partner with Timin, Youthful Geist' 1 carte(s) ex: Rhoda, Geist Avenger
+'Squad ExileFromGrave<4/Card/cards>' 1 carte(s) ex: Ruthless Radrat
+'Partner with Alphinaud Leveilleur' 1 carte(s) ex: Alisaie Leveilleur
+'Morph Return<2/Island>' 1 carte(s) ex: Fathom Seer
+'Hexproof CardColors' 1 carte(s) ex: Tam, Mindful First-Year
+'Warp B PayLife<2>' 1 carte(s) ex: Timeline Culler
+'Partner with Evie Frye' 1 carte(s) ex: Jacob Frye
+'Morph Reveal<1/Card.Red/red>' 1 carte(s) ex: Horde Ambusher
+'Soulshift N' 1 carte(s) ex: Kodama of the Center Tree
+'Partner with Cazur, Ruthless Stalker' 1 carte(s) ex: Ukkima, Stalking Shadow
+'Partner with Gorm the Great' 1 carte(s) ex: Virtus the Veiled

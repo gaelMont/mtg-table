@@ -1,3 +1,4 @@
+import os
 """Audit statique : toutes les actions ("do") des cartes de la base existent dans le moteur.
 Une action inconnue dans une carte « full » est une erreur (la carte ne ferait rien)."""
 import json,glob,re,os,collections
@@ -47,7 +48,9 @@ def kwbase(n):
     w=n.split(' ')[0]
     return w if w in PARAMW else n
 def kw_known(b):
-    if b.startswith('HIDDEN'): return False
+    if b.startswith('HIDDEN'):  # normalisés au chargement (registerCard) si la phrase figure dans le moteur
+        ph=b[6:].strip().rstrip('.').replace('CARDNAME','')
+        return len(ph)>8 and ph.lower()[:30] in ENGL
     if re.fullmatch(r'(?i)(?:snow )?\w+walk',b) and '/^(?:snow )?(\\w+)walk$/i' in eng: return True  # landwalk générique par regex
     return re.search(r"(?<![A-Za-z0-9_])"+re.escape(b.lower())+r"(?![A-Za-z0-9_])",ENGL) is not None
 FILT={'filter','affects','target','srcFilter','attFilter','tgtFilter','zoneFilter','objFilter','pfilter','toFilter','attachF','attachedToF','zoneCountF','remCountF','srcF','f','filters','who'}
@@ -106,4 +109,4 @@ for cat in CATS:
     d=U[cat];cards=set()
     for v,(cs,_) in d.items(): cards|=cs
     print(f"[{cat}] valeurs inconnues : {len(d)} ; cartes full touchées : {len(cards)}")
-    for v,(cs,ex) in sorted(d.items(),key=lambda kv:-len(kv[1][0]))[:10]: print('  ',repr(v)[:70],len(cs),'carte(s) ex:',ex)
+    for v,(cs,ex) in sorted(d.items(),key=lambda kv:-len(kv[1][0]))[:(999 if os.environ.get('AUDIT_ALL') else 10)]: print('  ',repr(v)[:70],len(cs),'carte(s) ex:',ex)

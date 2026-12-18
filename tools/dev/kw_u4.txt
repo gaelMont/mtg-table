@@ -1,0 +1,45 @@
+'Firebending' 27 carte(s) ex: Loyal Fire Sage
+'Soulshift' 26 carte(s) ex: Gibbering Kami
+'Level up' 22 carte(s) ex: Lighthouse Chronologist
+"Doctor's companion" 20 carte(s) ex: Leela, Sevateem Warrior
+'Spree' 18 carte(s) ex: Lively Dirge
+'Reconfigure' 17 carte(s) ex: Leech Gauntlet
+'Transmute' 14 carte(s) ex: Grozoth
+'HIDDEN All creatures able to block CARDNAME do so.' 12 carte(s) ex: Declare Dominance
+'Prevent all damage that would be dealt to CARDNAME.' 9 carte(s) ex: Leap of Faith
+'Prevent all damage that would be dealt by CARDNAME.' 7 carte(s) ex: Old Fat Spider Can't See Me
+'Tiered' 6 carte(s) ex: Cloud's Limit Break
+'Cumulative upkeep PayLife<1>' 4 carte(s) ex: Gallowbraid
+'Partner Survivors' 3 carte(s) ex: Ellie, Brick Master
+'Buyback Discard<2/Card>' 2 carte(s) ex: Demonic Collusion
+'Trample Planeswalker' 2 carte(s) ex: Thrasta, Tempest's Roar
+'Partner with Lore Weaver' 1 carte(s) ex: Ley Weaver
+'Recover PayLife<X/half your life, rounded up>' 1 carte(s) ex: Garza's Assassin
+'Flashback tapXType<3/Creature>' 1 carte(s) ex: Group Project
+'Partner with Merry, Warden of Isengard' 1 carte(s) ex: Pippin, Warden of Isengard
+'Partner with Impetuous Protege' 1 carte(s) ex: Proud Mentor
+'Escape R R ExileFromGrave<8/Card.Other/other>' 1 carte(s) ex: Ox of Agonas
+'Partner with Rowan Kenrith' 1 carte(s) ex: Will Kenrith
+'Freerunning Return<1/Creature.Blue/blue creature>' 1 carte(s) ex: Escape Detection
+'Morph Reveal<1/Card.Blue/blue>' 1 carte(s) ex: Dragon's Eye Savants
+'Partner with Ukkima, Stalking Shadow' 1 carte(s) ex: Cazur, Ruthless Stalker
+'Escalate tapXType<1/Creature>' 1 carte(s) ex: Collective Effort
+'Hexproof Enchantment' 1 carte(s) ex: Nevinyrral, Urborg Tyrant
+'Escape W ExileFromGrave<2/Card.Other/other>' 1 carte(s) ex: Sentinel's Eyes
+'Echo Sac<2/Land>' 1 carte(s) ex: Skizzik Surger
+'Evoke ExileFromHand<1/Card.White+Other/white card>' 1 carte(s) ex: Solitude
+'Evoke—Exile a blue card from your hand' 1 carte(s) ex: Subtlety
+'Landwalk Land.Snow' 1 carte(s) ex: Zombie Musher
+'Partner with Blaring Recruiter' 1 carte(s) ex: Blaring Captain
+'Hexproof Card.nonColorless' 1 carte(s) ex: Breaker of Creation
+'Landwalk Forest.Snow' 1 carte(s) ex: Rime Dryad
+'Morph Reveal<1/Card.Black/black>' 1 carte(s) ex: Ruthless Ripper
+'Partner with Alisaie Leveilleur' 1 carte(s) ex: Alphinaud Leveilleur
+'Flashback R R Sac<X/Mountain>' 1 carte(s) ex: Firecat Blitz
+'Double team' 1 carte(s) ex: Tan Jolom, the Worldwalker
+'Partner with Rhoda, Geist Avenger' 1 carte(s) ex: Timin, Youthful Geist
+'Partner with Madame Vastra' 1 carte(s) ex: Jenny Flint
+'Partner with Laurine, the Diversion' 1 carte(s) ex: Kamber, the Plunderer
+'Partner Father & Son' 1 carte(s) ex: Kratos, Stoic Father
+'Escape G G U U ExileFromGrave<5/Card.Other/other>' 1 carte(s) ex: Uro, Titan of Nature's Wrath
+'Partner with Jenny Flint' 1 carte(s) ex: Madame Vastra

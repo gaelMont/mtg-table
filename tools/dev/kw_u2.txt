@@ -1,0 +1,43 @@
+'TypeCycling' 100 carte(s) ex: Landscaper Colos
+'Job select' 18 carte(s) ex: Paladin's Arms
+'Sunburst' 15 carte(s) ex: Lunar Avenger
+'Mobilize' 14 carte(s) ex: Dalkovan Packbeasts
+'Reinforce' 11 carte(s) ex: Wren's Run Hydra
+'Read ahead' 9 carte(s) ex: Love Song of Night and Day
+'Partner Friends forever' 6 carte(s) ex: Lucas, the Sharpshooter
+'Web-slinging' 6 carte(s) ex: Silk, Web Weaver
+'Hexproof Card.MonoColor' 3 carte(s) ex: General Ferrous Rokiric
+'Landwalk of chosen type' 3 carte(s) ex: Giant Slug
+'Cumulative upkeep PayLife<2>' 2 carte(s) ex: Glacial Chasm
+'Landwalk Land.nonBasic' 2 carte(s) ex: Dryad Sophisticate
+'Flashback Sac<1/Mountain>' 1 carte(s) ex: Lava Dart
+'Companion Permanent.cmcLE2,Instant,Sorcery' 1 carte(s) ex: Lurrus of the Dream-Den
+'Cumulative upkeep S' 1 carte(s) ex: Glacial Plating
+'Escape R R W W ExileFromGrave<5/Card.Other/other>' 1 carte(s) ex: Phlage, Titan of Fire's Fury
+'Cumulative upkeep Sac<1/Land>' 1 carte(s) ex: Polar Kraken
+'Cumulative upkeep Draw<1/You>' 1 carte(s) ex: Psychic Vortex
+'Cumulative upkeep GainLife<1/Player.Opponent>' 1 carte(s) ex: Wall of Shards
+'Evoke ExileFromHand<1/Card.Green+Other/green card>' 1 carte(s) ex: Endurance
+'Partner with Jacob Frye' 1 carte(s) ex: Evie Frye
+'Flashback Sac<1/Creature>' 1 carte(s) ex: Cabal Therapy
+'Partner with Chakram Retriever' 1 carte(s) ex: Chakram Slinger
+'Hexproof Artifact' 1 carte(s) ex: Nevinyrral, Urborg Tyrant
+'Unearth PayEnergy<8>' 1 carte(s) ex: Salvation Colossus
+'Partner with Trynn, Champion of Freedom' 1 carte(s) ex: Silvar, Devourer of the Free
+'MustBeBlockedBy Creature.Eldrazi' 1 carte(s) ex: Slayer's Cleaver
+'Partner with Soulblade Corrupter' 1 carte(s) ex: Soulblade Renewer
+'Companion Permanent.hasAbility Activated,Instant,Sorcery' 1 carte(s) ex: Zirda, the Dawnwaker
+'Partner with Rocksteady, Mutant Marauder' 1 carte(s) ex: Bebop, Skull & Crossbones
+'Cumulative upkeep AddMana<1/R>' 1 carte(s) ex: Braid of Fire
+'Replicate PayEnergy<3>' 1 carte(s) ex: Reiterating Bolt
+'Partner with Will Kenrith' 1 carte(s) ex: Rowan Kenrith
+'MustBeBlockedBy Creature.Dalek' 1 carte(s) ex: Ace's Baseball Bat
+'Modular Sunburst' 1 carte(s) ex: Arcbound Wanderer
+'Evoke ExileFromHand<1/Card.Red+Other/red card>' 1 carte(s) ex: Fury
+'MustBeBlockedBy Creature' 1 carte(s) ex: The Masamune
+'Partner with Silvar, Devourer of the Free' 1 carte(s) ex: Trynn, Champion of Freedom
+'Partner with Proud Mentor' 1 carte(s) ex: Impetuous Protege
+'Partner with Sylvia Brightspear' 1 carte(s) ex: Khorvath Brightflame
+'Escape B B R R ExileFromGrave<5/Card.Other/other>' 1 carte(s) ex: Kroxa, Titan of Death's Hunger
+'Cumulative upkeep Discard<1/Card>' 1 carte(s) ex: Vexing Sphinx
+'Partner with Pippin, Warden of Isengard' 1 carte(s) ex: Merry, Warden of Isengard

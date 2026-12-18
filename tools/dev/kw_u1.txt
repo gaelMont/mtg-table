@@ -1,0 +1,42 @@
+'Devoid' 121 carte(s) ex: Ghostfire Slice
+'Teamwork' 15 carte(s) ex: Go Nuts!
+'For Mirrodin' 13 carte(s) ex: Glimmer Lens
+'Beam me up' 10 carte(s) ex: Pattern Buffer Preservation
+'Ingest' 9 carte(s) ex: Dominator Drone
+'Prevent all combat damage that would be dealt to CARDNAME.' 6 carte(s) ex: General's Kabuto
+'Bands with other Creature.Legendary' 5 carte(s) ex: Cathedral of Serra
+'Prevent all combat damage that would be dealt by CARDNAME.' 4 carte(s) ex: Subdue
+'Landwalk Land.Legendary' 2 carte(s) ex: Livonya Silone
+'Decayed' 2 carte(s) ex: Ghouls' Night Out
+'Prevent all damage that would be dealt to and dealt by CARDNAME.' 2 carte(s) ex: Dovin, Hand of Control
+'Partner with Kamber, the Plunderer' 1 carte(s) ex: Laurine, the Diversion
+'Partner with Ley Weaver' 1 carte(s) ex: Lore Weaver
+'Morph Discard<1/Card>' 1 carte(s) ex: Gathan Raiders
+'Partner with Haldan, Avid Arcanist' 1 carte(s) ex: Pako, Arcane Retriever
+'Partner with Toothy, Imaginary Friend' 1 carte(s) ex: Pir, Imaginative Rascal
+'Replicate tapXType<1/Horror>' 1 carte(s) ex: Psionic Ritual
+'Buyback Sac<3/Island>' 1 carte(s) ex: Walk the Aeons
+'Hexproof Instant' 1 carte(s) ex: Elenda, Saint of Dusk
+'ProtectionColor' 1 carte(s) ex: Escaped Shapeshifter
+'Flashback Sac<3/Creature>' 1 carte(s) ex: Dread Return
+'Partner with Chakram Slinger' 1 carte(s) ex: Chakram Retriever
+'Flashback R R Discard<X/Card/cards>' 1 carte(s) ex: Conflagrate
+'Partner with Yannik, Scavenging Sentinel' 1 carte(s) ex: Nikara, Lair Scavenger
+'Partner with Brallin, Skyshark Rider' 1 carte(s) ex: Shabraz, the Skyshark
+'Buyback PayLife<4>' 1 carte(s) ex: Slaughter
+'Partner with Soulblade Renewer' 1 carte(s) ex: Soulblade Corrupter
+'Partner with Khorvath Brightflame' 1 carte(s) ex: Sylvia Brightspear
+'Flashback tapXType<3/Creature.White/white creature>' 1 carte(s) ex: Battle Screech
+'Partner with Blaring Captain' 1 carte(s) ex: Blaring Recruiter
+'Morph Return<1/Bird>' 1 carte(s) ex: Raven Guild Initiate
+'Partner with Bebop, Skull & Crossbones' 1 carte(s) ex: Rocksteady, Mutant Marauder
+'Cumulative upkeep AddCounter<1/M1M1>' 1 carte(s) ex: Aboroth
+'Partner with Rory Williams' 1 carte(s) ex: Amy Pond
+'Buyback PayLife<3> Discard<1/Random>' 1 carte(s) ex: Flowstone Flood
+'Morph Reveal<1/Card.Green/green>' 1 carte(s) ex: Temur Charger
+'Partner with Pir, Imaginative Rascal' 1 carte(s) ex: Toothy, Imaginary Friend
+'Cumulative upkeep PutCardToLibFromSameGrave<2/-1/Card>' 1 carte(s) ex: Jötun Grunt
+'Companion Card.cmcGE3,Land' 1 carte(s) ex: Keruga, the Macrosage
+'Partner with Regna, the Redeemer' 1 carte(s) ex: Krav, the Unredeemed
+'Landwalk Land.Artifact' 1 carte(s) ex: Vectis Gloves
+'Landwalk YourBasic' 1 carte(s) ex: Magnigoth Treefolk
