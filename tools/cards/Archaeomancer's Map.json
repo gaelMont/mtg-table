@@ -1,0 +1,81 @@
+{
+ "name": "Archaeomancer's Map",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Artifact"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "When Archaeomancer's Map enters, search your library for up to two basic Plains cards, reveal them, put them into your hand, then shuffle.\nWhenever a land enters under an opponent's control, if that player controls more lands than you, you may put a land card from your hand onto the battlefield.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Archaeomancer's Map enters, search your library for up to two basic Plains cards, reveal them, put them into your hand, then shuffle.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "library"
+     ],
+     "who": "you",
+     "filter": {
+      "subtypes": [
+       "Plains"
+      ],
+      "supertypes": [
+       "Basic"
+      ]
+     },
+     "n": 2,
+     "dest": "hand",
+     "shuffle": true
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a land enters under an opponent's control, if that player controls more lands than you, you may put a land card from your hand onto the battlefield.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "types": [
+      "Land"
+     ],
+     "controller": "opp"
+    }
+   },
+   "if": {
+    "evPlayerMore": {
+     "types": [
+      "Land"
+     ]
+    }
+   },
+   "may": 1,
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "hand"
+     ],
+     "who": "you",
+     "filter": {
+      "types": [
+       "Land"
+      ]
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": false
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
