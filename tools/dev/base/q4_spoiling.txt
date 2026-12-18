@@ -1,0 +1,4 @@
+avant : ange p2 4/4 2 capacité(s) ; ours p2 2/2 0 capacité(s) ; ange p1 4/4 2 capacité(s)
+effets 1 pile 0
+après : ange p2 0/2 0 capacité(s) ; ours p2 0/2 0 capacité(s) ; ange p1 4/4 2 capacité(s)
+créature arrivée après :  3/3 0 capacité(s)
