@@ -1,0 +1,5 @@
+ question Toi choisit jusqu'à 3 carte(s) que Toi d
+ question Adversaire choisit jusqu'à 3 carte(s) qu
+vies avant 40,40 après 39,37
+mains 0,4
+cimetières 3,0

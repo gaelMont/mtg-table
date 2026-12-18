@@ -1,0 +1,3 @@
+Offrande, Rat {1}{B}, tour adverse {4}{B} | autorisé
+validité avec le Rat valide
+validité avec un non Rat refusée

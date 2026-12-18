@@ -1,0 +1,5 @@
+départ 40 différées 0
+après blessure 40 différées 1:p2
+pas de pioche de p1 : toujours en attente 1
+pas payé 39 différées 0
+payé 39 différées 0

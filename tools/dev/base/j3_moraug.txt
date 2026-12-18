@@ -1,0 +1,8 @@
+avant attaque 2/2
+terrain en main1 : phases ajoutées 1
+après main1 : déclencheurs en attente 1 ; étape bcombat ; Grizzly Bears dégagé (dégagé au début du combat ajouté)
+combat ajouté, étape suivante attack
+après 1re attaque 3/2
+après 2e attaque 4/2
+nouveau tour 2/2
+terrain pendant le tour adverse : phases ajoutées 0

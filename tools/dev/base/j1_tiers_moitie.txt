@@ -1,0 +1,4 @@
+Phthisis : vie p2 16 créatures 0
+Peer : vie p2 10 main 3 bib 2
+Pox : vie 4/6
+Pox : p2 main 2 créatures 2 terrains 3

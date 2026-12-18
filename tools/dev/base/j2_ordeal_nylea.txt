@@ -1,0 +1,5 @@
+attaque 1 1 aura:true terrains:0
+attaque 2 2 aura:true terrains:0
+ choix z:0
+attaque 3 3 aura:false terrains:2
+ pile 0 pick false lib 31

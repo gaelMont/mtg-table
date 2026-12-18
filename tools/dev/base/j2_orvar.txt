@@ -1,0 +1,8 @@
+A cible Orvar lui-meme : piles 1
+B cible creature adverse : piles 1
+C cible Grizzly Bears : piles 2
+ permanents p1:Grizzly Bears ; p1:Grizzly Bears(jeton) ; p1:Orvar, the All-Form ; p2:Runeclaw Bear
+D defausse par adversaire : piles 1 pick false
+ permanents p1:Grizzly Bears ; p1:Grizzly Bears(jeton) ; p1:Orvar, the All-Form ; p1:Orvar, the All-Form(jeton) ; p2:Runeclaw Bear
+E choix demande true 2
+ jetons Runeclaw p1 1

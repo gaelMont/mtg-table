@@ -1,0 +1,7 @@
+ question "wh:0.0:0|1" répartit 3 blessure(s) de Hill Giant entre les créatures engagées : combien pour Lone Wolf (n°1/2) ? Reste 3
+A deux loups p1 Master of the Wild Hunt(T), Watchwolf(T)[1]
+A deux loups p2 
+B un seul loup p1 Lone Wolf(T)[3], Master of the Wild Hunt(T)
+B un seul loup p2 Hill Giant[2]
+C aucun loup p1 Master of the Wild Hunt(T)
+C aucun loup p2 Hill Giant

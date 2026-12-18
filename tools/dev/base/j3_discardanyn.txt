@@ -1,0 +1,3 @@
+défausse 0 : marqueurs 0 ; cimetière 0 ; main 4 ; bibliothèque 0 en moins
+défausse 2 : marqueurs 2 ; cimetière 2 ; main 4 ; bibliothèque 2 en moins
+défausse 3 : marqueurs 3 ; cimetière 3 ; main 4 ; bibliothèque 3 en moins

@@ -1,0 +1,3 @@
+A apres ETB horsphase:true engage:false
+B phase de l adversaire horsphase:true engage:false
+C Oubliette part horsphase:false engage:true
