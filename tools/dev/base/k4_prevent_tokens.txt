@@ -1,0 +1,7 @@
+Inkshield, 3 blessures de combat à p1 PV 20/20 | jetons p1: Inkling,Inkling,Inkling | p2: 
+2 blessures hors combat à p1 PV 18/20 | jetons p1: Inkling,Inkling,Inkling | p2: 
+combat à p2 (non protégé) PV 18/18 | jetons p1: Inkling,Inkling,Inkling | p2: 
+Hostility, sort de p1, 4 à p2 PV 18/18 | jetons p1: Elemental Shaman,Elemental Shaman,Elemental Shaman,Elemental Shaman | p2: 
+créature de p1, 2 à p2 PV 18/16 | jetons p1: Elemental Shaman,Elemental Shaman,Elemental Shaman,Elemental Shaman | p2: 
+sort de p2, 2 à p1 (pas un adversaire de p1) PV 16/16 | jetons p1: Elemental Shaman,Elemental Shaman,Elemental Shaman,Elemental Shaman | p2: 
+sort de p2 sur p2 PV 16/14 | jetons p1: Elemental Shaman,Elemental Shaman,Elemental Shaman,Elemental Shaman | p2: 
