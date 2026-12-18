@@ -471,7 +471,8 @@ function ev(e,X,ctx){if(e==null)return null;if(typeof e!=='object')return e;if(A
  if('tgtMv' in e){const t=(S._resolving?.units||[])[0]?.targets?.[0];if(!t)return 0;if(isZT(t)){const l=locate(t.slice(2));return l?.e?.card?.mv??0;}if(isST(t)){const q=S.stack.find(x=>x.uid===t.slice(2));return q?.card?.mv??0;}return X.objs[t]?.mv??0;}
  if('srcDmgTurn' in e)return +((typeof S!=='undefined'&&S.ts?.dmgBySrc||{})[ctx.src]||0);
  if('oppCount' in e)return S.players.filter(p=>!p.lost&&p.id!==ctx.controller).length;
- if('gate' in e){const [x,op,k,a,b]=e.gate;const v=+ev(x,X,ctx)||0;const ok=op==='GE'?v>=k:op==='LE'?v<=k:op==='EQ'?v===k:op==='GT'?v>k:v<k;return ok?a:b;}
+ if('gate' in e){const [x,op,k,a,b]=e.gate;const v=+ev(x,X,ctx)||0;const ok=op==='GE'?v>=k:op==='LE'?v<=k:op==='EQ'?v===k:op==='GT'?v>k:v<k;return ev(ok?a:b,X,ctx);}
+ if('tgtStat' in e){/* force ou endurance actuelle de la première cible, lue à la résolution (608.2b) */const t=(S._resolving?.units||[])[0]?.targets?.[0];return t&&X.objs[t]?(+X.objs[t][e.tgtStat]||0):0;}
  if('nCastTargets' in e)return new Set(S._costTg||[]).size;
  if('castTgtMatch' in e)return [...new Set(S._costTg||[])].filter(t=>X.objs[t]&&match(X.objs[t],e.castTgtMatch,X,ctx)).length;
  if('castTgtCtlGy' in e)return Math.max(0,...[...new Set(S._costTg||[])].filter(t=>X.objs[t]).map(t=>Z(X.objs[t].controller,'graveyard').length));
@@ -572,6 +573,7 @@ function cond(c,X,ctx){if(!c)return true;
  if(c.speedLt!=null)return (P_(ctx.controller)?.speed||0)<c.speedLt;if(c.maxSpeed)return (P_(ctx.controller)?.speed||0)>=4;
  if(c.selfHasCounter){const p=S.perms.find(x=>x.uid===ctx.src);return!!p&&(p.counters?.[c.selfHasCounter]||0)>0;}
  if(c.evGreatestP){const e=ctx.ev||S._resolving?.ev;const o=e&&X.objs[e.uid];if(!o)return false;return Object.values(X.objs).filter(x=>x.uid!==o.uid&&(x.types||[]).includes('Creature')).every(x=>(x.p||0)<(o.p||0));}
+ if(c.evDefMoreLife){/* « si cet adversaire a plus de PV qu'un autre de tes adversaires » (Breena) : le joueur attaqué (l'attaquant peut être l'autre adversaire) ; revérifié à la résolution (603.4) */const e=ctx.ev||S._resolving?.ev;const d=e?.defender;if(d==null||String(d).startsWith('W:'))return false;const dp=P_(d);if(!dp||dp.lost)return false;return opps(ctx.controller).some(o=>o!==d&&!P_(o)?.lost&&(P_(o)?.life??Infinity)<dp.life);}
  if(c.evNameUnique){/* « s'il n'a pas le même nom qu'une autre créature que tu contrôles ou qu'une carte de créature de ton cimetière » (201.2) ; revérifié à la résolution (603.4) */const e=ctx.ev||S._resolving?.ev;const o=e&&(X.objs[e.uid]||e.lki||e.obj);if(!o)return false;const nm=o.faceDown?'':o.name;if(!nm)return true;const ctl=ctx.controller;if(Object.values(X.objs).some(x=>x.uid!==o.uid&&x.controller===ctl&&(x.types||[]).includes('Creature')&&!x.faceDown&&x.name===nm&&S.perms.some(p=>p.uid===x.uid&&!p.phasedOut)))return false;if(Z(ctl,'graveyard').some(g=>(g.card.types||[]).includes('Creature')&&g.card.name===nm))return false;return true;}
  if(c.all)return c.all.every(x=>cond(x,X,ctx));if(c.anyOf)return c.anyOf.some(x=>cond(x,X,ctx));if(c.not)return!cond(c.not,X,ctx);
  if(c.yourTurn)return X.active===ctx.controller;if(c.notYourTurn)return X.active!==ctx.controller;
@@ -2251,7 +2253,7 @@ function canBlock(bp,bo,ao,X){const r=[];if(!bo.types.includes('Creature'))r.pus
  if(hasKw(ao,'Fear')&&!bo.types.includes('Artifact')&&!bo.colors.includes('B'))r.push(`${ao.name} a la peur : seules les créatures artefacts ou noires peuvent la bloquer (702.36b)`);
  if(hasKw(ao,'Intimidate')&&!bo.types.includes('Artifact')&&!bo.colors.some(c=>ao.colors.includes(c)))r.push(`${ao.name} a l'intimidation (702.13b)`);
  for(const {r:ru,src,text,remembered:rm} of rulesOf(X,['cantBlock','cantAttackBlock']))if(inRule(ru.affects,src,bo.uid,X,rm))r.push(`${bo.name} ne peut pas bloquer : ${src.name} (509.1b)`);
- for(const {r:ru,src,text,remembered:rm} of rulesOf(X,['cantBlockBy']))if(inRule(ru.attacker,src,ao.uid,X,rm)&&(!ru.greaterPower||(bo.p??0)>(ao.p??0))&&(!ru.blocker||match(bo,ru.blocker,X,{src:src.uid,controller:src.controller,remembered:rm})))r.push(`${src.name} : « ${text.slice(0,70)} » (509.1b)`);
+ for(const {r:ru,src,text,remembered:rm} of rulesOf(X,['cantBlockBy']))if(inRule(ru.attacker,src,ao.uid,X,rm)&&(!ru.greaterPower||(bo.p??0)>(ao.p??0))&&(!ru.lesserPower||(bo.p??0)<(ao.p??0))&&(!ru.blocker||match(bo,ru.blocker,X,{src:src.uid,controller:src.controller,remembered:rm})))r.push(`${src.name} : « ${text.slice(0,70)} » (509.1b)`);
  return r;}
 let atkSel={},blkSel={},enlSel={},exSel={},bandSel={};
 function taxTotal(X){let gen=0;const col=[];const L=[];for(const {r,src,remembered:rm} of rulesOf(X,['attackTax'])){if(r.mode!=='pay')continue;for(const [u,df] of Object.entries(atkSel)){const o=X.objs[u];if(!o)continue;if(r.affects&&!inRule(r.affects,src,u,X,rm))continue;const dp=String(df).startsWith('W:')?X.objs[String(df).slice(2)]?.controller:df;const isW=String(df).startsWith('W:');if(r.defYou&&!(dp===src.controller&&(!isW||r.defPW)))continue;if(r.defYou&&!isW&&r.pwOnly)continue;let c=r.cost||'';if(r.costN!=null){/* coût variable par créature (508.1d, 508.1h) */const v=Math.max(0,+ev(r.costN,X,{src:src.uid,controller:src.controller})||0);c=v?'{'+v+'}':'';if(!v)continue;}for(const t of (c.match(/\{[^}]+\}/g)||[])){const b=t.slice(1,-1);if(/^\d+$/.test(b))gen+=+b;else col.push(t);}L.push(src.name+' ('+o.name+')');}}return{cost:(gen?'{'+gen+'}':'')+col.join(''),L};}
@@ -2661,6 +2663,7 @@ if(a.devoChosen){const c=syms[0];const nn=devotion(X,pid,[c]);syms.length=0;for(
  for(const [ct_,n_] of rd.ctr||[]){const pp=S.perms.find(x=>x.uid===u);if(pp){pp.counters[ct_]=(pp.counters[ct_]||0)+n_;logm(`${o.name} reçoit ${n_} marqueur(s) ${ct_}.`);}}
  if(rd.noUntap){const pp=S.perms.find(x=>x.uid===u);if(pp){pp.noUntapNext=true;pp.noUntapWhy='capacité de mana, 502.3';logm(`${o.name} ne se dégagera pas lors de la prochaine étape de dégagement de ${pname(pid)} (502.3).`);}}
  if(rd.draw){drawP(pid,rd.draw);logm(`${pname(pid)} pioche ${rd.draw} carte(s) (${o.name}).`);}
+ if(rd.delayed){/* capacité de mana qui crée une capacité différée (603.7) : « au début de l'entretien du prochain tour, pioche… » ; créée après la fin de l'étape en cours, elle se déclenche à la prochaine occurrence */const dl=rd.delayed;S.delayed.push({id:'d'+(S.nextId++),step:dl.step,whose:dl.whose||'each',controller:pid,text:dl.text,actions:clone(dl.then||[]),parts:[],remembered:[],name:o.name,turn:S.turn});logm(`Capacité déclenchée différée créée : « ${dl.text} » (603.7).`);}
  if(rd.sacSelf){const pp=S.perms.find(x=>x.uid===u);const X3=compute(S).X;if(pp&&(rd.sacSelf===1||cond(rd.sacSelf,X3,{src:u,controller:pid}))){removePerm(u,'gy',X3,{sac:1});logm(`${o.name} est sacrifié (effet de sa capacité de mana).`);}}
  if(mopt.paid&&mopt.L?.length)logm(`Coût payé pour ${o.name} : ${mopt.L.join(', ')}.`);
 }
