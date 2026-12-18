@@ -1,0 +1,32 @@
+// Djinn Illuminatus : chaque sort Éphémère ou Rituel que tu lances a la réplique, coût égal à son coût de mana (702.56a)
+module.exports=async(W,h)=>{
+  const open=async(name,pid='p1')=>{const id=await h.add(name,'hand',pid);h.js(`openCheck(Z('${pid}','hand').find(x=>x.card.name===${JSON.stringify(name)}).card,'${pid}','cast',null,null,'${id}');0`);};
+  const rc=()=>h.js(`repCostsOf(pick).map(r=>r.k+' '+r.mana+(r.granted?' (accordée)':'')).join(' ; ')||'aucun'`);
+  await open('Brainstorm');
+  h.log('avant le Djinn :',rc());
+  h.js(`pick=null;0`);
+  const dj=await h.add('Djinn Illuminatus','battlefield','p2');
+  await open('Brainstorm');
+  h.log('Djinn adverse :',rc());
+  h.js(`pick=null;0`);
+  h.js(`S.perms.find(p=>p.uid==='${dj}').controller='p1';S.perms.find(p=>p.uid==='${dj}').owner='p1';0`);
+  await open('Brainstorm');
+  h.log('Éphémère, Djinn à moi :',rc());
+  h.js(`pick.repN={0:2};0`);h.log('  coût pour 2 répliques :',h.js(`costOf(pick)`));
+  h.js(`doStack();0`);
+  h.log('  pile :',h.js(`S.stack.length`),'sorts dont',h.js(`S.stack.filter(t=>t.copy).length`),'copies');
+  h.js(`S.stack=[];pick=null;0`);
+  await open('Gigadrowse');
+  h.log('Réplique native + accordée :',rc());
+  h.js(`pick.repN={0:1,1:1};0`);h.log('  coût :',h.js(`costOf(pick)`));
+  h.js(`doStack();0`);
+  h.log('  pile :',h.js(`S.stack.length`),'sorts dont',h.js(`S.stack.filter(t=>t.copy).length`),'copies');
+  h.js(`S.stack=[];pick=null;0`);
+  await open('Hurricane');
+  h.log('Rituel à X :',rc());
+  h.js(`pick.x=2;pick.repN={0:1};0`);h.log('  coût avec X=2 et une réplique :',h.js(`costOf(pick)`));
+  h.js(`pick=null;0`);
+  await open('Grizzly Bears');
+  h.log('Créature :',rc());
+  h.js(`pick=null;0`);
+};
