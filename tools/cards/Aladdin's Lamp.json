@@ -1,0 +1,65 @@
+{
+ "name": "Aladdin's Lamp",
+ "cost": "{10}",
+ "mv": 10,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "{X}, {T}: The next time you would draw a card this turn, instead look at the top X cards of your library, put all but one of them on the bottom of your library in a random order, then draw a card. X can't be 0.",
+ "activations": [
+  {
+   "label": "{X}{T} : la prochaine fois que tu devrais piocher ce tour-ci, regarde les X cartes du dessus, mets-en une sur le dessus et les autres dessous au hasard, puis pioche.",
+   "duration": "eot",
+   "parts": [],
+   "mana": "{X}",
+   "tap": 1,
+   "xMin": 1,
+   "actions": [
+    {
+     "do": "effect",
+     "name": "Aladdin's Wish",
+     "duration": "eot",
+     "statics": [],
+     "triggers": [],
+     "reps": [
+      {
+       "kind": "replacement",
+       "text": "The next time you would draw a card this turn, instead look at the top X cards of your library, put all but one of them on the bottom of your library in a random order, then draw a card.",
+       "rep": {
+        "type": "drawInstead",
+        "who": "you",
+        "next": 1,
+        "acts": [
+         {
+          "do": "dig",
+          "who": "you",
+          "n": {
+           "xPaid": 1
+          },
+          "take": 1,
+          "dest": "library",
+          "libPos": "top",
+          "rest": "bottom",
+          "randomRest": 1
+         },
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{X}, {T}: The next time you would draw a card this turn, instead look at the top X cards of your library, put all but one of them on the bottom of your library in a random order, then draw a card. X can't be 0."
+  }
+ ],
+ "cov": "full"
+}
