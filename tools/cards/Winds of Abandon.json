@@ -1,0 +1,69 @@
+{
+ "name": "Winds of Abandon",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Exile target creature you don't control. For each creature exiled this way, its controller searches their library for a basic land card. Those players put those cards onto the battlefield tapped, then shuffle.\nOverload {4}{W}{W} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+ "ways": [
+  {
+   "k": "overload",
+   "label": "Surcharge (702.96a) : {4}{W}{W}",
+   "mana": "{4}{W}{W}",
+   "extra": []
+  }
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "exile",
+    "to": "target",
+    "lkiCtl": 1
+   },
+   {
+    "do": "chooseFromZone",
+    "from": [
+     "library"
+    ],
+    "who": "lkiControllers",
+    "filter": {
+     "types": [
+      "Land"
+     ],
+     "supertypes": [
+      "Basic"
+     ]
+    },
+    "n": 1,
+    "perLkiCtl": 1,
+    "dest": "battlefield",
+    "shuffle": true,
+    "tapped": 1,
+    "optional": 1
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ],
+   "controller": "opp"
+  }
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Overload {4}{W}{W}"
+  },
+  {
+   "kind": "other",
+   "text": "Exile target creature you don't control. For each creature exiled this way, its controller searches their library for a basic land card. Those players put those cards onto the battlefield tapped, then shuffle."
+  }
+ ],
+ "cov": "full"
+}
