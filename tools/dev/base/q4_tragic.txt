@@ -1,0 +1,6 @@
+questions posées : 3
+  Toi choisit un permanent contrôlé(s) par Toi :
+  Toi choisit un permanent contrôlé(s) par Toi :
+  Toi choisit un permanent contrôlé(s) par Adversaire :
+p1 garde : Grizzly Bears, Plains, Sol Ring
+p2 garde : Hill Giant, Island, Plains, Sol Ring

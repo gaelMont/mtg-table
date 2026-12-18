@@ -1,0 +1,5 @@
+Chaos Defiler en jeu : true
+questions : 0 ; p2 : Plains ; p3 : Darksteel Colossus ; p1 : Chaos Defiler, Grizzly Bears
+pick après lancement : true
+Mythos : questions 3 ; p1 garde : Grizzly Bears, Sol Ring ; p2 garde : Hill Giant, Sol Ring
+Mythos BR : questions 4 ; toutes posées à Mythos ; p2 garde : Hill Giant, Sol Ring

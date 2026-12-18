@@ -1,0 +1,4 @@
+départ : 3/2 couleurs= défenseur=true injouable=false
+{2}{U} activable avec Défenseur : false ; {4}{U}{U} activable (non bleu) : false
+après {U} : 3/2 couleurs= défenseur=false injouable=true ; {2}{U} activable : true
+après {2}{U} : 5/4 couleurs=U défenseur=false injouable=true ; {4}{U}{U} activable (bleu) : true
