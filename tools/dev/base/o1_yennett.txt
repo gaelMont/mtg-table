@@ -1,0 +1,5 @@
+MV 2 : boucle aucune main 1
+MV 1 : boucle 1 main 0
+MV 1 refusé : main Ancestral Recall boucle false
+MV 4 : boucle aucune main 1
+Terrain : boucle aucune main 1

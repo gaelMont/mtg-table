@@ -1,0 +1,2 @@
+contrôle [["p1","p2",false]]
+exil 1 ; cimetière 0

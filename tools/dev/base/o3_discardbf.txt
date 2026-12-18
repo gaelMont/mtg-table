@@ -1,0 +1,2 @@
+adversaire : champ Wilt-Leaf Liege | cimetière Island | main 0
+soi-même : champ  | cimetière Island,Mind Rot,Wilt-Leaf Liege | main 0

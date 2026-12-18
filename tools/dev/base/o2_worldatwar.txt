@@ -1,0 +1,5 @@
+phases ajoutées 1 ; après main2 ; étapes bcombat>attack>block>damage>ecombat>main2
+exil (rebond) 1
+étape bcombat
+début du combat ajouté, étape attack ; en attente 1
+Grizzly Bears (a attaqué) dégagé ; Hill Giant (n'a pas attaqué) engagé

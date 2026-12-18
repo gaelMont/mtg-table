@@ -1,0 +1,10 @@
+bibliothèque avant Hill Giant,Forest,Grizzly Bears
+question mlk options Hill Giant/Forest
+question mlr options Au-dessus/En dessous
+champ face cachée Forest ; bibliothèque Hill Giant,Grizzly Bears
+2/2 2/2
+bibliothèque avant Hill Giant,Forest,Grizzly Bears
+question mlk options Hill Giant/Forest
+question mlr options Au-dessus/En dessous
+champ face cachée Forest ; bibliothèque Grizzly Bears,Hill Giant
+2/2 2/2

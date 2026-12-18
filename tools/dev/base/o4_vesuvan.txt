@@ -1,0 +1,7 @@
+départ face cachée : (sans nom) 2/2
+retournée face visible, copie Serra Angel face visible : Serra Angel 4/4
+retournée face cachée face cachée : (sans nom) 2/2
+retournée deux fois de plus, nouveau choix face visible : Serra Angel 4/4 | copies actives 1
+face visible sans rien copier : 0/0, meurt (704.5f) : meurt
+arrivée face cachée : choix proposé ? non
+arrivée face visible : choix proposé ? oui

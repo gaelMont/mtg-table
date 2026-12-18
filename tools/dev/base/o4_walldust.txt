@@ -1,0 +1,3 @@
+effets durables : 1 contrôleur p1 eonext
+bloquée peut attaquer au tour de p1 : non ; autre : oui
+effets restants après le tour de p1 : 0

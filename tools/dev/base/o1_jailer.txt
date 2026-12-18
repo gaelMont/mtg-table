@@ -1,0 +1,3 @@
+sans Jailer : flashback true, dredge 6, Bloodghast déclenché 1
+avec Jailer : flashback false, dredge 0, Bloodghast déclenché 0
+Jailer parti : flashback true, dredge 6, Bloodghast déclenché 1

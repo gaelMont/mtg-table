@@ -1,0 +1,5 @@
+1re pioche étape de pioche, serpents 0
+2e pioche, serpents 1
+pioche hors étape, serpents 2
+pioche de toi, serpents 2
+cartes piochées toi 3 lui 3

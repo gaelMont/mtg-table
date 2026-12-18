@@ -1,0 +1,3 @@
+deux cartes, l'adversaire prend Grizzly Bears | main p1 : Grizzly Bears | champ : Serra Angel+célérité/p1 | différé : 1
+deux cartes, l'adversaire prend Serra Angel | main p1 : Serra Angel | champ : Grizzly Bears+célérité/p1 | différé : 1
+une seule carte | main p1 : Grizzly Bears | champ :  | différé : 0

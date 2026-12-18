@@ -1,0 +1,4 @@
+cimetières 0/0 : cartes piochées 1
+cimetières 19/0 : cartes piochées 1
+cimetières 0/20 : cartes piochées 3
+cimetières 20/3 : cartes piochées 3

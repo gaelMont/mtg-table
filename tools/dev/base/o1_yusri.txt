@@ -1,0 +1,5 @@
+3 pièces toutes gagnées : main 3, PV 40, gratuit false
+4 pièces toutes perdues : main 0, PV 32, gratuit false
+5 pièces toutes gagnées : main 5, PV 40, gratuit true
+5 pièces toutes perdues : main 0, PV 30, gratuit false
+Wrath of God, coût : null
