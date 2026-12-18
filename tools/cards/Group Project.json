@@ -1,0 +1,37 @@
+{
+ "name": "Group Project",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Create a 2/2 red and white Spirit creature token.\nFlashback—Tap three untapped creatures you control. (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "token",
+    "name": "tk:rw_2_2_spirit",
+    "n": 1
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flashback tapXType<3/Creature>"
+  },
+  {
+   "kind": "other",
+   "text": "Create a 2/2 red and white Spirit creature token."
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "Rétrospective (702.34) avec coût « engager trois créatures non engagées » non automatisée : la carte ne peut pas être relancée depuis le cimetière"
+ ]
+}

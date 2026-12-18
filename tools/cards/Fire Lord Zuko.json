@@ -1,0 +1,104 @@
+{
+ "name": "Fire Lord Zuko",
+ "cost": "{R}{W}{B}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Noble",
+  "Ally"
+ ],
+ "colors": [
+  "W",
+  "B",
+  "R"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "Firebending X, where X is Fire Lord Zuko's power. (Whenever this creature attacks, add X {R}. This mana lasts until end of combat.)\nWhenever you cast a spell from exile and whenever a permanent you control enters from exile, put a +1/+1 counter on each creature you control.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Firebending {X}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you cast a spell from exile and whenever a permanent you control enters from exile, put a +1/+1 counter on each creature you control.",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "castFrom": "exile"
+    }
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "affected"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you cast a spell from exile and whenever a permanent you control enters from exile, put a +1/+1 counter on each creature you control.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "controller": "you",
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "affected"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Maîtrise du feu X (X = la force de cette créature) : chaque fois que cette créature attaque, ajoute X {R} ; jusqu'à la fin du combat, tu ne perds pas ce mana (702.189a).",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "addMana",
+     "fixed": "R",
+     "n": {
+      "powerOf": "self"
+     },
+     "untilEoc": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

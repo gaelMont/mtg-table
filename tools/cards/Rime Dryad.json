@@ -1,0 +1,24 @@
+{
+ "name": "Rime Dryad",
+ "cost": "{G}",
+ "mv": 1,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dryad"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 1,
+ "t": 2,
+ "oracle": "Snow forestwalk (This creature can't be blocked as long as defending player controls a snow Forest.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Snow forestwalk"
+  }
+ ],
+ "cov": "full"
+}

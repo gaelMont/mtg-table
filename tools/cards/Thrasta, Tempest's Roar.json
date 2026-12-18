@@ -1,0 +1,83 @@
+{
+ "name": "Thrasta, Tempest's Roar",
+ "cost": "{10}{G}{G}",
+ "mv": 12,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dinosaur"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 7,
+ "t": 7,
+ "oracle": "This spell costs {3} less to cast for each other spell cast this turn.\nTrample, haste\nTrample over planeswalkers (This creature can deal excess combat damage to the controller of the planeswalker it's attacking.)\nThrasta, Tempest's Roar has hexproof as long as it entered this turn.",
+ "selfCost": [
+  {
+   "type": "costMod",
+   "delta": -1,
+   "amount": {
+    "mul": [
+     {
+      "castTurn": {}
+     },
+     3
+    ]
+   },
+   "spellOnly": true,
+   "activator": "any",
+   "self": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "keyword",
+   "name": "Trample Planeswalker"
+  },
+  {
+   "kind": "other",
+   "text": "This spell costs {3} less to cast for each other spell cast this turn."
+  },
+  {
+   "kind": "static",
+   "text": "Thrasta, Tempest's Roar has hexproof as long as it entered this turn.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Hexproof"
+      }
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "enteredTurn": 1
+     }
+    }
+   }
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "Piétinement sur les planeswalkers (702.19e) non automatisé : l'excédent de blessures n'est pas assigné au planeswalker attaqué"
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "name": "Nevinyrral, Urborg Tyrant",
+ "cost": "{3}{W}{U}{B}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Zombie",
+  "Wizard"
+ ],
+ "colors": [
+  "W",
+  "U",
+  "B"
+ ],
+ "p": 3,
+ "t": 6,
+ "oracle": "Hexproof from artifacts, creatures, and enchantments\nWhen Nevinyrral, Urborg Tyrant enters, create a tapped 2/2 black Zombie creature token for each creature that died this turn.\nWhen Nevinyrral dies, you may pay {1}. When you do, destroy all artifacts, creatures, and enchantments.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Hexproof from artifacts"
+  },
+  {
+   "kind": "keyword",
+   "name": "Hexproof from creatures"
+  },
+  {
+   "kind": "keyword",
+   "name": "Hexproof from enchantments"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Nevinyrral, Urborg Tyrant enters, create a tapped 2/2 black Zombie creature token for each creature that died this turn.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:b_2_2_zombie",
+     "n": {
+      "diedTurn": {
+       "types": [
+        "Creature"
+       ]
+      }
+     },
+     "tapped": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "When Nevinyrral dies, you may pay {1}. When you do, destroy all artifacts, creatures, and enchantments.",
+   "on": {
+    "event": "dies",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "{1}",
+     "pc": {
+      "mana": "{1}",
+      "extra": []
+     },
+     "then": [
+      {
+       "do": "reflexive",
+       "ab": {
+        "kind": "triggered",
+        "text": "When you do, destroy all artifacts, creatures, and enchantments.",
+        "do": [
+         {
+          "do": "destroy",
+          "to": "affected"
+         }
+        ],
+        "affects": {
+         "all": 1,
+         "any": [
+          {
+           "types": [
+            "Artifact"
+           ]
+          },
+          {
+           "types": [
+            "Creature"
+           ]
+          },
+          {
+           "types": [
+            "Enchantment"
+           ]
+          }
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

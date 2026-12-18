@@ -1,0 +1,31 @@
+{
+ "name": "Skizzik Surger",
+ "cost": "{4}{R}{R}",
+ "mv": 6,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elemental"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 6,
+ "t": 4,
+ "oracle": "Haste\nEcho—Sacrifice two lands. (At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "keyword",
+   "name": "Echo Sac<2/Land>"
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "Écho (702.30) dont le coût est « sacrifier deux terres » non automatisé : aucun déclencheur d'écho à l'entretien"
+ ]
+}

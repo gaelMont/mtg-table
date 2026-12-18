@@ -1,0 +1,67 @@
+{
+ "name": "Zuko, Firebending Master",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Noble",
+  "Ally"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "First strike\nFirebending X, where X is the number of experience counters you have. (Whenever this creature attacks, add X {R}. This mana lasts until end of combat.)\nWhenever you cast a spell during combat, you get an experience counter.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "First strike"
+  },
+  {
+   "kind": "keyword",
+   "name": "Firebending {X}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you cast a spell during combat, you get an experience counter.",
+   "on": {
+    "event": "cast",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "playerCounter",
+     "kind": "experience",
+     "who": "you",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Maîtrise du feu X (X = le nombre de marqueurs d'expérience que tu as) : chaque fois que cette créature attaque, ajoute X {R} ; jusqu'à la fin du combat, tu ne perds pas ce mana (702.189a).",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "addMana",
+     "fixed": "R",
+     "n": {
+      "pCounter": "experience"
+     },
+     "untilEoc": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

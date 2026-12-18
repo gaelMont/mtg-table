@@ -1,0 +1,98 @@
+{
+ "name": "Tan Jolom, the Worldwalker",
+ "cost": "{1}{G}{W}{U}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Spirit"
+ ],
+ "colors": [
+  "W",
+  "U",
+  "G"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "At the beginning of combat on your turn, choose up to one target artifact or land you control that isn't a creature or token. Until end of turn, it becomes a 3/3 Spirit creature with vigilance and double team in addition to its other types.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "At the beginning of combat on your turn, choose up to one target artifact or land you control that isn't a creature or token. Until end of turn, it becomes a 3/3 Spirit creature with vigilance and double team in addition to its other types.",
+   "on": {
+    "event": "step",
+    "step": "bcombat",
+    "whose": "you"
+   },
+   "parts": [
+    {
+     "layer": "4",
+     "op": "addTypes",
+     "types": [
+      "Creature"
+     ],
+     "subtypes": [
+      "Spirit"
+     ]
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Vigilance"
+     }
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Double team"
+     }
+    },
+    {
+     "layer": "7b",
+     "op": "setPT",
+     "p": 3,
+     "t": 3
+    }
+   ],
+   "target": {
+    "any": [
+     {
+      "types": [
+       "Artifact"
+      ],
+      "notTypes": [
+       "Creature"
+      ],
+      "token": false,
+      "controller": "you"
+     },
+     {
+      "types": [
+       "Land"
+      ],
+      "notTypes": [
+       "Creature"
+      ],
+      "token": false,
+      "controller": "you"
+     }
+    ]
+   },
+   "minTargets": 0,
+   "duration": "eot"
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "Double équipe (702.xxx) non automatisée : pas de copie conjurée à l'attaque",
+  "Double équipe (double team) non automatisée : pas de copie conjurée à l'attaque"
+ ]
+}

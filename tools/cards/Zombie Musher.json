@@ -1,0 +1,45 @@
+{
+ "name": "Zombie Musher",
+ "cost": "{3}{B}",
+ "mv": 4,
+ "super": [
+  "Snow"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Zombie"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "Snow landwalk (This creature can't be blocked as long as defending player controls a snow land.)\n{S}: Regenerate Zombie Musher. ({S} can be paid with one mana from a snow source.)",
+ "activations": [
+  {
+   "label": "{S} : Regenerate Zombie Musher.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "regenerate",
+     "to": "self"
+    }
+   ],
+   "mana": "{S}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Snow landwalk"
+  },
+  {
+   "kind": "activated",
+   "text": "{S}: Regenerate Zombie Musher."
+  }
+ ],
+ "cov": "full"
+}
