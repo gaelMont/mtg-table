@@ -47,7 +47,17 @@ def kwbase(n):
     n=re.split(r'\s*[{:]|\s+(?=\d)',n)[0].strip()
     w=n.split(' ')[0]
     return w if w in PARAMW else n
+# Liste blanche des mots-clés « inconnus » du moteur mais réalisés autrement (vérifié sur les fiches, voir tools/dev/u3_partial.py pour les cas lourds).
+KW_OK=re.compile(r"""^(?:
+ Partner\b.*|Choose[ ]a[ ]Background|Companion[ ]Special                          # ne jouent qu'à la construction du deck (702.124, 702.139, 702.140) : rien à automatiser en partie
+ |Escape\b.*|Living[ ]Weapon|Extort|Scavenge\b.*|Graft\b.*|Ravenous|Recover\b.*       # traduits dans la fiche : ways escape, action livingWeapon/extortDrain, zoneActs, déclencheur moveOneCounter, etbCounters xPaid, déclencheur payToDo
+ |(?:Buyback|Echo|Evoke|Flashback|Morph|Replicate|Escalate|Entwine|Squad|Warp)\b.*<.*   # variantes à coût non mana : coûts traduits en optCosts/repCosts/ways (turnUp, extra) ou lus par payCostNow (Discard<>, Sac<>)
+ |Soulshift[ ]N|Poisonous\b.*                                                    # kwTrigs du moteur (702.46a, 702.70a)
+ |Landwalk[: ].+|Hexproof[ ][A-Za-z.]+                                            # canBlock (702.14c) et hexForge (702.11d)
+ |Cumulative[ ]upkeep[ ](?:Sac|Discard|ExileFromGrave|Return)<.*                  # kwTrigs, coût multiplié par les marqueurs d'âge (702.24a)
+)$""",re.X)
 def kw_known(b):
+    if KW_OK.match(b): return True
     if b.startswith('HIDDEN'):  # normalisés au chargement (registerCard) si la phrase figure dans le moteur
         ph=b[6:].strip().rstrip('.').replace('CARDNAME','')
         return len(ph)>8 and ph.lower()[:30] in ENGL
