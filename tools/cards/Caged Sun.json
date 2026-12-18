@@ -1,0 +1,55 @@
+{
+ "name": "Caged Sun",
+ "cost": "{6}",
+ "mv": 6,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "As Caged Sun enters, choose a color.\nCreatures you control of the chosen color get +1/+1.\nWhenever a land's ability causes you to add one or more mana of the chosen color, add an additional one mana of that color.",
+ "etbChoose": "color",
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "En arrivant, choisis une couleur"
+  },
+  {
+   "kind": "static",
+   "text": "Creatures you control of the chosen color get +1/+1.",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "chosenColor": 1,
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     }
+    ]
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Whenever a land's ability causes you to add one or more mana of the chosen color, add an additional one mana of that color.",
+   "rule": {
+    "type": "manaTrigger",
+    "filter": {
+     "types": [
+      "Land"
+     ]
+    },
+    "activator": "you",
+    "add": "chosen",
+    "n": 1,
+    "ifChosen": 1
+   }
+  }
+ ],
+ "cov": "full"
+}
