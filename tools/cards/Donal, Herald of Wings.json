@@ -1,0 +1,55 @@
+{
+ "name": "Donal, Herald of Wings",
+ "cost": "{2}{U}{U}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Wizard"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Whenever you cast a nonlegendary creature spell with flying, you may copy it, except the copy is a 1/1 Spirit in addition to its other types. Do this only once each turn. (The copy becomes a token.)",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you cast a nonlegendary creature spell with flying, you may copy it, except the copy is a 1/1 Spirit in addition to its other types. Do this only once each turn. (The copy becomes a token.)",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "withKw": [
+      "Flying"
+     ],
+     "notSupertypes": [
+      "Legendary"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "copySpell",
+     "to": "eventSpell",
+     "n": 1,
+     "noNew": 1
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 0: « Do this only once » avec « may »"
+ ]
+}

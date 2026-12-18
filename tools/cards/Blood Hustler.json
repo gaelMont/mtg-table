@@ -1,0 +1,66 @@
+{
+ "name": "Blood Hustler",
+ "cost": "{1}{B}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Vampire",
+  "Rogue"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Whenever you commit a crime, put a +1/+1 counter on Blood Hustler. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)\n{3}{B}: Target opponent loses 1 life and you gain 1 life.",
+ "activations": [
+  {
+   "label": "{3}{B} : Target opponent loses 1 life and you gain 1 life.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "loseLife",
+     "who": "targetPlayer",
+     "n": 1
+    },
+    {
+     "do": "gainLife",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "target": {
+    "playersOnly": 1,
+    "oppOnly": 1
+   },
+   "mana": "{3}{B}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you commit a crime, put a +1/+1 counter on Blood Hustler. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+   "on": {
+    "event": "crime",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "activated",
+   "text": "{3}{B}: Target opponent loses 1 life and you gain 1 life."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,66 @@
+{
+ "name": "Plumes of Peace",
+ "cost": "{1}{W}{U}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W",
+  "U"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature doesn't untap during its controller's untap step.\nForecast — {W}{U}, Reveal Plumes of Peace from your hand: Tap target creature. (Activate only during your upkeep and only once each turn.)",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "activations": [
+  {
+   "label": "{W}{U}, révéler 1 carte(s) : Tap target creature. (Activate only during your upkeep and only once e",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "tap",
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "mana": "{W}{U}",
+   "extra": [
+    {
+     "kind": "reveal",
+     "n": 1,
+     "filter": {}
+    }
+   ],
+   "limit": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "activated",
+   "text": "{W}{U}, révéler 1 carte(s): Tap target creature. (Activate only during your upkeep and only once each turn.)"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature doesn't untap during its controller's untap step.",
+   "rule": {
+    "type": "noUntapAttached"
+   }
+  }
+ ],
+ "cov": "full"
+}

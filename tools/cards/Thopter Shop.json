@@ -1,0 +1,55 @@
+{
+ "name": "Thopter Shop",
+ "cost": "{3}",
+ "mv": 3,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "Whenever one or more artifact creatures you control die, draw a card. This ability triggers only once each turn.\n{2}{W}, {T}: Create a 1/1 colorless Thopter artifact creature token with flying.",
+ "activations": [
+  {
+   "label": "{2}{W}{T} : Create a 1/1 colorless Thopter artifact creature token with flying.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:c_1_1_a_thopter_flying",
+     "n": 1
+    }
+   ],
+   "mana": "{2}{W}",
+   "tap": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more artifact creatures you control die, draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "toGraveyard",
+    "who": {
+     "types": [
+      "Creature",
+      "Artifact"
+     ],
+     "controller": "you"
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "activated",
+   "text": "{2}{W}{T}: Create a 1/1 colorless Thopter artifact creature token with flying."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,67 @@
+{
+ "name": "True Identity",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Whenever True Identity or another permanent you control is turned face up, scry 1, then draw a card. This ability triggers only once each turn.\nDisguise {W} (You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)",
+ "ways": [
+  {
+   "k": "disguise",
+   "label": "Déguisement (702.168a) : face cachée pour {3}",
+   "mana": "{3}",
+   "extra": [],
+   "faceDown": 1,
+   "turnUp": {
+    "mana": "{W}",
+    "extra": []
+   }
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Disguise {W}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever True Identity or another permanent you control is turned face up, scry 1, then draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "turnedFaceUp",
+    "who": {
+     "any": [
+      {
+       "self": 1
+      },
+      {
+       "other": 1,
+       "controller": "you",
+       "notTypes": [
+        "Instant",
+        "Sorcery"
+       ]
+      }
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "scry",
+     "who": "you",
+     "n": 1
+    },
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

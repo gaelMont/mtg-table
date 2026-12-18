@@ -1,0 +1,47 @@
+{
+ "name": "Sengir Connoisseur",
+ "cost": "{3}{B}{B}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Vampire"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Flying\nWhenever one or more other creatures die, put a +1/+1 counter on Sengir Connoisseur. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more other creatures die, put a +1/+1 counter on Sengir Connoisseur. This ability triggers only once each turn.",
+   "on": {
+    "event": "toGraveyard",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "other": 1
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,153 @@
+{
+ "name": "Venat, Heart of Hydaelyn",
+ "cost": "{1}{W}{W}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elder",
+  "Wizard"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Whenever you cast a legendary spell, draw a card. This ability triggers only once each turn.\nHero's Sundering — {7}, {T}: Exile target nonland permanent. Transform Venat. Activate only as a sorcery.",
+ "activations": [
+  {
+   "label": "{7}{T} : Exile target nonland permanent. Transform Venat. Activate only as a",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "exile",
+     "to": "target"
+    },
+    {
+     "do": "transform",
+     "to": "self"
+    }
+   ],
+   "target": {
+    "notTypes": [
+     "Instant",
+     "Land",
+     "Sorcery"
+    ]
+   },
+   "mana": "{7}",
+   "tap": 1,
+   "sorcery": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you cast a legendary spell, draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "subtypes": [
+      "Legendary"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "activated",
+   "text": "{7}{T}: Exile target nonland permanent. Transform Venat. Activate only as a sorcery."
+  }
+ ],
+ "back": {
+  "name": "Hydaelyn, the Mothercrystal",
+  "mv": 0,
+  "super": [
+   "Legendary"
+  ],
+  "types": [
+   "Creature"
+  ],
+  "sub": [
+   "God"
+  ],
+  "colors": [
+   "W"
+  ],
+  "p": 4,
+  "t": 4,
+  "abilities": [
+   {
+    "kind": "keyword",
+    "name": "Indestructible"
+   },
+   {
+    "kind": "triggered",
+    "text": "Blessing of Light — At the beginning of combat on your turn, put a +1/+1 counter on another target creature you control. Until your next turn, it gains indestructible. If that creature is legendary, draw a card.",
+    "on": {
+     "event": "step",
+     "step": "bcombat",
+     "whose": "you"
+    },
+    "do": [
+     {
+      "do": "counters",
+      "kind": "+1/+1",
+      "n": 1,
+      "to": "target"
+     },
+     {
+      "do": "if",
+      "cond": {
+       "targetIs": {
+        "subtypes": [
+         "Legendary"
+        ]
+       }
+      },
+      "then": [
+       {
+        "do": "draw",
+        "who": "you",
+        "n": 1
+       }
+      ]
+     }
+    ],
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Indestructible"
+      }
+     }
+    ],
+    "target": {
+     "types": [
+      "Creature"
+     ],
+     "other": 1,
+     "controller": "you"
+    },
+    "duration": "eot"
+   }
+  ]
+ },
+ "altMode": "DoubleFaced",
+ "cov": "full"
+}

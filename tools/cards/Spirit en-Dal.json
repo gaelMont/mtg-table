@@ -1,0 +1,58 @@
+{
+ "name": "Spirit en-Dal",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Spirit"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 1,
+ "oracle": "Shadow (This creature can block or be blocked by only creatures with shadow.)\nForecast — {1}{W}, Reveal Spirit en-Dal from your hand: Target creature gains shadow until end of turn. (Activate only during your upkeep and only once each turn.)",
+ "activations": [
+  {
+   "label": "{1}{W}, révéler 1 carte(s) : Target creature gains shadow until end of turn. (Activate only during ",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Shadow"
+     }
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "mana": "{1}{W}",
+   "extra": [
+    {
+     "kind": "reveal",
+     "n": 1,
+     "filter": {}
+    }
+   ],
+   "limit": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Shadow"
+  },
+  {
+   "kind": "activated",
+   "text": "{1}{W}, révéler 1 carte(s): Target creature gains shadow until end of turn. (Activate only during your upkeep and only once each turn.)"
+  }
+ ],
+ "cov": "full"
+}

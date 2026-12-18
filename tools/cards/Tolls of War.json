@@ -1,0 +1,53 @@
+{
+ "name": "Tolls of War",
+ "cost": "{W}{B}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "W",
+  "B"
+ ],
+ "oracle": "When this enchantment enters, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nWhenever you sacrifice a permanent during your turn, create a 1/1 white Ally creature token. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When this enchantment enters, create a Clue token. (It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_a_clue_draw",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you sacrifice a permanent during your turn, create a 1/1 white Ally creature token. This ability triggers only once each turn.",
+   "on": {
+    "event": "sacrificed",
+    "who": {
+     "controller": "you",
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:w_1_1_ally",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

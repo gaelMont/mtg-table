@@ -1,0 +1,99 @@
+{
+ "name": "Tameshi, Reality Architect",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Moonfolk",
+  "Wizard"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "Whenever one or more noncreature permanents are returned to hand, draw a card. This ability triggers only once each turn.\n{X}{W}, Return a land you control its owner's hand: Return target artifact or enchantment card with mana value X or less from your graveyard to the battlefield. Activate only as a sorcery.",
+ "activations": [
+  {
+   "label": "{X}{W}, renvoyer en main 1 terrain(s) : Return target artifact or enchantment card with mana value X or less f",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "any": [
+      {
+       "types": [
+        "Artifact"
+       ],
+       "mvX": "LE"
+      },
+      {
+       "types": [
+        "Enchantment"
+       ],
+       "mvX": "LE"
+      }
+     ]
+    },
+    "own": "you"
+   },
+   "mana": "{X}{W}",
+   "extra": [
+    {
+     "kind": "bounce",
+     "n": 1,
+     "filter": {
+      "types": [
+       "Land"
+      ]
+     }
+    }
+   ],
+   "sorcery": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more noncreature permanents are returned to hand, draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "leaves",
+    "who": {
+     "notTypes": [
+      "Creature",
+      "Instant",
+      "Sorcery"
+     ]
+    },
+    "dest": "hand"
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "activated",
+   "text": "{X}{W}, renvoyer en main 1 terrain(s): Return target artifact or enchantment card with mana value X or less from your graveyard to the battlefield. Activate only as a sorcery."
+  }
+ ],
+ "cov": "full"
+}

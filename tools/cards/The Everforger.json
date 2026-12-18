@@ -1,0 +1,56 @@
+{
+ "name": "The Everforger",
+ "cost": "{6}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Artifact",
+  "Creature"
+ ],
+ "sub": [
+  "Construct"
+ ],
+ "p": 4,
+ "t": 5,
+ "oracle": "Rulebreaker — A deck with this commander can have artifact creature and Equipment cards of any color identity and any basic land cards.\nWhenever you cast an artifact creature or Equipment spell, you may copy that spell. Do this only once each turn. (The copy becomes a token.)",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you cast an artifact creature or Equipment spell, you may copy that spell. Do this only once each turn. (The copy becomes a token.)",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "any": [
+      {
+       "types": [
+        "Creature",
+        "Artifact"
+       ]
+      },
+      {
+       "subtypes": [
+        "Equipment"
+       ]
+      }
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "copySpell",
+     "to": "eventSpell",
+     "n": 1,
+     "noNew": 1
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 0: « Do this only once » avec « may »"
+ ]
+}

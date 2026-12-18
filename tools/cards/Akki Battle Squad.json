@@ -1,0 +1,56 @@
+{
+ "name": "Akki Battle Squad",
+ "cost": "{5}{R}",
+ "mv": 6,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Goblin",
+  "Samurai"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 6,
+ "t": 6,
+ "oracle": "Whenever one or more modified creatures you control attack, untap all modified creatures you control. After this combat phase, there is an additional combat phase. This ability triggers only once each turn. (Equipment, Auras you control, and counters are modifications.)",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more modified creatures you control attack, untap all modified creatures you control. After this combat phase, there is an additional combat phase. This ability triggers only once each turn. (Equipment, Auras you control, and counters are modifications.)",
+   "on": {
+    "event": "attackersDeclared",
+    "who": "you",
+    "attFilter": {
+     "types": [
+      "Creature"
+     ],
+     "modified": 1,
+     "controller": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "untap",
+     "to": "affected"
+    },
+    {
+     "do": "addPhase",
+     "phase": "combat",
+     "after": "ecombat"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "modified": 1,
+    "controller": "you"
+   },
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

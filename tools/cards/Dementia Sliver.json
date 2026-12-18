@@ -1,0 +1,46 @@
+{
+ "name": "Dementia Sliver",
+ "cost": "{3}{U}{B}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "U",
+  "B"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "All Slivers have \"{T}: Choose a card name. Target opponent reveals a card at random from their hand. If that card has the chosen name, that player discards it. Activate only during your turn.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{T}: Choose a card name. Target opponent reveals a card at random from their hand. If that card has the chosen name, that player discards it. Activate only during your turn.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Choose a card name. Target opponent reveals a card at random from their hand. If that card has the chosen name, that player discards it. Activate only during your turn."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : ['abilities', 0, 'effect', 'parts', 0, 'ability']: capacité activée accordée avec limite"
+ ]
+}

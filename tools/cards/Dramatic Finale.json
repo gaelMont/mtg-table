@@ -1,0 +1,61 @@
+{
+ "name": "Dramatic Finale",
+ "cost": "{W/B}{W/B}{W/B}{W/B}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "W",
+  "B"
+ ],
+ "oracle": "Creature tokens you control get +1/+1.\nWhenever one or more nontoken creatures you control die, create a 2/1 white and black Inkling creature token with flying. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Creature tokens you control get +1/+1.",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "token": true,
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more nontoken creatures you control die, create a 2/1 white and black Inkling creature token with flying. This ability triggers only once each turn.",
+   "on": {
+    "event": "toGraveyard",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "token": false,
+     "controller": "you"
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:wb_2_1_inkling_flying",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

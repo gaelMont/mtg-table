@@ -1,0 +1,58 @@
+{
+ "name": "Spiteful Banditry",
+ "cost": "{X}{R}{R}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "When Spiteful Banditry enters, it deals X damage to each creature.\nWhenever one or more creatures your opponents control die, you create a Treasure token. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Spiteful Banditry enters, it deals X damage to each creature.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "damageAll",
+     "n": {
+      "xPaid": 1
+     },
+     "filter": {
+      "types": [
+       "Creature"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more creatures your opponents control die, you create a Treasure token. This ability triggers only once each turn.",
+   "on": {
+    "event": "toGraveyard",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "opp"
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_a_treasure_sac",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

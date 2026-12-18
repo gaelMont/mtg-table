@@ -1,0 +1,59 @@
+{
+ "name": "Expedition Supplier",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Warrior"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Whenever one or more Humans and/or Warriors you control enter, conjure a card named Utility Knife onto the battlefield. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more Humans and/or Warriors you control enter, conjure a card named Utility Knife onto the battlefield. This ability triggers only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "any": [
+      {
+       "subtypes": [
+        "Human"
+       ],
+       "controller": "you"
+      },
+      {
+       "subtypes": [
+        "Warrior"
+       ],
+       "controller": "you"
+      }
+     ]
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "conjure",
+     "names": [
+      "Utility Knife"
+     ],
+     "zone": "battlefield",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "preloadNames": [
+  "Utility Knife"
+ ],
+ "cov": "full"
+}

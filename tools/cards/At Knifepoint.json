@@ -1,0 +1,89 @@
+{
+ "name": "At Knifepoint",
+ "cost": "{1}{B}{R}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "B",
+  "R"
+ ],
+ "oracle": "During your turn, outlaws you control have first strike. (Assassins, Mercenaries, Pirates, Rogues, and Warlocks are outlaws.)\nWhenever you commit a crime, create a 1/1 red Mercenary creature token with \"{T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery.\" This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "During your turn, outlaws you control have first strike. (Assassins, Mercenaries, Pirates, Rogues, and Warlocks are outlaws.)",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "allOf": [
+      {
+       "any": [
+        {
+         "subtypes": [
+          "Assassin"
+         ]
+        },
+        {
+         "subtypes": [
+          "Mercenary"
+         ]
+        },
+        {
+         "subtypes": [
+          "Pirate"
+         ]
+        },
+        {
+         "subtypes": [
+          "Rogue"
+         ]
+        },
+        {
+         "subtypes": [
+          "Warlock"
+         ]
+        }
+       ]
+      }
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "First strike"
+      }
+     }
+    ],
+    "condition": {
+     "yourTurn": 1
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you commit a crime, create a 1/1 red Mercenary creature token with \"{T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery.\" This ability triggers only once each turn.",
+   "on": {
+    "event": "crime",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:r_1_1_mercenary_tappump",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

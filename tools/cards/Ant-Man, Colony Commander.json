@@ -1,0 +1,88 @@
+{
+ "name": "Ant-Man, Colony Commander",
+ "cost": "{1}{G}{U}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Rogue",
+  "Hero"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Whenever Ant-Man attacks, you may pay {1}. When you do, put a +1/+1 counter on target creature.\nWhenever you put a +1/+1 counter on a creature, create a 1/1 green Insect creature token. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever Ant-Man attacks, you may pay {1}. When you do, put a +1/+1 counter on target creature.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "{1}",
+     "pc": {
+      "mana": "{1}",
+      "extra": []
+     },
+     "then": [
+      {
+       "do": "reflexive",
+       "ab": {
+        "kind": "triggered",
+        "text": "When you do, put a +1/+1 counter on target creature.",
+        "do": [
+         {
+          "do": "counters",
+          "kind": "+1/+1",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you put a +1/+1 counter on a creature, create a 1/1 green Insect creature token. This ability triggers only once each turn.",
+   "on": {
+    "event": "countersAdded",
+    "who": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "ctype": "+1/+1",
+    "by": "you"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:g_1_1_insect",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

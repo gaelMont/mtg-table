@@ -1,0 +1,51 @@
+{
+ "name": "Generous Pup",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dog"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Vigilance\nWhenever one or more +1/+1 counters are put on Generous Pup, put a +1/+1 counter on each other creature you control. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more +1/+1 counters are put on Generous Pup, put a +1/+1 counter on each other creature you control. This ability triggers only once each turn.",
+   "on": {
+    "event": "countersAdded",
+    "who": "self",
+    "ctype": "+1/+1",
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "affected"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "controller": "you",
+    "other": 1
+   },
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

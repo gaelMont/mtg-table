@@ -1,0 +1,43 @@
+{
+ "name": "Morbid Opportunist",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Rogue"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 1,
+ "t": 3,
+ "oracle": "Whenever one or more other creatures die, draw a card. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more other creatures die, draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "toGraveyard",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "other": 1
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

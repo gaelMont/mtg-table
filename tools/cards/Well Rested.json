@@ -1,0 +1,69 @@
+{
+ "name": "Well Rested",
+ "cost": "{1}{G}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has \"Whenever this creature becomes untapped, put two +1/+1 counters on it, then you gain 2 life and draw a card. This ability triggers only once each turn.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"Whenever this creature becomes untapped, put two +1/+1 counters on it, then you gain 2 life and draw a card. This ability triggers only once each turn.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "triggered",
+       "text": "Whenever this creature becomes untapped, put two +1/+1 counters on it, then you gain 2 life and draw a card. This ability triggers only once each turn.",
+       "on": {
+        "event": "untapped",
+        "who": "self"
+       },
+       "do": [
+        {
+         "do": "counters",
+         "kind": "+1/+1",
+         "n": 2,
+         "to": "self"
+        },
+        {
+         "do": "gainLife",
+         "who": "you",
+         "n": 2
+        },
+        {
+         "do": "draw",
+         "who": "you",
+         "n": 1
+        }
+       ],
+       "turnLimit": 1
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

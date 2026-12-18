@@ -1,0 +1,80 @@
+{
+ "name": "Duchess, Wayward Tavernkeep",
+ "cost": "{3}{R}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Citizen"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 4,
+ "t": 3,
+ "oracle": "Hunters for Hire — Whenever a creature you control deals combat damage to a player, put a quest counter on it.\n{1}, Remove a quest counter from a permanent you control: Create a Junk token. (It's an artifact with \"{T}, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.\")",
+ "activations": [
+  {
+   "label": "{1}, retirer 1 marqueur(s) quest parmi permanent non-éphémère/rituel(s) que tu contrôles : Create a Junk token. (It's an artifact with \"{T}, Sacrifice this token",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:c_a_junk_sac_exileplay",
+     "n": 1
+    }
+   ],
+   "mana": "{1}",
+   "extra": [
+    {
+     "kind": "removeAnyCounter",
+     "n": 1,
+     "ctype": "quest",
+     "filter": {
+      "notTypes": [
+       "Instant",
+       "Sorcery"
+      ]
+     }
+    }
+   ],
+   "sorcery": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Hunters for Hire — Whenever a creature you control deals combat damage to a player, put a quest counter on it.",
+   "on": {
+    "event": "damage",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    },
+    "to": "player",
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "quest",
+     "n": 1,
+     "to": "eventObj"
+    }
+   ]
+  },
+  {
+   "kind": "activated",
+   "text": "{1}, retirer 1 marqueur(s) quest parmi permanent non-éphémère/rituel(s) que tu contrôles: Create a Junk token. (It's an artifact with \"{T}, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.\")"
+  }
+ ],
+ "cov": "full"
+}

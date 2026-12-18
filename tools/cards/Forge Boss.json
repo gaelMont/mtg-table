@@ -1,0 +1,44 @@
+{
+ "name": "Forge Boss",
+ "cost": "{2}{B}{R}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Warrior"
+ ],
+ "colors": [
+  "B",
+  "R"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "Whenever you sacrifice one or more other creatures, Forge Boss deals 2 damage to each opponent. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you sacrifice one or more other creatures, Forge Boss deals 2 damage to each opponent. This ability triggers only once each turn.",
+   "on": {
+    "event": "sacrificed",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "other": 1,
+     "controller": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "damagePlayer",
+     "who": "opps",
+     "n": 2
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

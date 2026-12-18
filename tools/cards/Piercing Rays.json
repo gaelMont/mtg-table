@@ -1,0 +1,67 @@
+{
+ "name": "Piercing Rays",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Exile target tapped creature.\nForecast — {2}{W}, Reveal Piercing Rays from your hand: Tap target untapped creature. (Activate this ability only during your upkeep and only once each turn.)",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "exile",
+    "to": "target"
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ],
+   "tapped": 1
+  }
+ },
+ "activations": [
+  {
+   "label": "{2}{W}, révéler 1 carte(s) : Tap target untapped creature. (Activate this ability only during your ",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "tap",
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "untapped": 1
+   },
+   "mana": "{2}{W}",
+   "extra": [
+    {
+     "kind": "reveal",
+     "n": 1,
+     "filter": {}
+    }
+   ],
+   "limit": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Exile target tapped creature."
+  },
+  {
+   "kind": "activated",
+   "text": "{2}{W}, révéler 1 carte(s): Tap target untapped creature. (Activate this ability only during your upkeep and only once each turn.)"
+  }
+ ],
+ "cov": "full"
+}

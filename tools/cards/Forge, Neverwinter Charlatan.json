@@ -1,0 +1,82 @@
+{
+ "name": "Forge, Neverwinter Charlatan",
+ "cost": "{3}{B}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Rogue"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "Menace\nWard—Sacrifice a creature\nForge, Neverwinter Charlatan gets +2/+0 for each Treasure you control.\nWhenever one or more players sacrifice one or more creatures, you create a tapped Treasure token. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Menace"
+  },
+  {
+   "kind": "keyword",
+   "name": "Ward (Sac<1/Creature>)"
+  },
+  {
+   "kind": "static",
+   "text": "Forge, Neverwinter Charlatan gets +2/+0 for each Treasure you control.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": {
+       "mul": [
+        {
+         "count": {
+          "subtypes": [
+           "Treasure"
+          ],
+          "controller": "you"
+         }
+        },
+        2
+       ]
+      },
+      "t": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more players sacrifice one or more creatures, you create a tapped Treasure token. This ability triggers only once each turn.",
+   "on": {
+    "event": "sacrificed",
+    "who": {
+     "types": [
+      "Creature"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_a_treasure_sac",
+     "n": 1,
+     "tapped": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

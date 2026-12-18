@@ -1,0 +1,84 @@
+{
+ "name": "Defiled Crypt",
+ "cost": "{3}{B}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Room"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "(You may cast either half. That door unlocks on the battlefield. As a sorcery, you may pay the mana cost of a locked door to unlock it.)\nWhenever one or more cards leave your graveyard, create a 2/2 black Horror enchantment creature token. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more cards leave your graveyard, create a 2/2 black Horror enchantment creature token. This ability triggers only once each turn.",
+   "on": {
+    "event": "zoneMove",
+    "who": {
+     "owner": "you"
+    },
+    "to": "any",
+    "from": [
+     "graveyard"
+    ],
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:b_2_2_e_horror",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "back": {
+  "name": "Cadaver Lab",
+  "cost": "{B}",
+  "mv": 1,
+  "types": [
+   "Enchantment"
+  ],
+  "sub": [
+   "Room"
+  ],
+  "colors": [
+   "B"
+  ],
+  "abilities": [
+   {
+    "kind": "triggered",
+    "text": "When you unlock this door, return target creature card from your graveyard to your hand.",
+    "on": {
+     "event": "unlockDoor",
+     "who": "self",
+     "thisDoor": 1
+    },
+    "do": [
+     {
+      "do": "moveCard",
+      "dest": "hand"
+     }
+    ],
+    "target": {
+     "zone": [
+      "graveyard"
+     ],
+     "filter": {
+      "types": [
+       "Creature"
+      ]
+     },
+     "own": "you"
+    }
+   }
+  ]
+ },
+ "altMode": "Split",
+ "cov": "full"
+}

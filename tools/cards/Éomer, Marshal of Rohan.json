@@ -1,0 +1,66 @@
+{
+ "name": "Éomer, Marshal of Rohan",
+ "cost": "{2}{R}{R}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Knight"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Haste\nWhenever one or more other attacking legendary creatures you control die, untap all creatures you control. After this phase, there is an additional combat phase. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more other attacking legendary creatures you control die, untap all creatures you control. After this phase, there is an additional combat phase. This ability triggers only once each turn.",
+   "on": {
+    "event": "toGraveyard",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "attacking": 1,
+     "supertypes": [
+      "Legendary"
+     ],
+     "other": 1,
+     "controller": "you"
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "untap",
+     "to": "affected"
+    },
+    {
+     "do": "addPhase",
+     "phase": "combat",
+     "after": "ecombat"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

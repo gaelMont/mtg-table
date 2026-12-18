@@ -1,0 +1,51 @@
+{
+ "name": "Merry, Warden of Isengard",
+ "cost": "{1}{G}{W}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Halfling",
+  "Advisor"
+ ],
+ "colors": [
+  "W",
+  "G"
+ ],
+ "p": 1,
+ "t": 4,
+ "oracle": "Partner with Pippin, Warden of Isengard (When this creature enters, target player may put Pippin into their hand from their library, then shuffle.)\nWhenever one or more artifacts you control enter, create a 1/1 white Soldier creature token with lifelink. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Partner with Pippin, Warden of Isengard"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more artifacts you control enter, create a 1/1 white Soldier creature token with lifelink. This ability triggers only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "types": [
+      "Artifact"
+     ],
+     "controller": "you"
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:w_1_1_soldier_lifelink",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

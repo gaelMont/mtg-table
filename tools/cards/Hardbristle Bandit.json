@@ -1,0 +1,40 @@
+{
+ "name": "Hardbristle Bandit",
+ "cost": "{1}{G}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Plant",
+  "Rogue"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "{T}: Add one mana of any color.\nWhenever you commit a crime, untap Hardbristle Bandit. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you commit a crime, untap Hardbristle Bandit. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+   "on": {
+    "event": "crime",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "untap",
+     "to": "self"
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "mana",
+   "text": "{T}: Add one mana of any color."
+  }
+ ],
+ "cov": "full"
+}

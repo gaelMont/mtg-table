@@ -1,0 +1,81 @@
+{
+ "name": "The Reaper, King No More",
+ "cost": "{2/B}{2/R}{2/G}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Artifact",
+  "Creature"
+ ],
+ "sub": [
+  "Scarecrow"
+ ],
+ "colors": [
+  "B",
+  "R",
+  "G"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "When The Reaper, King No More enters, put a -1/-1 counter on each of up to two target creatures.\nWhenever a creature an opponent controls with a -1/-1 counter on it dies, you may put that card onto the battlefield under your control. Do this only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When The Reaper, King No More enters, put a -1/-1 counter on each of up to two target creatures.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "-1/-1",
+     "n": 1,
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "maxTargets": 2,
+   "minTargets": 0
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature an opponent controls with a -1/-1 counter on it dies, you may put that card onto the battlefield under your control. Do this only once each turn.",
+   "on": {
+    "event": "dies",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "opp",
+     "counters": {
+      "kind": "-1/-1",
+      "op": "GE",
+      "n": 1
+     }
+    }
+   },
+   "do": [
+    {
+     "do": "moveEvent",
+     "from": [
+      "graveyard"
+     ],
+     "dest": "battlefield",
+     "gainCtl": 1
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »"
+ ]
+}

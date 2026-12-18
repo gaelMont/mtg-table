@@ -1,0 +1,62 @@
+{
+ "name": "G'raha Tia",
+ "cost": "{4}{W}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Cat",
+  "Archer"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 3,
+ "t": 5,
+ "oracle": "Reach\nThe Allagan Eye — Whenever one or more other creatures and/or artifacts you control die, draw a card. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Reach"
+  },
+  {
+   "kind": "triggered",
+   "text": "The Allagan Eye — Whenever one or more other creatures and/or artifacts you control die, draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "toGraveyard",
+    "who": {
+     "any": [
+      {
+       "types": [
+        "Creature"
+       ],
+       "other": 1,
+       "controller": "you"
+      },
+      {
+       "types": [
+        "Artifact"
+       ],
+       "other": 1,
+       "controller": "you"
+      }
+     ]
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

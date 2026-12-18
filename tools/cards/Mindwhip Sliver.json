@@ -1,0 +1,45 @@
+{
+ "name": "Mindwhip Sliver",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "All Slivers have \"{2}, Sacrifice this permanent: Target player discards a card at random. Activate only as a sorcery.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{2}, Sacrifice this permanent: Target player discards a card at random. Activate only as a sorcery.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}, sacrifier ~: Target player discards a card at random. Activate only as a sorcery."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : ['abilities', 0, 'effect', 'parts', 0, 'ability']: capacité activée accordée avec limite"
+ ]
+}

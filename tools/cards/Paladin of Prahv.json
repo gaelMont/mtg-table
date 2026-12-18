@@ -1,0 +1,97 @@
+{
+ "name": "Paladin of Prahv",
+ "cost": "{4}{W}{W}",
+ "mv": 6,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Knight"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "Whenever Paladin of Prahv deals damage, you gain that much life.\nForecast — {1}{W}, Reveal Paladin of Prahv from your hand: Whenever target creature deals damage this turn, you gain that much life. (Activate only during your upkeep and only once each turn.)",
+ "activations": [
+  {
+   "label": "{1}{W}, révéler 1 carte(s) : Whenever target creature deals damage this turn, you gain that much li",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "effect",
+     "name": "Effet",
+     "duration": "eot",
+     "statics": [],
+     "triggers": [
+      {
+       "kind": "triggered",
+       "text": "Whenever the targeted creature deals damage, you gain that much life.",
+       "on": {
+        "event": "damageOnce",
+        "who": {
+         "types": [
+          "Creature"
+         ],
+         "remembered": 1
+        }
+       },
+       "do": [
+        {
+         "do": "gainLife",
+         "who": "you",
+         "n": {
+          "evAmount": 1
+         }
+        }
+       ]
+      }
+     ],
+     "reps": [],
+     "remember": "targets"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "mana": "{1}{W}",
+   "extra": [
+    {
+     "kind": "reveal",
+     "n": 1,
+     "filter": {}
+    }
+   ],
+   "limit": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever Paladin of Prahv deals damage, you gain that much life.",
+   "on": {
+    "event": "damageOnce",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "gainLife",
+     "who": "you",
+     "n": {
+      "evAmount": 1
+     }
+    }
+   ]
+  },
+  {
+   "kind": "activated",
+   "text": "{1}{W}, révéler 1 carte(s): Whenever target creature deals damage this turn, you gain that much life. (Activate only during your upkeep and only once each turn.)"
+  }
+ ],
+ "cov": "full"
+}

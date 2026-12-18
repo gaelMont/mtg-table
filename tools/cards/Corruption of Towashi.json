@@ -1,0 +1,78 @@
+{
+ "name": "Corruption of Towashi",
+ "cost": "{4}{U}",
+ "mv": 5,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "When Corruption of Towashi enters, incubate 4. (Create an Incubator token with four +1/+1 counters on it and \"{2}: Transform this token.\" It transforms into a 0/0 Phyrexian artifact creature.)\nWhenever a permanent you control transforms or a permanent you control enters transformed, you may draw a card. Do this only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Corruption of Towashi enters, incubate 4. (Create an Incubator token with four +1/+1 counters on it and \"{2}: Transform this token.\" It transforms into a 0/0 Phyrexian artifact creature.)",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "incubate",
+     "n": 4,
+     "times": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a permanent you control transforms or a permanent you control enters transformed, you may draw a card. Do this only once each turn.",
+   "on": {
+    "event": "transformed",
+    "who": {
+     "controller": "you",
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "may": 1
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a permanent you control transforms or a permanent you control enters transformed, you may draw a card. Do this only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "transformedP": 1,
+     "controller": "you",
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »; 2: « Do this only once » avec « may »"
+ ]
+}

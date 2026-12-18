@@ -1,0 +1,61 @@
+{
+ "name": "Blood Hypnotist",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Vampire"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Blood Hypnotist can't block.\nWhenever you sacrifice one or more Blood tokens, target creature can't block this turn. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Blood Hypnotist can't block.",
+   "rule": {
+    "type": "cantBlock",
+    "affects": {
+     "self": 1
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you sacrifice one or more Blood tokens, target creature can't block this turn. This ability triggers only once each turn.",
+   "on": {
+    "event": "sacrificed",
+    "who": {
+     "subtypes": [
+      "Blood"
+     ],
+     "token": true,
+     "controller": "you"
+    }
+   },
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "HIDDEN CARDNAME can't block."
+     }
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "duration": "eot",
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

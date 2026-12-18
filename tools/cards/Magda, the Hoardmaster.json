@@ -1,0 +1,71 @@
+{
+ "name": "Magda, the Hoardmaster",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dwarf",
+  "Berserker"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Whenever you commit a crime, create a tapped Treasure token. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)\nSacrifice three Treasures: Create a 4/4 red Scorpion Dragon creature token with flying and haste. Activate only as a sorcery.",
+ "activations": [
+  {
+   "label": "sacrifier 3 Treasure(s) : Create a 4/4 red Scorpion Dragon creature token with flying and haste.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:r_4_4_scorpion_dragon_flying_haste",
+     "n": 1
+    }
+   ],
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 3,
+     "filter": {
+      "subtypes": [
+       "Treasure"
+      ]
+     }
+    }
+   ],
+   "sorcery": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you commit a crime, create a tapped Treasure token. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+   "on": {
+    "event": "crime",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_a_treasure_sac",
+     "n": 1,
+     "tapped": 1
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "activated",
+   "text": "sacrifier 3 Treasure(s): Create a 4/4 red Scorpion Dragon creature token with flying and haste. Activate only as a sorcery."
+  }
+ ],
+ "cov": "full"
+}

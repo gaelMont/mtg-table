@@ -1,0 +1,49 @@
+{
+ "name": "Marauding Sphinx",
+ "cost": "{3}{U}{U}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sphinx",
+  "Rogue"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 3,
+ "t": 5,
+ "oracle": "Flying, vigilance, ward {2}\nWhenever you commit a crime, surveil 2. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "keyword",
+   "name": "Ward {2}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you commit a crime, surveil 2. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+   "on": {
+    "event": "crime",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "surveil",
+     "who": "you",
+     "n": 2
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

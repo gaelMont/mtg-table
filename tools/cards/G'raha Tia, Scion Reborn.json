@@ -1,0 +1,80 @@
+{
+ "name": "G'raha Tia, Scion Reborn",
+ "cost": "{W}{U}{B}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Cat",
+  "Wizard"
+ ],
+ "colors": [
+  "W",
+  "U",
+  "B"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "Lifelink\nThrow Wide the Gates — Whenever you cast a noncreature spell, you may pay X life, where X is that spell's mana value. If you do, create a 1/1 colorless Hero creature token and put X +1/+1 counters on it. Do this only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Lifelink"
+  },
+  {
+   "kind": "triggered",
+   "text": "Throw Wide the Gates — Whenever you cast a noncreature spell, you may pay X life, where X is that spell's mana value. If you do, create a 1/1 colorless Hero creature token and put X +1/+1 counters on it. Do this only once each turn.",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "notTypes": [
+      "Creature"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "payer X PV",
+     "pc": {
+      "mana": "",
+      "extra": [
+       {
+        "kind": "life",
+        "n": "X"
+       }
+      ]
+     },
+     "then": [
+      {
+       "do": "token",
+       "name": "tk:c_1_1_hero",
+       "n": 1,
+       "remember": 1
+      },
+      {
+       "do": "counters",
+       "kind": "+1/+1",
+       "n": {
+        "evMv": 1
+       },
+       "to": "remembered"
+      }
+     ],
+     "xv": {
+      "evMv": 1
+     }
+    }
+   ]
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »"
+ ]
+}

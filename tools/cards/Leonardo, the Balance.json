@@ -1,0 +1,103 @@
+{
+ "name": "Leonardo, the Balance",
+ "cost": "{3}{W}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Mutant",
+  "Ninja",
+  "Turtle"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Whenever a token you control enters, you may put a +1/+1 counter on each creature you control. Do this only once each turn.\n{W}{U}{B}{R}{G}: Creatures you control gain menace, trample, and lifelink until end of turn.\nPartner—Character select (You can have two commanders if both have this ability.)",
+ "activations": [
+  {
+   "label": "{W}{U}{B}{R}{G} : Creatures you control gain menace, trample, and lifelink until end of ",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Menace"
+     }
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Trample"
+     }
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Lifelink"
+     }
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "mana": "{W}{U}{B}{R}{G}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Partner Character select"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a token you control enters, you may put a +1/+1 counter on each creature you control. Do this only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "token": true,
+     "controller": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "affected"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "may": 1
+  },
+  {
+   "kind": "activated",
+   "text": "{W}{U}{B}{R}{G}: Creatures you control gain menace, trample, and lifelink until end of turn."
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »"
+ ]
+}

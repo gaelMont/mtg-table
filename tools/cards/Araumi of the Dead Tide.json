@@ -1,0 +1,100 @@
+{
+ "name": "Araumi of the Dead Tide",
+ "cost": "{1}{U}{B}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Merfolk",
+  "Wizard"
+ ],
+ "colors": [
+  "U",
+  "B"
+ ],
+ "p": 1,
+ "t": 4,
+ "oracle": "{T}, Exile cards from your graveyard equal to the number of opponents you have: Target creature card in your graveyard gains encore until end of turn. The encore cost is equal to its mana cost. (Exile the creature card and pay its mana cost: For each opponent, create a token copy that attacks that opponent this turn if able. They gain haste. Sacrifice them at the beginning of the next end step. Activate only as a sorcery.)",
+ "activations": [
+  {
+   "label": "{T}, exiler X carte(s) de ton cimetière : Target creature card in your graveyard gains encore until end of turn.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "effect",
+     "name": "Effet",
+     "duration": "eot",
+     "statics": [
+      {
+       "kind": "static",
+       "text": "Target creature card in your graveyard gains encore until end of turn. The encore cost is equal to its mana cost. (Exile the creature card and pay its mana cost: For each opponent, create a token copy that attacks that opponent this turn if able. They gain haste. Sacrifice them at the beginning of the next end step. Activate only as a sorcery.)",
+       "rule": {
+        "type": "grantZone",
+        "zone": "graveyard",
+        "abil": [],
+        "ways": [],
+        "zoneActs": [
+         {
+          "label": "Rappel : (son coût de mana), exiler cette carte de ton cimetière (702.141a)",
+          "mana": "$CARD",
+          "extra": [
+           {
+            "kind": "exileSelf"
+           }
+          ],
+          "sorcery": 1,
+          "zone": "graveyard",
+          "duration": "eot",
+          "parts": [],
+          "actions": [
+           {
+            "do": "gyTokenCopy",
+            "kind": "encore"
+           }
+          ]
+         }
+        ],
+        "remembered": 1
+       }
+      }
+     ],
+     "triggers": [],
+     "reps": [],
+     "remember": "targets"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "own": "you"
+   },
+   "tap": 1,
+   "extra": [
+    {
+     "kind": "exileGy",
+     "n": "X",
+     "filter": {}
+    }
+   ],
+   "sorcery": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{T}, exiler X carte(s) de ton cimetière: Target creature card in your graveyard gains encore until end of turn. The encore cost is equal to its mana cost. (Exile the creature card and pay its mana cost: For each opponent, create a token copy that attacks that opponent this turn if able. They gain haste. Sacrifice them at the beginning of the next end step. Activate only as a sorcery.)"
+  }
+ ],
+ "cov": "full"
+}

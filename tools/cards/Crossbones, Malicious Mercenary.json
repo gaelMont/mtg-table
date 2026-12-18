@@ -1,0 +1,57 @@
+{
+ "name": "Crossbones, Malicious Mercenary",
+ "cost": "{3}{B}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Mercenary",
+  "Villain"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Deathtouch\nWhenever another Villain you control enters, put a +1/+1 counter on Crossbones. He deals 2 damage to each opponent. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Deathtouch"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever another Villain you control enters, put a +1/+1 counter on Crossbones. He deals 2 damage to each opponent. This ability triggers only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "subtypes": [
+      "Villain"
+     ],
+     "other": 1,
+     "controller": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    },
+    {
+     "do": "damagePlayer",
+     "who": "opps",
+     "n": 2
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

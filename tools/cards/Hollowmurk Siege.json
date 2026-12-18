@@ -1,0 +1,102 @@
+{
+ "name": "Hollowmurk Siege",
+ "cost": "{B}{G}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "B",
+  "G"
+ ],
+ "oracle": "As this enchantment enters, choose Sultai or Abzan.\n• Sultai — Whenever a counter is put on a creature you control, draw a card. This ability triggers only once each turn.\n• Abzan — Whenever you attack, put a +1/+1 counter on target attacking creature. It gains menace until end of turn.",
+ "etbChoose": {
+  "mode": [
+   "Sultai",
+   "Abzan"
+  ],
+  "labels": [
+   "Sultai",
+   "Abzan"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "En arrivant, choisis : Sultai ou Abzan"
+  },
+  {
+   "kind": "other",
+   "text": "• Sultai — Whenever a counter is put on a creature you control, draw a card. This ability triggers only once each turn."
+  },
+  {
+   "kind": "other",
+   "text": "• Abzan — Whenever you attack, put a +1/+1 counter on target attacking creature. It gains menace until end of turn."
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a counter is put on a creature you control, draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "countersAdded",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "if": {
+    "selfIs": {
+     "chosenMode": "Sultai"
+    }
+   },
+   "turnLimit": 1
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you attack, put a +1/+1 counter on target attacking creature. It gains menace until end of turn.",
+   "on": {
+    "event": "attackersDeclared",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "target"
+    }
+   ],
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Menace"
+     }
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "attacking": 1
+   },
+   "duration": "eot",
+   "if": {
+    "selfIs": {
+     "chosenMode": "Abzan"
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

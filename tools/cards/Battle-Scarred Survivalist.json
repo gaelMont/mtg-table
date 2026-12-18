@@ -1,0 +1,47 @@
+{
+ "name": "Battle-Scarred Survivalist",
+ "cost": "{1}{B}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Klingon",
+  "Scout"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Menace (This creature can't be blocked except by two or more creatures.)\nWhenever another creature dies, put a +1/+1 counter on this creature. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Menace"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever another creature dies, put a +1/+1 counter on this creature. This ability triggers only once each turn.",
+   "on": {
+    "event": "dies",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "other": 1
+    }
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

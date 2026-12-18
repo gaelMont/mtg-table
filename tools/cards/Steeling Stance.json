@@ -1,0 +1,69 @@
+{
+ "name": "Steeling Stance",
+ "cost": "{1}{W}{W}",
+ "mv": 3,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Creatures you control get +1/+1 until end of turn.\nForecast — {W}, Reveal Steeling Stance from your hand: Target creature gets +1/+1 until end of turn. (Activate only during your upkeep and only once each turn.)",
+ "spell": {
+  "duration": "eot",
+  "parts": [
+   {
+    "layer": "7c",
+    "op": "modPT",
+    "p": 1,
+    "t": 1
+   }
+  ],
+  "affects": {
+   "all": 1,
+   "types": [
+    "Creature"
+   ],
+   "controller": "you"
+  }
+ },
+ "activations": [
+  {
+   "label": "{W}, révéler 1 carte(s) : Target creature gets +1/+1 until end of turn. (Activate only during yo",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 1,
+     "t": 1
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "mana": "{W}",
+   "extra": [
+    {
+     "kind": "reveal",
+     "n": 1,
+     "filter": {}
+    }
+   ],
+   "limit": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Creatures you control get +1/+1 until end of turn."
+  },
+  {
+   "kind": "activated",
+   "text": "{W}, révéler 1 carte(s): Target creature gets +1/+1 until end of turn. (Activate only during your upkeep and only once each turn.)"
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,52 @@
+{
+ "name": "Interface Ace",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Artifact",
+  "Creature"
+ ],
+ "sub": [
+  "Robot",
+  "Pilot"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 0,
+ "t": 4,
+ "oracle": "This creature saddles Mounts and crews Vehicles using its toughness rather than its power.\nWhenever this creature becomes tapped during your turn, untap it. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "This creature saddles Mounts and crews Vehicles using its toughness rather than its power.",
+   "rule": {
+    "type": "tapPowerValue",
+    "kinds": [
+     "crew",
+     "saddle"
+    ],
+    "value": "toughness",
+    "affects": {
+     "self": 1
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever this creature becomes tapped during your turn, untap it. This ability triggers only once each turn.",
+   "on": {
+    "event": "tapped",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "untap",
+     "to": "self"
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

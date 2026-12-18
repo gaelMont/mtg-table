@@ -1,0 +1,53 @@
+{
+ "name": "Dungeoneer's Pack",
+ "cost": "{3}",
+ "mv": 3,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "Dungeoneer's Pack enters tapped.\n{2}, {T}, Sacrifice Dungeoneer's Pack: You take the initiative, gain 3 life, draw a card, and create a Treasure token. Activate only as a sorcery. (A Treasure token is an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+ "activations": [
+  {
+   "label": "{2}{T}, sacrifier Dungeoneer's Pack : You take the initiative, gain 3 life, draw a card, and create a Treasu",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "initiative",
+     "who": "you"
+    },
+    {
+     "do": "gainLife",
+     "who": "you",
+     "n": 3
+    },
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    },
+    {
+     "do": "token",
+     "name": "tk:c_a_treasure_sac",
+     "n": 1
+    }
+   ],
+   "mana": "{2}",
+   "tap": 1,
+   "sacSelf": 1,
+   "sorcery": 1
+  }
+ ],
+ "etbTapped": 1,
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{2}{T}, sacrifier Dungeoneer's Pack: You take the initiative, gain 3 life, draw a card, and create a Treasure token. Activate only as a sorcery. (A Treasure token is an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")"
+  },
+  {
+   "kind": "other",
+   "text": "Dungeoneer's Pack enters tapped."
+  }
+ ],
+ "cov": "full"
+}

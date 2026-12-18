@@ -1,0 +1,55 @@
+{
+ "name": "Crawling Infestation",
+ "cost": "{2}{G}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "At the beginning of your upkeep, you may mill two cards. (You may put the top two cards of your library into your graveyard.)\nWhenever one or more creature cards are put into your graveyard from anywhere during your turn, create a 1/1 green Insect creature token. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your upkeep, you may mill two cards. (You may put the top two cards of your library into your graveyard.)",
+   "on": {
+    "event": "step",
+    "step": "upkeep",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "mill",
+     "who": "you",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more creature cards are put into your graveyard from anywhere during your turn, create a 1/1 green Insect creature token. This ability triggers only once each turn.",
+   "on": {
+    "event": "zoneMove",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "owner": "you",
+     "token": false
+    },
+    "to": "graveyard",
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:g_1_1_insect",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

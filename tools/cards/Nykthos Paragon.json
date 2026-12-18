@@ -1,0 +1,51 @@
+{
+ "name": "Nykthos Paragon",
+ "cost": "{4}{W}{W}",
+ "mv": 6,
+ "types": [
+  "Enchantment",
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Soldier"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 4,
+ "t": 6,
+ "oracle": "Whenever you gain life, you may put that many +1/+1 counters on each creature you control. Do this only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you gain life, you may put that many +1/+1 counters on each creature you control. Do this only once each turn.",
+   "on": {
+    "event": "gainLife",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": {
+      "evAmount": 1
+     },
+     "to": "affected"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 0: « Do this only once » avec « may »"
+ ]
+}

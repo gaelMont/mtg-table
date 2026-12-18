@@ -1,0 +1,60 @@
+{
+ "name": "Folk Hero",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Background"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Commander creatures you own have \"Whenever you cast a spell that shares a creature type with this creature, draw a card. This ability triggers only once each turn.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Commander creatures you own have \"Whenever you cast a spell that shares a creature type with this creature, draw a card. This ability triggers only once each turn.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "commander": 1,
+     "owner": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "triggered",
+       "text": "Whenever you cast a spell that shares a creature type with this creature, draw a card. This ability triggers only once each turn.",
+       "on": {
+        "event": "cast",
+        "who": "you",
+        "filter": {
+         "sharesCTSrc": 1
+        }
+       },
+       "do": [
+        {
+         "do": "draw",
+         "who": "you",
+         "n": 1
+        }
+       ],
+       "turnLimit": 1
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

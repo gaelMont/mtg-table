@@ -1,0 +1,58 @@
+{
+ "name": "A-Nadu, Winged Wisdom",
+ "cost": "{1}{G}{U}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Bird",
+  "Wizard"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "Flying\nWhenever a creature you control becomes the target of a spell or ability, reveal the top card of your library. If it's a land card, put it onto the battlefield. Otherwise, put it into your hand. This ability triggers only twice each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature you control becomes the target of a spell or ability, reveal the top card of your library. If it's a land card, put it onto the battlefield. Otherwise, put it into your hand. This ability triggers only twice each turn.",
+   "on": {
+    "event": "becomesTarget",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "dig",
+     "who": "you",
+     "n": 1,
+     "take": 99,
+     "dest": "battlefield",
+     "rest": "hand",
+     "filter": {
+      "types": [
+       "Land"
+      ]
+     }
+    }
+   ],
+   "turnLimit": 2
+  }
+ ],
+ "cov": "full"
+}

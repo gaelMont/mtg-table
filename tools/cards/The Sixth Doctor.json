@@ -1,0 +1,66 @@
+{
+ "name": "The Sixth Doctor",
+ "cost": "{4}{G}{U}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Time",
+  "Lord",
+  "Doctor"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Time Lord's Prerogative — Whenever you cast a historic spell, copy it, except the copy isn't legendary. This ability triggers only once each turn. (Artifacts, legendaries, and Sagas are historic. A copy of a permanent spell becomes a token.)",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Time Lord's Prerogative — Whenever you cast a historic spell, copy it, except the copy isn't legendary. This ability triggers only once each turn. (Artifacts, legendaries, and Sagas are historic. A copy of a permanent spell becomes a token.)",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "allOf": [
+      {
+       "any": [
+        {
+         "types": [
+          "Artifact"
+         ]
+        },
+        {
+         "supertypes": [
+          "Legendary"
+         ]
+        },
+        {
+         "subtypes": [
+          "Saga"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "copySpell",
+     "to": "eventSpell",
+     "n": 1,
+     "noNew": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

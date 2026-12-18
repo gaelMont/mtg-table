@@ -1,0 +1,95 @@
+{
+ "name": "Sand Scout",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Scout"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "When Sand Scout enters, if an opponent controls more lands than you, search your library for a Desert card, put it onto the battlefield tapped, then shuffle.\nWhenever one or more land cards are put into your graveyard from anywhere, create a 1/1 red, green, and white Sand Warrior creature token. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Sand Scout enters, if an opponent controls more lands than you, search your library for a Desert card, put it onto the battlefield tapped, then shuffle.",
+   "if": {
+    "cmp": [
+     {
+      "oppMax": [
+       "valid",
+       {
+        "types": [
+         "Land"
+        ],
+        "controller": "you"
+       }
+      ]
+     },
+     "GT",
+     {
+      "count": {
+       "types": [
+        "Land"
+       ],
+       "controller": "you"
+      }
+     }
+    ]
+   },
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "library"
+     ],
+     "who": "you",
+     "filter": {
+      "subtypes": [
+       "Desert"
+      ]
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": true,
+     "tapped": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more land cards are put into your graveyard from anywhere, create a 1/1 red, green, and white Sand Warrior creature token. This ability triggers only once each turn.",
+   "on": {
+    "event": "zoneMove",
+    "who": {
+     "types": [
+      "Land"
+     ],
+     "owner": "you",
+     "token": false
+    },
+    "to": "graveyard",
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:rgw_1_1_sand_warrior",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,61 @@
+{
+ "name": "MACH-1, Swooping Scoundrel",
+ "cost": "{1}{B}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Artifact",
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Villain"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 1,
+ "t": 3,
+ "oracle": "Flying\nWhen MACH-1 enters and whenever you gain life, surveil 1. This ability triggers only once each turn. (To surveil 1, look at the top card of your library. You may put it into your graveyard.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "When MACH-1 enters and whenever you gain life, surveil 1. This ability triggers only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "surveil",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "triggered",
+   "text": "When MACH-1 enters and whenever you gain life, surveil 1. This ability triggers only once each turn.",
+   "on": {
+    "event": "gainLife",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "surveil",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

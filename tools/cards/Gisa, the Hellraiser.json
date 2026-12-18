@@ -1,0 +1,84 @@
+{
+ "name": "Gisa, the Hellraiser",
+ "cost": "{3}{B}{B}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Warlock"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Ward—{2}, Pay 2 life.\nSkeletons and Zombies you control get +1/+1 and have menace.\nWhenever you commit a crime, create two tapped 2/2 blue and black Zombie Rogue creature tokens. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Ward (2 PayLife<2>)"
+  },
+  {
+   "kind": "static",
+   "text": "Skeletons and Zombies you control get +1/+1 and have menace.",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "any": [
+      {
+       "subtypes": [
+        "Zombie"
+       ],
+       "controller": "you"
+      },
+      {
+       "subtypes": [
+        "Skeleton"
+       ],
+       "controller": "you"
+      }
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Menace"
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you commit a crime, create two tapped 2/2 blue and black Zombie Rogue creature tokens. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+   "on": {
+    "event": "crime",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:ub_2_2_zombie_rogue",
+     "n": 2,
+     "tapped": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Junktown",
+ "mv": 0,
+ "types": [
+  "Land"
+ ],
+ "oracle": "{T}: Add {C}.\n{4}{R}, {T}, Sacrifice Junktown: Create three Junk tokens. (They're artifacts with \"{T}, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.\")",
+ "activations": [
+  {
+   "label": "{4}{R}{T}, sacrifier Junktown : Create three Junk tokens. (They're artifacts with \"{T}, Sacrifice this",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:c_a_junk_sac_exileplay",
+     "n": 3
+    }
+   ],
+   "mana": "{4}{R}",
+   "tap": 1,
+   "sacSelf": 1,
+   "sorcery": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "mana",
+   "text": "{T}: Add {C}."
+  },
+  {
+   "kind": "activated",
+   "text": "{4}{R}{T}, sacrifier Junktown: Create three Junk tokens. (They're artifacts with \"{T}, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.\")"
+  }
+ ],
+ "cov": "full"
+}

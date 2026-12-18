@@ -1,0 +1,60 @@
+{
+ "name": "Joel, Resolute Survivor",
+ "cost": "{3}{B}{G}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Survivor"
+ ],
+ "colors": [
+  "B",
+  "G"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Menace\nWhenever a creature token dies, put a +1/+1 counter on Joel and draw a card. This ability triggers only once each turn.\nPartner—Survivors (You can have two commanders if both have this ability.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Menace"
+  },
+  {
+   "kind": "keyword",
+   "name": "Partner Survivors"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature token dies, put a +1/+1 counter on Joel and draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "dies",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "token": true
+    }
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    },
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

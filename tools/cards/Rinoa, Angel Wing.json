@@ -1,0 +1,94 @@
+{
+ "name": "Rinoa, Angel Wing",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Rebel",
+  "Warlock"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "At the beginning of combat on your turn, creatures you control with flying get +1/+1 and gain vigilance until end of turn.\nWhenever one or more attacking creatures you control die, you may return one of them to the battlefield tapped under its owner's control with a flying counter on it. Do this only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "At the beginning of combat on your turn, creatures you control with flying get +1/+1 and gain vigilance until end of turn.",
+   "on": {
+    "event": "step",
+    "step": "bcombat",
+    "whose": "you"
+   },
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 1,
+     "t": 1
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Vigilance"
+     }
+    }
+   ],
+   "duration": "eot",
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "controller": "you",
+    "withKw": [
+     "Flying"
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more attacking creatures you control die, you may return one of them to the battlefield tapped under its owner's control with a flying counter on it. Do this only once each turn.",
+   "on": {
+    "event": "toGraveyard",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "attacking": 1,
+     "controller": "you"
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "graveyard"
+     ],
+     "who": "you",
+     "filter": {},
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": false,
+     "tapped": 1
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »"
+ ]
+}

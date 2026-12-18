@@ -1,0 +1,69 @@
+{
+ "name": "Hologram Stalker",
+ "cost": "{4}{G}{G}",
+ "mv": 6,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Hirogen",
+  "Warrior"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "When this creature enters, return target permanent card from your graveyard to your hand.\nWhenever a card leaves your graveyard, create a 3/3 colorless Illusion artifact creature token. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When this creature enters, return target permanent card from your graveyard to your hand.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "hand"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    },
+    "own": "you"
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a card leaves your graveyard, create a 3/3 colorless Illusion artifact creature token. This ability triggers only once each turn.",
+   "on": {
+    "event": "zoneMove",
+    "who": {
+     "owner": "you"
+    },
+    "to": "any",
+    "from": [
+     "graveyard"
+    ]
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_3_3_a_illusion",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

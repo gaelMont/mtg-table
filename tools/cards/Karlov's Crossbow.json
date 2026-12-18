@@ -1,0 +1,107 @@
+{
+ "name": "Karlov's Crossbow",
+ "cost": "{5}",
+ "mv": 5,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Whenever equipped creature attacks, sacrifice Karlov's Crossbow and destroy target creature an opponent controls.\nEquip {1}\nForecast — {0}, Reveal Karlov's Crossbow from your hand: For the remainder of the game, spells you cast named Karlov's Crossbow cost {1} less to cast. (Activate only during your upkeep and only once each turn.)",
+ "activations": [
+  {
+   "label": "Équiper {1} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{1}"
+  },
+  {
+   "label": "{0}, révéler 1 carte(s) : For the remainder of the game, spells you cast named Karlov's Crossbow",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "effect",
+     "name": "Emblem — Karlov's Crossbow",
+     "duration": "perm",
+     "statics": [
+      {
+       "kind": "static",
+       "text": "Spells you cast named Karlov's Crossbow cost {1} less to cast.",
+       "rule": {
+        "type": "costMod",
+        "delta": -1,
+        "amount": 1,
+        "spellOnly": true,
+        "activator": "you",
+        "filter": {
+         "name": "Karlov's Crossbow"
+        }
+       }
+      }
+     ],
+     "triggers": [],
+     "reps": []
+    }
+   ],
+   "mana": "{0}",
+   "extra": [
+    {
+     "kind": "reveal",
+     "n": 1,
+     "filter": {}
+    }
+   ],
+   "limit": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {1}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever equipped creature attacks, sacrifice Karlov's Crossbow and destroy target creature an opponent controls.",
+   "on": {
+    "event": "attacks",
+    "who": {
+     "attachedToSrc": 1
+    }
+   },
+   "do": [
+    {
+     "do": "sacrificeSelf"
+    },
+    {
+     "do": "destroy",
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "opp"
+   }
+  },
+  {
+   "kind": "activated",
+   "text": "{0}, révéler 1 carte(s): For the remainder of the game, spells you cast named Karlov's Crossbow cost {1} less to cast. (Activate only during your upkeep and only once each turn.)"
+  }
+ ],
+ "cov": "full"
+}

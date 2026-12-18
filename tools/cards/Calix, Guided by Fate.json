@@ -1,0 +1,107 @@
+{
+ "name": "Calix, Guided by Fate",
+ "cost": "{1}{G}{W}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Enchantment",
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Druid"
+ ],
+ "colors": [
+  "W",
+  "G"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Constellation — Whenever Calix, Guided by Fate or another enchantment you control enters, put a +1/+1 counter on target creature.\nWhenever Calix or an enchanted creature you control deals combat damage to a player, you may create a token that's a copy of a nonlegendary enchantment you control. Do this only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Constellation — Whenever Calix, Guided by Fate or another enchantment you control enters, put a +1/+1 counter on target creature.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "any": [
+      {
+       "self": 1
+      },
+      {
+       "types": [
+        "Enchantment"
+       ],
+       "controller": "you",
+       "other": 1
+      }
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Calix or an enchanted creature you control deals combat damage to a player, you may create a token that's a copy of a nonlegendary enchantment you control. Do this only once each turn.",
+   "on": {
+    "event": "damage",
+    "who": {
+     "any": [
+      {
+       "self": 1
+      },
+      {
+       "types": [
+        "Creature"
+       ],
+       "enchanted": 1,
+       "controller": "you"
+      }
+     ]
+    },
+    "to": "player",
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "pickObj",
+     "filter": {
+      "types": [
+       "Enchantment"
+      ],
+      "notSupertypes": [
+       "Legendary"
+      ],
+      "controller": "you"
+     },
+     "n": 1
+    },
+    {
+     "do": "copyToken",
+     "to": "chosen",
+     "n": 1
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »"
+ ]
+}

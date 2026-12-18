@@ -1,0 +1,75 @@
+{
+ "name": "Govern the Guildless",
+ "cost": "{5}{U}",
+ "mv": 6,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Gain control of target monocolored creature.\nForecast — {1}{U}, Reveal Govern the Guildless from your hand: Target creature becomes the color or colors of your choice until end of turn. (Activate only during your upkeep and only once each turn.)",
+ "spell": {
+  "duration": "perm",
+  "parts": [
+   {
+    "layer": "2",
+    "op": "setController",
+    "who": "caster"
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ],
+   "monocolor": 1
+  }
+ },
+ "activations": [
+  {
+   "label": "{1}{U}, révéler 1 carte(s) : Target creature becomes the color or colors of your choice until end o",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "5",
+     "op": "setColors",
+     "colors": [
+      "ChosenColor"
+     ]
+    }
+   ],
+   "actions": [
+    {
+     "do": "chooseParam",
+     "param": "chosenColor",
+     "kind": "color"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "mana": "{1}{U}",
+   "extra": [
+    {
+     "kind": "reveal",
+     "n": 1,
+     "filter": {}
+    }
+   ],
+   "limit": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Gain control of target monocolored creature."
+  },
+  {
+   "kind": "activated",
+   "text": "{1}{U}, révéler 1 carte(s): Target creature becomes the color or colors of your choice until end of turn. (Activate only during your upkeep and only once each turn.)"
+  }
+ ],
+ "cov": "full"
+}

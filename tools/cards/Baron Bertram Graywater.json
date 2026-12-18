@@ -1,0 +1,87 @@
+{
+ "name": "Baron Bertram Graywater",
+ "cost": "{2}{W}{B}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Vampire",
+  "Noble"
+ ],
+ "colors": [
+  "W",
+  "B"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "Whenever one or more tokens you control enter, create a 1/1 black Vampire Rogue creature token with lifelink. This ability triggers only once each turn.\n{1}{B}, Sacrifice another creature or artifact: Draw a card.",
+ "activations": [
+  {
+   "label": "{1}{B}, sacrifier 1 autre créature(s) ou autre artefact(s) : Draw a card.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "mana": "{1}{B}",
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 1,
+     "filter": {
+      "any": [
+       {
+        "types": [
+         "Creature"
+        ],
+        "other": 1
+       },
+       {
+        "types": [
+         "Artifact"
+        ],
+        "other": 1
+       }
+      ]
+     },
+     "desc": "another creature or artifact"
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more tokens you control enter, create a 1/1 black Vampire Rogue creature token with lifelink. This ability triggers only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "token": true,
+     "controller": "you"
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:b_1_1_vampire_rogue_lifelink",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "activated",
+   "text": "{1}{B}, sacrifier 1 autre créature(s) ou autre artefact(s): Draw a card."
+  }
+ ],
+ "cov": "full"
+}

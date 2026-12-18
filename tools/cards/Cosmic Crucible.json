@@ -1,0 +1,56 @@
+{
+ "name": "Cosmic Crucible",
+ "cost": "{4}{G}{U}",
+ "mv": 6,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "oracle": "At the beginning of your first main phase, add four mana in any combination of colors.\nWhenever you cast a noncreature spell, you may copy it. You may choose new targets for the copy. Do this only once each turn. (A copy of a permanent spell becomes a token.)",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your first main phase, add four mana in any combination of colors.",
+   "on": {
+    "event": "step",
+    "step": "main1",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "addMana",
+     "choice": "WUBRG",
+     "n": 4
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you cast a noncreature spell, you may copy it. You may choose new targets for the copy. Do this only once each turn. (A copy of a permanent spell becomes a token.)",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "notTypes": [
+      "Creature"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "copySpell",
+     "to": "eventSpell",
+     "n": 1
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »"
+ ]
+}

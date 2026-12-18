@@ -1,0 +1,60 @@
+{
+ "name": "Bandit's Haul",
+ "cost": "{3}",
+ "mv": 3,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "Whenever you commit a crime, put a loot counter on Bandit's Haul. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)\n{T}: Add one mana of any color.\n{2}, {T}, Remove two loot counters from Bandit's Haul: Draw a card.",
+ "activations": [
+  {
+   "label": "{2}{T}, retirer 2 marqueur(s) loot : Draw a card.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "mana": "{2}",
+   "tap": 1,
+   "extra": [
+    {
+     "kind": "removeCounter",
+     "n": 2,
+     "ctype": "loot"
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you commit a crime, put a loot counter on Bandit's Haul. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+   "on": {
+    "event": "crime",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "loot",
+     "n": 1,
+     "to": "self"
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "mana",
+   "text": "{T}: Add one mana of any color."
+  },
+  {
+   "kind": "activated",
+   "text": "{2}{T}, retirer 2 marqueur(s) loot: Draw a card."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,77 @@
+{
+ "name": "Varis, Silverymoon Ranger",
+ "cost": "{1}{G}{G}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Elf",
+  "Ranger"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Reach, ward {1}\nWhenever you cast a creature or planeswalker spell, venture into the dungeon. This ability triggers only once each turn. (To venture into the dungeon, enter the first room or advance to the next room.)\nWhenever you complete a dungeon, create a 2/2 green Wolf creature token.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Reach"
+  },
+  {
+   "kind": "keyword",
+   "name": "Ward {1}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you cast a creature or planeswalker spell, venture into the dungeon. This ability triggers only once each turn. (To venture into the dungeon, enter the first room or advance to the next room.)",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "any": [
+      {
+       "types": [
+        "Creature"
+       ]
+      },
+      {
+       "types": [
+        "Planeswalker"
+       ]
+      }
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "venture",
+     "who": "you"
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you complete a dungeon, create a 2/2 green Wolf creature token.",
+   "on": {
+    "event": "dungeonCompleted",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:g_2_2_wolf",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

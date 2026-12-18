@@ -1,0 +1,61 @@
+{
+ "name": "Deep Gnome Terramancer",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Gnome",
+  "Wizard"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Flash\nMold Earth — Whenever one or more lands enter under an opponent's control without being played, you may search your library for a Plains card, put it onto the battlefield tapped, then shuffle. Do this only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "triggered",
+   "text": "Mold Earth — Whenever one or more lands enter under an opponent's control without being played, you may search your library for a Plains card, put it onto the battlefield tapped, then shuffle. Do this only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "types": [
+      "Land"
+     ],
+     "controller": "opp"
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "library"
+     ],
+     "who": "you",
+     "filter": {
+      "subtypes": [
+       "Plains"
+      ]
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": true,
+     "tapped": 1
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "name": "Earth Kingdom General",
+ "cost": "{3}{G}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Soldier",
+  "Ally"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "When this creature enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)\nWhenever you put one or more +1/+1 counters on a creature, you may gain that much life. Do this only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When this creature enters, earthbend 2. (Target land you control becomes a 0/0 creature with haste that's still a land. Put two +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "earthbend",
+     "n": 2,
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Land"
+    ],
+    "controller": "you"
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you put one or more +1/+1 counters on a creature, you may gain that much life. Do this only once each turn.",
+   "on": {
+    "event": "countersAdded",
+    "who": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "ctype": "+1/+1",
+    "by": "you",
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "gainLife",
+     "who": "you",
+     "n": {
+      "evAmount": 1
+     }
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »"
+ ]
+}

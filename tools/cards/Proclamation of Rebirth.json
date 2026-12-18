@@ -1,0 +1,81 @@
+{
+ "name": "Proclamation of Rebirth",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Return up to three target creature cards with mana value 1 or less from your graveyard to the battlefield.\nForecast — {5}{W}, Reveal Proclamation of Rebirth from your hand: Return target creature card with mana value 1 or less from your graveyard to the battlefield. (Activate only during your upkeep and only once each turn.)",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "moveCard",
+    "dest": "battlefield"
+   }
+  ],
+  "target": {
+   "zone": [
+    "graveyard"
+   ],
+   "filter": {
+    "types": [
+     "Creature"
+    ],
+    "mvMax": 1
+   },
+   "own": "you"
+  },
+  "maxTargets": 3,
+  "minTargets": 0
+ },
+ "activations": [
+  {
+   "label": "{5}{W}, révéler 1 carte(s) : Return target creature card with mana value 1 or less from your gravey",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "mvMax": 1
+    },
+    "own": "you"
+   },
+   "mana": "{5}{W}",
+   "extra": [
+    {
+     "kind": "reveal",
+     "n": 1,
+     "filter": {}
+    }
+   ],
+   "limit": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Return up to three target creature cards with mana value 1 or less from your graveyard to the battlefield."
+  },
+  {
+   "kind": "activated",
+   "text": "{5}{W}, révéler 1 carte(s): Return target creature card with mana value 1 or less from your graveyard to the battlefield. (Activate only during your upkeep and only once each turn.)"
+  }
+ ],
+ "cov": "full"
+}

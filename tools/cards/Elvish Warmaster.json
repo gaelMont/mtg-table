@@ -1,0 +1,78 @@
+{
+ "name": "Elvish Warmaster",
+ "cost": "{1}{G}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elf",
+  "Warrior"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Whenever one or more other Elves you control enter, create a 1/1 green Elf Warrior creature token. This ability triggers only once each turn.\n{5}{G}{G}: Elves you control get +2/+2 and gain deathtouch until end of turn.",
+ "activations": [
+  {
+   "label": "{5}{G}{G} : Elves you control get +2/+2 and gain deathtouch until end of turn.",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 2,
+     "t": 2
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Deathtouch"
+     }
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "subtypes": [
+     "Elf"
+    ],
+    "controller": "you"
+   },
+   "mana": "{5}{G}{G}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more other Elves you control enter, create a 1/1 green Elf Warrior creature token. This ability triggers only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "subtypes": [
+      "Elf"
+     ],
+     "other": 1,
+     "controller": "you"
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:g_1_1_elf_warrior",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "activated",
+   "text": "{5}{G}{G}: Elves you control get +2/+2 and gain deathtouch until end of turn."
+  }
+ ],
+ "cov": "full"
+}

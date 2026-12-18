@@ -1,0 +1,56 @@
+{
+ "name": "Kingpin, Wilson Fisk",
+ "cost": "{3}{B}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Villain"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 3,
+ "t": 6,
+ "oracle": "Menace\nWhenever you sacrifice Kingpin or another creature, create two Treasure tokens. This ability triggers only once each turn. (They're artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Menace"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you sacrifice Kingpin or another creature, create two Treasure tokens. This ability triggers only once each turn. (They're artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+   "on": {
+    "event": "sacrificed",
+    "who": {
+     "any": [
+      {
+       "self": 1
+      },
+      {
+       "types": [
+        "Creature"
+       ],
+       "other": 1
+      }
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_a_treasure_sac",
+     "n": 2
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

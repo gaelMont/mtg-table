@@ -1,0 +1,53 @@
+{
+ "name": "Riveteers Ascendancy",
+ "cost": "{B}{R}{G}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "B",
+  "R",
+  "G"
+ ],
+ "oracle": "Whenever you sacrifice a creature, you may return target creature card with lesser mana value from your graveyard to the battlefield tapped. Do this only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you sacrifice a creature, you may return target creature card with lesser mana value from your graveyard to the battlefield tapped. Do this only once each turn.",
+   "on": {
+    "event": "sacrificed",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield",
+     "tapped": 1
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "mvX": "LT"
+    },
+    "own": "you"
+   },
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 0: « Do this only once » avec « may »"
+ ]
+}

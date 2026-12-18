@@ -1,0 +1,59 @@
+{
+ "name": "Skyscribing",
+ "cost": "{X}{U}{U}",
+ "mv": 2,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Each player draws X cards.\nForecast — {2}{U}, Reveal Skyscribing from your hand: Each player draws a card. (Activate only during your upkeep and only once each turn.)",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "draw",
+    "who": "all",
+    "n": {
+     "xPaid": 1
+    }
+   }
+  ]
+ },
+ "activations": [
+  {
+   "label": "{2}{U}, révéler 1 carte(s) : Each player draws a card. (Activate only during your upkeep and only o",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "draw",
+     "who": "all",
+     "n": 1
+    }
+   ],
+   "mana": "{2}{U}",
+   "extra": [
+    {
+     "kind": "reveal",
+     "n": 1,
+     "filter": {}
+    }
+   ],
+   "limit": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Each player draws X cards."
+  },
+  {
+   "kind": "activated",
+   "text": "{2}{U}, révéler 1 carte(s): Each player draws a card. (Activate only during your upkeep and only once each turn.)"
+  }
+ ],
+ "cov": "full"
+}

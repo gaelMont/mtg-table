@@ -1,0 +1,94 @@
+{
+ "name": "Niambi, Beloved Protector",
+ "cost": "{W}{U}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Cleric"
+ ],
+ "colors": [
+  "W",
+  "U"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Flash\nWhen Niambi, Beloved Protector enters, if you cast it, choose target nonlegendary creature card in your graveyard that was put there from the battlefield this turn. Return it to the battlefield. It perpetually gains \"Whenever this creature becomes the target of a spell or ability, draw a card. This ability triggers only once each turn.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Niambi, Beloved Protector enters, if you cast it, choose target nonlegendary creature card in your graveyard that was put there from the battlefield this turn. Return it to the battlefield. It perpetually gains \"Whenever this creature becomes the target of a spell or ability, draw a card. This ability triggers only once each turn.\"",
+   "on": {
+    "event": "etb",
+    "who": {
+     "castBy": "you",
+     "isSelf": 1
+    }
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield",
+     "remember": 1
+    },
+    {
+     "do": "parts",
+     "parts": [
+      {
+       "layer": "6",
+       "op": "addAbility",
+       "ability": {
+        "kind": "triggered",
+        "text": "Whenever this creature becomes the target of a spell or ability, draw a card. This ability triggers only once each turn.",
+        "on": {
+         "event": "becomesTarget",
+         "who": "self"
+        },
+        "do": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "turnLimit": 1
+       }
+      }
+     ],
+     "to": "affected",
+     "affects": {
+      "rememberedSel": 1
+     },
+     "duration": "eot"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "notSupertypes": [
+      "Legendary"
+     ],
+     "fromBFThisTurn": 1
+    },
+    "own": "you"
+   },
+   "duration": "eot",
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,57 @@
+{
+ "name": "Kwia Vigorbloom",
+ "cost": "{3}{G}{W}{W}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elder",
+  "Sphinx"
+ ],
+ "colors": [
+  "W",
+  "G"
+ ],
+ "p": 6,
+ "t": 6,
+ "oracle": "Flying, vigilance, lifelink, ward {2}\nWhenever you gain life, create a colorless artifact token named Lotus with \"{T}, Sacrifice this token: Add three mana of any one color.\" This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "keyword",
+   "name": "Lifelink"
+  },
+  {
+   "kind": "keyword",
+   "name": "Ward {2}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you gain life, create a colorless artifact token named Lotus with \"{T}, Sacrifice this token: Add three mana of any one color.\" This ability triggers only once each turn.",
+   "on": {
+    "event": "gainLife",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:lotus",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,48 @@
+{
+ "name": "Mikey & Leo, Chaos & Order",
+ "cost": "{G/W}{G/W}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Mutant",
+  "Ninja",
+  "Turtle"
+ ],
+ "colors": [
+  "W",
+  "G"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Whenever you put a counter on a creature you control, draw a card. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you put a counter on a creature you control, draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "countersAdded",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    },
+    "by": "you"
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

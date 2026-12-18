@@ -1,0 +1,52 @@
+{
+ "name": "Freestrider Lookout",
+ "cost": "{2}{G}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Rogue"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Reach\nWhenever you commit a crime, look at the top five cards of your library. You may put a land card from among them onto the battlefield tapped. Put the rest on the bottom of your library in a random order. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Reach"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you commit a crime, look at the top five cards of your library. You may put a land card from among them onto the battlefield tapped. Put the rest on the bottom of your library in a random order. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+   "on": {
+    "event": "crime",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "dig",
+     "who": "you",
+     "n": 5,
+     "take": 1,
+     "dest": "battlefield",
+     "rest": "bottom",
+     "randomRest": 1,
+     "tapped": 1,
+     "filter": {
+      "types": [
+       "Land"
+      ]
+     },
+     "upTo": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,85 @@
+{
+ "name": "The Odd Acorn Gang",
+ "cost": "{3}{B}{G}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Squirrel",
+  "Warrior"
+ ],
+ "colors": [
+  "B",
+  "G"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "Menace, trample, reach\nSquirrels you control have \"{T}: Target Squirrel gets +2/+2 and gains trample until end of turn. Activate only as a sorcery.\"\nWhenever one or more Squirrels you control deal combat damage to a player, draw a card.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Menace"
+  },
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "keyword",
+   "name": "Reach"
+  },
+  {
+   "kind": "static",
+   "text": "Squirrels you control have \"{T}: Target Squirrel gets +2/+2 and gains trample until end of turn. Activate only as a sorcery.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Squirrel"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Target Squirrel gets +2/+2 and gains trample until end of turn. Activate only as a sorcery."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more Squirrels you control deal combat damage to a player, draw a card.",
+   "on": {
+    "event": "damagedOnce",
+    "tgt": "player",
+    "srcWho": {
+     "subtypes": [
+      "Squirrel"
+     ],
+     "controller": "you"
+    },
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : ['abilities', 3, 'effect', 'parts', 0, 'ability']: capacité activée accordée avec limite"
+ ]
+}

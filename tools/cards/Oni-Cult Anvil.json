@@ -1,0 +1,73 @@
+{
+ "name": "Oni-Cult Anvil",
+ "cost": "{B}{R}",
+ "mv": 2,
+ "types": [
+  "Artifact"
+ ],
+ "colors": [
+  "B",
+  "R"
+ ],
+ "oracle": "Whenever one or more artifacts you control leave the battlefield during your turn, create a 1/1 colorless Construct artifact creature token. This ability triggers only once each turn.\n{T}, Sacrifice an artifact: Oni-Cult Anvil deals 1 damage to each opponent. You gain 1 life.",
+ "activations": [
+  {
+   "label": "{T}, sacrifier 1 artefact(s) : Oni-Cult Anvil deals 1 damage to each opponent.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "damagePlayer",
+     "who": "opps",
+     "n": 1
+    },
+    {
+     "do": "gainLife",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "tap": 1,
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 1,
+     "filter": {
+      "types": [
+       "Artifact"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more artifacts you control leave the battlefield during your turn, create a 1/1 colorless Construct artifact creature token. This ability triggers only once each turn.",
+   "on": {
+    "event": "leaves",
+    "who": {
+     "types": [
+      "Artifact"
+     ],
+     "controller": "you"
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_1_1_a_construct",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "activated",
+   "text": "{T}, sacrifier 1 artefact(s): Oni-Cult Anvil deals 1 damage to each opponent."
+  }
+ ],
+ "cov": "full"
+}

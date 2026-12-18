@@ -1,0 +1,76 @@
+{
+ "name": "Molten Lavamancer",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elemental",
+  "Warlock",
+  "Villain"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nWhenever a source you control deals noncombat damage to one or more of your opponents during your turn, you create a 1/1 red Elemental creature token. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Prowess"
+  },
+  {
+   "kind": "triggered",
+   "text": "Prowess : chaque fois que tu lances un sort non-créature, +1/+1 jusqu'à la fin du tour.",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "notTypes": [
+      "Creature"
+     ]
+    }
+   },
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 1,
+     "t": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a source you control deals noncombat damage to one or more of your opponents during your turn, you create a 1/1 red Elemental creature token. This ability triggers only once each turn.",
+   "on": {
+    "event": "damageOnce",
+    "who": {
+     "any": [
+      {
+       "controller": "you"
+      },
+      {
+       "subtypes": [
+        "Emblem"
+       ],
+       "controller": "you"
+      }
+     ]
+    },
+    "to": "player"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:r_1_1_elemental",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

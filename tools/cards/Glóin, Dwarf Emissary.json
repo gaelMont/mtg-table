@@ -1,0 +1,97 @@
+{
+ "name": "Glóin, Dwarf Emissary",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dwarf",
+  "Advisor"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Whenever you cast a historic spell, create a Treasure token. This ability triggers only once each turn. (Legendaries, artifacts, and Sagas are historic.)\n{T}, Sacrifice a Treasure: Goad target creature. (Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.)",
+ "activations": [
+  {
+   "label": "{T}, sacrifier 1 Treasure(s) : Goad target creature. (Until your next turn, that creature attacks eac",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "goad",
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "tap": 1,
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 1,
+     "filter": {
+      "subtypes": [
+       "Treasure"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you cast a historic spell, create a Treasure token. This ability triggers only once each turn. (Legendaries, artifacts, and Sagas are historic.)",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "allOf": [
+      {
+       "any": [
+        {
+         "types": [
+          "Artifact"
+         ]
+        },
+        {
+         "supertypes": [
+          "Legendary"
+         ]
+        },
+        {
+         "subtypes": [
+          "Saga"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_a_treasure_sac",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "activated",
+   "text": "{T}, sacrifier 1 Treasure(s): Goad target creature. (Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.)"
+  }
+ ],
+ "cov": "full"
+}

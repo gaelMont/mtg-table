@@ -1,0 +1,65 @@
+{
+ "name": "Baron Strucker, HYDRA Overlord",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Villain"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Villain spells you cast cost {1} less to cast.\nWhenever another Villain you control enters, you may have it connive. Do this only once each turn. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on that creature.)",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Villain spells you cast cost {1} less to cast.",
+   "rule": {
+    "type": "costMod",
+    "delta": -1,
+    "amount": 1,
+    "spellOnly": true,
+    "activator": "you",
+    "filter": {
+     "subtypes": [
+      "Villain"
+     ]
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever another Villain you control enters, you may have it connive. Do this only once each turn. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on that creature.)",
+   "on": {
+    "event": "etb",
+    "who": {
+     "subtypes": [
+      "Villain"
+     ],
+     "other": 1,
+     "controller": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "connive",
+     "to": "eventObj",
+     "n": 1
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »"
+ ]
+}

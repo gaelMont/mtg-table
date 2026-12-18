@@ -1,0 +1,48 @@
+{
+ "name": "Welcoming Vampire",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Vampire"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "Flying\nWhenever one or more other creatures you control with power 2 or less enter, draw a card. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more other creatures you control with power 2 or less enter, draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "pMax": 2,
+     "controller": "you",
+     "other": 1
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

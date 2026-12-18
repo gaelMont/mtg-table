@@ -1,0 +1,50 @@
+{
+ "name": "Chekov and McCoy",
+ "cost": "{3}{G}{U}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Pilot",
+  "Doctor"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Whenever you put one or more +1/+1 counters on Chekov and McCoy, you may draw that many cards. Do this only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you put one or more +1/+1 counters on Chekov and McCoy, you may draw that many cards. Do this only once each turn.",
+   "on": {
+    "event": "countersAdded",
+    "who": "self",
+    "ctype": "+1/+1",
+    "by": "you",
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": {
+      "evAmount": 1
+     }
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 0: « Do this only once » avec « may »"
+ ]
+}

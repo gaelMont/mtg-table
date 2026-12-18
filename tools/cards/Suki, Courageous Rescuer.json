@@ -1,0 +1,70 @@
+{
+ "name": "Suki, Courageous Rescuer",
+ "cost": "{1}{W}{W}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Warrior",
+  "Ally"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "Other creatures you control get +1/+0.\nWhenever another permanent you control leaves the battlefield during your turn, create a 1/1 white Ally creature token. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Other creatures you control get +1/+0.",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "other": 1,
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever another permanent you control leaves the battlefield during your turn, create a 1/1 while Ally creature token. This ability triggers only once each turn.",
+   "on": {
+    "event": "leaves",
+    "who": {
+     "controller": "you",
+     "other": 1,
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:w_1_1_ally",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,81 @@
+{
+ "name": "Duelist of the Mind",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Advisor"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": "*",
+ "t": 3,
+ "oracle": "Flying, vigilance\nDuelist of the Mind's power is equal to the number of cards you've drawn this turn.\nWhenever you commit a crime, you may draw a card. If you do, discard a card. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "static",
+   "text": "Duelist of the Mind's power is equal to the number of cards you've drawn this turn.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "7a",
+      "op": "setPT",
+      "p": {
+       "drawnTurn": 1
+      },
+      "t": null
+     }
+    ],
+    "cda": 1
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you commit a crime, you may draw a card. If you do, discard a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "crime",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "piocher 1 carte(s)",
+     "pc": {
+      "mana": "",
+      "extra": [
+       {
+        "kind": "draw",
+        "n": 1
+       }
+      ]
+     },
+     "then": [
+      {
+       "do": "discard",
+       "who": "you",
+       "n": 1,
+       "mode": "choose"
+      }
+     ]
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

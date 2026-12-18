@@ -1,0 +1,90 @@
+{
+ "name": "Pride of the Clouds",
+ "cost": "{W}{U}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elemental",
+  "Cat"
+ ],
+ "colors": [
+  "W",
+  "U"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Flying\nPride of the Clouds gets +1/+1 for each other creature with flying on the battlefield.\nForecast — {2}{W}{U}, Reveal Pride of the Clouds from your hand: Create a 1/1 white and blue Bird creature token with flying. (Activate only during your upkeep and only once each turn.)",
+ "activations": [
+  {
+   "label": "{2}{W}{U}, révéler 1 carte(s) : Create a 1/1 white and blue Bird creature token with flying. (Activate",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:wu_1_1_bird_flying",
+     "n": 1
+    }
+   ],
+   "mana": "{2}{W}{U}",
+   "extra": [
+    {
+     "kind": "reveal",
+     "n": 1,
+     "filter": {}
+    }
+   ],
+   "limit": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "static",
+   "text": "Pride of the Clouds gets +1/+1 for each other creature with flying on the battlefield.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": {
+       "count": {
+        "types": [
+         "Creature"
+        ],
+        "withKw": [
+         "Flying"
+        ],
+        "other": 1
+       }
+      },
+      "t": {
+       "count": {
+        "types": [
+         "Creature"
+        ],
+        "withKw": [
+         "Flying"
+        ],
+        "other": 1
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "activated",
+   "text": "{2}{W}{U}, révéler 1 carte(s): Create a 1/1 white and blue Bird creature token with flying. (Activate only during your upkeep and only once each turn.)"
+  }
+ ],
+ "cov": "full"
+}

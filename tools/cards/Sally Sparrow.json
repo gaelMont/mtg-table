@@ -1,0 +1,61 @@
+{
+ "name": "Sally Sparrow",
+ "cost": "{2}{W}{U}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Detective"
+ ],
+ "colors": [
+  "W",
+  "U"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "You may cast creature spells as though they had flash.\nWhenever one or more other creatures you control leave the battlefield, investigate. This ability triggers only once each turn. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "You may cast creature spells as though they had flash.",
+   "rule": {
+    "type": "castWithFlash",
+    "caster": "you",
+    "filter": {
+     "types": [
+      "Creature"
+     ]
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more other creatures you control leave the battlefield, investigate. This ability triggers only once each turn. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+   "on": {
+    "event": "leaves",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "you",
+     "other": 1
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_a_clue_draw",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

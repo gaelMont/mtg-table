@@ -1,0 +1,64 @@
+{
+ "name": "Dionus, Elvish Archdruid",
+ "cost": "{3}{G}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elf",
+  "Druid"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Elves you control have \"Whenever this creature becomes tapped during your turn, untap it and put a +1/+1 counter on it. This ability triggers only once each turn.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Elves you control have \"Whenever this creature becomes tapped during your turn, untap it and put a +1/+1 counter on it. This ability triggers only once each turn.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Elf"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "triggered",
+       "text": "Whenever this creature becomes tapped during your turn, untap it and put a +1/+1 counter on it. This ability triggers only once each turn.",
+       "on": {
+        "event": "tapped",
+        "who": "self"
+       },
+       "do": [
+        {
+         "do": "untap",
+         "to": "self"
+        },
+        {
+         "do": "counters",
+         "kind": "+1/+1",
+         "n": 1,
+         "to": "self"
+        }
+       ],
+       "turnLimit": 1
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

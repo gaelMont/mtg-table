@@ -1,0 +1,95 @@
+{
+ "name": "Moonstone Harbinger",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Bat",
+  "Warrior"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 1,
+ "t": 3,
+ "oracle": "Flying, deathtouch\nWhenever you gain or lose life during your turn, Bats you control get +1/+0 and gain deathtouch until end of turn. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Deathtouch"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you gain or lose life during your turn, Bats you control get +1/+0 and gain deathtouch until end of turn. This ability triggers only once each turn.",
+   "on": {
+    "event": "gainLife",
+    "who": "you"
+   },
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 1,
+     "t": 0
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Deathtouch"
+     }
+    }
+   ],
+   "duration": "eot",
+   "affects": {
+    "all": 1,
+    "subtypes": [
+     "Bat"
+    ],
+    "controller": "you"
+   },
+   "turnLimit": 1
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you gain or lose life during your turn, Bats you control get +1/+0 and gain deathtouch until end of turn. This ability triggers only once each turn.",
+   "on": {
+    "event": "loseLife",
+    "who": "you"
+   },
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 1,
+     "t": 0
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Deathtouch"
+     }
+    }
+   ],
+   "duration": "eot",
+   "affects": {
+    "all": 1,
+    "subtypes": [
+     "Bat"
+    ],
+    "controller": "you"
+   },
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,126 @@
+{
+ "name": "Caretaker's Talent",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Class"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "(Gain the next level as a sorcery to add its ability.)\nWhenever one or more tokens you control enter, draw a card. This ability triggers only once each turn.\n{W}: Level 2\nWhen this Class becomes level 2, create a token that's a copy of target token you control.\n{3}{W}: Level 3\nCreature tokens you control get +2/+2.",
+ "activations": [
+  {
+   "label": "Niveau 2 : {W} (107.16a)",
+   "mana": "{W}",
+   "extra": [],
+   "sorcery": 1,
+   "classLevel": 2,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "classLevel",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "label": "Niveau 3 : {3}{W} (107.16a)",
+   "mana": "{3}{W}",
+   "extra": [],
+   "sorcery": 1,
+   "classLevel": 3,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "classLevel",
+     "n": 3
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Class"
+  },
+  {
+   "kind": "triggered",
+   "text": "[Niveau 2] When this Class becomes level 2, create a token that's a copy of target token you control.",
+   "on": {
+    "event": "classLevel",
+    "who": "self",
+    "n": 2
+   },
+   "do": [
+    {
+     "do": "copyToken",
+     "to": "target",
+     "n": 1
+    }
+   ],
+   "target": {
+    "token": true,
+    "controller": "you",
+    "notTypes": [
+     "Instant",
+     "Sorcery"
+    ]
+   },
+   "reqLevel": 2
+  },
+  {
+   "kind": "static",
+   "text": "[Niveau 3] Creature tokens you control get +2/+2.",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "token": true,
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 2,
+      "t": 2
+     }
+    ]
+   },
+   "reqLevel": 3
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more tokens you control enter, draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "token": true,
+     "controller": "you",
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

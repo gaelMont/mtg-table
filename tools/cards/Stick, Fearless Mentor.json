@@ -1,0 +1,83 @@
+{
+ "name": "Stick, Fearless Mentor",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Monk",
+  "Hero"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 2,
+ "t": 1,
+ "oracle": "First strike\nWhenever a source you control deals damage to you, exile the top card of your library. You may play it until the end of your next turn. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "First strike"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a source you control deals damage to you, exile the top card of your library. You may play it until the end of your next turn. This ability triggers only once each turn.",
+   "on": {
+    "event": "damage",
+    "who": {
+     "any": [
+      {
+       "controller": "you"
+      },
+      {
+       "subtypes": [
+        "Emblem"
+       ],
+       "controller": "you"
+      }
+     ]
+    },
+    "to": "player",
+    "toYou": 1
+   },
+   "do": [
+    {
+     "do": "dig",
+     "who": "you",
+     "n": 1,
+     "take": 99,
+     "dest": "exile",
+     "rest": "bottom",
+     "remember": 1
+    },
+    {
+     "do": "effect",
+     "name": "Effet",
+     "duration": "eonext",
+     "statics": [
+      {
+       "kind": "static",
+       "text": "You may play that card until the end of your next turn.",
+       "rule": {
+        "type": "mayPlay",
+        "zone": "exile",
+        "remembered": 1,
+        "filter": {}
+       }
+      }
+     ],
+     "triggers": [],
+     "reps": [],
+     "remember": "moved"
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

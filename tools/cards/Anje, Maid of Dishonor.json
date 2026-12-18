@@ -1,0 +1,93 @@
+{
+ "name": "Anje, Maid of Dishonor",
+ "cost": "{2}{B}{R}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Vampire"
+ ],
+ "colors": [
+  "B",
+  "R"
+ ],
+ "p": 4,
+ "t": 5,
+ "oracle": "Whenever Anje, Maid of Dishonor and/or one or more other Vampires you control enter, create a Blood token. This ability triggers only once per turn. (It's an artifact with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")\n{2}, Sacrifice another creature or a Blood token: Each opponent loses 2 life and you gain 2 life.",
+ "activations": [
+  {
+   "label": "{2}, sacrifier 1 autre créature(s) ou jeton Blood(s) : Each opponent loses 2 life and you gain 2 life.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "loseLife",
+     "who": "opps",
+     "n": 2
+    },
+    {
+     "do": "gainLife",
+     "who": "you",
+     "n": 2
+    }
+   ],
+   "mana": "{2}",
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 1,
+     "filter": {
+      "any": [
+       {
+        "types": [
+         "Creature"
+        ],
+        "other": 1
+       },
+       {
+        "subtypes": [
+         "Blood"
+        ],
+        "token": true
+       }
+      ]
+     },
+     "desc": "another creature or a Blood token"
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever Anje, Maid of Dishonor and/or one or more other Vampires you control enter, create a Blood token. This ability triggers only once per turn. (It's an artifact with \"{1}, {T}, Discard a card, Sacrifice this token: Draw a card.\")",
+   "on": {
+    "event": "etb",
+    "who": {
+     "subtypes": [
+      "Vampire"
+     ],
+     "controller": "you"
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_a_blood_draw",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "activated",
+   "text": "{2}, sacrifier 1 autre créature(s) ou jeton Blood(s): Each opponent loses 2 life and you gain 2 life."
+  }
+ ],
+ "cov": "full"
+}

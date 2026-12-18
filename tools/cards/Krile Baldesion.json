@@ -1,0 +1,64 @@
+{
+ "name": "Krile Baldesion",
+ "cost": "{W}{U}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dwarf",
+  "Wizard"
+ ],
+ "colors": [
+  "W",
+  "U"
+ ],
+ "p": 2,
+ "t": 1,
+ "oracle": "Lifelink\nTrace Aether — Whenever you cast a noncreature spell, you may return target creature card with mana value equal to that spell's mana value from your graveyard to your hand. Do this only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Lifelink"
+  },
+  {
+   "kind": "triggered",
+   "text": "Trace Aether — Whenever you cast a noncreature spell, you may return target creature card with mana value equal to that spell's mana value from your graveyard to your hand. Do this only once each turn.",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "notTypes": [
+      "Creature"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "hand"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "mvX": "EQ"
+    },
+    "own": "you"
+   },
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »"
+ ]
+}

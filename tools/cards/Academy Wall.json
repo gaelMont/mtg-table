@@ -1,0 +1,71 @@
+{
+ "name": "Academy Wall",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Wall"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 0,
+ "t": 5,
+ "oracle": "Defender\nWhenever you cast an instant or sorcery spell, you may draw a card. If you do, discard a card. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Defender"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you cast an instant or sorcery spell, you may draw a card. If you do, discard a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "any": [
+      {
+       "types": [
+        "Instant"
+       ]
+      },
+      {
+       "types": [
+        "Sorcery"
+       ]
+      }
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "piocher 1 carte(s)",
+     "pc": {
+      "mana": "",
+      "extra": [
+       {
+        "kind": "draw",
+        "n": 1
+       }
+      ]
+     },
+     "then": [
+      {
+       "do": "discard",
+       "who": "you",
+       "n": 1,
+       "mode": "choose"
+      }
+     ]
+    }
+   ],
+   "may": 1,
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

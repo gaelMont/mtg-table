@@ -1,0 +1,69 @@
+{
+ "name": "Ingenious Smith",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Artificer"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "When Ingenious Smith enters, look at the top four cards of your library. You may reveal an artifact card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.\nWhenever one or more artifacts you control enter, put a +1/+1 counter on Ingenious Smith. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Ingenious Smith enters, look at the top four cards of your library. You may reveal an artifact card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "dig",
+     "who": "you",
+     "n": 4,
+     "take": 1,
+     "dest": "hand",
+     "rest": "bottom",
+     "randomRest": 1,
+     "filter": {
+      "types": [
+       "Artifact"
+      ]
+     },
+     "upTo": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more artifacts you control enter, put a +1/+1 counter on Ingenious Smith. This ability triggers only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "types": [
+      "Artifact"
+     ],
+     "controller": "you"
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

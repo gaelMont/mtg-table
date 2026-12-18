@@ -1,0 +1,46 @@
+{
+ "name": "Kishla Skimmer",
+ "cost": "{G}{U}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Bird",
+  "Scout"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Flying\nWhenever a card leaves your graveyard during your turn, draw a card. This ability triggers only once each turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a card leaves your graveyard during your turn, draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "zoneMove",
+    "who": {},
+    "to": "any",
+    "from": [
+     "graveyard"
+    ]
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}

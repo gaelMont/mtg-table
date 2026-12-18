@@ -1,0 +1,72 @@
+{
+ "name": "Enduring Innocence",
+ "cost": "{1}{W}{W}",
+ "mv": 3,
+ "types": [
+  "Enchantment",
+  "Creature"
+ ],
+ "sub": [
+  "Sheep",
+  "Glimmer"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 1,
+ "oracle": "Lifelink\nWhenever one or more other creatures you control with power 2 or less enter, draw a card. This ability triggers only once each turn.\nWhen Enduring Innocence dies, if it was a creature, return it to the battlefield under its owner's control. It's an enchantment. (It's not a creature.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Lifelink"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more other creatures you control with power 2 or less enter, draw a card. This ability triggers only once each turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "pMax": 2,
+     "controller": "you",
+     "other": 1
+    },
+    "batch": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "turnLimit": 1
+  },
+  {
+   "kind": "triggered",
+   "text": "When Enduring Innocence dies, if it was a creature, return it to the battlefield under its owner's control. It's an enchantment. (It's not a creature.)",
+   "on": {
+    "event": "dies",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "isSelf": 1
+    }
+   },
+   "do": [
+    {
+     "do": "moveEvent",
+     "from": [
+      "graveyard"
+     ],
+     "dest": "battlefield"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

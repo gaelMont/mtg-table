@@ -1,0 +1,37 @@
+{
+ "name": "Deepmuck Desperado",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Homarid",
+  "Mercenary"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "Whenever you commit a crime, each opponent mills three cards. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you commit a crime, each opponent mills three cards. This ability triggers only once each turn. (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)",
+   "on": {
+    "event": "crime",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "mill",
+     "who": "opps",
+     "n": 3
+    }
+   ],
+   "turnLimit": 1
+  }
+ ],
+ "cov": "full"
+}
