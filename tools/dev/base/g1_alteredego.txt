@@ -1,0 +1,3 @@
+ X=3 copie : Grizzly Bears 5/5 marqueurs 3
+ X=0 copie : Grizzly Bears 2/2 marqueurs 0
+ X=2 sans copie : rien

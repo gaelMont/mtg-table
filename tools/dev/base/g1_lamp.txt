@@ -1,0 +1,6 @@
+xMin 1
+effet cree 1
+avant Forest,Mountain,Swamp,Island,Plains
+apres Island,Plains,Carte inconnue,Carte inconnue,Carte inconnue main Forest bib - 1
+effets restants 0
+2e pioche normale, main 2

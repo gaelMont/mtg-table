@@ -1,0 +1,7 @@
+A 1 contre 0 : p2 a plus
+ pile 1
+ main p1  terrains p1 Archaeomancer's Map,Mountain
+B egalite : rien
+ pile 0
+C terrain de p1 : rien
+ pile 0

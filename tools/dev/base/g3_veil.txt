@@ -1,0 +1,6 @@
+avant : joueur/ours U:ciblable/ciblable B:ciblable/ciblable R:ciblable/ciblable
+sans sort bleu ou noir adverse : cartes piochées 0
+après : joueur/ours U:protégé/protégé B:protégé/protégé R:ciblable/ciblable
+permanent adverse ciblable
+sort noir adverse lancé ce tour : cartes piochées 1
+sort rouge adverse seul : cartes piochées 0

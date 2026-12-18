@@ -1,0 +1,11 @@
+cible choisie Divination
+sa Divination légale
+mon Éclair illégale
+son Grizzly (permanent) illégale
+question may
+après oui : pile Wrexial, the Risen Deep : déclenchement
+boucle active, cartes lançables : Divination, exil à la place : true
+sort lancé sur la pile Wrexial, the Risen Deep : déclenchement,Divination
+Divination dans le cimetière de p2 non
+Divination en exil oui
+cartes piochées 2

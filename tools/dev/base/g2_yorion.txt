@@ -1,0 +1,5 @@
+question pp Grizzly Bears/Sol Ring
+après exil p1 Forest,Yorion, Sky Nomad
+p2 inchangé Hill Giant
+delayed en attente oui
+après étape de fin p1 Forest,Grizzly Bears,Sol Ring,Yorion, Sky Nomad

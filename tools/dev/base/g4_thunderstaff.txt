@@ -1,0 +1,5 @@
+3 blessures de combat, dégagé : PV 18
+1 blessure de combat : PV 18
+3 blessures hors combat : PV 15
+3 blessures de combat, engagé : PV 12
+non préventibles, dégagé : PV 9

@@ -1,0 +1,7 @@
+sans Torbran : PV p2 18
+source rouge vers adversaire : PV p2 16
+source verte : PV p2 18
+source rouge vers soi : PV p1 18
+source rouge vers créature adverse : dégâts 3
+source rouge vers sa créature : dégâts 1
+source rouge adverse vers moi : PV p1 18

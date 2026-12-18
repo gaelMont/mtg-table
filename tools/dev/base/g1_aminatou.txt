@@ -1,0 +1,10 @@
+direction left
+ avant p1:Aminatou, the Fateshifter+Forest+Grizzly Bears ; p2:Island+Llanowar Elves ; p3:Sol Ring ; p4:
+ apres p1:Aminatou, the Fateshifter+Forest+Llanowar Elves ; p2:Island+Sol Ring ; p3: ; p4:Grizzly Bears
+direction right
+ avant p1:Aminatou, the Fateshifter+Forest+Grizzly Bears ; p2:Island+Llanowar Elves ; p3:Sol Ring ; p4:
+ apres p1:Aminatou, the Fateshifter+Forest ; p2:Grizzly Bears+Island ; p3:Llanowar Elves ; p4:Sol Ring
+-1 sur Grizzly Bears (2 marqueurs)
+ bf p1 Aminatou, the Fateshifter marqueurs 0 | Grizzly Bears marqueurs 0
++1
+ main 1  dessus bib Plains

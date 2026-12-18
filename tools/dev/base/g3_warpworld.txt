@@ -1,0 +1,11 @@
+avant p1 BF Forest,Forest,Soldat | bibl. 5 (Mountain,Lightning Bolt,Forest,Forest,Forest)
+avant p2 BF Grizzly Bears | bibl. 4 (Forest,Wrath of God,Doom Blade,Pacifism)
+après p1 BF Forest,Mountain | bibl. 5 (Forest,Forest,Forest,Forest,Lightning Bolt)
+après p2 BF Forest | bibl. 4 (Wrath of God,Doom Blade,Pacifism,Grizzly Bears)
+Warp World se résout. Toi met 3 permanent(s) dont il est propriétaire dans sa bibliothèque et la mélange (401.3). Adversaire met 1 permanent(s) dont il est propriétaire dans sa bibliothèque et la mélange (401.3). Toi révèle 3 carte(s) : Forest, Mountain, Lightning Bolt (701.20). Adversaire révèle 1 carte(s) : Forest (701.20). 2 carte(s) de la bibliothèque de Toi vont sur le champ de bataille. 1 carte(s) de la bibliothèque de Adversaire va sur le champ de bataille. 1 carte(s) de la bibliothèque de Toi va dans la bibliothèque. Le sort va au cimetière (608.2n).
+Aura seule avec une créature BF  | bibl. 2 (Grizzly Bears,Pacifism)
+Aura, créature et terrain BF Grizzly Bears,Pacifism>Grizzly Bears | bibl. 1 (Forest)
+Aura sans rien à enchanter BF  | bibl. 2 (Forest,Pacifism)
+Aura avec deux créatures (choix en attente) BF Forest,Grizzly Bears,Hill Giant | bibl. 1 (Pacifism)
+ question : Toi met Pacifism sur le champ de bataille : que va-t-elle enchanter (3 | Hill Giant (Toi) ; Grizzly Bears (Toi)
+ après le choix : BF Grizzly Bears,Hill Giant,Pacifism>Grizzly Bears | bibl. 1 (Forest)

@@ -1,0 +1,5 @@
+adversaire, Éclair (1) lançable ; Ours (2) interdit ; Hill Giant (4) interdit ; Wrath of God (4) interdit ; Ancestral Recall (1) lançable
+adversaire, Black Lotus (0) interdit
+contrôleur, Ours (2) lançable
+bloqueur adverse Ours (2) ne peut pas bloquer ; Elvish Mystic (1) peut bloquer
+bloqueur adverse Phyrexian Rager (3) peut bloquer

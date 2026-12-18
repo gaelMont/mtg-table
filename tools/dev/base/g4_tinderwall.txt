@@ -1,0 +1,6 @@
+avant : Grizzly Bears, Hill Giant, Mountain, Serra Angel, Tinder Wall
+cible : créature non bloquée par le mur : refusée, pile=0 | mur encore là : true
+cible : créature bloquée par le mur : activée, pile=1 | mur encore là : false
+après résolution : Grizzly Bears, Hill Giant(2), Mountain, Serra Angel
+Coût payé : Tinder Wall est sacrifié (701.21a). | Tinder Wall : {R}, sacrifier Tinder Wall : It deals 2 damage to target creature it's blocking. se résout. Tinder Wall inflige 2 à Hill Giant. La capacité cesse d'exister (608.2n).
+mana : mur encore là : false | réserve : [null,{"p1":{},"p2":{"R|":2}}]

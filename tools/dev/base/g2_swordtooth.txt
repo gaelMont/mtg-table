@@ -1,0 +1,4 @@
+sans bénédiction, attaque bloquée
+avec bénédiction, attaque libre
+blocage sans bénédiction 1
+terres supplémentaires 1

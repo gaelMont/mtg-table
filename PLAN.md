@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) :28 816 automatisées sur 32 659 (88,2 %), 1 569 partielles, 2 273 à la main (v0.51.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) :28 832 automatisées sur 32 659 (88,3 %), 1 562 partielles, 2 264 à la main (v0.52.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -165,6 +165,12 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Les 8 448 cartes restantes butent sur 2 997 manques différents. 2 457 de ces manques touchent trois cartes ou moins.
 - 7 593 cartes n'ont qu'un seul manque. Traiter les 30 manques les plus fréquents en débloquerait environ 1 200, les 100 premiers environ 2 600. Au-delà, c'est du cas par cas.
 - Certaines cartes comptées « automatisées » ne l'étaient pas vraiment : le traducteur ignorait un détail sans le signaler. Trois groupes trouvés et corrigés en v0.9.0 (restrictions d'activation, « ne peut attaquer que si le défenseur contrôle… », effets « jusqu'à ton prochain tour »). Il peut en rester d'autres.
+
+### Fait en v0.52.0
+
+- Cartes : Archaeomancer's Map, Aminatou, Altered Ego, Aladdin's Lamp, Yorion, Yidaro, Wrexial, Wayward Swordtooth, Warp World, Void Winnower, Veil of Summer, Torbran, Tinder Wall, Tiamat, Thunderstaff, Thryx.
+- Mécanismes : valeur de mana paire ou impaire, protection d'un joueur contre une couleur, rotation du contrôle entre joueurs, Auras mises en jeu sans être lancées qui choisissent leur hôte (303.4f-g), choix libre de permanents, cyclages comptés par nom, « prévenez » sans effet sur des blessures non prévenables, valeur de mana avec X sur la pile (202.3e).
+- Correction : les retours différés « au début de la prochaine étape » ne retrouvaient pas les cartes exilées, qui ne revenaient jamais.
 
 ### Fait en v0.51.0
 
