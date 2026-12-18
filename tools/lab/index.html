@@ -2648,6 +2648,7 @@ if(a.devoChosen){const c=syms[0];const nn=devotion(X,pid,[c]);syms.length=0;for(
  for(const [ct_,n_] of rd.ctr||[]){const pp=S.perms.find(x=>x.uid===u);if(pp){pp.counters[ct_]=(pp.counters[ct_]||0)+n_;logm(`${o.name} reçoit ${n_} marqueur(s) ${ct_}.`);}}
  if(rd.noUntap){const pp=S.perms.find(x=>x.uid===u);if(pp){pp.noUntapNext=true;pp.noUntapWhy='capacité de mana, 502.3';logm(`${o.name} ne se dégagera pas lors de la prochaine étape de dégagement de ${pname(pid)} (502.3).`);}}
  if(rd.draw){drawP(pid,rd.draw);logm(`${pname(pid)} pioche ${rd.draw} carte(s) (${o.name}).`);}
+ if(rd.delayed){/* capacité de mana qui crée une capacité différée (603.7) : « au début de l'entretien du prochain tour, pioche… » ; créée après la fin de l'étape en cours, elle se déclenche à la prochaine occurrence */const dl=rd.delayed;S.delayed.push({id:'d'+(S.nextId++),step:dl.step,whose:dl.whose||'each',controller:pid,text:dl.text,actions:clone(dl.then||[]),parts:[],remembered:[],name:o.name,turn:S.turn});logm(`Capacité déclenchée différée créée : « ${dl.text} » (603.7).`);}
  if(rd.sacSelf){const pp=S.perms.find(x=>x.uid===u);const X3=compute(S).X;if(pp&&(rd.sacSelf===1||cond(rd.sacSelf,X3,{src:u,controller:pid}))){removePerm(u,'gy',X3,{sac:1});logm(`${o.name} est sacrifié (effet de sa capacité de mana).`);}}
  if(mopt.paid&&mopt.L?.length)logm(`Coût payé pour ${o.name} : ${mopt.L.join(', ')}.`);
 }
