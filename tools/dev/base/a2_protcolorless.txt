@@ -1,0 +1,7 @@
+qualités après choix incolore colorless
+source incolore (artefact) protégée true
+source verte non protégée false
+qualités après choix rouge red
+source rouge true
+source incolore après choix rouge false
+choix proposés WUBRGC

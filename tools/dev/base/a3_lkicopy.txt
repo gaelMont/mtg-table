@@ -1,0 +1,11 @@
+Ours de p2 visé
+  p1 : Bello, Bard of the Brambles, Gilded Lotus, Grizzly Bears(jeton), Lightning Greaves, Rhystic Study, Smothering Tithe
+  p2 : Imprisoned in the Moon
+  p3 : Grizzly Bears(jeton)
+  p4 : Grizzly Bears(jeton)
+ours exilé true permanents hors p2 : 5 -> 8
+Jeton elfe de p3 visé
+  p1 : Bello, Bard of the Brambles, Gilded Lotus, Grizzly Bears(jeton), Lightning Greaves, Llanowar Elves(jeton), Rhystic Study, Smothering Tithe
+  p2 : Imprisoned in the Moon, Llanowar Elves(jeton)
+  p3 : Grizzly Bears(jeton)
+  p4 : Grizzly Bears(jeton), Llanowar Elves(jeton)

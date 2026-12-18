@@ -1,0 +1,8 @@
+avant p2 p2
+emblèmes Emblem — Dack Fayden / p1 / 1
+pile spell:Giant Growth | trigger:Emblem — Dack Fayden (effet) : déclenchement
+après sort ciblant l'ours p1 p2
+après résolution du sort p1
+pile (joueur) spell:Lava Spike
+-2 : Mana Vault p1 perm
++1 : bibliothèque 32 cimetière 2 main 0 0

@@ -1,0 +1,11 @@
++1 : main 0
+ main Swamp loyauté 10
+-3 +X/+X (3 Marais) : Bears 2/2 ->
+  5/5 loyauté 7
+ un 4e Marais arrive après :  5/5 (X fixé à la résolution)
+-3 -X/-X (4 Marais) : Colossal Dreadmaw 6/6 ->
+  2/2 loyauté 4
+-6 : emblème
+ emblèmes 1 loyauté 0
+ capacités de mana du Marais {T}: Add {B}. / {T}: Add {B}{B}{B}{B}.
+ réserve après le tap {B}×4

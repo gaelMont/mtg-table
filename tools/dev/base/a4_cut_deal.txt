@@ -1,0 +1,5 @@
+avant p1 main 0 bibliothèque 33 ; p2 main 0 bibliothèque 33
+l'adversaire pioche, tu pioches p1 main 1 bibliothèque 32 ; p2 main 1 bibliothèque 32
+bibliothèque adverse vide p1 main 1 bibliothèque 32 ; p2 main 1 bibliothèque 0
+personne ne pioche p1 main 1 bibliothèque 32 ; p2 main 1 bibliothèque 0
+3 joueurs, p3 sans bibliothèque p1 main 1 ; p2 main 2 ; p3 main 0

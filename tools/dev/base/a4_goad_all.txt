@@ -1,0 +1,2 @@
+avant - - -
+après (p1 provoque les créatures de p2, pas la sienne) - p1 p1

@@ -1,0 +1,5 @@
+réplique native : coûts 1 coût {U}{U}{U}
+  pile 3 copies 2
+jeton copie 1
+Donate : contrôleur p2
+Prey Upon : dégâts 6 2

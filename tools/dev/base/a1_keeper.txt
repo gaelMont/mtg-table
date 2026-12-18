@@ -1,0 +1,11 @@
+A egalite (1 contre 1)
+ pile 0
+ p1 Keeper of the Accord
+B plus de creatures
+ pile 1
+ p1 Keeper of the Accord,Soldier
+C plus de terrains
+ pile 1
+ p1 Keeper of the Accord,Plains(T),Soldier
+D tour de p1 : rien
+ pile 0

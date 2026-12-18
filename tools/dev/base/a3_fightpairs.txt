@@ -1,0 +1,14 @@
+avant
+  p1 : Bello, Bard of the Brambles 3/3, Llanowar Elves 1/1
+  p2 : Craw Wurm 6/4, Grizzly Bears 2/2
+  p3 : Hill Giant 3/3
+après (avant les actions d'état)
+  p1 : Bello, Bard of the Brambles 3/3, Llanowar Elves 1/1, Phyrexian Beast 4/4 (2 dégâts), Phyrexian Beast 4/4 (3 dégâts), Phyrexian Beast 4/4 (6 dégâts)
+  p2 : Craw Wurm 6/4 (4 dégâts), Grizzly Bears 2/2 (4 dégâts)
+  p3 : Hill Giant 3/3 (4 dégâts)
+après les actions d'état (704.5g)
+  p1 : Bello, Bard of the Brambles 3/3, Llanowar Elves 1/1, Phyrexian Beast 4/4 (2 dégâts), Phyrexian Beast 4/4 (3 dégâts)
+  p2 : rien
+  p3 : rien
+cimetières p2 Craw Wurm, Grizzly Bears | p3 Hill Giant
+pile 0

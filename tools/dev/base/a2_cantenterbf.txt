@@ -1,0 +1,9 @@
+créature du cimetière refusé
+cimetière contient encore Grizzly Bears true
+créature de la bibliothèque refusé
+bibliothèque contient encore Llanowar Elves true
+carte non créature du cimetière Giant Growth
+créature de la main Grizzly Bears
+sort lancé depuis le cimetière interdit true
+sort lancé depuis la bibliothèque interdit true
+sort lancé depuis la main refusé par la Cage false

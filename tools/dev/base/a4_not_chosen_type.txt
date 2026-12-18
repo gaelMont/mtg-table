@@ -1,0 +1,4 @@
+avant ours 2/2 ; elfe 1/1 ; geant 3/3 ; elfe2 1/1 ; change 1/1 ; change2 1/1
+question ["Choisis un type de créature cp:0.0"]
+après (type elf, casse ignorée) ours -1/-1 ; elfe 1/1 ; geant 0/0 ; elfe2 1/1 ; change 1/1 ; change2 1/1
+arrivée après résolution : non affectée (611.2c) 3/3

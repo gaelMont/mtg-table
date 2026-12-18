@@ -1,0 +1,15 @@
+avant : PV 20
+Lich arrive : PV 0 perdu false
+gain de 3 PV : PV 0 cartes piochées 3
+permanents Forest,Forest,Grizzly Bears,Grizzly Bears(jeton),Lich
+2 dégâts : pile 1 PV -2
+ après :  Forest,Forest,Grizzly Bears(jeton),Lich perdu false
+non-jetons restants 3
+dégâts > permanents non-jetons : perdu true
+0 PV sans Lich : perdu true
+0 PV avec Lich : perdu false
+10 poisons avec Lich : perdu true
+Lich détruit : pile 1
+ perdu true
+Lich's Tomb, 0 PV : perdu false
+Lich's Tomb, 10 poisons : perdu true

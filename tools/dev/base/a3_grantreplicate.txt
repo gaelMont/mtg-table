@@ -1,0 +1,11 @@
+avant le Djinn : aucun
+Djinn adverse : aucun
+Éphémère, Djinn à moi : replicate {U} (accordée)
+  coût pour 2 répliques : {U}{U}{U}
+  pile : 3 sorts dont 2 copies
+Réplique native + accordée : replicate {U} ; replicate {U} (accordée)
+  coût : {U}{U}{U}
+  pile : 3 sorts dont 2 copies
+Rituel à X : replicate {X}{G} (accordée)
+  coût avec X=2 et une réplique : {X}{G}{X}{G}
+Créature : aucun

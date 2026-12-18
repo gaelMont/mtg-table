@@ -1,0 +1,17 @@
+contrôleur initial p1
+égalité 20-20-20-20
+  pile vide
+  contrôleur p1
+p1 en tête 25-20-20-20
+  pile trigger:Ghazbán Ogre : déclenchement
+  contrôleur p1
+p2 en tête 25-30-20-20
+  pile trigger:Ghazbán Ogre : déclenchement
+  contrôleur p2
+p2 contrôle : entretien de p1
+  pile 0
+égalité en tête 40-40-20-20
+  contrôleur p2
+p1 en tête 41
+  contrôleur p1
+durée de l'effet perm

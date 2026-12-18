@@ -1,0 +1,10 @@
+adversaire 1 terre Lightning Bolt autorisé
+adversaire 1 terre Counterspell interdit : Lavinia, Azorius Renegade empêche de lan
+adversaire 1 terre Grizzly Bears autorisé
+adversaire 1 terre Wrath of God interdit : Lavinia, Azorius Renegade empêche de lan
+adversaire 2 terres Counterspell autorisé
+adversaire 4 terres Wrath of God autorisé
+Lavinia, son contrôleur, 0 terre Counterspell autorisé
+sort payé : pile 1
+sort gratuit : pile 2
+ après résolution : pile 0 cimetière p2 Lightning Bolt
