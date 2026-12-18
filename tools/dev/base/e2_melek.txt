@@ -1,0 +1,5 @@
+depuis la bibliothèque, pile : Lightning Bolt,Melek, Izzet Paragon : déclenchement
+après le déclencheur, PV p2 : 20 pile : Lightning Bolt,Lightning Bolt (copie)(copie)
+après la copie, PV p2 : 17 pile : Lightning Bolt
+après le sort, PV p2 : 14 pile : vide
+depuis la main, pile : Lightning Bolt

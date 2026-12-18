@@ -1,0 +1,5 @@
+A non suspendue : refusée
+B suspendue (3) : valide
+ marqueurs temps : 2 | terrain sacrifié : true
+C dernier marqueur : temps 0 | lancable gratuitement true
+D carte exilée non suspendue : refusée

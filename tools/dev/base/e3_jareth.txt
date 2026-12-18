@@ -1,0 +1,7 @@
+au repos 4/7
+après avoir bloqué 11/14
+protection avant aucune
+protection après choix vert green
+source verte true
+source rouge false
+coût et ciblage {W} false chooseParam,grantProt

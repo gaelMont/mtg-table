@@ -1,0 +1,8 @@
+exil : p1 Grizzly Bears p2 Counterspell
+permissions : Ours oui (PV) Contresort oui (PV)
+coût affiché : null PV avant 20
+après lancement : PV p1 18 pile 1
+autre carte encore jouable : non
+permissions : Montagne oui (PV) Ours oui (PV)
+terrain joué : PV 20 sur le champ 1
+autre carte encore jouable : non

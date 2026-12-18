@@ -1,0 +1,3 @@
+avant face cachée 0 ; 2/2 0 ; Infiltrator sur le champ 1 ; bibliothèque 2 ; exil 0
+après le déclencheur face cachée 2 ; 2/2 2 ; Infiltrator sur le champ 0 ; bibliothèque 1 ; exil 0
+sans Infiltrator (quitté avant) face cachée 1 ; 2/2 1 ; Infiltrator sur le champ 0 ; bibliothèque 1 ; exil 0

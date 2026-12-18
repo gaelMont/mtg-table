@@ -1,0 +1,5 @@
+non bloqué : PV p2 1
+ après les dégâts de combat : PV p2 1
+bloqué : PV p2 20
+ après les dégâts de combat : PV p2 20
+attaque à deux autorisée ? non

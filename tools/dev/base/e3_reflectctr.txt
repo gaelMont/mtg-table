@@ -1,0 +1,5 @@
+sans marqueur, choix U engagé Ux1
+sans marqueur, sans choix choix 
+avec marqueurs, choix G engagé Gx3
+avec marqueurs, sans choix choix 
+types possibles UGC

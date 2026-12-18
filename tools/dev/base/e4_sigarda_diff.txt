@@ -1,0 +1,8 @@
+A fin de tour, effet adverse (fate sac)
+  p1:Grizzly Bears, p1:Sigarda, Host of Herons
+B meme chose, sacrificeRem
+  p1:Grizzly Bears, p1:Sigarda, Host of Herons
+C effet de p1 lui-meme (fate sac)
+  p1:Sigarda, Host of Herons
+D sans Sigarda, effet adverse
+  

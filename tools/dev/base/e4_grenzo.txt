@@ -1,0 +1,9 @@
+force de Grenzo : 4
+A creature de force 2 (<= 4)
+  Grizzly Bears : champ 1 cimetière 0
+B creature de force 4 (= 4)
+  Serra Angel : champ 1 cimetière 0
+C creature de force 6 (> 4)
+  Craw Wurm : champ 0 cimetière 1
+D non creature
+  Forest : champ 0 cimetière 1

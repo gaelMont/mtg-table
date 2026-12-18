@@ -1,0 +1,5 @@
+3 blessures : PV 20 marqueurs 1
+5 blessures : PV 20 marqueurs 2
+blessures à l'adversaire : PV p2 18 marqueurs 2
+8 marqueurs : en jeu true marqueurs 8
+9e marqueur : en jeu false PV 20 perdu true

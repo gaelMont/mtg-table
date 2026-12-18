@@ -1,0 +1,5 @@
+avant Air Elemental:p2 Grizzly Bears:p1 Hill Giant:p1 Llanowar Elves:p2 Serra Angel:p2 Sol Ring:p1 Wayfarer's Bauble:p2
+après (p2 choisit Air Elemental) Air Elemental:p1 Grizzly Bears:p1 Hill Giant:p2 Llanowar Elves:p2 Serra Angel:p2 Sol Ring:p2 Wayfarer's Bauble:p1
+second Juxtapose, sans égalité : rééchange Air Elemental:p2 Grizzly Bears:p1 Hill Giant:p2 Llanowar Elves:p2 Serra Angel:p1 Sol Ring:p1 Wayfarer's Bauble:p2
+en se ciblant soi-même : rien Air Elemental:p2 Grizzly Bears:p1 Hill Giant:p2 Llanowar Elves:p2 Serra Angel:p1 Sol Ring:p1 Wayfarer's Bauble:p2
+sans artefact adverse : créatures seules Air Elemental:p1 Grizzly Bears:p1 Hill Giant:p2 Llanowar Elves:p2 Serra Angel:p2 Sol Ring:p1
