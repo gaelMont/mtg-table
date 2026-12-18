@@ -1,0 +1,3 @@
+Grizzly (pas un Gobelin) bloqué p1: Grizzly Bears,Ib Halfheart, Goblin Tactician,Mogg Fanatic | p2: Hill Giant(0),Wall of Omens(0) | cimetière p1: 
+Mogg Fanatic bloqué par deux créatures p1: Grizzly Bears,Ib Halfheart, Goblin Tactician | p2: Hill Giant(4),Wall of Omens(4) | cimetière p1: Mogg Fanatic
+Ib lui-même bloqué (pas un autre Gobelin) p1: Grizzly Bears,Ib Halfheart, Goblin Tactician | p2: Hill Giant(4),Wall of Omens(4) | cimetière p1: Mogg Fanatic
