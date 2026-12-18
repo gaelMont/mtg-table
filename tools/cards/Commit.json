@@ -1,0 +1,95 @@
+{
+ "name": "Commit",
+ "cost": "{3}{U}",
+ "mv": 4,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Put target spell or nonland permanent into its owner's library second from the top.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "counterTarget",
+    "dest": "library",
+    "notCounter": 1,
+    "pos": 1
+   },
+   {
+    "do": "library",
+    "to": "target",
+    "pos": 1
+   }
+  ],
+  "target": {
+   "notTypes": [
+    "Instant",
+    "Land",
+    "Sorcery"
+   ],
+   "stackOr": {
+    "stack": 1,
+    "kinds": [
+     "spell"
+    ]
+   }
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Put target spell or nonland permanent into its owner's library second from the top."
+  }
+ ],
+ "back": {
+  "name": "Memory",
+  "cost": "{4}{U}{U}",
+  "mv": 6,
+  "types": [
+   "Sorcery"
+  ],
+  "colors": [
+   "U"
+  ],
+  "aftermath": 1,
+  "spell": {
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "zoneAll",
+     "from": [
+      "hand",
+      "graveyard"
+     ],
+     "who": "all",
+     "filter": {},
+     "dest": "library",
+     "pos": "top",
+     "shuffle": 1
+    },
+    {
+     "do": "draw",
+     "who": "all",
+     "n": 7
+    }
+   ]
+  },
+  "abilities": [
+   {
+    "kind": "keyword",
+    "name": "Aftermath"
+   },
+   {
+    "kind": "other",
+    "text": "Each player shuffles their graveyard and hand into their library, then draws seven cards."
+   }
+  ]
+ },
+ "altMode": "Split",
+ "cov": "full"
+}

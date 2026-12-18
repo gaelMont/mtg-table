@@ -1,0 +1,39 @@
+{
+ "name": "Cloud Key",
+ "cost": "{3}",
+ "mv": 3,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "As Cloud Key enters, choose artifact, creature, enchantment, instant, or sorcery.\nSpells you cast of the chosen type cost {1} less to cast.",
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Choix à l'arrivée"
+  },
+  {
+   "kind": "static",
+   "text": "Spells you cast of the chosen type cost {1} less to cast.",
+   "rule": {
+    "type": "costMod",
+    "delta": -1,
+    "amount": 1,
+    "spellOnly": true,
+    "activator": "you",
+    "filter": {
+     "chosenCardType": 1
+    }
+   }
+  }
+ ],
+ "cov": "full",
+ "etbChoose": {
+  "cardType": [
+   "Artifact",
+   "Creature",
+   "Enchantment",
+   "Instant",
+   "Sorcery"
+  ]
+ }
+}
