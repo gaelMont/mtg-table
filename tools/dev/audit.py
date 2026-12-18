@@ -47,7 +47,33 @@ def kwbase(n):
     n=re.split(r'\s*[{:]|\s+(?=\d)',n)[0].strip()
     w=n.split(' ')[0]
     return w if w in PARAMW else n
+# Liste blanche : mots-clés Forge que le moteur ne cite pas, mais dont l'effet est réalisé autrement. Chaque ligne :
+# (regex du nom complet, sous-chaîne que le moteur doit contenir pour que l'exception reste valable (ou None), raison).
+KW_WL=[
+ (r'TypeCycling.*',None,"faux positif : le cyclage de type est déjà une activation depuis la main (zoneActs avec cycling:1, 702.29e)"),
+ (r'Job select',None,"faux positif : la capacité est traduite en déclencheur tokenAttach (702.182a)"),
+ (r'Sunburst',None,"faux positif : etbCounters {converge:1} compte les couleurs de mana dépensées (702.44a)"),
+ (r'Modular Sunburst',None,"données : etbCounters converge + déclencheur « modular » (702.43a, 702.44a), voir tools/dev/u2.py"),
+ (r'Mobilize.*',None,"faux positif : déclencheur d'attaque avec jetons engagés et attaquants sacrifiés à la fin du tour (702.181a)"),
+ (r'Read ahead',None,"faux positif : etbChoose {readAhead} + déclencheurs de chapitres (702.155a)"),
+ (r'Reinforce.*',None,"faux positif : zoneActs depuis la main (défausse + marqueurs), X compris via u2.py (702.77a)"),
+ (r'Web-slinging.*',None,"faux positif : way webslinging (coût + renvoi d'une créature engagée, 702.188a)"),
+ (r'Landwalk of chosen type',None,"faux positif : nameTpl {type}walk à partir du type choisi (702.14a)"),
+ (r'Escape .*ExileFromGrave.*',None,"faux positif : way escape depuis le cimetière avec exil de cartes (702.138a)"),
+ (r'Evoke ExileFromHand.*',None,"faux positif : way evoke avec coût supplémentaire exileHand (702.74a)"),
+ (r'Unearth PayEnergy<\d+>',None,"faux positif : zoneActs d'exhumation avec coût d'énergie (702.84a)"),
+ (r'Replicate PayEnergy<\d+>',None,"faux positif : repCosts avec coût d'énergie (702.56a)"),
+ (r'Partner( Friends forever)?',None,"faux positif : règle de construction de deck (702.124), sans effet en cours de partie"),
+ (r'Companion .*',None,"faux positif : règle de pré-partie hors jeu (702.139), l'effet en jeu est déjà dans la fiche"),
+ (r'Partner with .+','Partner with (.+)',"engagé : déclencheur générique d'arrivée dans kwTrigs (702.124j)"),
+ (r'Cumulative upkeep (S|PayLife<\d+>|Sac<\d+/[^>]+>|Draw<\d+/You>|Discard<\d+/Card>|GainLife<\d+/Player\.Opponent>|AddMana<\d+/[WUBRGC]>)','Cumulative upkeep (.+)',"engagé : kwTrigs + unlessPay perCounter/scaleCost (702.24a), seulement les coûts que payCostNow sait payer"),
+ (r'MustBeBlockedBy.*','MustBeBlockedBy',"engagé : contrôle des blocs dans blockIssues (509.1c)"),
+ (r'Flashback Sac<.*','flashback Sac<',"engagé : coût de sacrifice du flashback dans xCosts (702.34a)"),
+]
+def kw_wl(b):
+    return any(re.fullmatch(r,b) and (sub is None or sub in eng) for r,sub,_ in KW_WL)
 def kw_known(b):
+    if kw_wl(b): return True
     if b.startswith('HIDDEN'):  # normalisés au chargement (registerCard) si la phrase figure dans le moteur
         ph=b[6:].strip().rstrip('.').replace('CARDNAME','')
         return len(ph)>8 and ph.lower()[:30] in ENGL

@@ -1,0 +1,70 @@
+{
+ "name": "Swell of Courage",
+ "cost": "{3}{W}{W}",
+ "mv": 5,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Creatures you control get +2/+2 until end of turn.\nReinforce X—{X}{W}{W} ({X}{W}{W}, Discard this card: Put X +1/+1 counters on target creature.)",
+ "spell": {
+  "duration": "eot",
+  "parts": [
+   {
+    "layer": "7c",
+    "op": "modPT",
+    "p": 2,
+    "t": 2
+   }
+  ],
+  "affects": {
+   "all": 1,
+   "types": [
+    "Creature"
+   ],
+   "controller": "you"
+  }
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Reinforce {X}"
+  },
+  {
+   "kind": "other",
+   "text": "Creatures you control get +2/+2 until end of turn."
+  }
+ ],
+ "cov": "full",
+ "zoneActs": [
+  {
+   "zone": "hand",
+   "label": "Renfort X {X}{W}{W}, défausser cette carte : met X marqueurs +1/+1 sur une créature ciblée (702.77a)",
+   "mana": "{X}{W}{W}",
+   "extra": [
+    {
+     "kind": "discardSelf"
+    }
+   ],
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": {
+      "xPaid": 1
+     },
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   }
+  }
+ ]
+}

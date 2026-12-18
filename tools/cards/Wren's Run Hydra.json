@@ -1,0 +1,66 @@
+{
+ "name": "Wren's Run Hydra",
+ "cost": "{X}{G}",
+ "mv": 1,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Hydra"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 0,
+ "t": 0,
+ "oracle": "Reach\nWren's Run Hydra enters with X +1/+1 counters on it.\nReinforce X—{X}{G}{G} ({X}{G}{G}, Discard this card: Put X +1/+1 counters on target creature.)",
+ "etbCounters": {
+  "+1/+1": {
+   "xPaid": 1
+  }
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Reach"
+  },
+  {
+   "kind": "keyword",
+   "name": "Reinforce {X}"
+  },
+  {
+   "kind": "other",
+   "text": "Arrive avec des marqueurs (P1P1:X)"
+  }
+ ],
+ "cov": "full",
+ "zoneActs": [
+  {
+   "zone": "hand",
+   "label": "Renfort X {X}{G}{G}, défausser cette carte : met X marqueurs +1/+1 sur une créature ciblée (702.77a)",
+   "mana": "{X}{G}{G}",
+   "extra": [
+    {
+     "kind": "discardSelf"
+    }
+   ],
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": {
+      "xPaid": 1
+     },
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   }
+  }
+ ]
+}

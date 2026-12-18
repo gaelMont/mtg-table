@@ -1,0 +1,28 @@
+{
+ "name": "Jötun Grunt",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Giant",
+  "Soldier"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Cumulative upkeep—Put two cards from a single graveyard on the bottom of their owner's library. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Cumulative upkeep PutCardToLibFromSameGrave<2/-1/Card>"
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "entretien cumulatif « PutCardToLibFromSameGrave<2/-1/Card> » : coût non automatisé, à payer à la main (702.24a)"
+ ]
+}

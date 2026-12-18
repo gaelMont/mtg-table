@@ -1,0 +1,57 @@
+{
+ "name": "Avenger of the Fallen",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Warrior"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "Deathtouch\nMobilize X, where X is the number of creature cards in your graveyard. (Whenever this creature attacks, create X tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Deathtouch"
+  },
+  {
+   "kind": "keyword",
+   "name": "Mobilize {X}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Mobilisation X : chaque fois que cette créature attaque, crée X jetons 1/1 rouges Guerrier, engagés et attaquants, X étant le nombre de cartes de créature dans ton cimetière ; sacrifie-les au début de la prochaine étape de fin (702.181a).",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:r_1_1_warrior",
+     "n": {
+      "zoneCountF": [
+       "you",
+       "graveyard",
+       {
+        "types": [
+         "Creature"
+        ]
+       }
+      ]
+     },
+     "tapped": 1,
+     "attacking": "choose",
+     "atEot": "sac"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

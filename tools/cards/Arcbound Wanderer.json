@@ -1,0 +1,47 @@
+{
+ "name": "Arcbound Wanderer",
+ "cost": "{6}",
+ "mv": 6,
+ "types": [
+  "Artifact",
+  "Creature"
+ ],
+ "sub": [
+  "Golem"
+ ],
+ "p": 0,
+ "t": 0,
+ "oracle": "Modular—Sunburst (This creature enters with a +1/+1 counter on it for each color of mana spent to cast it. When it dies, you may put its +1/+1 counters on target artifact creature.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Modular Sunburst"
+  },
+  {
+   "kind": "triggered",
+   "text": "Modulaire 1 : quand ce permanent meurt, tu peux mettre ses marqueurs +1/+1 sur un artefact-créature ciblé (702.43a).",
+   "on": {
+    "event": "dies",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "modular"
+    }
+   ],
+   "target": {
+    "types": [
+     "Artifact",
+     "Creature"
+    ]
+   },
+   "may": 1
+  }
+ ],
+ "cov": "full",
+ "etbCounters": {
+  "+1/+1": {
+   "converge": 1
+  }
+ }
+}

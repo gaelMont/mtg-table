@@ -1,0 +1,31 @@
+{
+ "name": "Sheltering Ancient",
+ "cost": "{1}{G}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Treefolk"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "Trample\nCumulative upkeep—Put a +1/+1 counter on a creature an opponent controls. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "keyword",
+   "name": "Cumulative upkeep AddCounter<1/P1P1/Creature.OppCtrl/creature an opponent controls>"
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "entretien cumulatif « AddCounter<1/P1P1/Creature.OppCtrl/creature an opponent controls> » : coût non automatisé, à payer à la main (702.24a)"
+ ]
+}
