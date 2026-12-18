@@ -90,10 +90,19 @@ KW_OK={'Devoid':'couleurs déjà vides dans la fiche (702.114a)','Teamwork':'co�
  'For Mirrodin':"déclencheur d'arrivée avec jeton Rebelle attaché dans la fiche (702.163a)",'Beam me up':'voie de lancement « beamup » dans ways (702.196a)',
  'Ingest':'déclencheur de dégâts de combat exileTopDamaged dans la fiche (702.115a)'}
 KW_OK_PRE={'Morph ':'coût de mue traduit dans ways[].turnUp (702.37)','Replicate ':'coût de réplique traduit dans repCosts (702.56a)','Buyback ':'coût de rachat traduit dans optCosts (702.27a)'}
+# Liste blanche des mots-clés « inconnus » du moteur mais réalisés autrement (vérifié sur les fiches, voir tools/dev/u3_partial.py pour les cas lourds).
+KW_OK_RE=re.compile(r"""^(?:
+ Partner\b.*|Choose[ ]a[ ]Background|Companion[ ]Special                          # ne jouent qu'à la construction du deck (702.124, 702.139, 702.140) : rien à automatiser en partie
+ |Escape\b.*|Living[ ]Weapon|Extort|Scavenge\b.*|Graft\b.*|Ravenous|Recover\b.*       # traduits dans la fiche : ways escape, action livingWeapon/extortDrain, zoneActs, déclencheur moveOneCounter, etbCounters xPaid, déclencheur payToDo
+ |(?:Buyback|Echo|Evoke|Flashback|Morph|Replicate|Escalate|Entwine|Squad|Warp)\b.*<.*   # variantes à coût non mana : coûts traduits en optCosts/repCosts/ways (turnUp, extra) ou lus par payCostNow (Discard<>, Sac<>)
+ |Soulshift[ ]N|Poisonous\b.*                                                    # kwTrigs du moteur (702.46a, 702.70a)
+ |Landwalk[: ].+|Hexproof[ ][A-Za-z.]+                                            # canBlock (702.14c) et hexForge (702.11d)
+ |Cumulative[ ]upkeep[ ](?:Sac|Discard|ExileFromGrave|Return)<.*                  # kwTrigs, coût multiplié par les marqueurs d'âge (702.24a)
+)$""",re.X)
 def kw_wl(b):
     return any(re.fullmatch(r,b) and (sub is None or sub in eng) for r,sub,_ in KW_WL)
 def kw_known(b):
-    if kw_wl(b) or any(re.search(p,b) for p,_ in WHITE) or b in KW_OK or any(b.startswith(p) for p in KW_OK_PRE): return True
+    if KW_OK_RE.match(b) or kw_wl(b) or any(re.search(p,b) for p,_ in WHITE) or b in KW_OK or any(b.startswith(p) for p in KW_OK_PRE): return True
     if b.startswith('HIDDEN') and ('"'+b+'"') in eng: return True  # clé de HIDDEN_MAP (nom exact, avec CARDNAME)
     if b.startswith('HIDDEN'):  # normalisés au chargement (registerCard) si la phrase figure dans le moteur
         ph=b[6:].strip().rstrip('.').replace('CARDNAME','')
