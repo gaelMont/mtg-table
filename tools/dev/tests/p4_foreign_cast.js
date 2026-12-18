@@ -1,0 +1,40 @@
+// Lancer depuis la zone d'un autre joueur : Xanathar (dessus de bibliothèque) et Sen Triplets (main). Le lanceur est le joueur qui a la permission (601.2, 305.1).
+module.exports=async(W,h)=>{
+  h.js(`S.perms=[];S.stack=[];S.pending=[];S.loop=null;S.active='p1';S.phase='upkeep';S.ts={spells:{},cast:[]};S.emblems=[];S.landsPlayed=0;0`);
+  h.js(`S.players.forEach(p=>{for(const z of ['hand','library','graveyard'])Z(p.id,z).length=0;});0`);
+  const x=await h.add('Xanathar, Guild Kingpin','battlefield','p1');
+  await h.add('Lightning Bolt','library','p2');const fo=await h.add('Forest','library','p2');
+  h.js(`enterStep('upkeep');pushPending();0`);
+  h.log('pile :',h.js(`S.stack.map(t=>t.name+' '+Object.keys(t).join(',')).join(' | ')`));
+  h.js(`S.stack[0].targets=['P:p2'];S.stack[0].sel={'0':['P:p2']};0`);
+  h.js(`resolveTop();0`);
+  h.log('effets :',h.js(`(S.emblems||[]).map(e=>e.name+' '+JSON.stringify(e.remembered)+' '+e.controller).join(' | ')`));
+  const top=h.js(`Z('p2','library')[0]`);
+  const info=()=>h.js(`(()=>{const l=Z('p2','library')[0];const c=l.card;return c.name+' : p1 '+JSON.stringify(permission(c,l.id,'library','p1'))+' ; p2 '+JSON.stringify(permission(c,l.id,'library','p2'))+' ; lanceur '+zCaster(locate(l.id))})()`);
+  h.log('dessus :',info());
+  const go=(id,mode)=>{h.js(`(()=>{const l=locate('${id}');openCheck(l.e.card,zCaster(l),'${mode}',null,null,'${id}');})();0`);h.log('  lanceur',h.js(`pick?pick.player:'aucun'`),'zone',h.js(`pick?pick.fromZone:''`));h.js(`pick.sel={};doStack();0`);};
+  h.log('jouer le terrain :');go(fo,'land');
+  h.log('  terrain sur le champ de bataille de',h.js(`(S.perms.find(p=>p.card.name==='Forest')||{}).controller`),'propriétaire',h.js(`(S.perms.find(p=>p.card.name==='Forest')||{}).owner`));
+  h.log('dessus :',info());
+  h.js(`S.landsPlayed=0;0`);
+  h.js(`S.phase='main1';0`);
+  const bid=h.js(`Z('p2','library')[0].id`);
+  go(bid,'cast');
+  h.log('pile :',h.js(`S.stack.map(t=>t.name+' '+t.controller).join(' | ')||'vide'`),'; bibliothèque p2 :',h.js(`Z('p2','library').length`));
+  h.js(`S.stack.length&&resolveTop();0`);
+  h.log('cimetière p2 :',h.js(`Z('p2','graveyard').map(e=>e.card.name).join(',')||'vide'`),'; cimetière p1 :',h.js(`Z('p1','graveyard').map(e=>e.card.name).join(',')||'vide'`));
+  // Sen Triplets : la main de l'adversaire
+  h.js(`S.perms=[];S.stack=[];S.emblems=[];S.landsPlayed=0;S.phase='upkeep';S.players.forEach(p=>{for(const z of ['hand','library','graveyard'])Z(p.id,z).length=0;});0`);
+  await h.add('Sen Triplets','battlefield','p1');
+  const hb=await h.add('Lightning Bolt','hand','p2');const hf=await h.add('Forest','hand','p2');
+  h.js(`enterStep('upkeep');pushPending();S.stack[0].sel={'0':['P:p2']};resolveTop();S.phase='main1';0`);
+  h.log('Sen : effets',h.js(`(S.emblems||[]).map(e=>e.name+' '+e.controller+' '+JSON.stringify(e.remembered)).join(' | ')`));
+  h.log('  lanceur de la main de p2 :',h.js(`zCaster(locate('${hb}'))`),'; permission p1',h.js(`!!permission(locate('${hb}').e.card,'${hb}','hand','p1')`),'; permission p2',h.js(`!!permission(locate('${hb}').e.card,'${hb}','hand','p2')`));
+  h.log('  p2 ne peut pas activer :',h.js(`!!actBlocked({uid:'x',types:['Artifact'],controller:'p2'},'p2',R.X,false,{})`),'; p1 peut :',h.js(`!actBlocked({uid:'x',types:['Artifact'],controller:'p1'},'p1',R.X,false,{})`));
+  h.log('jouer le terrain de la main de p2 :');go(hf,'land');
+  h.log('  terrain :',h.js(`(S.perms.find(p=>p.card.name==='Forest')||{}).controller`),'propriétaire',h.js(`(S.perms.find(p=>p.card.name==='Forest')||{}).owner`));
+  go(hb,'cast');
+  h.log('pile :',h.js(`S.stack.map(t=>t.name+' '+t.controller).join(' | ')||'vide'`));
+  h.js(`S.stack.length&&resolveTop();0`);
+  h.log('cimetière p2 :',h.js(`Z('p2','graveyard').map(e=>e.card.name).join(',')||'vide'`),'; cimetière p1 :',h.js(`Z('p1','graveyard').map(e=>e.card.name).join(',')||'vide'`));
+};
