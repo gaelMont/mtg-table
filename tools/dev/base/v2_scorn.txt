@@ -1,0 +1,2 @@
+library : main Liliana's Scorn,Liliana, Death Mage ; mélanges 1 ; ours détruit
+graveyard : main Liliana's Scorn,Liliana, Death Mage ; mélanges 0 ; ours détruit

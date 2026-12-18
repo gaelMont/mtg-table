@@ -1,0 +1,5 @@
+sans règle : p1 voit p1 : rien ; p2 voit p1 : rien
+Lens of Clarity : p1 voit p1 : Forest (privée) ; p2 voit p1 : rien ; p1 voit p2 : rien
+note p1 : Carte du dessus : Forest (visible pour toi seul par Lens of Clarity, 401.5).
+Lantern : p1 voit p1 : Forest (publique) ; p2 voit p1 : Forest (publique) ; p1 voit p2 : Island (publique)
+note p2 : Carte du dessus : Forest (révélée à tous par Lantern of Insight, 401.5).

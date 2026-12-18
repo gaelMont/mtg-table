@@ -1,0 +1,17 @@
+Bolt lancé sans Bolt au cimetière : marqueurs 0
+Bolt lancé avec un Bolt au cimetière : marqueurs 1
+Shock sans Shock au cimetière : marqueurs 1
+redirection seule : ours 0 | PV p1 18
+après Whippoorwill : ours 2 | PV p1 20
+Aboroth, entretien 1 payé : âge 1 -1/-1 1 8/8
+Aboroth, entretien 2 payé : âge 2 -1/-1 3 6/6
+Aboroth, entretien 3 refusé : sacrifié
+Sheltering Ancient, 2 entretiens, ours adverse : 3 | âge 2 5/5
+sans créature adverse : sacrifié
+Herald, entretien 1 payé, terrains pris : Forest | âge 1 3/5
+Herald, entretien 2 (un seul terrain à prendre, 2 requis) : sacrifié | terrains de p1 : aucun
+Herald, entretien 3 (plus de terrain) : sacrifié | terrains de p2 : Forest,Island
+Jötun Grunt, entretien 1 payé : âge 1 4/4 | cimetières 1/1 lib p1 32 | bibliothèque +2
+entretien 2 (2 paiements de 2 cartes, 2 cartes restantes) : sacrifié
+Jötun Grunt, âge 2, deux cimetières de 2 cartes : âge 2 4/4 | cimetières 0/0 lib p1 34
+Keruga arrive avec Craw Wurm (MV 6), Ours (MV 2), Forêt : cartes piochées 1

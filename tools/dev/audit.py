@@ -69,7 +69,7 @@ KW_WL=[
  (r'Partner( Friends forever)?',None,"faux positif : règle de construction de deck (702.124), sans effet en cours de partie"),
  (r'Companion .*',None,"faux positif : règle de pré-partie hors jeu (702.139), l'effet en jeu est déjà dans la fiche"),
  (r'Partner with .+','Partner with (.+)',"engagé : déclencheur générique d'arrivée dans kwTrigs (702.124j)"),
- (r'Cumulative upkeep (S|PayLife<\d+>|Sac<\d+/[^>]+>|Draw<\d+/You>|Discard<\d+/Card>|GainLife<\d+/Player\.Opponent>|AddMana<\d+/[WUBRGC]>)','Cumulative upkeep (.+)',"engagé : kwTrigs + unlessPay perCounter/scaleCost (702.24a), seulement les coûts que payCostNow sait payer"),
+ (r'Cumulative upkeep (S|PayLife<\d+>|Sac<\d+/[^>]+>|Draw<\d+/You>|Discard<\d+/Card>|GainLife<\d+/Player\.Opponent>|AddMana<\d+/[WUBRGC]>|AddCounter<.+|GainControl<.+|PutCardToLibFromSameGrave<.+)','Cumulative upkeep (.+)',"engagé : kwTrigs + unlessPay perCounter/scaleCost (702.24a), seulement les coûts que payCostNow sait payer"),
  (r'MustBeBlockedBy.*','MustBeBlockedBy',"engagé : contrôle des blocs dans blockIssues (509.1c)"),
  (r'Flashback Sac<.*','flashback Sac<',"engagé : coût de sacrifice du flashback dans xCosts (702.34a)"),
 ]

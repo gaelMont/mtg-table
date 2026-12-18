@@ -1,0 +1,7 @@
+seul : aucun
+ours adverse : aucun
+pégase adverse (vol, première frappe) : Flying,First strike
+seul autre Escaped Shapeshifter adverse : aucun
+vol chez soi seulement : aucun
+Akroma adverse (vol, piétinement, pas toutes les couleurs) : Flying,Trample
+filtre « ; » :  true nommée « Liliana, Death Mage »

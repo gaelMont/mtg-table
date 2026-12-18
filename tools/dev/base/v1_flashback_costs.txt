@@ -1,0 +1,28 @@
+Deep Analysis, coût : {1}{U} | life:3
+Deep Analysis : PV 17 | cimetière 0 | exil 1 | cartes piochées 2
+Deep Analysis avec 2 PV, valide : non
+Cabal Therapy, coût : null | sac:1
+Cabal Therapy : Grizzly au cimetière 1 | Therapy exilée 1
+Cabal Therapy sans créature, valide : non
+Battle Screech, coût : null | tapOther:3
+avec une créature non blanche, valide : non
+avec trois blanches, valide : oui
+Battle Screech : Oiseaux 2 | blanches engagées 3 | exil 1
+Lava Dart, coût : null | sac:1
+Conflagrate, coût : {R}{R} | discard:X
+Conflagrate X=2, défausser 1 carte seulement, valide : non
+Conflagrate X=2, défausser 2 cartes, valide : oui
+Firecat Blitz, coût : {R}{R} | sac:X
+Firecat Blitz X=2, valide : oui
+Firecat Blitz : Montagnes 2 | Chats 2 | exil 1
+Flash of Insight, coût : {1}{U} | exileGy:X
+Flash of Insight avec une carte rouge, valide : non
+Flash of Insight avec une carte bleue, valide : oui
+Twinned Vision, coût : {1}{U/R}{U/R} | discard:1
+Twinned Vision, défausse une carte, valide : oui
+Twinned Vision : exil 1 | Island défaussée 1
+Kindle, coût : {1}{R} | behold:3 | 3 Élémentaux requis, valide sans : non
+Group Project, coût : null | tapOther:3
+Group Project : Esprits 1 | engagées 3 | exil 1
+Kindle avec trois Élémentaux, valide : oui
+Kindle : Air Elemental x 2 | exil 1 | différé 2

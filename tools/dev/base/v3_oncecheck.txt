@@ -1,0 +1,5 @@
+vie p2 avant 40
+après sacrifice 1 : 38
+après sacrifice 2 : 38
+activation 1 permise : true limite 1
+après une activation : false limite 1
