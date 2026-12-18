@@ -47,7 +47,8 @@
     "activator": "you",
     "add": "chosen",
     "n": 1,
-    "ifChosen": 1
+    "ifChosen": 1,
+    "landAb": 1
    }
   }
  ],
