@@ -1,0 +1,2 @@
+avant Gilded Lotus,Grizzly Bears,Hill Giant,Serra Angel,Smothering Tithe
+après : seule la créature avec marqueur survit Gilded Lotus,Serra Angel,Smothering Tithe

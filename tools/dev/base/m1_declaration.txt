@@ -1,0 +1,3 @@
+Ours p2 0 Géant p2 1 Ours p1 1
+perms p2:Hill Giant,p1:Grizzly Bears,p2:Clue,p2:Clue
+Indices p2 (2 non-jetons) 2 p1 0

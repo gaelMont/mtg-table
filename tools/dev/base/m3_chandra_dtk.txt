@@ -1,0 +1,3 @@
+réserve {R}×1 vie p2 19 loyauté 4
+exil Lightning Bolt loyauté 4
+lançable oui

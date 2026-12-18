@@ -1,0 +1,4 @@
+Mindslaver [["p1","p2",false]]
+Sorin -7 [["p1","p2",false]]
+Sorin +2 : PV p2 2
+Sorin -3 : PV p2 10

@@ -1,0 +1,2 @@
+sans folie : PV p2 1 ; ours dégâts 1
+folie X=5 : PV p2 2 ; ours dégâts 4

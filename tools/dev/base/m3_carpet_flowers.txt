@@ -1,0 +1,9 @@
+main1
+ pile 1
+ réserve {U}×3
+main2 (déjà utilisé ce tour)
+ pile 0
+ réserve {U}×3
+autre tour, main2
+ pile 1
+ réserve {U}×6

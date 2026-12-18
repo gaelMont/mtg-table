@@ -1,0 +1,4 @@
+pile Sol Ring
+pile Sol Ring@p2,Commandeer@p1
+pile Sol Ring@p1
+Sol Ring p1
