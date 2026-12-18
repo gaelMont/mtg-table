@@ -1,0 +1,2 @@
+perm Grizzly Bears
+compte p1 6

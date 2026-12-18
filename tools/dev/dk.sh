@@ -20,6 +20,7 @@ reg) out=$R/tmp/reg; rm -rf $out; mkdir -p $out; cd $R
   python3 $D/regcmp.py $out $D/base ;;
 regbase) rm -rf $D/base; cp -r $R/tmp/reg $D/base; echo "base : $(ls $D/base | wc -l) tests" ;;
 gaps) python3 $D/gaps.py $R/tmp/cov.json "$@" ;;
+audit) python3 $D/audit.py ;;
 sync) python3 $R/tools/sync_lab.py ;;   # reconstruit www/index.html depuis tools/lab/index.html + www/game.js
 *) sed -n '2,3p' $0; grep -o '^[a-z]*)' $0 | tr -d ')' | tr '\n' ' '; echo ;;
 esac

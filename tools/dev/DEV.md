@@ -13,7 +13,7 @@ Objectif : automatiser 100 % des cartes papier (jusqu'au 19/11/2026), conformém
 - Extrait MTGJSON : `/home/claude/data/mj.json` (pour la couverture).
 
 ## Commandes (bash tools/dev/dk.sh ...)
-js (syntaxe du moteur) · card "Nom" [long] · forge "Nom" · apply · cov ["Nom"...] (couverture + statut) · st "Nom" · gaps [N] [filtre] · test x.js · reg (tous les tests en parallèle, écarts avec la base seulement) · regbase · sync
+js (syntaxe du moteur) · audit (actions inconnues) · card "Nom" [long] · forge "Nom" · apply · cov ["Nom"...] (couverture + statut) · st "Nom" · gaps [N] [filtre] · test x.js · reg (tous les tests en parallèle, écarts avec la base seulement) · regbase · sync
 
 ## Écrire un test
 `module.exports=async(W,h)=>{...}`. Outils : `h.add(nom,zone,pid)` (renvoie l'uid ou l'id), `h.js(code)` (évalue dans le moteur : S, R, render, addPerm, putCard, resolveTop, dbCard...), `h.jsa(code)` (idem, asynchrone, utiliser `return`), `h.sleep(ms)`, `h.log(...)`. Afficher des lignes courtes et stables (pas de hasard) : la régression compare la sortie texte.
