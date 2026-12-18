@@ -1,0 +1,3 @@
+capacités de mana 2
+{C} : PV adversaire/vous 20/20
+{R} ou {G} : PV adversaire/vous 21/20

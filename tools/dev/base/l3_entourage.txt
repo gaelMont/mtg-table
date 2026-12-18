@@ -1,0 +1,3 @@
+sans monarque : blockExtra 0 double blocage refusé
+p1 monarque : blockExtra 0 double blocage refusé
+p2 monarque : blockExtra 1 double blocage permis

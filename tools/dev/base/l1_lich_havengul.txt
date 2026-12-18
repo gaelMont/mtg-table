@@ -1,0 +1,7 @@
+permission avant : cible false autre false
+capacités activées de la Liche avant {1} : You may cast target cr
+permission après : cible true autre false
+pile après un autre sort 0
+pile après le lancement de la cible trigger
+capacités activées de la Liche après {1} : You may cast target cr / {T} : Prodigal Sorcerer deal
+fin du tour : effets de capacités 1

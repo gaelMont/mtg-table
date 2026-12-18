@@ -1,0 +1,4 @@
+avant +1, créature Grizzly Bears est contré (701.6a) et va au cimetière.
+réserve {G}×1 loyauté 4
+après +1, créature Grizzly Bears ne peut pas être contré : Domri, Anarch of Bolas (101.2).
+après +1, éclair Lightning Bolt est contré (701.6a) et va au cimetière.

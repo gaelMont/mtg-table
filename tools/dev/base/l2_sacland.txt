@@ -1,0 +1,19 @@
+Lake of the Dead A sans Swamp
+  champ  ; cimetière Lake of the Dead ; pick false
+Lake of the Dead B refus
+ choix : Swamp
+  champ Plains,Swamp ; cimetière Lake of the Dead,Lake of the Dead ; pick false
+Lake of the Dead C sacrifice
+  champ Lake of the Dead,Plains ; cimetière Lake of the Dead,Lake of the Dead,Swamp ; pick false
+Heart of Yavimaya A sans Forest
+  champ  ; cimetière Heart of Yavimaya ; pick false
+Heart of Yavimaya B refus
+ choix : Forest
+  champ Forest,Plains ; cimetière Heart of Yavimaya,Heart of Yavimaya ; pick false
+Heart of Yavimaya C sacrifice
+  champ Heart of Yavimaya,Plains ; cimetière Forest,Heart of Yavimaya,Heart of Yavimaya ; pick false
+Soldevi Excavations A seulement une Île engagée
+  champ Island(engagé) ; cimetière Soldevi Excavations ; pick false
+Soldevi Excavations B une Île dégagée
+ choix : 1
+  champ Island(engagé),Soldevi Excavations ; cimetière Island,Soldevi Excavations ; pick false

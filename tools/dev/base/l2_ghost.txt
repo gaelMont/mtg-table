@@ -1,0 +1,5 @@
+cimetière avant : Giant Growth,Opt,Shock ; main 
+Shock défaillie légale true Giant Growth (mill) true Opt (ancienne) false
+cible Opt : main  ; cimetière Giant Growth,Opt,Shock
+cible Shock : main Shock ; cimetière Giant Growth,Opt
+cible Giant Growth : main Giant Growth,Shock ; cimetière Opt

@@ -1,0 +1,3 @@
+1re créature adverse Grizzly Bears/p1/art
+2e créature adverse Hill Giant/p1/art
+créature à moi (aucun effet) Hill Giant/p1/art

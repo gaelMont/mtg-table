@@ -1,0 +1,3 @@
+terrains 1 contre 2 : Plaines en main 3
+terrains 2 contre 2 : Plaines en main 0
+terrains 3 contre 2 : Plaines en main 0

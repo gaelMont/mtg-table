@@ -1,0 +1,3 @@
+sans terrain : 2/2 devient 4/4
+après un terrain : 2/2 devient 6/6
+terrain de l'adversaire seulement : devient 4/4

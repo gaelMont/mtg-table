@@ -1,0 +1,3 @@
+contrôleur p1
+vies p1:40 p2:40
+après entretien de p1 p1:40 p2:39

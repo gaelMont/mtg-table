@@ -1,0 +1,3 @@
+départ Grizzly Bears,Hill Giant,Serra Angel,Sol Ring,Zero
+impair Grizzly Bears,Hill Giant,Sol Ring,Zero
+pair Serra Angel,Sol Ring

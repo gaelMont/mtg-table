@@ -1,0 +1,7 @@
+cimetière vide : {13}
+Terrain, Créature, Éphémère chez toi (3 types) : {10}
+pile spell:Emrakul, the Promised End | trigger:Emrakul, the Promised End : déclenchement
+contrôle [["p1","p2",false,true]]
+tour suivant : p2 (tour 2) contrôlé par p1
+puis : p2 (tour 3) contrôlé par personne ; contrôles restants 0
+puis : p1 (tour 4) contrôlé par personne

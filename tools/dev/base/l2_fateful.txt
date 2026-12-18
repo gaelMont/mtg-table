@@ -1,0 +1,4 @@
+PV 20 : jetons Humain 2
+PV 6 : jetons Humain 2
+PV 5 : jetons Humain 5
+PV 1 : jetons Humain 5

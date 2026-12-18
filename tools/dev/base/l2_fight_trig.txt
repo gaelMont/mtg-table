@@ -1,0 +1,4 @@
+avant : Régent 4/5 allié 3/3 adverse 2/2
+après le combat : pile 1 allié 3/3 adverse 2/2
+délayés 1
+fin de tour : allié 5/5 Régent 4/5 adverse absent délayés 0

@@ -1,0 +1,2 @@
+sans marqueur : {"C|":1}
+avec marqueur chance : {"R|":1}

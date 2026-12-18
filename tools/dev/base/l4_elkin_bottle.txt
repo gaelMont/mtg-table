@@ -1,0 +1,4 @@
+dessus avant : Grizzly Bears ; exil : Grizzly Bears:jouable
+bibliothèque 1 effets 1/0
+tour adverse (actif p2) : Grizzly Bears:jouable
+ton prochain tour (actif p1) : Grizzly Bears:non jouable
