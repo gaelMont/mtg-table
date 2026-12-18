@@ -1,10 +1,9 @@
-"""Copie le moteur du labo dans www/index.html et y branche le mode partie (game.js, game.css).
-Usage : python3 tools/sync_lab.py CHEMIN_DU_LABO"""
+"""Construit www/index.html depuis le moteur du labo (tools/lab/index.html) en y branchant le mode partie (game.js, game.css).
+La base de cartes est www/db (source de vérité ; corrections à la main dans tools/cards, voir tools/dev/DEV.md).
+Usage : python3 tools/sync_lab.py"""
 import shutil, sys, pathlib
-src = pathlib.Path(sys.argv[1]); www = pathlib.Path(__file__).resolve().parent.parent / 'www'
-shutil.copy(src / 'rules.json', www / 'rules.json')
-shutil.rmtree(www / 'db', ignore_errors=True); shutil.copytree(src / 'db', www / 'db')
-html = (src / 'index.html').read_text(encoding='utf-8')
+www = pathlib.Path(__file__).resolve().parent.parent / 'www'
+html = (www.parent / 'tools' / 'lab' / 'index.html').read_text(encoding='utf-8')
 html = html.replace('<title>', '<link rel="stylesheet" href="game.css"><title>', 1)
 # Le script du labo est un bloc { ... } : le mode partie doit être inséré DANS ce bloc pour
 # partager ses variables (S, R, pick...) et remplacer ses fonctions (render, drawP, newTurn).
