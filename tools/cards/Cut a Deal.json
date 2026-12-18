@@ -1,0 +1,38 @@
+{
+ "name": "Cut a Deal",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Each opponent draws a card, then you draw a card for each opponent who drew a card this way.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "draw",
+    "who": "opps",
+    "n": 1,
+    "remDrawn": 1
+   },
+   {
+    "do": "draw",
+    "who": "you",
+    "n": {
+     "remDrawnPlayers": 1
+    }
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Each opponent draws a card, then you draw a card for each opponent who drew a card this way."
+  }
+ ],
+ "cov": "full"
+}

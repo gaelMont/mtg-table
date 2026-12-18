@@ -1,0 +1,36 @@
+{
+ "name": "Disrupt Decorum",
+ "cost": "{2}{R}{R}",
+ "mv": 4,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Goad all creatures you don't control. (Until your next turn, those creatures attack each combat if able and attack a player other than you if able.)",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "goad",
+    "to": "affected",
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "controller": "opp"
+    }
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Goad all creatures you don't control. (Until your next turn, those creatures attack each combat if able and attack a player other than you if able.)"
+  }
+ ],
+ "cov": "full"
+}

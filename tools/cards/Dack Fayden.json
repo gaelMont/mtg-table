@@ -1,0 +1,118 @@
+{
+ "name": "Dack Fayden",
+ "cost": "{1}{U}{R}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Planeswalker"
+ ],
+ "sub": [
+  "Dack"
+ ],
+ "colors": [
+  "U",
+  "R"
+ ],
+ "loyalty": 3,
+ "oracle": "[+1]: Target player draws two cards, then discards two cards.\n[-2]: Gain control of target artifact.\n[-6]: You get an emblem with \"Whenever you cast a spell that targets one or more permanents, gain control of those permanents.\"",
+ "activations": [
+  {
+   "label": "+1 : Target player draws two cards, then discards two cards.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "draw",
+     "who": "targetPlayer",
+     "n": 2
+    },
+    {
+     "do": "discard",
+     "who": "targetPlayer",
+     "n": 2,
+     "mode": "choose"
+    }
+   ],
+   "target": {
+    "playersOnly": 1
+   },
+   "loyalty": 1
+  },
+  {
+   "label": "-2 : Gain control of target artifact.",
+   "duration": "perm",
+   "parts": [
+    {
+     "layer": "2",
+     "op": "setController",
+     "who": "caster"
+    }
+   ],
+   "target": {
+    "types": [
+     "Artifact"
+    ]
+   },
+   "loyalty": -2
+  },
+  {
+   "label": "-6 : You get an emblem with \"Whenever you cast a spell that targets one or more permanents, gain control of those permanents.\"",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "effect",
+     "name": "Emblem — Dack Fayden",
+     "duration": "perm",
+     "statics": [],
+     "triggers": [
+      {
+       "kind": "triggered",
+       "text": "Whenever you cast a spell that targets one or more permanents, gain control of those permanents.",
+       "on": {
+        "event": "cast",
+        "who": "you",
+        "targets": {
+         "filter": {}
+        }
+       },
+       "do": [
+        {
+         "do": "parts",
+         "to": "evSpellTargets",
+         "duration": "perm",
+         "parts": [
+          {
+           "layer": "2",
+           "op": "setController",
+           "who": "caster"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "reps": []
+    }
+   ],
+   "loyalty": -6
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "AddCounter 1 LOYALTY: Target player draws two cards, then discards two cards."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 2 LOYALTY: Gain control of target artifact."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 6 LOYALTY: You get an emblem with \"Whenever you cast a spell that targets one or more permanents, gain control of those permanents.\""
+  }
+ ],
+ "cov": "full"
+}
