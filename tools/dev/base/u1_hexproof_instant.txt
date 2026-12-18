@@ -1,0 +1,3 @@
+instantane adverse : non ciblable
+rituel adverse : ciblable
+capacite de creature adverse : ciblable

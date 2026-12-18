@@ -1,0 +1,4 @@
+avant  | bib 1 Lore Weaver
+pile Partenaire avec Lore Weaver : un joueur ciblé peut chercher 
+  question Toi choisit jusqu'à 1 carte(s) (nommée « Lore Weaver ») dans
+après Lore Weaver | bib 0 Lore Weaver

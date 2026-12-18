@@ -1,0 +1,4 @@
+avant : Géant frappe Ours Hill Giant inflige 2 à Grizzly Bears. | dégâts 2
+Leap of Faith sur Ours : Géant frappe Ours Hill Giant : blessures prévenues par Grizzly Bears (« Prévenir toutes  | dégâts 0
+mot-clé « par » sur Géant : Géant frappe Ours neuf Hill Giant : blessures prévenues par Hill Giant (« Prévenir toutes les | dégâts 0
+Ours frappe Géant (non prévenu) Grizzly Bears inflige 1 à Hill Giant. | dégâts 1

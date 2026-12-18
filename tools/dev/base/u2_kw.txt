@@ -1,0 +1,22 @@
+Glacial Chasm, 1er entretien, payé : présent, âge 1 | PV 18/20
+2e entretien, payé : présent, âge 2 | PV 14/20
+3e entretien, refusé : sacrifié | PV 14/20
+Psychic Vortex, 1er entretien : présent, âge 1 | PV 20/20 | cartes piochées 1
+Braid of Fire, 2 entretiens, réserve : {"R|":3}
+marche sur non-base, défenseur sans terrain : aucun
+avec une Forêt (de base) : aucun
+avec Maze of Ith (non de base) : Grizzly Bears ne peut pas bloquer Dryad Sophisticate : Dryad Sophisticate a Nonbasicwalk et le joueur défenseur contrôle un(e) Nonbasic : elle ne peut pas être bloquée
+Rokiric (défense contre les monocolores) ciblé par monocolore : refusé | multicolore : ciblable | incolore : ciblable
+Evie arrive, Jacob cherché : main Carte inconnue,Jacob Frye | Jacob encore en bibliothèque false
+sans Eldrazi possible, aucun blocage : aucun
+un Eldrazi peut bloquer, aucun blocage : Grizzly Bears doit être bloquée par un(e) Eldrazi si possible
+bloquée par le Géant seulement : Grizzly Bears doit être bloquée par un(e) Eldrazi si possible
+bloquée par l'Eldrazi : aucun
+Lava Dart depuis le cimetière, coût : null | extras ["sac:1:{\"subtypes\":[\"Mountain\"]}"]
+Renfort X sur Wren's Run Hydra : ["hand {X}{G}{G} {\"xPaid\":1}"]
+Mobilisation X avec 2 créatures au cimetière : Guerriers 2
+Polar Kraken, 1er entretien (sacrifie un terrain) : présent, âge 1 | PV 20/20 | terrains 2 -> 1
+Wall of Shards, 1er entretien : présent, âge 1 | PV 20/21
+Vexing Sphinx, 1er entretien (défausse) : présent, âge 1 | PV 20/20 | main 4 -> 3
+{S}{S} sans source de neige : false
+{S}{S} avec deux terrains de neige : true

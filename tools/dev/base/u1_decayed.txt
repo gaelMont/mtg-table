@@ -1,0 +1,9 @@
+capacites du jeton : keyword,static*,triggered*
+peut bloquer : non
+differes apres attaque : ecombat:Sacrifie Zombie
+present avant la fin du combat : true
+ etape block
+ etape damage
+ etape ecombat
+present apres la fin du combat : false
+Ghouls Night Out : parties accordees static,triggered

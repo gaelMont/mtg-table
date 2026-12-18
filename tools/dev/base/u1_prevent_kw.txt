@@ -1,0 +1,5 @@
+A avant Subdue : blessures de combat de A sur B 2
+mots-cles de A 1 remplacement(s)
+A sous Subdue, combat sur B : 0 (prevenu)
+A sous Subdue, hors combat sur B : 2 (non prevenu)
+Dovin : remplacements accordes 2 (a et par la cible, sans restriction au combat)

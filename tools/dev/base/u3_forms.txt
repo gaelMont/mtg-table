@@ -1,0 +1,11 @@
+Sporeweb Weaver, source bleue non ciblable
+Sporeweb Weaver, source rouge ciblable
+Eradicator Valkyrie, source planeswalker non ciblable
+Eradicator Valkyrie, source créature ciblable
+sans marais 0
+marais non neigeux 0
+marais neigeux 1
+venimeux 2 : poison de p2 2
+hors combat : poison de p2 2
+Kodama : déclencheurs de mort Transfert d'âme 1 : qu
+Soulgorger : déclencheur d'entretien Sac<1/Creature> undefined

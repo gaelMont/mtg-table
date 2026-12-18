@@ -1,0 +1,2 @@
+déclencheur présent 1
+mana conservé jusqu'à la fin du combat (fbKeep) {"p1":2} réserve {}

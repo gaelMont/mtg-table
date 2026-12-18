@@ -1,0 +1,4 @@
+Livonya, sans terrain legendaire : blocable
+Livonya, Karakas (legendaire) adverse : ne peut pas etre bloquee
+Magnigoth, aucun terrain adverse : blocable
+Magnigoth, Foret adverse (il controle une Foret) : ne peut pas etre bloquee
