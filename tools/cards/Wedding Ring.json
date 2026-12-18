@@ -1,0 +1,83 @@
+{
+ "name": "Wedding Ring",
+ "cost": "{2}{W}{W}",
+ "mv": 4,
+ "types": [
+  "Artifact"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "When Wedding Ring enters, if it was cast, target opponent creates a token that's a copy of it.\nWhenever an opponent who controls an artifact named Wedding Ring draws a card during their turn, you draw a card.\nWhenever an opponent who controls an artifact named Wedding Ring gains life during their turn, you gain that much life.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Wedding Ring enters, if it was cast, target opponent creates a token that's a copy of it.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "castBy": "any",
+     "isSelf": 1
+    }
+   },
+   "do": [
+    {
+     "do": "copyToken",
+     "to": "self",
+     "who": "targetPlayer"
+    }
+   ],
+   "target": {
+    "playersOnly": 1,
+    "oppOnly": 1
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever an opponent who controls an artifact named Wedding Ring draws a card during their turn, you draw a card.",
+   "on": {
+    "event": "draw",
+    "who": "opp",
+    "activeOnly": 1,
+    "playerCtrls": {
+     "types": [
+      "Artifact"
+     ],
+     "name": "Wedding Ring"
+    }
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever an opponent who controls an artifact named Wedding Ring gains life during their turn, you gain that much life.",
+   "on": {
+    "event": "gainLife",
+    "who": "opp",
+    "activeOnly": 1,
+    "playerCtrls": {
+     "types": [
+      "Artifact"
+     ],
+     "name": "Wedding Ring"
+    }
+   },
+   "do": [
+    {
+     "do": "gainLife",
+     "who": "you",
+     "n": {
+      "evAmount": 1
+     }
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

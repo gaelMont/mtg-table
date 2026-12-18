@@ -1,0 +1,52 @@
+{
+ "name": "Wild Ricochet",
+ "cost": "{2}{R}{R}",
+ "mv": 4,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "You may choose new targets for target instant or sorcery spell. Then copy that spell. You may choose new targets for the copy.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "changeTargets"
+   },
+   {
+    "do": "copySpell",
+    "n": 1
+   }
+  ],
+  "target": {
+   "stack": 1,
+   "kinds": [
+    "spell"
+   ],
+   "filter": {
+    "any": [
+     {
+      "types": [
+       "Instant"
+      ]
+     },
+     {
+      "types": [
+       "Sorcery"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "You may choose new targets for target instant or sorcery spell. Then copy that spell. You may choose new targets for the copy."
+  }
+ ],
+ "cov": "full"
+}
