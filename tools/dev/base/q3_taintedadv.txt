@@ -1,0 +1,10 @@
+options 0,1
+pile 
+5 marais, réponse 0 : marqueurs 0 jetons Zombie 0 marais engagés 0
+pile Tainted Adversary : déclenchement
+6 marais, réponse 1 : marqueurs 1 jetons Zombie 2 marais engagés 3
+pile Tainted Adversary : déclenchement
+9 marais, réponse 2 : marqueurs 2 jetons Zombie 4 marais engagés 6
+pile Tainted Adversary : déclenchement
+9 marais, réponse 3 : marqueurs 3 jetons Zombie 6 marais engagés 9
+jeton : putréfaction 2/2 Decayed 
