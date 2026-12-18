@@ -1,0 +1,3 @@
+départ GY:true
+terrain avec Consecrate Land GY:true
+autre terrain BF > Plaines

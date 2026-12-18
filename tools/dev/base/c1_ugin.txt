@@ -1,0 +1,5 @@
+avant : Llanowar Elves p1:library
+apres +1 : Elves p1:exile(face cachee) | jeton Spirit 1 | liens 1
+jeton parti : pile Ugin, the Ineffable : +1 : Exile the top card of your library face down and look at it. Create a  : déclenchement | Elves p1:exile(face cachee)
+apres resolution : Elves p1:hand | liens 0
+-3 : Bears (verte) ciblable true | Sol Ring (incolore) ciblable false

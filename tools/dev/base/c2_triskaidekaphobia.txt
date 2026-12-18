@@ -1,0 +1,5 @@
+mode 1, PV 13/20 : PV 14/21 ; perdu p1
+mode 2, PV 13/20 : PV 12/19 ; perdu p1
+mode 1, PV 20/13 : PV 21/14 ; perdu p2
+mode 1, PV 13/13 : PV 14/14 ; perdu p1,p2
+mode 2, PV 12/14 : PV 11/13 ; perdu personne

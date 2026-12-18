@@ -1,0 +1,12 @@
+A aucun adversaire blesse : X=0
+ pile 1
+ PV 40 main 0
+B un adversaire blesse, paye 1 PV
+ pile 1
+ PV 39 main 1
+C deux adversaires blesses, refuse
+ pile 1
+ PV 39 main 1
+D deux adversaires blesses, paye 2 PV
+ pile 1
+ PV 37 main 3

@@ -1,0 +1,9 @@
+A : lancer
+avant : Plains,Craterhoof Behemoth,Lightning Bolt,Forest,Island
+lançable : Lightning Bolt ; zone de la carte : library
+pile : Treasure Keeper : déclenchement,Lightning Bolt
+après : 4 cartes ; dessus : Forest ; contient Bolt : false ; dessous (trié) : Craterhoof Behemoth,Forest,Island,Plains
+B : ne pas lancer
+avant : Plains,Craterhoof Behemoth,Lightning Bolt,Forest,Island
+lançable : Lightning Bolt ; zone de la carte : library
+après : 5 cartes ; dessus : Forest ; contient Bolt : true ; dessous (trié) : Craterhoof Behemoth,Forest,Island,Lightning Bolt,Plains

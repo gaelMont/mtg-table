@@ -1,0 +1,4 @@
+depart p2 Forest,Grizzly Bears,Hill Giant(T),Sol Ring
+A creatures + engager Forest,Grizzly Bears(T),Hill Giant(T),Sol Ring | p1 Forest
+B creatures + degager Forest,Grizzly Bears,Hill Giant,Sol Ring
+C terrains + engager Forest(T),Grizzly Bears,Hill Giant,Sol Ring | p1 Forest

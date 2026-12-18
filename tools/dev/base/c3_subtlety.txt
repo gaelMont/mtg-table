@@ -1,0 +1,5 @@
+départ pile:  | bib p2: haut=Carte inconnue bas=Carte inconnue | cim p2: 
+propriétaire choisit le dessus pile:  | bib p2: haut=Grizzly Bears bas=Carte inconnue | cim p2: 
+propriétaire choisit le dessous pile:  | bib p2: haut=Grizzly Bears bas=Hill Giant | cim p2: 
+cible illégale (éclair) : le sort reste pile: Lightning Bolt | bib p2: haut=Grizzly Bears bas=Hill Giant | cim p2: 
+évocation : ["evoke exileHand:1"]

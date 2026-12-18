@@ -1,0 +1,6 @@
+A seule : payer est impossible
+  PV 40 main 0 perms Vraska, Golgari Queen
+B refus de sacrifier
+  PV 40 main 0 perms Grizzly Bears,Vraska, Golgari Queen
+C sacrifie Bears (jamais Vraska)
+  PV 41 main 1 perms Vraska, Golgari Queen

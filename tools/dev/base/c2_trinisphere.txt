@@ -1,0 +1,8 @@
+Éclair (1 mana) : {2}{R} | 1 note
+Ours (2 mana) : {2}{G} | 1 note
+Wrath of God (4 mana) : {2}{W}{W} | 0 note
+Adversaire, Éclair : {2}{R} | 1 note
+Ancestral Recall : {2}{U} | 1 note ; Mana Leak : {2}{U} | 1 note
+Trinisphere engagée, Éclair : {R} | 0 note
+Avec Sphere of Resistance, Éclair : {2}{R} | 1 note ; Ours : {2}{G} | 0 note
+Sort lancé sans payer son coût de mana : {3} (le coût de {0} devient {3})

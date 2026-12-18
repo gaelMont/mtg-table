@@ -1,0 +1,4 @@
+sans Elixir, sorcier de p1 : interdit : Coût {T} sur une créature qui n'est pas sous 
+avec Elixir, sorcier de p1 : autorisé
+avec Elixir, sorcier de p2 : interdit : Coût {T} sur une créature qui n'est pas sous 
+Elixir lui-même (artefact) peut s'engager : autorisé

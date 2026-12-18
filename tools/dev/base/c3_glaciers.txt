@@ -1,0 +1,4 @@
+départ champ: Thawing Glaciers | main:  | diff: 0
+après activation champ: Forest(T), Thawing Glaciers(T) | main:  | diff: 1
+étape de fin champ: Forest(T), Thawing Glaciers(T) | main:  | diff: 1
+nettoyage champ: Forest(T) | main: Thawing Glaciers | diff: 0

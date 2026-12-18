@@ -1,0 +1,7 @@
+capacité sans {T} trouvée true
+retirer 2 marqueurs, vert Gx3
+retirer 2 marqueurs, rouge Rx2
+marqueurs restants 1
+Gauntlet : ma Forêt (p1 | p2) Gx2 | 
+Gauntlet : Forêt adverse  | Gx2
+Gauntlet : ma Montagne Rx1 | 

@@ -1,0 +1,7 @@
+hors combat, épreuve : oui
+attaque, épreuve : non
+aucun blocage : aucun
+un seul bloqueur : Tromokratis ne peut être bloquée que si toutes les créatures du joueur défenseur la bloquent : Hill Giant ne la bloque pas
+tous bloquent : aucun
+une créature engagée, bloque avec l'autre : Tromokratis ne peut être bloquée que si toutes les créatures du joueur défenseur la bloquent : Hill Giant ne la bloque pas
+toutes désignées, dont l'engagée : Hill Giant ne peut pas bloquer Tromokratis : est engagée

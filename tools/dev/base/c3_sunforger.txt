@@ -1,0 +1,6 @@
+non attaché : interdit : Coût : détacher la source, mais elle n'est attaché
+attaché : autorisé
+force de l'ours équipé : 6
+lançables : Lightning Bolt, Lightning Helix, Settle the Wreckage, Swords to Plowshares
+zone du processus : library / n=1 / gratuit=true
+fin du processus : terminé | mélange : true
