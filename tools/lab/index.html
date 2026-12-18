@@ -485,7 +485,7 @@ function ev(e,X,ctx){if(e==null)return null;if(typeof e!=='object')return e;if(A
  if('powerOf' in e){const id=e.powerOf==='event'?ctx.ev?.uid:ctx.src;return X.objs[id]?.p??(ctx.ev?.objP||0);}
  if('toughnessOf' in e){const id=e.toughnessOf==='event'?ctx.ev?.uid:ctx.src;return X.objs[id]?.t??0;}
  if('domain' in e){const t=new Set();for(const o of Object.values(X.objs))if(o.controller===ctx.controller&&o.types.includes('Land'))for(const b of ['Plains','Island','Swamp','Mountain','Forest'])if(o.sub.includes(b))t.add(b);return t.size;}
- if('gyTypes' in e){if(typeof Z!=='function')return 0;const T=new Set();for(const p of S.players)for(const en of Z(p.id,'graveyard'))for(const t of (en.card.types||[]))T.add(t);return T.size;}
+ if('gyTypes' in e){if(typeof Z!=='function')return 0;const T=new Set();const wh=e.gyTypes&&e.gyTypes.who;/* « parmi les cartes dans les cimetières de vos adversaires » : who:'opp' (109.5) */for(const p of S.players){if(wh==='opp'&&(p.id===ctx.controller||p.lost))continue;if(wh==='you'&&p.id!==ctx.controller)continue;for(const en of Z(p.id,'graveyard'))for(const t of (en.card.types||[]))T.add(t);}return T.size;}
  if('paidNum' in e)return +(S._resolving?._paidNum??0)||0;
  if('paidTotal' in e)return +(S._resolving?._paidTotal??0)||0;
  if('visitedTurn' in e)return +((S.ts?.visited||{})[ctx?.controller]||0);
