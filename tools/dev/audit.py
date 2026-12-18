@@ -42,6 +42,9 @@ def kwbase(n):
     n=str(n).strip()
     if n.startswith('HIDDEN'): return n
     n=re.sub(r'^IfNew\s+','',n)
+    if n.startswith('Partner with '): return 'Partner with'  # normalisé en déclencheur à l'enregistrement (HIDDEN_MAP / normHidden, 702.124j)
+    if n.startswith('Landwalk '): return 'Landwalk'  # landwalk qualifié géré dans canBlock (702.14c)
+    if re.fullmatch(r'Hexproof (?:Instant|Sorcery|Artifact|Creature|Enchantment|Planeswalker|Land|Battle|White|Blue|Black|Red|Green)',n): return 'Hexproof'  # forme abrégée Forge
     for pre in ('Protection from','Hexproof from'):
         if n.startswith(pre): return pre
     n=re.split(r'\s*[{:]|\s+(?=\d)',n)[0].strip()
@@ -82,10 +85,15 @@ WHITE=[
  (r'^Cumulative upkeep PayLife<\d+>$','entretien cumulatif en PV : branche dédiée du moteur (702.24a), test u4_cumulpv'),
  (r'^Recover PayLife<','déclencheur « Récupération » traduit dans la fiche (702.59a)'),
 ]
+# Liste blanche (lot u1) : mots-clés sans effet propre dans le moteur, l'effet étant déjà réalisé autrement dans la fiche.
+KW_OK={'Devoid':'couleurs déjà vides dans la fiche (702.114a)','Teamwork':'coût optionnel « teamwork » dans optCosts + choix des deux modes (702.194a)',
+ 'For Mirrodin':"déclencheur d'arrivée avec jeton Rebelle attaché dans la fiche (702.163a)",'Beam me up':'voie de lancement « beamup » dans ways (702.196a)',
+ 'Ingest':'déclencheur de dégâts de combat exileTopDamaged dans la fiche (702.115a)'}
+KW_OK_PRE={'Morph ':'coût de mue traduit dans ways[].turnUp (702.37)','Replicate ':'coût de réplique traduit dans repCosts (702.56a)','Buyback ':'coût de rachat traduit dans optCosts (702.27a)'}
 def kw_wl(b):
     return any(re.fullmatch(r,b) and (sub is None or sub in eng) for r,sub,_ in KW_WL)
 def kw_known(b):
-    if kw_wl(b) or any(re.search(p,b) for p,_ in WHITE): return True
+    if kw_wl(b) or any(re.search(p,b) for p,_ in WHITE) or b in KW_OK or any(b.startswith(p) for p in KW_OK_PRE): return True
     if b.startswith('HIDDEN') and ('"'+b+'"') in eng: return True  # clé de HIDDEN_MAP (nom exact, avec CARDNAME)
     if b.startswith('HIDDEN'):  # normalisés au chargement (registerCard) si la phrase figure dans le moteur
         ph=b[6:].strip().rstrip('.').replace('CARDNAME','')
