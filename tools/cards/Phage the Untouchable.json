@@ -1,0 +1,81 @@
+{
+ "name": "Phage the Untouchable",
+ "cost": "{3}{B}{B}{B}{B}",
+ "mv": 7,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Avatar",
+  "Minion"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "When Phage the Untouchable enters, if you didn't cast it from your hand, you lose the game.\nWhenever Phage deals combat damage to a creature, destroy that creature. It can't be regenerated.\nWhenever Phage deals combat damage to a player, that player loses the game.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Phage the Untouchable enters, if you didn't cast it from your hand, you lose the game.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "if": {
+    "not": {
+     "selfIs": {
+      "castFrom": "hand",
+      "castBy": "you"
+     }
+    }
+   },
+   "do": [
+    {
+     "do": "winLose",
+     "win": false,
+     "who": "you"
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Phage the Untouchable deals combat damage to a creature, destroy that creature. It can't be regenerated.",
+   "on": {
+    "event": "damage",
+    "who": "self",
+    "to": "creature",
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "destroy",
+     "to": "evTarget",
+     "noRegen": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Phage the Untouchable deals combat damage to a player, that player loses the game.",
+   "on": {
+    "event": "damage",
+    "who": "self",
+    "to": "player",
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "winLose",
+     "win": false,
+     "who": "evTargetPlayer"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,76 @@
+{
+ "name": "Phelia, Exuberant Shepherd",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dog"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Flash\nWhenever Phelia, Exuberant Shepherd attacks, exile up to one other target nonland permanent. At the beginning of the next end step, return that card to the battlefield under its owner's control. If it entered under your control, put a +1/+1 counter on Phelia.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Phelia, Exuberant Shepherd attacks, exile up to one other target nonland permanent. At the beginning of the next end step, return that card to the battlefield under its owner's control. If it entered under your control, put a +1/+1 counter on Phelia.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "exile",
+     "to": "target",
+     "remember": 1
+    },
+    {
+     "do": "delayed",
+     "step": "end",
+     "whose": "each",
+     "then": [
+      {
+       "do": "returnMoved",
+       "from": [
+        "exile"
+       ],
+       "dest": "battlefield"
+      },
+      {
+       "do": "counters",
+       "kind": "+1/+1",
+       "n": {
+        "movedPermsYours": 1
+       },
+       "to": "effectSource"
+      }
+     ],
+     "text": "Return exiled permanent to the battlefield.",
+     "remember": "moved",
+     "srcRef": 1
+    }
+   ],
+   "target": {
+    "other": 1,
+    "notTypes": [
+     "Instant",
+     "Land",
+     "Sorcery"
+    ]
+   },
+   "minTargets": 0
+  }
+ ],
+ "cov": "full"
+}
