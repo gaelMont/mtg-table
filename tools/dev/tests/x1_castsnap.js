@@ -1,0 +1,34 @@
+// Orator of Ojutai (révélation ou Dragon contrôlé au lancement, 601.2b) et Once Upon a Time (premier sort de la partie, 118.9).
+module.exports=async(W,h)=>{
+  const open=async(name,pid='p1')=>{h0=h.js(`Z('p1','hand').length`);const id=await h.add(name,'hand',pid);h.js(`openCheck(Z('${pid}','hand').find(x=>x.card.name===${JSON.stringify(name)}).card,'${pid}','cast',null,null,'${id}');0`);return id;};
+  const drain=()=>{h.js(`pushPending();0`);for(let i=0;i<6&&(h.js(`S.stack.length`)||h.js(`!!pick`));i++){if(h.js(`S.stack.length`)){h.js(`resolveTop();pushPending();0`);}while(h.js(`!!pick`)){const q=h.js(`pick.qs[pick.i]`);h.js(q.key==='may'?`answer('yes')`:`answer([pick.qs[pick.i].opts[0][0]])`);}}};
+  let h0=0;const hand=()=>h.js(`Z('p1','hand').length`)-h0;
+  const reset=()=>h.js(`S.perms=[];S.stack=[];S.pending=[];S.delayed=[];pick=null;S.gameCasts={};S.ts.spells={};0`);
+  reset();
+  await h.add('Plains','library','p1');await h.add('Plains','library','p1');
+  h.log('A Orator sans Dragon : pas de pioche');
+  await open('Orator of Ojutai');h.js(`pick.pay={ok:true};0`);h.js(`doStack();0`);drain();
+  h.log(' optPaid',h.js(`JSON.stringify(S.perms.find(p=>p.card.name==='Orator of Ojutai')?.optPaid||[])`),'cartes piochées',hand());
+  reset();
+  h.log('B Orator avec un Dragon sur le champ de bataille');
+  await h.add('Shivan Dragon','battlefield','p1');
+  await open('Orator of Ojutai');h.js(`pick.pay={ok:true};0`);h.js(`doStack();0`);drain();
+  h.log(' optPaid',h.js(`JSON.stringify(S.perms.find(p=>p.card.name==='Orator of Ojutai')?.optPaid||[])`),'cartes piochées',hand());
+  reset();
+  h.log('C Orator avec un Dragon révélé');
+  const dr=await h.add('Shivan Dragon','hand','p1');
+  await open('Orator of Ojutai');h.js(`pick.optSel=[0];0`);
+  h.log(' coût optionnel', h.js(`JSON.stringify(xCosts(pick).map(x=>x.kind))`));
+  h.js(`pick.xs={0:['${dr}']};pick.pay={ok:true};0`);h.js(`doStack();0`);drain();
+  h.log(' optPaid',h.js(`JSON.stringify(S.perms.find(p=>p.card.name==='Orator of Ojutai')?.optPaid||[])`),'cartes piochées',hand());
+  reset();
+  h.log('D Once Upon a Time : premier sort de la partie');
+  await open('Once Upon a Time');
+  const wc=()=>h.js(`JSON.stringify(wayCond(gWays(pick.card)[0],pick,compute(S).X))`);
+  h.log(' façon gratuite :',await wc());
+  h.js(`pick.way=0;0`);h.log(' coût :',JSON.stringify(h.js(`costOf(pick)`)));
+  h.js(`pick.pay={ok:true};doStack();0`);drain();
+  h.log(' sorts lancés (partie) :',h.js(`S.gameCasts.p1`));
+  await open('Once Upon a Time');
+  h.log('E deuxième sort : façon gratuite',await wc());
+};
