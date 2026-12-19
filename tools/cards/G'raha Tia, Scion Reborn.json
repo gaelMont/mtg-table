@@ -68,13 +68,13 @@
      ],
      "xv": {
       "evMv": 1
-     }
+     },
+     "mand": 1
     }
-   ]
+   ],
+   "turnLimitAccept": 1,
+   "may": 1
   }
  ],
- "cov": "partial",
- "gaps": [
-  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »"
- ]
+ "cov": "full"
 }

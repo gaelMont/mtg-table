@@ -56,7 +56,8 @@ def run(fix=False,out=print):
                 detected=True
                 if a['kind']in('triggered','static','other'):
                     if 'dothis' in n:
-                        if 'may' in a['text'].lower(): amb.append(f"{i}: « Do this only once » avec « may »")
+                        if 'may' in a['text'].lower():
+                            if not a.get('turnLimitAccept'): amb.append(f"{i}: « Do this only once » avec « may » (utiliser turnLimitAccept)")
                         elif a['kind']=='triggered' and not a.get('turnLimit'): edits.append((pth,'turnLimit',n['dothis']))
                     elif 'turnLimit' in n:
                         if a['kind']!='triggered': amb.append(f"{i}: limite sur capacité {a['kind']}")

@@ -89,15 +89,13 @@
     ],
     "controller": "you"
    },
-   "may": 1
+   "may": 1,
+   "turnLimitAccept": 1
   },
   {
    "kind": "activated",
    "text": "{W}{U}{B}{R}{G}: Creatures you control gain menace, trample, and lifelink until end of turn."
   }
  ],
- "cov": "partial",
- "gaps": [
-  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »"
- ]
+ "cov": "full"
 }

@@ -45,7 +45,8 @@
      "n": 1
     }
    ],
-   "may": 1
+   "may": 1,
+   "turnLimitAccept": 1
   },
   {
    "kind": "triggered",
@@ -68,11 +69,9 @@
      "n": 1
     }
    ],
-   "may": 1
+   "may": 1,
+   "turnLimitAccept": 1
   }
  ],
- "cov": "partial",
- "gaps": [
-  "limite d'usage non reproductible avec certitude : 1: « Do this only once » avec « may »; 2: « Do this only once » avec « may »"
- ]
+ "cov": "full"
 }
