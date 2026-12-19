@@ -1,0 +1,8 @@
+défenseur initial : p2
+pile : 1
+  question : may options : ["yes","no"]
+  question : cc:N.N:oN options : ["p2","W:PW"]
+après Signpost, défenseur : planeswalker
+en main 2, pile : 0
+  question : may options : ["yes","no"]
+sans planeswalker, défenseur : p2

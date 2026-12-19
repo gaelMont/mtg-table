@@ -1,0 +1,6 @@
+choix proposés : Lightning Bolt (VM 1) / Demonic Tutor (VM 2)
+exil : Demonic Tutor (lié) ; cimetière : Lightning Bolt,Grizzly Bears
+F/E : 2/2
+Living Lore présent : false ; exil : Demonic Tutor 
+lancer gratuit possible : Demonic Tutor (étape cast, gratuit true)
+processus terminé : true

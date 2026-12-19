@@ -1,0 +1,5 @@
+p2 actif, seul p1 a perdu des PV p2 pile=1 main 0 -> 0
+p2 actif, p2 a perdu des PV p2 pile=1 main 0 -> 1
+p1 actif, p2 a perdu des PV p1 pile=1 main 0 -> 1
+p1 actif, p2 a perdu des PV, refuse p1 pile=1 main 1 -> 1
+p1 actif, aucune perte p1 pile=1 main 1 -> 1

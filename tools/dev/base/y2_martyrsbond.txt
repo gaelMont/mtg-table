@@ -1,0 +1,5 @@
+avant Forest, Grizzly Bears, Rhystic Study, Sol Ring
+créature morte Forest, Rhystic Study, Sol Ring
+terrain mort (aucun déclenchement) Forest, Rhystic Study, Sol Ring
+artefact mort Forest, Rhystic Study
+Martyr's Bond lui-même (enchantement) Forest

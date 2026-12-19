@@ -1,0 +1,13 @@
+0 : main 0 PV 40
+ main 1 PV 39 loyauté 8
+-3 : Araignées 2 loyauté 5
+mort d'une créature : loyauté 6
+-8 : emblèmes 1
+ déclencheurs en attente 1
+ déjà perdu 3 : PV 37 -> 32
+ déclencheurs en attente 1
+ déjà perdu 0 : PV 40 -> 32
+ déclencheurs en attente 0
+ déjà perdu 8 : PV 32 -> 32
+ déclencheurs en attente 0
+ déjà perdu 12 : PV 28 -> 28

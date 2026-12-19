@@ -1,0 +1,2 @@
+sans kicker 30 -> 22
+avec kicker 21 -> 10

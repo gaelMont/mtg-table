@@ -1,0 +1,6 @@
+Aura lancée : déclencheur en attente 1
+  Aura sur Light-Paws : Holy Strength ; bibliothèque : 4
+Aura non lancée : déclencheur en attente 0
+  Aura sur Light-Paws : aucune ; bibliothèque : 5
+Aura lancée, Holy Strength déjà contrôlée : déclencheur en attente 1
+  Aura sur Light-Paws : aucune ; bibliothèque : 5

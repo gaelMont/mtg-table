@@ -1,0 +1,6 @@
+Sans Golem, Myr Enforcer (artefact, 2 artefacts) : {5}
+Sans Golem, Ours (non artefact) : {1}{G}
+Golem en jeu, 3 artefacts : Myr Enforcer : {1}
+Golem en jeu : Ours : {1}{G} ; Sol Ring : {1}
+Golem en jeu : Mycosynth Golem en main : {5}
+Adversaire, Myr Enforcer : {7}

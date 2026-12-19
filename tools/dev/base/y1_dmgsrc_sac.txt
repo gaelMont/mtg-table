@@ -1,0 +1,5 @@
+p2 contrôle : Grizzly Bears,Llanowar Elves | p1 : Michiko Konda, Truth Seeker
+  question : s:N.N:pN
+Ours blesse p1 : p2 contrôle : Llanowar Elves | p1 : Michiko Konda, Truth Seeker
+Source de p1 sur p1 : p1 contrôle : Hill Giant,Michiko Konda, Truth Seeker
+Blessure à p2 : p2 contrôle : Llanowar Elves

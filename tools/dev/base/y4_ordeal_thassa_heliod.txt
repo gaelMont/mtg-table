@@ -1,0 +1,6 @@
+Ordeal of Thassa attaque 1 1 aura:true main:0 pv:40
+Ordeal of Thassa attaque 2 2 aura:true main:0 pv:40
+Ordeal of Thassa attaque 3 3 aura:false main:2 pv:40
+Ordeal of Heliod attaque 1 1 aura:true main:2 pv:40
+Ordeal of Heliod attaque 2 2 aura:true main:2 pv:40
+Ordeal of Heliod attaque 3 3 aura:false main:2 pv:50

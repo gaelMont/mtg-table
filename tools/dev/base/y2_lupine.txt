@@ -1,0 +1,3 @@
+aucune main main p1=0 p2=0 : attaque libre, règle active 0
+mains pleines main p1=1 p2=1 : attaque bloquée, règle active 1
+main de p2 vide main p1=1 p2=0 : attaque libre, règle active 0
