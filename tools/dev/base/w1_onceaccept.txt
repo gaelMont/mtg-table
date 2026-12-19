@@ -1,0 +1,13 @@
+départ 40
+pile 1
+refusé : 40
+accepté : 41
+limite atteinte, déclenchements : 0
+PV 41
+tour suivant : 42
+deux sur la pile : 2
+PV 43
+Gremlin main/cimetière 4/0
+refusé : 4/0
+accepté : 4/1
+limite atteinte, déclenchements : 0

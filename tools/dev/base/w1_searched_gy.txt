@@ -1,0 +1,4 @@
+libre library : main p1 Liliana's Scorn,Liliana, Death Mage ; PV p2 21 ; mélanges 1
+libre graveyard : main p1 Liliana's Scorn,Liliana, Death Mage ; PV p2 21 ; mélanges 0
+bloquée library : main p1 Liliana's Scorn ; PV p2 20 ; mélanges 0
+bloquée graveyard : main p1 Liliana's Scorn,Liliana, Death Mage ; PV p2 20 ; mélanges 0

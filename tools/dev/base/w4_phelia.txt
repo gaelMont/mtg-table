@@ -1,0 +1,4 @@
+Grizzly Bears : après attaque hors du champ
+ après étape de fin champ, contrôleur p1 marqueurs Phelia 1
+Hill Giant : après attaque hors du champ
+ après étape de fin champ, contrôleur p2 marqueurs Phelia 0

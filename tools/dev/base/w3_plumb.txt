@@ -1,0 +1,3 @@
+coûts répétables : sacCopy coût {1}{B}
+pile : 3 dont copies 2 créatures restantes 0
+après résolution : pioché 3 PV perdus 3

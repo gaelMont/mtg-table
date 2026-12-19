@@ -1,0 +1,3 @@
+p1 jetons Fractal : 5
+p2 jetons Fractal : 3
+créatures restantes (hors jetons) : 0

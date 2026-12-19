@@ -1,0 +1,2 @@
+joueur, X=3 : PV 17
+créature, X=3 : dégâts 4

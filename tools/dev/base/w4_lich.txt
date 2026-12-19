@@ -1,0 +1,4 @@
+choix proposés : 1
+marqueur sur mon artefact 1 sur l'artefact adverse 0 ; Lich présent true
+artefact marqué parti : Lich présent false
+sans artefact : Lich présent false

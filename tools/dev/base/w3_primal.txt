@@ -1,0 +1,5 @@
+max cibles 2
+marqueurs 2
+terre 1 : Land/Creature Forest/Wolf 3/3 haste
+terre 2 : Land/Creature Forest/Wolf 3/3 haste
+terre 3 : Land Forest null/null

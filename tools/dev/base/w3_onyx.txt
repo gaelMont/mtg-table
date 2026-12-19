@@ -1,0 +1,2 @@
+-3 : p2 contrôle Grizzly Bears
+-8 : main p2 0 PV perdus 12 loyauté 1

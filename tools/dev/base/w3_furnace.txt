@@ -1,0 +1,2 @@
+cimetière p2 (dessous en premier) : Forest,Island,Swamp
+cimetière p2 : Island,Swamp | exil p2 : Forest
