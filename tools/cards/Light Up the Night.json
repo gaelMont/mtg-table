@@ -1,0 +1,60 @@
+{
+ "name": "Light Up the Night",
+ "cost": "{X}{R}",
+ "mv": 1,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Light Up the Night deals X damage to any target. It deals X plus 1 damage instead if that target is a creature or planeswalker.\nFlashback—{3}{R}, Remove X loyalty counters from among planeswalkers you control. If you cast this spell this way, X can't be 0. (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "damage",
+    "n": {
+     "sum": [
+      {
+       "xPaid": 1
+      },
+      {
+       "ifv": {
+        "targetIs": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker"
+         ]
+        }
+       },
+       "a": 1,
+       "b": 0
+      }
+     ]
+    },
+    "to": "target"
+   }
+  ],
+  "target": {
+   "anyTypes": [
+    "Creature",
+    "Planeswalker",
+    "Battle"
+   ],
+   "players": 1
+  }
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flashback XMin1 3 R RemoveAnyCounter<X/LOYALTY/Planeswalker>"
+  },
+  {
+   "kind": "other",
+   "text": "Light Up the Night deals X damage to any target. It deals X plus 1 damage instead if that target is a creature or planeswalker."
+  }
+ ],
+ "cov": "full"
+}
