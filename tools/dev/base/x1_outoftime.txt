@@ -1,0 +1,7 @@
+A avant : Grizzly Bears (T) ; Out of Time ; Runeclaw Bear
+A apres l arrivee : Grizzly Bears [hors phase] ; Out of Time temps=2 ; Runeclaw Bear [hors phase]
+B Out of Time parti (sans phase) : Grizzly Bears ; Runeclaw Bear
+C une creature deja hors phase : Grizzly Bears [hors phase] ; Out of Time temps=1 ; Runeclaw Bear [hors phase]
+D attaque 1 : 1 marqueur(s), Ordeal present, degats sur l ours 0
+D attaque 2 : 2 marqueur(s), Ordeal present, degats sur l ours 0
+D attaque 3 : 3 marqueur(s), Ordeal au cimetiere, degats sur l ours 3

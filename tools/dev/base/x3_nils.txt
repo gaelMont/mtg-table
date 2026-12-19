@@ -1,0 +1,6 @@
+sans marqueur aucun
+2 marqueurs {2}
+2 sortes de marqueurs {2}
+tous {4}
+planeswalker {2}
+attaque un autre joueur aucun

@@ -1,0 +1,6 @@
+avant p1 Grizzly Bears 2/2, Hill Giant 3/3, Llanowar Elves 1/1, Runeclaw Bear 3/3
+après p1 Grizzly Bears 3/3, Hill Giant 4/4, Llanowar Elves 1/1, Runeclaw Bear 3/3
+p2 rien
+cimetière p2 Craw Wurm
+2 : p2 Craw Wurm 6/4 (3 dégâts)
+3 : p1 Grizzly Bears 3/3

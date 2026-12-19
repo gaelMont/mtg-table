@@ -1,0 +1,7 @@
+couverture full
+main de 2 cartes, Street Wraith mana="" extra=discardSelf+life [normal]
+main de 7
+7 cartes, Street Wraith (vie) mana="" extra=discardSelf [{0}]
+7 cartes, Lonely Sandbar (mana) mana="" extra=discardSelf [{0}]
+adversaire n'en profite pas mana="" extra=discardSelf+life [normal]
+6 cartes 6 mana="{U}" extra=discardSelf [normal]

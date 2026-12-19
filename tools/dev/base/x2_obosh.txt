@@ -1,0 +1,6 @@
+sans Obosh, VM 1 : PV p2 18
+VM impaire vers joueur : PV p2 16
+VM paire : PV p2 18
+VM impaire vers permanent : dégâts 2
+source adverse impaire : PV p1 18
+sa propre source vers soi : PV p1 14

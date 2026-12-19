@@ -1,0 +1,4 @@
+p2 a attaqué p1 son dernier tour : PV p2 14 | pile 0 | exil p2 Grizzly Bears | champ p2 Forest
+p2 n'a pas attaqué p1 : PV p2 14 | pile 0 | exil p2 Grizzly Bears | champ p2 Grizzly Bears,Forest
+aucun historique : PV p2 14 | pile 0 | exil p2 Grizzly Bears | champ p2 Grizzly Bears,Forest
+historique enregistré : ["p1"]

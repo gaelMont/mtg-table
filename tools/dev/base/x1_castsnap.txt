@@ -1,0 +1,12 @@
+A Orator sans Dragon : pas de pioche
+ optPaid [] cartes piochées 0
+B Orator avec un Dragon sur le champ de bataille
+ optPaid ["revealDragon"] cartes piochées 1
+C Orator avec un Dragon révélé
+ coût optionnel ["revealHand"]
+ optPaid ["revealDragon"] cartes piochées 1
+D Once Upon a Time : premier sort de la partie
+ façon gratuite : {"ok":true,"txt":"Condition du coût alternatif remplie"}
+ coût : null
+ sorts lancés (partie) : 1
+E deuxième sort : façon gratuite {"ok":false,"txt":"Condition du coût alternatif non remplie"}

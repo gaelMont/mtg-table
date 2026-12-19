@@ -1,0 +1,7 @@
+1 carte seulement refusée
+deux cimetières refusée
+un sort refusée
+deux créatures du même cimetière valide
+jetons 1
+cimetière p1 Giant Growth
+exil p1 2

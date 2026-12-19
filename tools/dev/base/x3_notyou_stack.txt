@@ -1,0 +1,5 @@
+sA true
+sB true
+sC false
+sD false
+déclencheur en attente 1

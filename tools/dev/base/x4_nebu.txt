@@ -1,0 +1,5 @@
+couverture full
+main avant Forest,Grizzly Bears,Lightning Bolt,Lightning Bolt
+main après X=4, nom Lightning Bolt Forest,Grizzly Bears
+cimetière Lightning Bolt,Lightning Bolt
+main après X=0 (rien révélé) Forest,Grizzly Bears
