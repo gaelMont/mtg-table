@@ -169,3 +169,7 @@ for cat in CATS:
 
 import subprocess,sys
 subprocess.run([sys.executable,R+"/tools/dev/oncecheck.py","--summary"])
+
+# ---- Résumé des mots-clés (kwcheck.py : oracle et script Forge contre abilities, cartes full) ----
+import subprocess,sys
+print(subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/kwcheck.py','--ex','3'],capture_output=True,text=True).stdout.rstrip())
