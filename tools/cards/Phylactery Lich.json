@@ -1,0 +1,89 @@
+{
+ "name": "Phylactery Lich",
+ "cost": "{B}{B}{B}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Zombie"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "Indestructible\nAs Phylactery Lich enters, put a phylactery counter on an artifact you control.\nWhen you control no permanents with phylactery counters on them, sacrifice Phylactery Lich.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Indestructible"
+  },
+  {
+   "kind": "other",
+   "text": "As Phylactery Lich enters, put a phylactery counter on an artifact you control."
+  },
+  {
+   "kind": "triggered",
+   "text": "When you control no permanents with phylactery counters on them, sacrifice Phylactery Lich.",
+   "on": {
+    "event": "state",
+    "cond": {
+     "all": [
+      {
+       "count": {
+        "of": {
+         "counters": {
+          "kind": "phylactery",
+          "op": "GE",
+          "n": 1
+         },
+         "controller": "you",
+         "notTypes": [
+          "Instant",
+          "Sorcery"
+         ]
+        },
+        "min": 0
+       }
+      },
+      {
+       "not": {
+        "count": {
+         "of": {
+          "counters": {
+           "kind": "phylactery",
+           "op": "GE",
+           "n": 1
+          },
+          "controller": "you",
+          "notTypes": [
+           "Instant",
+           "Sorcery"
+          ]
+         },
+         "min": 1
+        }
+       }
+      }
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "sacrificeSelf"
+    }
+   ]
+  }
+ ],
+ "cov": "full",
+ "etbChoose": {
+  "card": {
+   "types": [
+    "Artifact"
+   ],
+   "controller": "you"
+  },
+  "putCounter": "phylactery"
+ }
+}
