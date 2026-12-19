@@ -1,0 +1,58 @@
+{
+ "name": "Oversimplify",
+ "cost": "{3}{G}{U}",
+ "mv": 5,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "oracle": "Exile all creatures. Each player creates a 0/0 green and blue Fractal creature token and puts a number of +1/+1 counters on it equal to the total power of creatures they controlled that were exiled this way.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "exile",
+    "to": "affected",
+    "remLKI": 1,
+    "lkiCtl": 1
+   },
+   {
+    "do": "forEachPlayer",
+    "who": "all",
+    "then": [
+     {
+      "do": "token",
+      "name": "tk:gu_0_0_fractal",
+      "n": 1,
+      "who": "iterPlayer",
+      "ctrs": [
+       [
+        "+1/+1",
+        {
+         "lkiPowerIter": 1
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "affects": {
+   "all": 1,
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Exile all creatures."
+  }
+ ],
+ "cov": "full"
+}
