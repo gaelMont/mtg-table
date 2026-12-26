@@ -1,5 +1,3 @@
-Sloppity Bilepiper : texte affiché « noncreature » mais le filtre prend les créatures ; vérifier l'oracle et corriger.
-Gev, Scaled Scorch : données sans coût ni force/endurance, marqueurs à l'arrivée manquants ; corriger les données (www/db / override) et automatiser.
-Fin de partie (égalité ou vainqueur) : l'annonce ne bloque pas la suite de la partie ; vérifier à 3-4 joueurs (104.4a, 800.4).
-Nettoyage : après un déclenchement pendant l'étape de nettoyage, priorité puis nouvelle étape de nettoyage (514.3a) ; implémenter et tester.
-Pull from Eternity, Runic Repetition : même cible « carte exilée face visible » que Riftsweeper (V3) ; corriger et automatiser.
+Krark's Thumb : remplacement des lancers de pièce (705.3, 614) non géré ; l'automatiser et l'appliquer à tous les lancers (flipEach compris).
+Paiement automatique : ignore les capacités déclenchées de mana (Regal Behemoth, Mana Reflection, Zendikar Resurgent…) ; les intégrer au calcul et tester.
+cards_index.json : 8 créatures sans coût (Anavolver, Tromokratis…) ; trouver la cause dans apply_cards.py/l'index et corriger pour toutes.
