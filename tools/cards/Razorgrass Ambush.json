@@ -1,0 +1,65 @@
+{
+ "name": "Razorgrass Ambush",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Razorgrass Ambush deals 3 damage to target attacking or blocking creature.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "damage",
+    "n": 3,
+    "to": "target"
+   }
+  ],
+  "target": {
+   "any": [
+    {
+     "types": [
+      "Creature"
+     ],
+     "attacking": 1
+    },
+    {
+     "types": [
+      "Creature"
+     ],
+     "blocking": 1
+    }
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Razorgrass Ambush deals 3 damage to target attacking or blocking creature."
+  }
+ ],
+ "back": {
+  "name": "Razorgrass Field",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {W}."
+   },
+   {
+    "kind": "other",
+    "text": "As Razorgrass Field enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "cov": "full"
+}

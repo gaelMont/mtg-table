@@ -1,0 +1,51 @@
+{
+ "name": "Agadeem's Awakening",
+ "cost": "{X}{B}{B}{B}",
+ "mv": 3,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Return from your graveyard to the battlefield any number of target creature cards that each have a different mana value X or less.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "manual",
+    "text": "Return from your graveyard to the battlefield any number of target creature cards that each have a different mana value X or less."
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Return from your graveyard to the battlefield any number of target creature cards that each have a different mana value X or less."
+  }
+ ],
+ "back": {
+  "name": "Agadeem, the Undercrypt",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {B}."
+   },
+   {
+    "kind": "other",
+    "text": "As Agadeem, the Undercrypt enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "gaps": [
+  "effet manuel : contrainte de cibles TargetsWithDifferentCMC"
+ ],
+ "cov": "manual"
+}

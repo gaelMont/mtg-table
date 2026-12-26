@@ -1,0 +1,99 @@
+{
+ "name": "Pinnacle Monk",
+ "cost": "{3}{R}{R}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Djinn",
+  "Monk"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)\nWhen Pinnacle Monk enters, return target instant or sorcery card from your graveyard to your hand.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Prowess"
+  },
+  {
+   "kind": "triggered",
+   "text": "Prowess : chaque fois que tu lances un sort non-créature, +1/+1 jusqu'à la fin du tour.",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "notTypes": [
+      "Creature"
+     ]
+    }
+   },
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 1,
+     "t": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "When Pinnacle Monk enters, return target instant or sorcery card from your graveyard to your hand.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "hand"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "any": [
+      {
+       "types": [
+        "Instant"
+       ]
+      },
+      {
+       "types": [
+        "Sorcery"
+       ]
+      }
+     ]
+    },
+    "own": "you"
+   }
+  }
+ ],
+ "back": {
+  "name": "Mystic Peak",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {R}."
+   },
+   {
+    "kind": "other",
+    "text": "As Mystic Peak enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "cov": "full"
+}

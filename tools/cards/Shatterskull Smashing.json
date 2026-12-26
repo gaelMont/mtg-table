@@ -1,0 +1,51 @@
+{
+ "name": "Shatterskull Smashing",
+ "cost": "{X}{R}{R}",
+ "mv": 2,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Shatterskull Smashing deals X damage divided as you choose among up to two target creatures and/or planeswalkers. If X is 6 or more, Shatterskull Smashing deals twice X damage divided as you choose among them instead.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "manual",
+    "text": "Shatterskull Smashing deals X damage divided as you choose among up to two target creatures and/or planeswalkers. If X is 6 or more, Shatterskull Smashing deals twice X damage divided as you choose among them instead."
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Shatterskull Smashing deals X damage divided as you choose among up to two target creatures and/or planeswalkers. If X is 6 or more, Shatterskull Smashing deals twice X damage divided as you choose among them instead."
+  }
+ ],
+ "back": {
+  "name": "Shatterskull, the Hammer Pass",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {R}."
+   },
+   {
+    "kind": "other",
+    "text": "As Shatterskull, the Hammer Pass enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "gaps": [
+  "effet manuel : valeur Count$Compare X LT6.X.Z"
+ ],
+ "cov": "manual"
+}

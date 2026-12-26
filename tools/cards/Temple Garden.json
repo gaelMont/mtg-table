@@ -1,0 +1,20 @@
+{
+ "name": "Temple Garden",
+ "mv": 0,
+ "types": [
+  "Land"
+ ],
+ "sub": [
+  "Forest",
+  "Plains"
+ ],
+ "oracle": "({T}: Add {G} or {W}.)\nAs Temple Garden enters, you may pay 2 life. If you don't, it enters tapped.",
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "As Temple Garden enters, you may pay 2 life. If you don't, it enters tapped."
+  }
+ ],
+ "cov": "full",
+ "etbPayUntap": 2
+}

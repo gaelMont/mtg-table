@@ -1,0 +1,78 @@
+{
+ "name": "Sea Gate Restoration",
+ "cost": "{4}{U}{U}{U}",
+ "mv": 7,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Draw cards equal to the number of cards in your hand plus one. You have no maximum hand size for the rest of the game.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "draw",
+    "who": "you",
+    "n": {
+     "sum": [
+      {
+       "zoneCountF": [
+        "you",
+        "hand",
+        {}
+       ]
+      },
+      1
+     ]
+    }
+   },
+   {
+    "do": "effect",
+    "name": "Effet",
+    "duration": "perm",
+    "statics": [
+     {
+      "kind": "static",
+      "text": "You have no maximum hand size for the rest of the game.",
+      "rule": {
+       "type": "player",
+       "maxHand": "inf",
+       "who": "you"
+      }
+     }
+    ],
+    "triggers": [],
+    "reps": []
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Draw cards equal to the number of cards in your hand plus one. You have no maximum hand size for the rest of the game."
+  }
+ ],
+ "back": {
+  "name": "Sea Gate, Reborn",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {U}."
+   },
+   {
+    "kind": "other",
+    "text": "As Sea Gate, Reborn enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "cov": "full"
+}

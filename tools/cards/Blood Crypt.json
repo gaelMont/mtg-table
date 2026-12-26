@@ -1,0 +1,20 @@
+{
+ "name": "Blood Crypt",
+ "mv": 0,
+ "types": [
+  "Land"
+ ],
+ "sub": [
+  "Swamp",
+  "Mountain"
+ ],
+ "oracle": "({T}: Add {B} or {R}.)\nAs Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped.",
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "As Blood Crypt enters, you may pay 2 life. If you don't, it enters tapped."
+  }
+ ],
+ "cov": "full",
+ "etbPayUntap": 2
+}

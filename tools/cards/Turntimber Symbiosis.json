@@ -1,0 +1,107 @@
+{
+ "name": "Turntimber Symbiosis",
+ "cost": "{4}{G}{G}{G}",
+ "mv": 7,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Look at the top seven cards of your library. You may put a creature card from among them onto the battlefield. If that card has mana value 3 or less, it enters with three additional +1/+1 counters on it. Put the rest on the bottom of your library in a random order.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "dig",
+    "who": "you",
+    "n": 7,
+    "take": 1,
+    "dest": "library",
+    "rest": "bottom",
+    "libPos": "top",
+    "randomRest": 1,
+    "filter": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "upTo": 1,
+    "remember": 1
+   },
+   {
+    "do": "if",
+    "cond": {
+     "remIs": {
+      "types": [
+       "Creature"
+      ],
+      "mvMin": 4
+     }
+    },
+    "then": [
+     {
+      "do": "returnMoved",
+      "from": [
+       "exile",
+       "graveyard",
+       "hand",
+       "library"
+      ],
+      "dest": "battlefield"
+     }
+    ]
+   },
+   {
+    "do": "if",
+    "cond": {
+     "remIs": {
+      "types": [
+       "Creature"
+      ],
+      "mvMax": 3
+     }
+    },
+    "then": [
+     {
+      "do": "returnMoved",
+      "from": [
+       "exile",
+       "graveyard",
+       "hand",
+       "library"
+      ],
+      "dest": "battlefield"
+     }
+    ]
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Look at the top seven cards of your library. You may put a creature card from among them onto the battlefield. If that card has mana value 3 or less, it enters with three additional +1/+1 counters on it. Put the rest on the bottom of your library in a random order."
+  }
+ ],
+ "back": {
+  "name": "Turntimber, Serpentine Wood",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {G}."
+   },
+   {
+    "kind": "other",
+    "text": "As Turntimber, Serpentine Wood enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "cov": "full"
+}

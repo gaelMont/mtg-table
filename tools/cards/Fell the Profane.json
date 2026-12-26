@@ -1,0 +1,62 @@
+{
+ "name": "Fell the Profane",
+ "cost": "{2}{B}{B}",
+ "mv": 4,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Destroy target creature or planeswalker.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "destroy",
+    "to": "target"
+   }
+  ],
+  "target": {
+   "any": [
+    {
+     "types": [
+      "Creature"
+     ]
+    },
+    {
+     "types": [
+      "Planeswalker"
+     ]
+    }
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Destroy target creature or planeswalker."
+  }
+ ],
+ "back": {
+  "name": "Fell Mire",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {B}."
+   },
+   {
+    "kind": "other",
+    "text": "As Fell Mire enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "cov": "full"
+}

@@ -1,0 +1,61 @@
+{
+ "name": "Boggart Trawler",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Goblin"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 3,
+ "t": 1,
+ "oracle": "When Boggart Trawler enters, exile target player's graveyard.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Boggart Trawler enters, exile target player's graveyard.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "zoneAll",
+     "from": [
+      "graveyard"
+     ],
+     "who": "targetPlayer",
+     "filter": {},
+     "dest": "exile"
+    }
+   ],
+   "target": {
+    "playersOnly": 1
+   }
+  }
+ ],
+ "back": {
+  "name": "Boggart Bog",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {B}."
+   },
+   {
+    "kind": "other",
+    "text": "As Boggart Bog enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "cov": "full"
+}

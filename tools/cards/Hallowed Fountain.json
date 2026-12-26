@@ -1,0 +1,20 @@
+{
+ "name": "Hallowed Fountain",
+ "mv": 0,
+ "types": [
+  "Land"
+ ],
+ "sub": [
+  "Plains",
+  "Island"
+ ],
+ "oracle": "({T}: Add {W} or {U}.)\nAs Hallowed Fountain enters, you may pay 2 life. If you don't, it enters tapped.",
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "As Hallowed Fountain enters, you may pay 2 life. If you don't, it enters tapped."
+  }
+ ],
+ "cov": "full",
+ "etbPayUntap": 2
+}

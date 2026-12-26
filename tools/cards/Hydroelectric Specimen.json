@@ -1,0 +1,60 @@
+{
+ "name": "Hydroelectric Specimen",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Weird"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 1,
+ "t": 4,
+ "oracle": "Flash\nWhen Hydroelectric Specimen enters, you may change a target of target instant or sorcery spell with a single target to Hydroelectric Specimen.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Hydroelectric Specimen enters, you may change a target of target instant or sorcery spell with a single target to Hydroelectric Specimen.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "manual"
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "back": {
+  "name": "Hydroelectric Laboratory",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {U}."
+   },
+   {
+    "kind": "other",
+    "text": "As Hydroelectric Laboratory enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "gaps": [
+  "effet manuel : cible de changement Instant.singleTarget,Sorcery.singleTarget"
+ ],
+ "cov": "manual"
+}
