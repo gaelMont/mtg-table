@@ -1,0 +1,69 @@
+{
+ "name": "Gatta and Luzzu",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Soldier"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Flash\nWhen Gatta and Luzzu enters, choose target creature you control. If damage would be dealt to that creature this turn, prevent that damage and put that many +1/+1 counters on it.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Gatta and Luzzu enters, choose target creature you control. If damage would be dealt to that creature this turn, prevent that damage and put that many +1/+1 counters on it.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "effect",
+     "name": "Effet",
+     "duration": "eot",
+     "statics": [],
+     "triggers": [],
+     "reps": [
+      {
+       "kind": "replacement",
+       "text": "If damage would be dealt to that creature this turn, prevent that damage and put that many +1/+1 counters on it.",
+       "rep": {
+        "type": "damage",
+        "source": null,
+        "target": {
+         "remembered": 1
+        },
+        "mode": "prevent",
+        "then": {
+         "tgtCounter": "+1/+1"
+        }
+       }
+      }
+     ],
+     "remember": "targets"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   }
+  }
+ ],
+ "cov": "full"
+}

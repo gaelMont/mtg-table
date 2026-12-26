@@ -1,0 +1,81 @@
+{
+ "name": "Founding of Omashu",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Saga"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Create two 1/1 white Ally creature tokens.\nII — You may discard a card. If you do, draw a card.\nIII — Creatures you control get +1/+0 until end of turn.",
+ "saga": 3,
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Chapitre 1 : Create two 1/1 white Ally creature tokens.",
+   "on": {
+    "event": "chapter",
+    "n": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:w_1_1_ally",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Chapitre 2 : You may discard a card. If you do, draw a card.",
+   "on": {
+    "event": "chapter",
+    "n": 2
+   },
+   "do": [
+    {
+     "do": "unlessPay",
+     "payer": "you",
+     "cost": "Discard<1/Card>",
+     "then": [
+      {
+       "do": "draw",
+       "who": "you",
+       "n": 1
+      }
+     ],
+     "switched": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Chapitre 3 : Creatures you control get +1/+0 until end of turn.",
+   "on": {
+    "event": "chapter",
+    "n": 3
+   },
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 1,
+     "t": 0
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "duration": "eot"
+  }
+ ],
+ "cov": "full"
+}

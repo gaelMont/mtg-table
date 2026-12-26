@@ -1,0 +1,99 @@
+{
+ "name": "Summon: G.F. Ifrit",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Enchantment",
+  "Creature"
+ ],
+ "sub": [
+  "Saga",
+  "Demon"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 2,
+ "oracle": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)\nI, II — You may discard a card. If you do, draw a card.\nIII, IV — Add {R}.",
+ "saga": 4,
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Chapitre 1 : You may discard a card. If you do, draw a card.",
+   "on": {
+    "event": "chapter",
+    "n": 1
+   },
+   "do": [
+    {
+     "do": "unlessPay",
+     "payer": "you",
+     "cost": "Discard<1/Card>",
+     "then": [
+      {
+       "do": "draw",
+       "who": "you",
+       "n": 1
+      }
+     ],
+     "switched": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Chapitre 2 : You may discard a card. If you do, draw a card.",
+   "on": {
+    "event": "chapter",
+    "n": 2
+   },
+   "do": [
+    {
+     "do": "unlessPay",
+     "payer": "you",
+     "cost": "Discard<1/Card>",
+     "then": [
+      {
+       "do": "draw",
+       "who": "you",
+       "n": 1
+      }
+     ],
+     "switched": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Chapitre 3 : Add {R}.",
+   "on": {
+    "event": "chapter",
+    "n": 3
+   },
+   "do": [
+    {
+     "do": "addMana",
+     "fixed": "R",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Chapitre 4 : Add {R}.",
+   "on": {
+    "event": "chapter",
+    "n": 4
+   },
+   "do": [
+    {
+     "do": "addMana",
+     "fixed": "R",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
