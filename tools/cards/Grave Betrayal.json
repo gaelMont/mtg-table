@@ -1,0 +1,62 @@
+{
+ "name": "Grave Betrayal",
+ "cost": "{5}{B}{B}",
+ "mv": 7,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Whenever a creature you don't control dies, return it to the battlefield under your control with an additional +1/+1 counter on it at the beginning of the next end step. That creature is a black Zombie in addition to its other colors and types.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature you don't control dies, return it to the battlefield under your control with an additional +1/+1 counter on it at the beginning of the next end step. That creature is a black Zombie in addition to its other colors and types.",
+   "on": {
+    "event": "dies",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "opp"
+    }
+   },
+   "do": [
+    {
+     "do": "delayed",
+     "step": "end",
+     "whose": "each",
+     "then": [
+      {
+       "do": "returnMoved",
+       "from": [
+        "graveyard"
+       ],
+       "dest": "battlefield",
+       "gainCtl": 1,
+       "becomes": {
+        "subtypes": [
+         "Zombie"
+        ],
+        "colors": [
+         "B"
+        ]
+       },
+       "ctrs": [
+        [
+         "+1/+1",
+         1
+        ]
+       ],
+       "onlyZone": "graveyard"
+      }
+     ],
+     "text": "Return creature to the battlefield under your control with an additional +1/+1 counter on it at the beginning of the next end step. It is a black Zombie in addition to its other colors and types.",
+     "remember": "deadCard"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

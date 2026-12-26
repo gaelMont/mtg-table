@@ -1,0 +1,52 @@
+{
+ "name": "Dread Slaver",
+ "cost": "{3}{B}{B}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Zombie",
+  "Horror"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 3,
+ "t": 5,
+ "oracle": "Whenever a creature dealt damage by Dread Slaver this turn dies, return it to the battlefield under your control. That creature is a black Zombie in addition to its other colors and types.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature dealt damage by Dread Slaver this turn dies, return it to the battlefield under your control. That creature is a black Zombie in addition to its other colors and types.",
+   "on": {
+    "event": "dies",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "damagedBySrc": "self"
+    }
+   },
+   "do": [
+    {
+     "do": "moveEvent",
+     "from": [
+      "graveyard"
+     ],
+     "dest": "battlefield",
+     "gainCtl": 1,
+     "becomes": {
+      "subtypes": [
+       "Zombie"
+      ],
+      "colors": [
+       "B"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

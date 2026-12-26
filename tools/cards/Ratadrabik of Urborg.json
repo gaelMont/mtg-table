@@ -1,0 +1,93 @@
+{
+ "name": "Ratadrabik of Urborg",
+ "cost": "{2}{W}{B}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Zombie",
+  "Wizard"
+ ],
+ "colors": [
+  "W",
+  "B"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Vigilance, ward {2}\nOther Zombies you control have vigilance.\nWhenever another legendary creature you control dies, create a token that's a copy of that creature, except it's not legendary and it's a 2/2 black Zombie in addition to its other colors and types.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "keyword",
+   "name": "Ward {2}"
+  },
+  {
+   "kind": "static",
+   "text": "Other Zombies you control have vigilance.",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Zombie"
+     ],
+     "controller": "you",
+     "other": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Vigilance"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever another legendary creature you control dies, create a token that's a copy of that creature, except it's not legendary and it's a 2/2 black Zombie in addition to its other colors and types.",
+   "on": {
+    "event": "dies",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "supertypes": [
+      "Legendary"
+     ],
+     "other": 1,
+     "controller": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "copyToken",
+     "to": "eventObj",
+     "n": 1,
+     "except": {
+      "p": 2,
+      "t": 2,
+      "addTypes": [],
+      "addSubtypes": [
+       "Zombie"
+      ],
+      "nonLegendary": 1,
+      "addColors": [
+       "B"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
