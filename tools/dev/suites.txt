@@ -1,2 +1,4 @@
 Choix 616.1 entre Soulfire/rachat/rebond et une redirection de cimetière (Rest in Peace, Leyline of the Void) : à vérifier et tester.
 Shadow of the Grave + folie refusée : vérifier le ruling (la carte défaussée exilée puis mise au cimetière devrait revenir) et corriger.
+Gardes (ward) à coût composé (mana + PV, défausse) : vérifier par script toutes les cartes ward non-mana et tester.
+Pertes de PV « chaque joueur » appliquées une par une au lieu de simultanément (Scourge of the Skyclaves etc.) : vérifier 120.3/104.4a (égalité si tous à 0) et corriger.
