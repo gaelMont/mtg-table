@@ -1,0 +1,68 @@
+{
+ "name": "Chira, All In",
+ "cost": "{3}{R}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Rogue"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Whenever you discard one or more cards at random, select one or more targets at random, choose one or more modes at random, flip one or more coins, or roll one or more dice, put a +1/+1 counter on Chira and create a tapped Treasure token.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you discard one or more cards at random, select one or more targets at random, choose one or more modes at random, flip one or more coins, or roll one or more dice, put a +1/+1 counter on Chira and create a tapped Treasure token.",
+   "on": {
+    "event": "randomAct",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    },
+    {
+     "do": "token",
+     "name": "tk:c_a_treasure_sac",
+     "n": 1,
+     "tapped": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you discard one or more cards at random, select one or more targets at random, choose one or more modes at random, flip one or more coins, or roll one or more dice, put a +1/+1 counter on Chira and create a tapped Treasure token.",
+   "on": {
+    "event": "rolledDieOnce",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    },
+    {
+     "do": "token",
+     "name": "tk:c_a_treasure_sac",
+     "n": 1,
+     "tapped": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

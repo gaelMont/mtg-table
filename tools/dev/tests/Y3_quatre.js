@@ -1,7 +1,7 @@
 // Phyrexian Dreadnought (118.12a), Phalanx Tactics, Permeating Mass (707.2, 608.2h), Pearl-Ear (702.41)
 module.exports=async(W,h)=>{
   const reset=()=>h.js(`S.perms=[];S.stack=[];S.pending=[];S.effects=[];S.loop=null;S.active='p1';S.phase='main1';pick=null;for(const p of S.players)p.zones.graveyard.length=0;render();0`);
-  const run=choix=>{const A=()=>{let n=0;while(h.js(`!!pick`)&&n++<9){const q=h.js(`(q=>({opts:q.opts,n:q.pickN}))(pick.qs[pick.i])`);const v=(q.opts||[]).filter(o=>choix.some(c=>o[1].startsWith(c))).map(o=>o[0]);h.js(`answer(${JSON.stringify(v)})`);}};
+  const run=choix=>{const A=()=>{let n=0;while(h.js(`!!pick`)&&n++<9){const q=h.js(`(q=>({opts:q.opts,n:q.pickN,re:/insuffisante/.test(q.q)}))(pick.qs[pick.i])`);const v=(q.re?[]:q.opts||[]).filter(o=>choix.some(c=>o[1].startsWith(c))).map(o=>o[0]);h.js(`answer(${JSON.stringify(v)})`);}};
     h.js(`pushPending();0`);A();let g=0;while(h.js(`S.stack.length`)&&g++<5){h.js(`resolveTop();0`);A();h.js(`pushPending();0`);A();}};
   const board=()=>h.js(`(X=>S.perms.map(p=>X.objs[p.uid].name+' '+X.objs[p.uid].p+'/'+X.objs[p.uid].t+' '+p.controller).join(', ')||'rien')(compute(S).X)`);
   const dread=async(autres,choix,label)=>{reset();for(const n of autres)await h.add(n);const d=await h.add('Phyrexian Dreadnought');h.js(`emit({type:'etb',uid:'${d}'},compute(S).X);0`);run(choix);h.log(label,':',board());};

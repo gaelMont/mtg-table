@@ -1,0 +1,72 @@
+{
+ "name": "Karplusan Minotaur",
+ "cost": "{2}{R}{R}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Minotaur",
+  "Warrior"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Cumulative upkeep—Flip a coin. (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)\nWhenever you win a coin flip, Karplusan Minotaur deals 1 damage to any target.\nWhenever you lose a coin flip, Karplusan Minotaur deals 1 damage to any target of an opponent's choice.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Cumulative upkeep FlipCoin<1>"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you win a coin flip, Karplusan Minotaur deals 1 damage to any target.",
+   "on": {
+    "event": "wonFlip",
+    "who": "you"
+   },
+   "target": {
+    "anyTypes": [
+     "Creature",
+     "Planeswalker",
+     "Battle"
+    ],
+    "players": 1
+   },
+   "do": [
+    {
+     "do": "damage",
+     "n": 1,
+     "to": "target"
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you lose a coin flip, Karplusan Minotaur deals 1 damage to any target of an opponent's choice.",
+   "on": {
+    "event": "lostFlip",
+    "who": "you"
+   },
+   "target": {
+    "anyTypes": [
+     "Creature",
+     "Planeswalker",
+     "Battle"
+    ],
+    "players": 1
+   },
+   "do": [
+    {
+     "do": "damage",
+     "n": 1,
+     "to": "target"
+    }
+   ],
+   "targetBy": "opp"
+  }
+ ],
+ "cov": "full"
+}
