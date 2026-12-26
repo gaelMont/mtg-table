@@ -1,0 +1,41 @@
+{
+ "name": "Glorious End",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "End the turn. (Exile all spells and abilities from the stack, including this card. The player whose turn it is discards down to their maximum hand size. Damage wears off, and \"this turn\" and \"until end of turn\" effects end.)\nAt the beginning of your next end step, you lose the game.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "delayed",
+    "step": "end",
+    "whose": "you",
+    "then": [
+     {
+      "do": "winLose",
+      "win": false,
+      "who": "you"
+     }
+    ],
+    "text": "At the beginning of your next end step, you lose the game."
+   },
+   {
+    "do": "endTurn"
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "End the turn. At the beginning of your next end step, you lose the game."
+  }
+ ],
+ "cov": "full"
+}

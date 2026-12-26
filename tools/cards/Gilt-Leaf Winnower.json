@@ -1,0 +1,49 @@
+{
+ "name": "Gilt-Leaf Winnower",
+ "cost": "{3}{B}{B}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elf",
+  "Warrior"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 4,
+ "t": 3,
+ "oracle": "Menace (This creature can't be blocked except by two or more creatures.)\nWhen Gilt-Leaf Winnower enters, you may destroy target non-Elf creature whose power and toughness aren't equal.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Menace"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Gilt-Leaf Winnower enters, you may destroy target non-Elf creature whose power and toughness aren't equal.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "destroy",
+     "to": "target"
+    }
+   ],
+   "may": 1,
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "notSubtypes": [
+     "Elf"
+    ],
+    "ptDiffer": 1
+   }
+  }
+ ],
+ "cov": "full"
+}
