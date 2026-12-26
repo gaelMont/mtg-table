@@ -1,0 +1,4 @@
+question -
+p1 cimetière  | exil Lightning Bolt (copie)
+p2 cimetière Grizzly Bears | exil Lightning Bolt
+à lancer 1 {"stage":"cast","n":1,"free":true}

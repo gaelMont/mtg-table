@@ -1,0 +1,9 @@
+champion : Spellstutter Sprite
+chef de meute : tk:g_2_2_wolf
+cristal : PV 2
+devinette ratée : 4,1
+nombres proposés ensuite : 1345 ; piège restant 0
+gelée : false,false
+thopter : Thopter:5 | main 1 cim Mistbind Clique,The Toymaker's Trap,Forest,Forest,Forest,Forest,Forest
+limite : true,1
+niveau 2 : 2

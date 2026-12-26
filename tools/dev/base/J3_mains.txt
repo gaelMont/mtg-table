@@ -1,0 +1,2 @@
+jetons Clue:p1 Clue:p1 Wolf:p1
+enquêtes {"p1":2}

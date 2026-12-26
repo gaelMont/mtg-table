@@ -1,0 +1,3 @@
+choix non
+restent Gray Ogre, Hill Giant, Witch-king of Angmar
+anneau true

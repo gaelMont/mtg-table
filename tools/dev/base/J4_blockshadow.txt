@@ -1,0 +1,5 @@
+Wall of Diffusion true
+Heartwood Dryad true
+Aetherflame Wall true
+Grizzly Bears false
+mur contre ours true

@@ -1,0 +1,3 @@
+gagnés 5 perdus 2 -> 5
+gagnés 1 perdus 4 -> 4
+gagnés 0 perdus 0 -> 0
