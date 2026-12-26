@@ -1,0 +1,87 @@
+{
+ "name": "Anya, Merciless Angel",
+ "cost": "{3}{R}{W}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Angel"
+ ],
+ "colors": [
+  "W",
+  "R"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Flying\nAnya, Merciless Angel gets +3/+3 for each opponent whose life total is less than half their starting life total.\nAs long as an opponent's life total is less than half their starting life total, Anya has indestructible.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "static",
+   "text": "Anya, Merciless Angel gets +3/+3 for each opponent whose life total is less than half their starting life total.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": {
+       "mul": [
+        {
+         "oppBelowHalf": 1
+        },
+        3
+       ]
+      },
+      "t": {
+       "mul": [
+        {
+         "oppBelowHalf": 1
+        },
+        3
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "static",
+   "text": "As long as an opponent's life total is less than half their starting life total, Anya has indestructible.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "condition": {
+     "cmp": [
+      {
+       "oppBelowHalf": 1
+      },
+      "GE",
+      1
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Indestructible"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}
