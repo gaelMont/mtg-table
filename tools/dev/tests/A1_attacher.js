@@ -16,7 +16,7 @@ module.exports=async(W,h)=>{
   const att=()=>h.js(`S.perms.filter(p=>(p.card.sub||[]).some(s=>s==='Equipment'||s==='Aura')).map(p=>p.card.name+'>'+(p.attachedTo?S.perms.find(q=>q.uid===p.attachedTo)?.card.name:'-')).join(' | ')`);
   for(const all of [false,true]){reset();const hm=await h.add('Helm of Kaldra','battlefield','p1');await h.add('Sword of Kaldra','battlefield','p1');if(all)await h.add('Shield of Kaldra','battlefield','p1');
     activate(hm);drain();h.log('kaldra',all?'complet':'incomplet',':',h.js(`S.perms.filter(p=>p.card.token).length`),'jeton ;',att());}
-  reset();await h.add('Short Sword','battlefield','p1');const bear=await h.add('Grizzly Bears','battlefield','p1');const hs=await h.add('Holy Strength','battlefield','p1');h.js(`S.perms.find(p=>p.uid==='${hs}').attachedTo='${bear}';0`);await h.add('Short Sword','battlefield','p2');
+  reset();await h.add('Short Sword','battlefield','p1');const bear=await h.add('Grizzly Bears','battlefield','p1');await h.jsa(`addPerm(await dbCard('Holy Strength'),'p1',{attachedTo:'${bear}'});return 0`);await h.add('Short Sword','battlefield','p2');
   const bm=await h.add('Heavenly Blademaster','battlefield','p1');
   h.js(`emit({type:'etb',uid:'${bm}'},R.X);0`);drain();h.js(`render();0`);
   h.log('blademaster',att(),'; PT',h.js(`R.X.objs['${bm}'].p+'/'+R.X.objs['${bm}'].t`));
