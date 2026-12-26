@@ -1,0 +1,56 @@
+{
+ "name": "Chance Encounter",
+ "cost": "{2}{R}{R}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Whenever you win a coin flip, put a luck counter on Chance Encounter.\nAt the beginning of your upkeep, if Chance Encounter has ten or more luck counters on it, you win the game.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you win a coin flip, put a luck counter on Chance Encounter.",
+   "on": {
+    "event": "wonFlip",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "luck",
+     "n": 1,
+     "to": "self"
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your upkeep, if Chance Encounter has ten or more luck counters on it, you win the game.",
+   "if": {
+    "selfIs": {
+     "counters": {
+      "kind": "luck",
+      "op": "GE",
+      "n": 10
+     }
+    }
+   },
+   "on": {
+    "event": "step",
+    "step": "upkeep",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "winLose",
+     "win": true,
+     "who": "you"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

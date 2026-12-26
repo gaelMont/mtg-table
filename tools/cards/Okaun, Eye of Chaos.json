@@ -1,0 +1,62 @@
+{
+ "name": "Okaun, Eye of Chaos",
+ "cost": "{4}{R}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Cyclops",
+  "Berserker"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Partner with Zndrsplt, Eye of Wisdom (When this creature enters, target player may put Zndrsplt into their hand from their library, then shuffle.)\nAt the beginning of combat on your turn, flip a coin until you lose a flip.\nWhenever a player wins a coin flip, double Okaun's power and toughness until end of turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Partner with Zndrsplt, Eye of Wisdom"
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of combat on your turn, flip a coin until you lose a flip.",
+   "on": {
+    "event": "step",
+    "step": "bcombat",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "flipCoin",
+     "untilLose": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a player wins a coin flip, double Okaun's power and toughness until end of turn.",
+   "on": {
+    "event": "wonFlip",
+    "who": "any"
+   },
+   "do": [
+    {
+     "do": "doublePT",
+     "p": true,
+     "t": true,
+     "duration": "eot",
+     "affects": {
+      "self": 1
+     }
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

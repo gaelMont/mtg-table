@@ -1,0 +1,57 @@
+{
+ "name": "Zndrsplt, Eye of Wisdom",
+ "cost": "{4}{U}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Homunculus"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 1,
+ "t": 4,
+ "oracle": "Partner with Okaun, Eye of Chaos (When this creature enters, target player may put Okaun into their hand from their library, then shuffle.)\nAt the beginning of combat on your turn, flip a coin until you lose a flip.\nWhenever a player wins a coin flip, draw a card.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Partner with Okaun, Eye of Chaos"
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of combat on your turn, flip a coin until you lose a flip.",
+   "on": {
+    "event": "step",
+    "step": "bcombat",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "flipCoin",
+     "untilLose": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a player wins a coin flip, draw a card.",
+   "on": {
+    "event": "wonFlip",
+    "who": "any"
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
