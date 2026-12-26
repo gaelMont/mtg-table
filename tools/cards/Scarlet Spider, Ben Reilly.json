@@ -1,0 +1,71 @@
+{
+ "name": "Scarlet Spider, Ben Reilly",
+ "cost": "{1}{R}{G}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Spider",
+  "Human",
+  "Hero"
+ ],
+ "colors": [
+  "R",
+  "G"
+ ],
+ "p": 4,
+ "t": 3,
+ "oracle": "Web-slinging {R}{G} (You may cast this spell for {R}{G} if you also return a tapped creature you control to its owner's hand.)\nTrample\nSensational Save — If Scarlet Spider was cast using web-slinging, he enters with X +1/+1 counters on him, where X is the mana value of the returned creature.",
+ "ways": [
+  {
+   "k": "webslinging",
+   "label": "Toile {R}{G} : en renvoyant en main une créature engagée que tu contrôles (702.188a)",
+   "mana": "{R}{G}",
+   "extra": [
+    {
+     "kind": "bounce",
+     "n": 1,
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "tapped": true
+     }
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Web-slinging {R}{G}"
+  },
+  {
+   "kind": "other",
+   "text": "Toile (702.188a)"
+  },
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "other",
+   "text": "Sensational Save — If Scarlet Spider was cast using web-slinging, he enters with X +1/+1 counters on him, where X is the mana value of the returned creature."
+  }
+ ],
+ "cov": "full",
+ "etbCounters": {
+  "p1p1": {
+   "when": {
+    "way": "webslinging"
+   },
+   "n": {
+    "returnedMv": 1
+   }
+  }
+ }
+}

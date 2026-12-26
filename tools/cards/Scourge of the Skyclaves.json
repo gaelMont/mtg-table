@@ -1,0 +1,90 @@
+{
+ "name": "Scourge of the Skyclaves",
+ "cost": "{1}{B}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Demon"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": "*",
+ "t": "*",
+ "oracle": "Kicker {4}{B}\nWhen you cast this spell, if it was kicked, each player loses half their life, rounded up.\nScourge of the Skyclaves's power and toughness are each equal to 20 minus the highest life total among players.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Kicker {4}{B}"
+  },
+  {
+   "kind": "static",
+   "text": "Scourge of the Skyclaves's power and toughness are each equal to 20 minus the highest life total among players.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "7a",
+      "op": "setPT",
+      "p": {
+       "sum": [
+        20,
+        {
+         "neg": {
+          "highestLife": 1
+         }
+        }
+       ]
+      },
+      "t": {
+       "sum": [
+        20,
+        {
+         "neg": {
+          "highestLife": 1
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "cda": 1
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When you cast Scourge of the Skyclaves, if it was kicked, each player loses half their life, rounded up.",
+   "on": {
+    "event": "cast",
+    "who": "any",
+    "filter": {
+     "self": 1,
+     "kicked": 1
+    }
+   },
+   "do": [
+    {
+     "do": "forEachPlayer",
+     "who": "all",
+     "then": [
+      {
+       "do": "loseLife",
+       "who": "iterPlayer",
+       "n": {
+        "half": {
+         "lifeOf": "iter"
+        },
+        "up": 1
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
