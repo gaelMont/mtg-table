@@ -1,0 +1,72 @@
+{
+ "name": "Toothy and Zndrsplt",
+ "cost": "{3}{U}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Homunculus",
+  "Illusion"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Whenever you win a coin flip, put a +1/+1 counter on Toothy and Zndrsplt.\nAt the beginning of combat on your turn, flip a coin until you lose a flip.\nWhen Toothy and Zndrsplt leaves the battlefield, draw a card for each +1/+1 counter on it.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you win a coin flip, put a +1/+1 counter on Toothy and Zndrsplt.",
+   "on": {
+    "event": "wonFlip",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of combat on your turn, flip a coin until you lose a flip.",
+   "on": {
+    "event": "step",
+    "step": "bcombat",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "flipCoin",
+     "untilLose": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "When Toothy and Zndrsplt leaves the battlefield, draw a card for each +1/+1 counter on it.",
+   "on": {
+    "event": "leaves",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": {
+      "evCounters": "+1/+1"
+     }
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

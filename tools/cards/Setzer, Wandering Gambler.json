@@ -1,0 +1,78 @@
+{
+ "name": "Setzer, Wandering Gambler",
+ "cost": "{1}{B}{R}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Rogue",
+  "Pilot"
+ ],
+ "colors": [
+  "B",
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "When Setzer enters, create The Blackjack, a legendary 3/3 colorless Vehicle artifact token with flying and crew 2.\nWhenever a Vehicle you control deals combat damage to a player, flip a coin.\nWhenever you win a coin flip, create two tapped Treasure tokens.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Setzer enters, create The Blackjack, a legendary 3/3 colorless Vehicle artifact token with flying and crew 2.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:the_blackjack",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a Vehicle you control deals combat damage to a player, flip a coin.",
+   "on": {
+    "event": "damage",
+    "who": {
+     "subtypes": [
+      "Vehicle"
+     ],
+     "controller": "you"
+    },
+    "to": "player",
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "flipCoin",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you win a coin flip, create two tapped Treasure tokens.",
+   "on": {
+    "event": "wonFlip",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_a_treasure_sac",
+     "n": 2,
+     "tapped": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
