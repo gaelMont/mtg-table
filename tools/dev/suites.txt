@@ -1,3 +1,4 @@
 Krark's Thumb : remplacement des lancers de pièce (705.3, 614) non géré ; l'automatiser et l'appliquer à tous les lancers (flipEach compris).
 Paiement automatique : ignore les capacités déclenchées de mana (Regal Behemoth, Mana Reflection, Zendikar Resurgent…) ; les intégrer au calcul et tester.
 cards_index.json : 8 créatures sans coût (Anavolver, Tromokratis…) ; trouver la cause dans apply_cards.py/l'index et corriger pour toutes.
+addPerm lit un état calculé périmé (R.X) ailleurs, ex. etbControlYou : recalculer comme pour les marqueurs (614.12) et tester avec un permanent retiré juste avant.
