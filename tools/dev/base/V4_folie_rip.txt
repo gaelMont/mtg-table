@@ -1,0 +1,6 @@
+sans effet | folie 1 | lançable true | refusée → cimetière 1 exil 0
+sans coût | folie 1 | lançable true | refusée → cimetière 1 exil 0
+Rest in Peace effet | folie 1 | lançable true | refusée → cimetière 0 exil 1
+Rest in Peace coût | folie 1 | lançable true | refusée → cimetière 0 exil 1
+Leyline of the Void effet | folie 1 | lançable true | refusée → cimetière 0 exil 1
+Leyline of the Void coût | folie 1 | lançable true | refusée → cimetière 0 exil 1

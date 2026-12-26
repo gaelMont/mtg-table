@@ -1,0 +1,4 @@
+ours 3/3 nonbloquée true | ange 4/4 nonbloquée false | ours adverse 2/2 nonbloquée false | Ruxa 4/4 nonbloquée false
+ours avec vol accordé 2/2 nonbloquée false
+cibles {"types":["Creature"],"noAbilities":1} 1
+main p1 Grizzly Bears

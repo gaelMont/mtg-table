@@ -1,0 +1,10 @@
+sort non modal : 0 ; modal : 1
+max/min : 2/0
+deux modes : 1 marqueur, piétinement=true, oiseaux=1
+aucun mode : 1
+cibles : Grizzly Bears
+après : Grizzly Bears suspendue=false temps=0 ; exil=1
+2 défaussées, main : 2
+encore, main : 2
+lancement réel : spell | en attente Riku of Many Paths 1
+nettoyage, main : 9

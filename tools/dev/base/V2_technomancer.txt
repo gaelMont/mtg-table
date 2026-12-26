@@ -1,0 +1,4 @@
+X=0 sur Ornithopter : Illégal : X ne peut pas être inférieur à 1 
+X=2 sur Ange (force 4) : Illégal : cible
+X=2 sur Ours : légal
+champ Ruthless Technomancer, Grizzly Bears | cimetière Mind Stone, Ornithopter, Serra Angel, Sol Ring

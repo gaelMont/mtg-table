@@ -1,0 +1,6 @@
+après blessures de combat au joueur : 1 indestructible=true
+deuxième fois : 1 indestructible=true
+après blessures de combat à toi : 0 indestructible=false
+blanche : 1
+verte : 0
+Anneau détruit en réponse : 1

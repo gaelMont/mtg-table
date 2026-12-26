@@ -1,0 +1,9 @@
+gardes sans coût : aucune
+coûts non-mana distincts : 28 | non automatisés : aucun
+2 + 2 PV avec 1 PV : false 0 1
+sacrifice légendaire :  Isamaru, Hound of Konda
+The Serpent Society | paid | sort restant true | PV 40 | poison 5 | -1/-1 0
+Auntie Ool, Cursewretch | paid | sort restant true | PV 40 | poison 0 | -1/-1 2
+Gev, Scaled Scorch | paid | sort restant true | PV 38 | poison 0 | -1/-1 0
+Gev, Scaled Scorch | notpaid | sort restant false | PV 40 | poison 0 | -1/-1 0
+Phyrexian Fleshgorger | paid | sort restant true | PV 33 | poison 0 | -1/-1 0

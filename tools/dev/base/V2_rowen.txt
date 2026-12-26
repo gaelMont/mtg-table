@@ -1,0 +1,4 @@
+base | déclenchée 1 | main Forest, Grizzly Bears
+créature | déclenchée 0 | main Grizzly Bears
+terrain non-base | déclenchée 0 | main Taiga
+deuxième pioche | déclenchée 0

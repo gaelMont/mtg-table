@@ -1,0 +1,3 @@
+différées 1
+choix true Elvish Mystic / Grizzly Bears
+champ p1 Grizzly Bears (engagé)

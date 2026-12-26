@@ -1,0 +1,5 @@
+joueurs 2
+20/20 → 10 10 | résultat en cours | vus 10/10 10/10
+1/1 → 0† 0† | résultat draw | vus 0/0 0/0
+3/3 → -2† -2† | résultat draw | vus -2/-2 -2/-2
+9/3 → 4 -2† | résultat p1 | vus 4/-2 4/-2
