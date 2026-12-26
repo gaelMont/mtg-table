@@ -1,0 +1,74 @@
+{
+ "name": "Voracious Dragon",
+ "cost": "{3}{R}{R}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dragon"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Flying\nDevour 1 (As this enters, you may sacrifice any number of creatures. This creature enters with that many +1/+1 counters on it.)\nWhen Voracious Dragon enters, it deals damage to any target equal to twice the number of Goblins it devoured.",
+ "etbChoose": {
+  "devour": 1,
+  "filter": {
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Devour {1}"
+  },
+  {
+   "kind": "other",
+   "text": "Dévorement 1 (702.82a) : en arrivant, sacrifie autant de créatures que tu veux ; 1 marqueur(s) +1/+1 par créature."
+  },
+  {
+   "kind": "triggered",
+   "text": "When Voracious Dragon enters, it deals damage to any target equal to twice the number of Goblins it devoured.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "damage",
+     "to": "target",
+     "n": {
+      "mul": [
+       {
+        "devoured": {
+         "subtypes": [
+          "Goblin"
+         ]
+        }
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "target": {
+    "anyTypes": [
+     "Creature",
+     "Planeswalker",
+     "Battle"
+    ],
+    "players": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

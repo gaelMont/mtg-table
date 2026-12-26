@@ -1,0 +1,105 @@
+{
+ "name": "Vorpal Sword",
+ "cost": "{B}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Equipped creature gets +2/+0 and has deathtouch.\n{5}{B}{B}{B}: Until end of turn, Vorpal Sword gains \"Whenever equipped creature deals combat damage to a player, that player loses the game.\"\nEquip {B}{B}",
+ "activations": [
+  {
+   "label": "Équiper {B}{B} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{B}{B}"
+  },
+  {
+   "label": "{5}{B}{B}{B} : Until end of turn, Vorpal Sword gains \"Whenever equipped creature deals combat da",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "triggered",
+      "text": "Whenever equipped creature deals combat damage to a player, that player loses the game.",
+      "on": {
+       "event": "damage",
+       "who": {
+        "attachedToSrc": 1
+       },
+       "to": "player",
+       "combat": 1
+      },
+      "do": [
+       {
+        "do": "winLose",
+        "win": false,
+        "who": "evTargetPlayer"
+       }
+      ]
+     }
+    }
+   ],
+   "actions": [],
+   "affects": {
+    "self": 1
+   },
+   "mana": "{5}{B}{B}{B}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {B}{B}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature gets +2/+0 and has deathtouch.",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Deathtouch"
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 2,
+      "t": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "activated",
+   "text": "{5}{B}{B}{B}: Until end of turn, Vorpal Sword gains \"Whenever equipped creature deals combat damage to a player, that player loses the game.\""
+  }
+ ],
+ "cov": "full"
+}
