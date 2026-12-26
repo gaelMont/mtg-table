@@ -1,0 +1,83 @@
+{
+ "name": "Shade's Form",
+ "cost": "{1}{B}{B}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has \"{B}: This creature gets +1/+1 until end of turn.\"\nWhen enchanted creature dies, return that card to the battlefield under your control.",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{B}: This creature gets +1/+1 until end of turn.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{B}: ~ gets +1/+1 until end of turn.",
+       "act": {
+        "label": "{B}: ~ gets +1/+1 until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 1,
+          "t": 1
+         }
+        ],
+        "actions": [],
+        "mana": "{B}",
+        "affects": {
+         "self": 1
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When enchanted creature dies, return that card to the battlefield under your control.",
+   "on": {
+    "event": "toGraveyard",
+    "who": {
+     "attachedToSrc": 1
+    }
+   },
+   "do": [
+    {
+     "do": "moveEvent",
+     "from": [
+      "graveyard"
+     ],
+     "dest": "battlefield",
+     "gainCtl": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

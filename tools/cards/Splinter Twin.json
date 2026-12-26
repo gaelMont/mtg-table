@@ -1,0 +1,65 @@
+{
+ "name": "Splinter Twin",
+ "cost": "{2}{R}{R}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has \"{T}: Create a token that's a copy of this creature, except it has haste. Exile that token at the beginning of the next end step.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{T}: Create a token that's a copy of this creature, except it has haste. Exile it at the beginning of the next end step.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Create a token that's a copy of this creature, except it has haste. Exile it at the beginning of the next end step.",
+       "act": {
+        "label": "{T}: Create a token that's a copy of this creature, except it has haste. Exile it at the beginning of the next end step.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "copyToken",
+          "to": "self",
+          "n": 1,
+          "except": {
+           "addKws": [
+            "Haste"
+           ]
+          },
+          "atEot": "exile"
+         }
+        ],
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

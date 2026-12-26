@@ -1,0 +1,60 @@
+{
+ "name": "Mnemonic Sliver",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "All Slivers have \"{2}, Sacrifice this permanent: Draw a card.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{2}, Sacrifice this permanent: Draw a card.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}, sacrifier ~: Draw a card.",
+       "act": {
+        "label": "{2}, sacrifier ~: Draw a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "mana": "{2}",
+        "extra": [
+         {
+          "kind": "sacSelf"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

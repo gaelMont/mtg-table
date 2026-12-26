@@ -1,0 +1,66 @@
+{
+ "name": "Necrotic Sliver",
+ "cost": "{1}{W}{B}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "W",
+  "B"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "All Slivers have \"{3}, Sacrifice this permanent: Destroy target permanent.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{3}, Sacrifice this permanent: Destroy target permanent.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{3}, sacrifier ~: Destroy target permanent.",
+       "act": {
+        "label": "{3}, sacrifier ~: Destroy target permanent.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "destroy",
+          "to": "target"
+         }
+        ],
+        "target": {
+         "notTypes": [
+          "Instant",
+          "Sorcery"
+         ]
+        },
+        "mana": "{3}",
+        "extra": [
+         {
+          "kind": "sacSelf"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,71 @@
+{
+ "name": "Quicksilver Dagger",
+ "cost": "{1}{U}{R}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "U",
+  "R"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has \"{T}: This creature deals 1 damage to target player or planeswalker. You draw a card.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{T}: This creature deals 1 damage to target player or planeswalker. You draw a card.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: This creature deals 1 damage to target player or planeswalker. You draw a card.",
+       "act": {
+        "label": "{T}: This creature deals 1 damage to target player or planeswalker. You draw a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 1,
+          "to": "target"
+         },
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "target": {
+         "types": [
+          "Planeswalker"
+         ],
+         "players": 1
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

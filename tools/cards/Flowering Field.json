@@ -1,0 +1,67 @@
+{
+ "name": "Flowering Field",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant land\nEnchanted land has \"{T}: Prevent the next 1 damage that would be dealt to any target this turn.\"",
+ "enchant": {
+  "types": [
+   "Land"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Land"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted land has \"{T}: Prevent the next 1 damage that would be dealt to any target this turn.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Prevent the next 1 damage that would be dealt to any target this turn.",
+       "act": {
+        "label": "{T}: Prevent the next 1 damage that would be dealt to any target this turn.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "shield",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

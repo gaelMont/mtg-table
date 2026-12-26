@@ -1,0 +1,153 @@
+{
+ "name": "Phyrexian Adapter",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Phyrexian",
+  "Wizard"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 1,
+ "t": 3,
+ "oracle": "Flying\nAll Incubator tokens you control become Food, Blood, Clue, Treasure, and Powerstone in addition to their other types, and have the respective abilities of those tokens. (Once they transform, they're no longer Incubator tokens.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "static",
+   "text": "All Incubator tokens you control are Food, Blood, Clue, Treasure, and Powerstone in addition to their other types, and have the respective abilities of those tokens. (Once they transform, they're no longer Incubator tokens.)",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Incubator"
+     ],
+     "token": true,
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "4",
+      "op": "addTypes",
+      "types": [],
+      "subtypes": [
+       "Food",
+       "Blood",
+       "Clue",
+       "Treasure",
+       "Powerstone"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{T}, sacrifier ~: You gain 3 life.",
+       "act": {
+        "label": "{2}{T}, sacrifier ~: You gain 3 life.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "gainLife",
+          "who": "you",
+          "n": 3
+         }
+        ],
+        "tap": 1,
+        "mana": "{2}",
+        "extra": [
+         {
+          "kind": "sacSelf"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}{T}, défausser 1 carte(s), sacrifier ~: Draw a card.",
+       "act": {
+        "label": "{1}{T}, défausser 1 carte(s), sacrifier ~: Draw a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "tap": 1,
+        "mana": "{1}",
+        "extra": [
+         {
+          "kind": "discard",
+          "n": 1
+         },
+         {
+          "kind": "sacSelf"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}, sacrifier ~: Draw a card.",
+       "act": {
+        "label": "{2}, sacrifier ~: Draw a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "mana": "{2}",
+        "extra": [
+         {
+          "kind": "sacSelf"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "mana",
+       "text": "{T}, sacrifier ~: Add one mana of any color."
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "mana",
+       "text": "{T}: Add {C}. This mana can't be spent to cast a nonartifact spell."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

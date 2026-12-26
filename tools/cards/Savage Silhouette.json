@@ -1,0 +1,64 @@
+{
+ "name": "Savage Silhouette",
+ "cost": "{2}{G}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature gets +2/+2 and has \"{1}{G}: Regenerate this creature.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature gets +2/+2 and has \"{1}{G}: Regenerate this creature.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}{G}: Regenerate this creature.",
+       "act": {
+        "label": "{1}{G}: Regenerate this creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "regenerate",
+          "to": "self"
+         }
+        ],
+        "mana": "{1}{G}"
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 2,
+      "t": 2
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

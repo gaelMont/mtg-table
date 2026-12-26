@@ -1,0 +1,82 @@
+{
+ "name": "Way of the Cryomancer",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "When Way of the Cryomancer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[-1]: Surveil 1\" and \"[-3]: Draw a card.\")\nPlaneswalkers you control have \"[-3]: When you next cast an instant or sorcery spell this turn, copy that spell. You may choose new targets for the copy.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Planeswalkers you control have \"[-3]: When you next cast an instant or sorcery spell this turn, copy that spell. You may choose new targets for the copy.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Planeswalker"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "SubCounter 3 LOYALTY: When you next cast an instant or sorcery spell this turn, copy it and you may choose new targets for the copy.",
+       "act": {
+        "label": "[-3] : When you next cast an instant or sorcery spell this turn, copy that spell. You may choose new targets for the copy.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "delayedCast",
+          "filter": {
+           "anyTypes": [
+            "Instant",
+            "Sorcery"
+           ]
+          },
+          "who": "you",
+          "thisTurn": 1,
+          "then": [
+           {
+            "do": "copySpell",
+            "to": "eventSpell",
+            "n": 1
+           }
+          ],
+          "text": "When you next cast an instant or sorcery spell this turn, copy that spell. You may choose new targets for the copy."
+         }
+        ],
+        "loyalty": -3
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When Way of the Cryomancer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[-1]: Surveil 1\" and \"[-3]: Draw a card.\")",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "empower",
+     "n": 5
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

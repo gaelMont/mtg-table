@@ -1,0 +1,67 @@
+{
+ "name": "Archery Training",
+ "cost": "{W}",
+ "mv": 1,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant creature\nAt the beginning of your upkeep, you may put an arrow counter on Archery Training.\nEnchanted creature has \"{T}: This creature deals X damage to target attacking or blocking creature, where X is the number of arrow counters on Archery Training.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{T}: This creature deals X damage to target attacking or blocking creature, where X is the number of arrow counters on Archery Training.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: ~ deals X damage to target attacking or blocking creature, where X is the number of arrow counters on ORIGINALHOST."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your upkeep, you may put an arrow counter on Archery Training.",
+   "on": {
+    "event": "step",
+    "step": "upkeep",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "arrow",
+     "n": 1,
+     "to": "self"
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "Capacité accordée non activable : X compte les marqueurs flèche sur l'Aura accordante, et aucune expression ne permet de lire les marqueurs d'un permanent attaché."
+ ]
+}

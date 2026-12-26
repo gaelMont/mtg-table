@@ -1,0 +1,112 @@
+{
+ "name": "Draconic Destiny",
+ "cost": "{1}{R}{R}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature gets +1/+1 and has flying, haste, and \"{1}: This creature gets +1/+0 until end of turn.\" It's a Dragon in addition to its other types.\nWhen enchanted creature dies, return Draconic Destiny to its owner's hand.",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature gets +1/+1 and has flying, haste, and \"{1}: This creature gets +1/+0 until end of turn.\" It's a Dragon in addition to its other types.",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "4",
+      "op": "addTypes",
+      "types": [],
+      "subtypes": [
+       "Dragon"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Flying"
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Haste"
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}: ~ gets +1/+0 until end of turn.",
+       "act": {
+        "label": "{1}: ~ gets +1/+0 until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 1,
+          "t": 0
+         }
+        ],
+        "actions": [],
+        "mana": "{1}",
+        "affects": {
+         "self": 1
+        }
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When enchanted creature dies, return Draconic Destiny to its owner's hand.",
+   "on": {
+    "event": "toGraveyard",
+    "who": {
+     "attachedToSrc": 1
+    }
+   },
+   "do": [
+    {
+     "do": "moveSelf",
+     "from": [
+      "graveyard"
+     ],
+     "dest": "hand"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

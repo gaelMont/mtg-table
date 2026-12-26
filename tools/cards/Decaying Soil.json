@@ -1,0 +1,88 @@
+{
+ "name": "Decaying Soil",
+ "cost": "{1}{B}{B}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "At the beginning of your upkeep, exile a card from your graveyard.\nThreshold — As long as there are seven or more cards in your graveyard, Decaying Soil has \"Whenever a nontoken creature is put into your graveyard from the battlefield, you may pay {1}. If you do, return that card to your hand.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Threshold — As long as there are seven or more cards in your graveyard, Decaying Soil has \"Whenever a nontoken creature is put into your graveyard from the battlefield, you may pay {1}. If you do, return that card to your hand.\"",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "triggered",
+       "text": "Whenever a nontoken creature is put into your graveyard from the battlefield, you may pay {1}. If you do, return that card to your hand.",
+       "on": {
+        "event": "dies",
+        "who": {
+         "types": [
+          "Creature"
+         ],
+         "token": false,
+         "owner": "you"
+        }
+       },
+       "do": [
+        {
+         "do": "payToDo",
+         "cost": "{1}",
+         "pc": {
+          "mana": "{1}",
+          "extra": []
+         },
+         "then": [
+          {
+           "do": "moveEvent",
+           "from": [
+            "graveyard"
+           ],
+           "dest": "hand"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "condition": {
+     "threshold": 1
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your upkeep, exile a card from your graveyard.",
+   "on": {
+    "event": "step",
+    "step": "upkeep",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "graveyard"
+     ],
+     "who": "you",
+     "filter": {},
+     "n": 1,
+     "dest": "exile",
+     "shuffle": false
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

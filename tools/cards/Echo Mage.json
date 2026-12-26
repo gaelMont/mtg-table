@@ -1,0 +1,189 @@
+{
+ "name": "Echo Mage",
+ "cost": "{1}{U}{U}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Wizard"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "Level up {1}{U} ({1}{U}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 2-3\n2/4\n{U}{U}, {T}: Copy target instant or sorcery spell. You may choose new targets for the copy.\nLEVEL 4+\n2/5\n{U}{U}, {T}: Copy target instant or sorcery spell twice. You may choose new targets for the copies.",
+ "activations": [
+  {
+   "label": "Niveau supérieur {1}{U} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{1}{U}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {1}{U}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 2-3 2/4 {U}{U}, {T}: Copy target instant or sorcery spell. You may choose new targets for the copy.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{U}{U}{T}: Copy target instant or sorcery spell. You may choose new targets for the copy.",
+       "act": {
+        "label": "{U}{U}{T}: Copy target instant or sorcery spell. You may choose new targets for the copy.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "copySpell",
+          "n": 1
+         }
+        ],
+        "target": {
+         "stack": 1,
+         "kinds": [
+          "spell"
+         ],
+         "filter": {
+          "any": [
+           {
+            "types": [
+             "Instant"
+            ]
+           },
+           {
+            "types": [
+             "Sorcery"
+            ]
+           }
+          ]
+         }
+        },
+        "tap": 1,
+        "mana": "{U}{U}"
+       }
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 2,
+      "t": 4
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 2
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 4+ 2/5 {U}{U}, {T}: Copy target instant or sorcery spell twice. You may choose new targets for the copies.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{U}{U}{T}: Copy target instant or sorcery spell twice. You may choose new targets for the copies.",
+       "act": {
+        "label": "{U}{U}{T}: Copy target instant or sorcery spell twice. You may choose new targets for the copies.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "copySpell",
+          "n": 2
+         }
+        ],
+        "target": {
+         "stack": 1,
+         "kinds": [
+          "spell"
+         ],
+         "filter": {
+          "any": [
+           {
+            "types": [
+             "Instant"
+            ]
+           },
+           {
+            "types": [
+             "Sorcery"
+            ]
+           }
+          ]
+         }
+        },
+        "tap": 1,
+        "mana": "{U}{U}"
+       }
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 2,
+      "t": 5
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 4
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

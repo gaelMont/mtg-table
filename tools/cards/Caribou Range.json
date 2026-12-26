@@ -1,0 +1,97 @@
+{
+ "name": "Caribou Range",
+ "cost": "{2}{W}{W}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant land you control\nEnchanted land has \"{W}{W}, {T}: Create a 0/1 white Caribou creature token.\"\nSacrifice a Caribou token: You gain 1 life.",
+ "enchant": {
+  "types": [
+   "Land"
+  ],
+  "controller": "you"
+ },
+ "activations": [
+  {
+   "label": "sacrifier 1 jeton Caribou(s) : You gain 1 life.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "gainLife",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 1,
+     "filter": {
+      "subtypes": [
+       "Caribou"
+      ],
+      "token": true
+     },
+     "desc": "Caribou token"
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant land you control"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted land has \"{W}{W}, {T}: Create a 0/1 white Caribou creature token.\"",
+   "effect": {
+    "affects": {
+     "attached": 1,
+     "attF": {
+      "types": [
+       "Land"
+      ]
+     }
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{W}{W}{T}: Create a 0/1 white Caribou creature token.",
+       "act": {
+        "label": "{W}{W}{T}: Create a 0/1 white Caribou creature token.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "token",
+          "name": "tk:w_0_1_caribou",
+          "n": 1
+         }
+        ],
+        "tap": 1,
+        "mana": "{W}{W}"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "activated",
+   "text": "sacrifier 1 jeton Caribou(s): You gain 1 life."
+  }
+ ],
+ "cov": "full"
+}

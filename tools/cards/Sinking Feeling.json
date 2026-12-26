@@ -1,0 +1,72 @@
+{
+ "name": "Sinking Feeling",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature doesn't untap during its controller's untap step.\nEnchanted creature has \"{1}, Put a -1/-1 counter on this creature: Untap this creature.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{1}, Put a -1/-1 counter on this creature: Untap this creature.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}, mettre 1 marqueur(s) -1/-1: Untap ~.",
+       "act": {
+        "label": "{1}, mettre 1 marqueur(s) -1/-1: Untap ~.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "untap",
+          "to": "self"
+         }
+        ],
+        "mana": "{1}",
+        "extra": [
+         {
+          "kind": "addCounter",
+          "n": 1,
+          "ctype": "-1/-1"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature doesn't untap during its controller's untap step.",
+   "rule": {
+    "type": "noUntapAttached"
+   }
+  }
+ ],
+ "cov": "full"
+}

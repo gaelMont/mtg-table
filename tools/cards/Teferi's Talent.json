@@ -1,0 +1,65 @@
+{
+ "name": "Teferi's Talent",
+ "cost": "{3}{U}{U}",
+ "mv": 5,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Enchant planeswalker\nEnchanted planeswalker has \"[-12]: You get an emblem with 'You may activate loyalty abilities of planeswalkers you control on any player's turn any time you could cast an instant.'\"\nWhenever you draw a card, put a loyalty counter on enchanted planeswalker.",
+ "enchant": {
+  "types": [
+   "Planeswalker"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Planeswalker"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted planeswalker has \"[-12]: You get an emblem with 'You may activate loyalty abilities of planeswalkers you control on any player's turn any time you could cast an instant.'\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "SubCounter 12 LOYALTY: You get an emblem with \"You may activate loyalty abilities of planeswalkers you control on any player's turn any time you could cast an instant.\""
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you draw a card, put a loyalty counter on enchanted planeswalker.",
+   "on": {
+    "event": "draw",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "loyalty",
+     "n": 1,
+     "to": "attachedDef"
+    }
+   ]
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "Ultime accordée non activable : l'emblème permettant d'activer les capacités de loyauté au moment d'un éphémère n'est pas pris en charge (606.3)."
+ ]
+}

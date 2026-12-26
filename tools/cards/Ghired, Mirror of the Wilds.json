@@ -1,0 +1,72 @@
+{
+ "name": "Ghired, Mirror of the Wilds",
+ "cost": "{R}{G}{W}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Shaman"
+ ],
+ "colors": [
+  "W",
+  "R",
+  "G"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Haste\nNontoken creatures you control have \"{T}: Create a token that's a copy of target token you control that entered this turn.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "static",
+   "text": "Nontoken creatures you control have \"{T}: Create a token that's a copy of target token you control that entered this turn.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "token": false,
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Create a token that's a copy of target token you control that entered this turn.",
+       "act": {
+        "label": "{T}: Create a token that's a copy of target token you control that entered this turn.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "copyToken",
+          "to": "target",
+          "n": 1
+         }
+        ],
+        "target": {
+         "token": true,
+         "controller": "you",
+         "enteredTurn": 1
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

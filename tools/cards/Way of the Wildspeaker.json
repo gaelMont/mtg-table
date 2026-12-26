@@ -1,0 +1,68 @@
+{
+ "name": "Way of the Wildspeaker",
+ "cost": "{4}{G}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "When Way of the Wildspeaker enters, empower Jace 7. (Put seven loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[-1]: Surveil 1\" and \"[-3]: Draw a card.\")\nPlaneswalkers you control have \"[-4]: Create a 4/4 green Beast creature token with trample.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Planeswalkers you control have \"[-4]: Create a 4/4 green Beast creature token with trample.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Planeswalker"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "SubCounter 4 LOYALTY: Create a 4/4 green Beast creature token with trample.\"",
+       "act": {
+        "label": "[-4] : Create a 4/4 green Beast creature token with trample.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "token",
+          "name": "tk:g_4_4_beast_trample",
+          "n": 1
+         }
+        ],
+        "loyalty": -4
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When Way of the Wildspeaker enters, empower Jace 7. (Put seven loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[-1]: Surveil 1\" and \"[-3]: Draw a card.\")",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "empower",
+     "n": 7
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

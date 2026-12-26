@@ -1,0 +1,59 @@
+{
+ "name": "Scuttling Sliver",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver",
+  "Trilobite"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Sliver creatures you control have \"{2}: Untap this creature.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Sliver creatures you control have \"{2}: Untap this creature.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "subtypes": [
+      "Sliver"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}: Untap this creature.",
+       "act": {
+        "label": "{2}: Untap this creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "untap",
+          "to": "self"
+         }
+        ],
+        "mana": "{2}"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}
