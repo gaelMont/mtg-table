@@ -1,0 +1,107 @@
+{
+ "name": "Origin of Thor",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Saga"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — You may discard a card. If you do, draw two cards.\nII — Whenever you cast a spell this turn, put a +1/+1 counter on target creature you control.\nIII — Target creature you control deals damage equal to its power to each opponent.",
+ "saga": 3,
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Chapitre 1 : You may discard a card. If you do, draw two cards.",
+   "on": {
+    "event": "chapter",
+    "n": 1
+   },
+   "do": [
+    {
+     "do": "unlessPay",
+     "payer": "you",
+     "cost": "Discard<1/Card>",
+     "then": [
+      {
+       "do": "draw",
+       "who": "you",
+       "n": 2
+      }
+     ],
+     "switched": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Chapitre 2 : Whenever you cast a spell this turn, put a +1/+1 counter on target creature you control.",
+   "on": {
+    "event": "chapter",
+    "n": 2
+   },
+   "do": [
+    {
+     "do": "effect",
+     "name": "Effet",
+     "duration": "eot",
+     "statics": [],
+     "triggers": [
+      {
+       "kind": "triggered",
+       "text": "Whenever you cast a spell this turn, put a +1/+1 counter on target creature you control.",
+       "on": {
+        "event": "cast",
+        "who": "you"
+       },
+       "do": [
+        {
+         "do": "counters",
+         "kind": "+1/+1",
+         "n": 1,
+         "to": "target"
+        }
+       ],
+       "target": {
+        "types": [
+         "Creature"
+        ],
+        "controller": "you"
+       }
+      }
+     ],
+     "reps": []
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Chapitre 3 : Target creature you control deals damage equal to its power to each opponent.",
+   "on": {
+    "event": "chapter",
+    "n": 3
+   },
+   "do": [
+    {
+     "do": "damageAll",
+     "n": {
+      "targetPower": 1
+     },
+     "from": "target",
+     "players": "opps"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   }
+  }
+ ],
+ "cov": "full"
+}

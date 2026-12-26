@@ -1,0 +1,136 @@
+{
+ "name": "Debris Field Crusher",
+ "cost": "{4}{R}",
+ "mv": 5,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Spacecraft"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 1,
+ "t": 5,
+ "oracle": "When this Spacecraft enters, it deals 3 damage to any target.\nStation (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)\nSTATION 8+\nFlying\n{1}{R}: This Spacecraft gets +2/+0 until end of turn.",
+ "activations": [
+  {
+   "label": "Station : engager une autre créature dégagée que tu contrôles, mettre autant de marqueurs charge que sa force (702.184a)",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "counters",
+     "kind": "charge",
+     "n": {
+      "costVal": "power"
+     },
+     "to": "self"
+    }
+   ],
+   "extra": [
+    {
+     "kind": "tapOther",
+     "n": 1,
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "other": 1
+     }
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Station"
+  },
+  {
+   "kind": "static",
+   "text": "STATION 8+ Flying,,,{1}{R}: This Spacecraft gets +2/+0 until end of turn.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "4",
+      "op": "addTypes",
+      "types": [
+       "Creature"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Flying"
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}{R}: This Spacecraft gets +2/+0 until end of turn.",
+       "act": {
+        "label": "{1}{R}: This Spacecraft gets +2/+0 until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 2,
+          "t": 0
+         }
+        ],
+        "affects": {
+         "self": 1
+        },
+        "mana": "{1}{R}"
+       }
+      }
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "charge",
+       "op": "GE",
+       "n": 8
+      }
+     }
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When this Spacecraft enters, it deals 3 damage to any target.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "damage",
+     "n": 3,
+     "to": "target"
+    }
+   ],
+   "target": {
+    "anyTypes": [
+     "Creature",
+     "Planeswalker",
+     "Battle"
+    ],
+    "players": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

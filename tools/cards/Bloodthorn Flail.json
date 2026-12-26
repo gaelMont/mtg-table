@@ -1,0 +1,83 @@
+{
+ "name": "Bloodthorn Flail",
+ "cost": "{B}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Equipped creature gets +2/+1.\nEquip—Pay {3} or discard a card.",
+ "activations": [
+  {
+   "label": "Équiper {3} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{3}"
+  },
+  {
+   "label": "Équiper : défausser une carte (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "extra": [
+    {
+     "kind": "discard",
+     "n": 1,
+     "filter": {}
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {3}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature gets +2/+1.",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 2,
+      "t": 1
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

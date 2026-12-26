@@ -1,0 +1,57 @@
+{
+ "name": "Lagrella, the Magpie",
+ "cost": "{G}{W}{U}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Soldier"
+ ],
+ "colors": [
+  "W",
+  "U",
+  "G"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "When Lagrella, the Magpie enters, exile any number of other target creatures controlled by different players until Lagrella leaves the battlefield. When an exiled card enters under your control this way, put two +1/+1 counters on it.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Lagrella, the Magpie enters, exile any number of other target creatures controlled by different players until Lagrella leaves the battlefield. When an exiled card enters under your control this way, put two +1/+1 counters on it.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "exile",
+     "to": "target",
+     "until": "hostLeaves"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "other": 1,
+    "tc": {
+     "diffCtl": 1
+    }
+   },
+   "maxTargets": {
+    "playerCount": 1
+   },
+   "minTargets": 0
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "marqueurs +1/+1 sur la carte qui revient sous ton contrôle"
+ ]
+}
