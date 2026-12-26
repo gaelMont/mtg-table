@@ -1,0 +1,41 @@
+{
+ "name": "Tawnos's Coffin",
+ "cost": "{4}",
+ "mv": 4,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "You may choose not to untap Tawnos's Coffin during your untap step.\n{3}, {T}: Exile target creature and all Auras attached to it. Note the number and kind of counters that were on that creature. When Tawnos's Coffin leaves the battlefield or becomes untapped, return that exiled card to the battlefield under its owner's control tapped with the noted number and kind of counters on it. If you do, return the other exiled cards to the battlefield under their owner's control attached to that permanent.",
+ "mayNoUntap": 1,
+ "activations": [
+  {
+   "label": "{3}{T} : exiler une créature et ses Auras jusqu'à ce que le cercueil parte ou se dégage",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "coffinExile",
+     "to": "target"
+    }
+   ],
+   "mana": "{3}",
+   "tap": 1,
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   }
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "You may choose not to untap Tawnos's Coffin during your untap step."
+  },
+  {
+   "kind": "activated",
+   "text": "{3}{T}: Exile target creature and all Auras attached to it. Note the number and kind of counters that were on that creature. When Tawnos's Coffin leaves the battlefield or becomes untapped, return that exiled card to the battlefield under its owner's control tapped with the noted number and kind of counters on it. If you do, return the other exiled cards to the battlefield under their owner's control attached to that permanent."
+  }
+ ],
+ "cov": "full"
+}
