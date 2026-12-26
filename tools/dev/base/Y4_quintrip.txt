@@ -1,0 +1,6 @@
+question q,g
+q exil 0 bibliothèque 1
+question q,g
+g exil 1 bibliothèque 0
+contré, question rbc
+ g exil 1 bibliothèque 0 pile 0

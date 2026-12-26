@@ -1,0 +1,4 @@
+ensemble Source:0,Ours:0
+ensuite Source:0,Ours:0,Ours:1
+source déjà là Source:0,Ours:1
+deux jetons source Source:0,Source:0

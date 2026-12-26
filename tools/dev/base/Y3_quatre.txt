@@ -1,0 +1,12 @@
+Dreadnought seul, aucun choix : rien
+Dreadnought choisi (lui-même) : rien
+Total insuffisant : Grizzly Bears 2/2 p1
+Six ours sacrifiés : Phyrexian Dreadnought 12/12 p1
+Phalanx : Grizzly Bears 4/3 p1, Grizzly Bears 3/3 p1, Grizzly Bears 2/2 p2
+Mass vivante : Permeating Mass 1/3 p1, Permeating Mass 1/3 p2
+Mass morte avant résolution : Permeating Mass 1/3 p2
+auras en jeu 1
+Sans Pearl-Ear, Darksteel Mutation : {1}{W}
+Avec (1 aura) : {W} ; enchantement non-aura {W}{W} ; créature {1}{G}
+pile Holy Strength:spell,Pearl-Ear, Imperial Advisor : déclenchement:trigger
+Aura sur créature modifiée : cartes en main 1

@@ -1,0 +1,13 @@
+carte ["opp","full"]
+cibles ["opp",["Grizzly Bears","Hill Giant","Preacher"],["Preacher","Grizzly Bears","Hill Giant"]]
+créature hors adversaire désigné : légal false
+créature de l'adversaire désigné : légal true
+après résolution p1 true
+Preacher dégagé p3
+dégagé puis réengagé avant résolution p3
+terrain du joueur actif : déclenchements 0
+terrain d'un autre joueur détruit true le sien reste true
+Pride Sovereign légal true
+jetons 2 force 4 épuisé true
+Portal Mage : déclenché en étape des attaquants 1
+hors de cette étape 0

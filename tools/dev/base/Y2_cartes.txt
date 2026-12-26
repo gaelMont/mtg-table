@@ -1,0 +1,16 @@
+polu entre 6
+2 blessures -> 4 0
+9 blessures -> 0 ; en jeu false
+évadé : 12
+combat : 4 marqueurs ; ours false
+simultané à 3 PV: -7 PV 0 poison, perdu false
+ensuite 4 : -7 PV 4 poison, perdu false
+10 poison : -7 PV 10 poison, perdu true
+
+plasm : pile 0 différés 1
+mana : {"U|":1,"G|":1}
+pile Plargg and Nassari : déclenchement | pend 0 | upkeep
+exil p1 Grizzly Bears,Forest ; p2 Lightning Bolt,Island
+boucle freeHand n=2 lançables Lightning Bolt choisi Grizzly Bears
+lanceur p1
+p1,check
