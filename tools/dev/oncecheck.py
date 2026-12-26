@@ -38,6 +38,17 @@ def setp(c,path,k,v):
     c[k]=v
 def tail(x):
     x=re.sub(r"^[^:]*:\s*","",x or '');return re.sub(r"[^a-z]","",x.lower())[:14]
+PERM=re.compile(r"(?:once (?:during each of your turns|each turn)|during each of your turns), you may (?:cast (?:a|an|one)\b|play (?:a|an|one)\b)",re.I)
+def mayplay_sans_limite():
+    """cartes « full » dont une phrase limite une permission de jouer (une fois par tour) sans oncePerTurn sur toutes leurs règles mayPlay limitées"""
+    res=[]
+    for f in sorted(glob.glob(R+'/www/db/cards_?.json')):
+        for name,c in json.load(open(f,encoding='utf-8')).items():
+            if c.get('cov')!='full':continue
+            for a in c.get('abilities',[]):
+                r=a.get('rule') or {}
+                if r.get('type')=='mayPlay' and PERM.search(a.get('text','')) and not r.get('oncePerTurn'): res.append(name);break
+    return res
 def run(fix=False,out=print):
     stats=dict(det=0,auto=0,partial=0,ok=0);doubt=[];todo=[]
     for f in sorted(glob.glob(R+'/www/db/cards_?.json')):
@@ -96,6 +107,8 @@ def run(fix=False,out=print):
     return stats,doubt,todo
 if __name__=='__main__':
     a=sys.argv[1:];st,doubt,todo=run('--fix' in a)
+    mp=mayplay_sans_limite()
+    for n in mp: print(' ! permission « une fois par tour » sans oncePerTurn :',n)
     if '--summary' in a: print(f"oncecheck : {st['auto']} limites à corriger, {st['partial']} ambiguës, {st['ok']} conformes")
     else:
         print(st)

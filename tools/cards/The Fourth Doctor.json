@@ -1,0 +1,102 @@
+{
+ "name": "The Fourth Doctor",
+ "cost": "{2}{G}{U}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Time",
+  "Lord",
+  "Doctor"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "You may look at the top card of your library any time.\nWould You Like A . . . ? — Once each turn, you may play a historic land or cast a historic spell from the top of your library. When you do, create a Food token. (Artifacts, legendaries, and Sagas are historic.)",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "You may look at the top card of your library any time.",
+   "rule": {
+    "type": "mayLook",
+    "zone": "libraryTop",
+    "who": "you",
+    "own": "you"
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Would You Like A . . . ? — Once each turn, you may play a historic land or cast a historic spell from the top of your library. When you do, create a Food token. (Artifacts, legendaries, and Sagas are historic.)",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "library",
+    "top": 1,
+    "own": "you",
+    "filter": {
+     "allOf": [
+      {
+       "any": [
+        {
+         "types": [
+          "Artifact"
+         ]
+        },
+        {
+         "supertypes": [
+          "Legendary"
+         ]
+        },
+        {
+         "subtypes": [
+          "Saga"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "oncePerTurn": 1
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When you do, create a Food token.",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "viaPerm": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_a_food_sac",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "When you do, create a Food token.",
+   "on": {
+    "event": "landPlayed",
+    "who": "you",
+    "viaPerm": 1
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_a_food_sac",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,155 @@
+{
+ "name": "Muldrotha, the Gravetide",
+ "cost": "{3}{B}{G}{U}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elemental",
+  "Avatar"
+ ],
+ "colors": [
+  "U",
+  "B",
+  "G"
+ ],
+ "p": 6,
+ "t": 6,
+ "oracle": "During each of your turns, you may play a land and cast a permanent spell of each permanent type from your graveyard. (If a card has multiple permanent types, choose one as you play it.)",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "During each of your turns, you may play a land and cast a permanent spell of each permanent type from your graveyard. (If a card has multiple permanent types, choose one as you play it.)",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "filter": {
+     "types": [
+      "Land"
+     ],
+     "owner": "you"
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1,
+    "onceGroup": "Land"
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Capacité statique",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "owner": "you",
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1,
+    "onceGroup": "Creature"
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Capacité statique",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "filter": {
+     "types": [
+      "Planeswalker"
+     ],
+     "owner": "you",
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1,
+    "onceGroup": "Planeswalker"
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Capacité statique",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "filter": {
+     "types": [
+      "Artifact"
+     ],
+     "owner": "you",
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1,
+    "onceGroup": "Artifact"
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Capacité statique",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "filter": {
+     "types": [
+      "Enchantment"
+     ],
+     "owner": "you",
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1,
+    "onceGroup": "Enchantment"
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Capacité statique",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "filter": {
+     "types": [
+      "Battle"
+     ],
+     "owner": "you",
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1,
+    "onceGroup": "Battle"
+   }
+  }
+ ],
+ "cov": "full"
+}

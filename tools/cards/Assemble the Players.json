@@ -1,0 +1,45 @@
+{
+ "name": "Assemble the Players",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "You may look at the top card of your library any time.\nOnce each turn, you may cast a creature spell with power 2 or less from the top of your library.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "You may look at the top card of your library any time.",
+   "rule": {
+    "type": "mayLook",
+    "zone": "libraryTop",
+    "who": "you",
+    "own": "you"
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Once each turn, you may cast a creature spell with power 2 or less from the top of your library.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "library",
+    "top": 1,
+    "own": "you",
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "notTypes": [
+      "Land"
+     ],
+     "pMax": 2
+    },
+    "oncePerTurn": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

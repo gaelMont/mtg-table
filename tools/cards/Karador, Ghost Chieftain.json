@@ -1,0 +1,72 @@
+{
+ "name": "Karador, Ghost Chieftain",
+ "cost": "{5}{W}{B}{G}",
+ "mv": 8,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Centaur",
+  "Spirit"
+ ],
+ "colors": [
+  "W",
+  "B",
+  "G"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "This spell costs {1} less to cast for each creature card in your graveyard.\nDuring each of your turns, you may cast a creature spell from your graveyard.",
+ "selfCost": [
+  {
+   "type": "costMod",
+   "delta": -1,
+   "amount": {
+    "zoneCountF": [
+     "all",
+     "graveyard",
+     {
+      "types": [
+       "Creature"
+      ],
+      "controller": "you"
+     }
+    ]
+   },
+   "spellOnly": true,
+   "activator": "any",
+   "self": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "This spell costs {1} less to cast for each creature card in your graveyard."
+  },
+  {
+   "kind": "static",
+   "text": "During each of your turns, you may cast a creature spell from your graveyard.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "own": "you",
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

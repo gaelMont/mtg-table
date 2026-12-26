@@ -1,0 +1,93 @@
+{
+ "name": "Demon of Fate's Design",
+ "cost": "{4}{B}{B}",
+ "mv": 6,
+ "types": [
+  "Enchantment",
+  "Creature"
+ ],
+ "sub": [
+  "Demon"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 6,
+ "t": 6,
+ "oracle": "Flying, trample\nOnce during each of your turns, you may cast an enchantment spell by paying life equal to its mana value rather than paying its mana cost.\n{2}{B}, Sacrifice another enchantment: Demon of Fate's Design gets +X/+0 until end of turn, where X is the sacrificed enchantment's mana value.",
+ "activations": [
+  {
+   "label": "{2}{B}, sacrifier 1 autre enchantement(s) : Demon of Fate's Design gets +X/+0 until end of turn, where X is the sacrificed enchantment'",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": {
+      "costVal": "mv"
+     },
+     "t": 0
+    }
+   ],
+   "affects": {
+    "self": 1
+   },
+   "mana": "{2}{B}",
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 1,
+     "filter": {
+      "types": [
+       "Enchantment"
+      ],
+      "other": 1
+     }
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "static",
+   "text": "Once during each of your turns, you may cast an enchantment spell by paying life equal to its mana value rather than paying its mana cost.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": [
+     "hand",
+     "graveyard",
+     "exile",
+     "library",
+     "command"
+    ],
+    "filter": {
+     "types": [
+      "Enchantment"
+     ],
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "lifeMv": 1,
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1,
+    "altOnly": 1
+   }
+  },
+  {
+   "kind": "activated",
+   "text": "{2}{B}, sacrifier 1 autre enchantement(s): Demon of Fate's Design gets +X/+0 until end of turn, where X is the sacrificed enchantment's mana value."
+  }
+ ],
+ "cov": "full"
+}

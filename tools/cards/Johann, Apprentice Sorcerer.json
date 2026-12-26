@@ -1,0 +1,67 @@
+{
+ "name": "Johann, Apprentice Sorcerer",
+ "cost": "{2}{U}{R}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Wizard",
+  "Sorcerer"
+ ],
+ "colors": [
+  "U",
+  "R"
+ ],
+ "p": 2,
+ "t": 5,
+ "oracle": "You may look at the top card of your library any time.\nOnce each turn, you may cast an instant or sorcery spell from the top of your library. (You still pay its costs. Timing rules still apply.)",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "You may look at the top card of your library any time.",
+   "rule": {
+    "type": "mayLook",
+    "zone": "libraryTop",
+    "who": "you",
+    "own": "you"
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Once each turn, you may cast an instant or sorcery spell from the top of your library. (You still pay its costs. Timing rules still apply.)",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "library",
+    "top": 1,
+    "own": "you",
+    "filter": {
+     "any": [
+      {
+       "types": [
+        "Instant"
+       ],
+       "notTypes": [
+        "Land"
+       ]
+      },
+      {
+       "types": [
+        "Sorcery"
+       ],
+       "notTypes": [
+        "Land"
+       ]
+      }
+     ]
+    },
+    "oncePerTurn": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

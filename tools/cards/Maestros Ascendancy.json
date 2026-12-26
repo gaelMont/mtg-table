@@ -1,0 +1,56 @@
+{
+ "name": "Maestros Ascendancy",
+ "cost": "{U}{B}{R}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "U",
+  "B",
+  "R"
+ ],
+ "oracle": "Once during each of your turns, you may cast an instant or sorcery spell from your graveyard by sacrificing a creature in addition to paying its other costs. If a spell cast this way would be put into your graveyard, exile it instead.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Once during each of your turns, you may cast an instant or sorcery spell from your graveyard by sacrificing a creature in addition to paying its other costs. If a spell cast this way would be put into your graveyard, exile it instead.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "own": "you",
+    "filter": {
+     "any": [
+      {
+       "types": [
+        "Instant"
+       ]
+      },
+      {
+       "types": [
+        "Sorcery"
+       ]
+      }
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1,
+    "exileAfter": 1,
+    "extra": [
+     {
+      "kind": "sac",
+      "n": 1,
+      "filter": {
+       "types": [
+        "Creature"
+       ]
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

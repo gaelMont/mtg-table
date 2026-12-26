@@ -1,0 +1,168 @@
+{
+ "name": "The Eighth Doctor",
+ "cost": "{4}{W}{U}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Time",
+  "Lord",
+  "Doctor"
+ ],
+ "colors": [
+  "W",
+  "U"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "When The Eighth Doctor enters, mill three cards.\nOnce during each of your turns, you may play a historic land or cast a historic permanent spell from your graveyard. If you do, it gains \"If this permanent would leave the battlefield, exile it instead of putting it anywhere else.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Once during each of your turns, you may play a historic land or cast a historic permanent spell from your graveyard. If you do, it gains \"If this permanent would leave the battlefield, exile it instead of putting it anywhere else.\"",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "filter": {
+     "any": [
+      {
+       "owner": "you",
+       "allOf": [
+        {
+         "any": [
+          {
+           "types": [
+            "Artifact"
+           ]
+          },
+          {
+           "supertypes": [
+            "Legendary"
+           ]
+          },
+          {
+           "subtypes": [
+            "Saga"
+           ]
+          }
+         ]
+        }
+       ],
+       "notTypes": [
+        "Instant",
+        "Sorcery"
+       ]
+      },
+      {
+       "types": [
+        "Land"
+       ],
+       "owner": "you",
+       "allOf": [
+        {
+         "any": [
+          {
+           "types": [
+            "Artifact"
+           ]
+          },
+          {
+           "supertypes": [
+            "Legendary"
+           ]
+          },
+          {
+           "subtypes": [
+            "Saga"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When The Eighth Doctor enters, mill three cards.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "mill",
+     "who": "you",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Once during each of your turns, you may play a historic land or cast a historic permanent spell from your graveyard. If you do, it gains \"If this permanent would leave the battlefield, exile it instead of putting it anywhere else.\"",
+   "on": {
+    "event": "etb",
+    "who": {
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "viaPerm": 1
+   },
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "replacement",
+      "text": "If this permanent would leave the battlefield, exile it instead of putting it anywhere else.",
+      "rep": {
+       "type": "leaveExile"
+      }
+     }
+    }
+   ],
+   "duration": "perm",
+   "affects": {
+    "eventObj": 1
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Once during each of your turns, you may play a historic land or cast a historic permanent spell from your graveyard. If you do, it gains \"If this permanent would leave the battlefield, exile it instead of putting it anywhere else.\"",
+   "on": {
+    "event": "landPlayed",
+    "who": "you",
+    "viaPerm": 1
+   },
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "replacement",
+      "text": "If this permanent would leave the battlefield, exile it instead of putting it anywhere else.",
+      "rep": {
+       "type": "leaveExile"
+      }
+     }
+    }
+   ],
+   "duration": "perm",
+   "affects": {
+    "eventObj": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

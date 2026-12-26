@@ -1,0 +1,58 @@
+{
+ "name": "Gisa and Geralf",
+ "cost": "{2}{U}{B}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Wizard"
+ ],
+ "colors": [
+  "U",
+  "B"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "When Gisa and Geralf enters, mill four cards.\nDuring each of your turns, you may cast a Zombie creature spell from your graveyard.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "During each of your turns, you may cast a Zombie creature spell from your graveyard.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "own": "you",
+    "filter": {
+     "subtypes": [
+      "Zombie"
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When Gisa and Geralf enters, mill four cards.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "mill",
+     "who": "you",
+     "n": 4
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

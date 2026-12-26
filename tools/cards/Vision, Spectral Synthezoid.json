@@ -1,0 +1,59 @@
+{
+ "name": "Vision, Spectral Synthezoid",
+ "cost": "{6}{U}{U}",
+ "mv": 8,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Artifact",
+  "Creature"
+ ],
+ "sub": [
+  "Robot",
+  "Hero"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 5,
+ "oracle": "Flying\nOnce during each of your turns, you may cast a noncreature or Robot spell from your hand without paying its mana cost.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "static",
+   "text": "Once during each of your turns, you may cast a noncreature or Robot spell from your hand without paying its mana cost.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "hand",
+    "filter": {
+     "any": [
+      {
+       "notTypes": [
+        "Creature"
+       ],
+       "owner": "you"
+      },
+      {
+       "subtypes": [
+        "Robot"
+       ],
+       "owner": "you"
+      }
+     ]
+    },
+    "free": 1,
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1,
+    "altOnly": 1
+   }
+  }
+ ],
+ "cov": "full"
+}
