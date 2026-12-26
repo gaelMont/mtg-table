@@ -1,0 +1,9 @@
+sliver capacités 2
+régénération 1 source engagée true
+acidic 2 sacrifié true
+marteau sacrifié true anneau détruit true ours engagé true
+marqueurs task 1
+punition détruite true
+appât 1 canne engagée true
+food fight 2 sacrifié true
+talent loyauté 4 ours 4

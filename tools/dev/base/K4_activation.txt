@@ -1,0 +1,13 @@
+claim activée {"pile":1,"engage":true,"perms":["Grizzly Bears","Claim of Erebos"],"p1":40,"p2":40}
+résolu {"pile":0,"engage":true,"perms":["Grizzly Bears","Claim of Erebos"],"p1":40,"p2":38}
+torch activée {"pile":1,"engage":true,"perms":["Grizzly Bears"],"p1":40,"p2":40}
+résolu {"pile":0,"engage":true,"perms":["Grizzly Bears"],"p1":40,"p2":38}
+victual activée {"pile":1,"engage":false,"perms":["Victual Sliver"],"p1":40,"p2":40}
+résolu {"pile":0,"engage":false,"perms":["Victual Sliver"],"p1":44,"p2":40}
+twin activée {"pile":1,"engage":true,"perms":["Grizzly Bears","Splinter Twin"],"p1":40,"p2":40}
+résolu {"pile":0,"engage":true,"perms":["Grizzly Bears","Splinter Twin","Grizzly Bears"],"p1":40,"p2":40}
+sinking activée {"pile":1,"engage":true,"perms":["Grizzly Bears","Sinking Feeling"],"p1":40,"p2":40}
+résolu {"pile":0,"engage":false,"perms":["Grizzly Bears","Sinking Feeling"],"p1":40,"p2":40} {"-1/-1":1}
+wildspeaker {"perms":["Way of the Wildspeaker","Jace Beleren","Beast"],"loy":1}
+adapter 3 activations ; mana : {T}, sacrifier ~: Add one mana of any color. | {T}: Add {C}. This mana can't be spent to cast a nonartifact spell.
+trésor {"perms":["Phyrexian Adapter","Incubator"],"pool":{},"choix":["u","i","units","picks","paid"],"pick":null,"toast":""}

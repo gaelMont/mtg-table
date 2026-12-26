@@ -1,0 +1,23 @@
+radiance : {1}{W}{T}: You gain 3 life. | ok | PV 43 | Ephara's Radiance, Grizzly Bears(T), Plains(T), Plains(T)
+enseignements : ok | PV p2 39
+pied-de-biche : ok | Grizzly Bears(T), Plains(T)
+boomerang : ok | Grizzly Bears(T), Grizzly Bears(T), Island(T) | main Trusty Boomerang
+couteau : ok | sang 1 | force 3
+pulsion : ok | Hill Giant | blessures géant 2
+phénax : ok | meule 2
+maître zombie : {B}: Regenerate this permanent. | ok
+nid : ok | Forest(T), Forest(T), Forest(T), Tarmogoyf, Tarmogoyf Nest
+sucre : ok | PV 43 | Island(T), Island(T)
+katilda : couleurs du soldat W | capacités de mana 1 | réserve {"W|":1} true 
+navigateur : {1}{U}: Exile this creature, then return it t | ok | Deadeye Navigator, Grizzly Bears, Island, Island(T)
+seigneur : ok | PV p2 38 | loyauté 4 | Jace Beleren, Way of the Warlord
+bénédiction : ok
+baguette : ok | main 1 | force après pioche 3
+tempérament : ok | blocage interdit 1
+brume : ok | types 3
+ingéniosité : ok | couleurs W
+magma : ok | force 4
+vivien : ok | main Forest
+hibernation : ok | PV 38 | main 1
+couronne : ok | force 3
+givre : ok | règles de blocage 1

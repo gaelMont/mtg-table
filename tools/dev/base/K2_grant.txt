@@ -1,0 +1,11 @@
+Hermetic {T}: ~ deals 1 damage to any target.
+après engagé=true blessures=40/39 self=0
+Skill non sorcier 1
+Skill sorcier 2
+Mur : blessures 2
+Darkheart sacrifier ~: You gain 3 life.
+vie 40 43 en jeu false
+Fallen Ideal sacrifier 1 créature(s): ~ gets +2/+1 until end of turn.
+créatures avant/après 5 4
+force 4/3 créatures Bello, Bard of the Brambles, Grizzly Bears, Wall of Stone, Runeclaw Bear
+Carrier true

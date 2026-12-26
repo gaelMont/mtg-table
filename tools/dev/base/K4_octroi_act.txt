@@ -1,0 +1,12 @@
+claim {1}{B}{T}: Target player loses 2 life.
+{1}{B} tap=1 cible={"playersOnly":1} loseLife 2
+mnemonic {2}, sacrifier ~: Draw a card. / {2}, sacrifier ~: Draw a card.
+torch {T} Sac 1 OriginalHost Torch>: ORIGINALHOST deals 
+torche sacrifiable 1
+pw +2 : Each player draws a card. / -1 : Target player draws a card. / -10 : Target player mills twenty cards. / [-4] : Create a 4/4 green Beast creature token wit
+Kazandu Tuskcaller 0 capacités 1
+Kazandu Tuskcaller 2 capacités 2
+Kazandu Tuskcaller 6 capacités 2
+Echo Mage 0 capacités 1
+Echo Mage 2 capacités 2
+Echo Mage 4 capacités 2
