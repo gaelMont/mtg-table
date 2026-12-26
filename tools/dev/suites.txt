@@ -1,4 +1,5 @@
-Krark's Thumb : remplacement des lancers de pièce (705.3, 614) non géré ; l'automatiser et l'appliquer à tous les lancers (flipEach compris).
-Paiement automatique : ignore les capacités déclenchées de mana (Regal Behemoth, Mana Reflection, Zendikar Resurgent…) ; les intégrer au calcul et tester.
-cards_index.json : 8 créatures sans coût (Anavolver, Tromokratis…) ; trouver la cause dans apply_cards.py/l'index et corriger pour toutes.
-addPerm lit un état calculé périmé (R.X) ailleurs, ex. etbControlYou : recalculer comme pour les marqueurs (614.12) et tester avec un permanent retiré juste avant.
+Puca's Mischief (cibles liées) : l'interface laisse choisir une première cible sans seconde légale (601.2c), le moteur la remplace sans le dire ; filtrer les premières cibles à la sélection.
+Quintorius (« au-dessous de la bibliothèque au lieu du cimetière ») face à Rest in Peace : proposer le choix 616.1 comme pour Soulfire, tester.
+Permanents arrivant simultanément : vérifier qu'ils ne se voient pas l'un l'autre pour les remplacements d'arrivée (614.12), tester.
+Krark's Thumb : laisser le joueur choisir la pièce ignorée quand le choix n'est pas évident (gagner/perdre ambigu).
+Déclencheurs « chaque fois que tu gagnes un pile ou face » (Tavern Scoundrel, Zndrsplt, Okaun…) : vérifier présence et automatiser.
