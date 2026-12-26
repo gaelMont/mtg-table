@@ -1,0 +1,127 @@
+{
+ "name": "Diviner's Wand",
+ "cost": "{3}",
+ "mv": 3,
+ "types": [
+  "Kindred",
+  "Artifact"
+ ],
+ "sub": [
+  "Wizard",
+  "Equipment"
+ ],
+ "oracle": "Equipped creature has \"Whenever you draw a card, this creature gets +1/+1 and gains flying until end of turn\" and \"{4}: Draw a card.\"\nWhenever a Wizard creature enters, you may attach Diviner's Wand to it.\nEquip {3}",
+ "activations": [
+  {
+   "label": "Équiper {3} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{3}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {3}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has \"Whenever you draw a card, this creature gets +1/+1 and gains flying until end of turn\" and \"{4}: Draw a card.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{4}: Draw a card.",
+       "act": {
+        "label": "{4}: Draw a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "mana": "{4}"
+       }
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "triggered",
+       "text": "Whenever you draw a card, ~ gets +1/+1 and gains flying until end of turn.",
+       "on": {
+        "event": "draw",
+        "who": "you"
+       },
+       "parts": [
+        {
+         "layer": "7c",
+         "op": "modPT",
+         "p": 1,
+         "t": 1
+        },
+        {
+         "layer": "6",
+         "op": "addAbility",
+         "ability": {
+          "kind": "keyword",
+          "name": "Flying"
+         }
+        }
+       ],
+       "duration": "eot",
+       "affects": {
+        "self": 1
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a Wizard creature enters, you may attach Diviner's Wand to it.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "subtypes": [
+      "Wizard"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "attach",
+     "to": "eventObj"
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}

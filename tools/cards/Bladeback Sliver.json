@@ -1,0 +1,68 @@
+{
+ "name": "Bladeback Sliver",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Hellbent — As long as you have no cards in hand, Sliver creatures you control have \"{T}: This creature deals 1 damage to target player or planeswalker.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Hellbent — As long as you have no cards in hand, Sliver creatures you control have \"{T}: This creature deals 1 damage to target player or planeswalker.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "subtypes": [
+      "Sliver"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: This creature deals 1 damage to target player or planeswalker.",
+       "act": {
+        "label": "{T}: This creature deals 1 damage to target player or planeswalker.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "target": {
+         "types": [
+          "Planeswalker"
+         ],
+         "players": 1
+        },
+        "tap": 1
+       }
+      }
+     }
+    ],
+    "condition": {
+     "hellbent": 1
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

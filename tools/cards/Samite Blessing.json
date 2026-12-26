@@ -1,0 +1,68 @@
+{
+ "name": "Samite Blessing",
+ "cost": "{W}",
+ "mv": 1,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has \"{T}: The next time a source of your choice would deal damage to target creature this turn, prevent that damage.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{T}: The next time a source of your choice would deal damage to target creature this turn, prevent that damage.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: The next time a source of your choice would deal damage to target creature this turn, prevent that damage.",
+       "act": {
+        "label": "{T}: The next time a source of your choice would deal damage to target creature this turn, prevent that damage.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "preventNextFrom",
+          "filters": [
+           {}
+          ],
+          "mode": "prevent",
+          "prot": "target",
+          "once": 1
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

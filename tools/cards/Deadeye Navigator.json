@@ -1,0 +1,64 @@
+{
+ "name": "Deadeye Navigator",
+ "cost": "{4}{U}{U}",
+ "mv": 6,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Spirit"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "Soulbond (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.)\nAs long as Deadeye Navigator is paired with another creature, each of those creatures has \"{1}{U}: Exile this creature, then return it to the battlefield under your control.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Soulbond"
+  },
+  {
+   "kind": "static",
+   "text": "As long as Deadeye Navigator is paired with another creature, both creatures have \"{1}{U}: Exile this creature, then return it to the battlefield under your control.\"",
+   "effect": {
+    "affects": {
+     "pairedPair": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}{U}: Exile this creature, then return it to the battlefield under your control.",
+       "act": {
+        "label": "{1}{U}: Exile this creature, then return it to the battlefield under your control.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "exile",
+          "to": "self",
+          "remember": 1
+         },
+         {
+          "do": "returnMoved",
+          "from": [
+           "exile"
+          ],
+          "dest": "battlefield",
+          "gainCtl": 1
+         }
+        ],
+        "mana": "{1}{U}"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

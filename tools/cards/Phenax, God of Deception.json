@@ -1,0 +1,101 @@
+{
+ "name": "Phenax, God of Deception",
+ "cost": "{3}{U}{B}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Enchantment",
+  "Creature"
+ ],
+ "sub": [
+  "God"
+ ],
+ "colors": [
+  "U",
+  "B"
+ ],
+ "p": 4,
+ "t": 7,
+ "oracle": "Indestructible\nAs long as your devotion to blue and black is less than seven, Phenax isn't a creature.\nCreatures you control have \"{T}: Target player mills X cards, where X is this creature's toughness.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Indestructible"
+  },
+  {
+   "kind": "static",
+   "text": "As long as your devotion to blue and black is less than seven, Phenax isn't a creature.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "4",
+      "op": "removeTypes",
+      "types": [
+       "Creature"
+      ],
+      "supertypes": [],
+      "subtypes": []
+     }
+    ],
+    "condition": {
+     "not": {
+      "devotion": {
+       "colors": [
+        "U",
+        "B"
+       ],
+       "min": 7
+      }
+     }
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Creatures you control have \"{T}: Target player mills X cards, where X is this creature's toughness.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Target player mills X cards, where X is ~'s toughness.",
+       "act": {
+        "label": "{T}: Target player mills X cards, where X is ~'s toughness.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "mill",
+          "who": "targetPlayer",
+          "n": {
+           "toughnessOf": "self"
+          }
+         }
+        ],
+        "target": {
+         "playersOnly": 1
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

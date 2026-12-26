@@ -1,0 +1,91 @@
+{
+ "name": "Fearsome Temper",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature gets +2/+2 and has \"{2}{R}: Target creature can't block this creature this turn.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature gets +2/+2 and has \"{2}{R}: Target creature can't block this creature this turn.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{R}: Target creature can't block ~ this turn.",
+       "act": {
+        "label": "{2}{R}: Target creature can't block ~ this turn.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "effect",
+          "name": "Effet",
+          "duration": "eot",
+          "statics": [
+           {
+            "kind": "static",
+            "text": "La créature ciblée ne peut pas bloquer cette créature ce tour-ci.",
+            "rule": {
+             "type": "cantBlockBy",
+             "attacker": {
+              "self": 1
+             },
+             "blocker": {
+              "types": [
+               "Creature"
+              ],
+              "remembered": 1
+             }
+            }
+           }
+          ],
+          "triggers": [],
+          "reps": [],
+          "remember": "targets"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "mana": "{2}{R}"
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 2,
+      "t": 2
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

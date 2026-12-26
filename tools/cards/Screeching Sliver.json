@@ -1,0 +1,58 @@
+{
+ "name": "Screeching Sliver",
+ "cost": "{U}",
+ "mv": 1,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "All Slivers have \"{T}: Target player mills a card.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{T}: Target player mills a card.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Target player mills a card.",
+       "act": {
+        "label": "{T}: Target player mills a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "mill",
+          "who": "targetPlayer",
+          "n": 1
+         }
+        ],
+        "target": {
+         "playersOnly": 1
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

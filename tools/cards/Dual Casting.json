@@ -1,0 +1,81 @@
+{
+ "name": "Dual Casting",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has \"{R}, {T}: Copy target instant or sorcery spell you control. You may choose new targets for the copy.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{R}, {T}: Copy target instant or sorcery spell you control. You may choose new targets for the copy.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{R}{T}: Copy target instant or sorcery spell you control. You may choose new targets for the copy.",
+       "act": {
+        "label": "{R}{T}: Copy target instant or sorcery spell you control. You may choose new targets for the copy.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "copySpell",
+          "n": 1
+         }
+        ],
+        "target": {
+         "stack": 1,
+         "kinds": [
+          "spell"
+         ],
+         "filter": {
+          "any": [
+           {
+            "types": [
+             "Instant"
+            ],
+            "controller": "you"
+           },
+           {
+            "types": [
+             "Sorcery"
+            ],
+            "controller": "you"
+           }
+          ]
+         }
+        },
+        "mana": "{R}",
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

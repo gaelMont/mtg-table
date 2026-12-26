@@ -1,0 +1,126 @@
+{
+ "name": "Mu Yanling, Sky Dancer",
+ "cost": "{1}{U}{U}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Planeswalker"
+ ],
+ "sub": [
+  "Yanling"
+ ],
+ "colors": [
+  "U"
+ ],
+ "loyalty": 2,
+ "oracle": "[+2]: Until your next turn, up to one target creature gets -2/-0 and loses flying.\n[-3]: Create a 4/4 blue Elemental Bird creature token with flying.\n[-8]: You get an emblem with \"Islands you control have '{T}: Draw a card.'\"",
+ "activations": [
+  {
+   "label": "+2 : Until your next turn, up to one target creature gets -2/-0 and loses f",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": -2,
+     "t": 0
+    },
+    {
+     "layer": "6",
+     "op": "removeAbility",
+     "name": "Flying"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "minTargets": 0,
+   "loyalty": 2
+  },
+  {
+   "label": "-3 : Create a 4/4 blue Elemental Bird creature token with flying.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:u_4_4_elemental_bird_flying",
+     "n": 1
+    }
+   ],
+   "loyalty": -3
+  },
+  {
+   "label": "-8 : You get an emblem with \"Islands you control have '{T}: Draw a card.'\"",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "effect",
+     "name": "Emblem — Mu Yanling, Sky Dancer",
+     "duration": "perm",
+     "statics": [
+      {
+       "kind": "static",
+       "text": "Islands you control have \"{T}: Draw a card.\"",
+       "effect": {
+        "affects": {
+         "all": 1,
+         "subtypes": [
+          "Island"
+         ],
+         "controller": "you"
+        },
+        "parts": [
+         {
+          "layer": "6",
+          "op": "addAbility",
+          "ability": {
+           "kind": "activated",
+           "text": "{T}: Draw a card.",
+           "act": {
+            "label": "{T}: Draw a card.",
+            "duration": "eot",
+            "parts": [],
+            "actions": [
+             {
+              "do": "draw",
+              "who": "you",
+              "n": 1
+             }
+            ],
+            "tap": 1
+           }
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "triggers": [],
+     "reps": []
+    }
+   ],
+   "loyalty": -8
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "AddCounter 2 LOYALTY: Until your next turn, up to one target creature gets -2/-0 and loses flying."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 3 LOYALTY: Create a 4/4 blue Elemental Bird creature token with flying."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 8 LOYALTY: You get an emblem with \"Islands you control have '{T}: Draw a card.'\""
+  }
+ ],
+ "cov": "full"
+}
