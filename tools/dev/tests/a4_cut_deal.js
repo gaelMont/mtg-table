@@ -12,7 +12,8 @@ module.exports=async(W,h)=>{
   await cast();
   h.log('personne ne pioche',st());
   // 3 joueurs : p3 n'a plus de bibliothèque, il ne pioche pas ; tu pioches une seule carte (un seul adversaire a pioché)
-  h.js(`const q=JSON.parse(JSON.stringify(S.players[1]));q.id='p3';q.name='Troisième';q.zones={hand:[],library:[],graveyard:[],exile:[],command:[]};S.players.push(q);for(const e of Z('p2','library').slice())takeCard(e.id);0`);
+  // p2 a perdu en piochant à vide (704.5b, 104.2a) : remis en jeu pour ce second scénario
+  h.js(`delete S.result;for(const p of S.players){p.lost=false;p.drewEmpty=false;}const q=JSON.parse(JSON.stringify(S.players[1]));q.id='p3';q.name='Troisième';q.zones={hand:[],library:[],graveyard:[],exile:[],command:[]};S.players.push(q);for(const e of Z('p2','library').slice())takeCard(e.id);0`);
   for(let i=0;i<3;i++)await h.add('Plains','library','p2');
   h.js(`for(const e of Z('p1','hand').slice())takeCard(e.id);0`);
   await cast();
