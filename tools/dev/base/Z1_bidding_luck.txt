@@ -1,0 +1,8 @@
+bidding bf: Goblin Guide(p2), Llanowar Elves(p1), Llanowar Elves(p2), Woodland Changeling(p1)
+cimetières: Grizzly Bears,Patriarch's Bidding | Serra Angel
+luck vie 38/35 mains: Serra Angel | Grizzly Bears
+pattern question: Adversaire : chercher une carte de créature dans votre bibliothèque ? (Pattern of Rebirth : déclenchement)
+recherche: Serra Angel
+pattern bf: Serra Angel(p2) ; biblio p2: Forest ; p1: Llanowar Elves
+path avec créature : min2 0 vie 42/38 main Forest,Island ; bf: Bear(p1)
+path sans créature : min2 0 vie 42/38 main Forest,Island ; bf: Bear(p1), Grizzly Bears(p2)

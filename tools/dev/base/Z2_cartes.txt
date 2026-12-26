@@ -1,0 +1,10 @@
+bouclier libre : PV 39
+équipé : PV 39 blessures ours 1
+Osgir : jetons Mind Stone 2 exil Mind Stone engagé true
+Oscorp main : PV 40 engagé true
+cimetière sans défausse : false
+défaussé ce tour : true
+Oscorp cimetière : en jeu 1 PV 38 engagé true terrains joués 1
+fermier : Swamp | {T}: Add {B}.
+dégagement p1 : Swamp | {T}: Add {B}.
+dégagement p2 : Mountain,Plains,Swamp | {T}: Add {R}. {T}: Add {W}. {T}: Add {B}.

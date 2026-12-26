@@ -1,0 +1,10 @@
+conscrits, 1 autre : il faut au moins deux autres créatures capable(s) d'attaquer (508.1c)
+conscrits, 2 autres : ok | seul Orcish Conscripts ne peut pas attaquer : il faut au moins deux autres créatures parmi les attaquants (508.1c) | à trois ok
+okk, petit ours : il faut une créature de force supérieure capable(s) d'attaquer (508.1c)
+okk + guivre : ok | avec ours Okk ne peut pas attaquer : il faut une créature de force supérieure parmi les attaquants (508.1c)
+bloc conscrits + 1 : Orcish Conscripts ne peut pas bloquer : il faut au moins deux autres créatures parmi les bloqueurs (509.1b)
+bloc conscrits + 2 : ok
+bloc okk + ours : Okk ne peut pas bloquer : il faut une créature de force supérieure parmi les bloqueurs (509.1b)
+bloc okk + guivre : ok
+provoquée seule : obligations 0
+avec 2 ours : obligations 1

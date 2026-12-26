@@ -1,0 +1,3 @@
+question (première), pile 1, sur le champ Grizzly Bears / Grizzly Bears / Phyrexian Dreadnought
+force 4 choisie : question (redemandée), pile 1, sur le champ Grizzly Bears / Grizzly Bears / Phyrexian Dreadnought
+aucun choix : pile 0, sur le champ Grizzly Bears / Grizzly Bears

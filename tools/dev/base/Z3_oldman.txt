@@ -1,0 +1,9 @@
+ours ciblable true
+volé p1
+force 3 > 2 : p2
+force revenue : p2
+Old Man dégagé : p2
+force 3 ciblable false
+gonflé avant résolution : p2
+puis réduit : p2
+dégagé puis réengagé avant résolution : p2

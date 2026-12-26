@@ -1,0 +1,2 @@
+âge 3 | en attente : lostFlip (adversaire), wonFlip, wonFlip
+PV p2 37 | Minotaur présent true

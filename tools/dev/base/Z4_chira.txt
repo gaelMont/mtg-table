@@ -1,0 +1,5 @@
+pièce 1 | 3 pièces simultanées 1
+défausse au hasard 1 | dé 1
+pioche 0 | ciblée par toi 0
+pièce adverse 0
+mode au hasard 1 | mode mis sur la pile : Jast

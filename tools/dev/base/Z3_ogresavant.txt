@@ -1,0 +1,3 @@
+avec {U}  | champ Ogre Savant
+sans {U}  | champ Grizzly Bears,Ogre Savant
+avec {U} seul | champ -
