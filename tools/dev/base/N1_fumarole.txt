@@ -1,5 +1,5 @@
 paiement neige 3
 cimetière p2 Grizzly Bears
-réserve {C}×3
-après changement d’étape {C}×3
+réserve {C}×3 (neige)
+après changement d’étape {C}×3 (neige)
 au tour suivant vide
