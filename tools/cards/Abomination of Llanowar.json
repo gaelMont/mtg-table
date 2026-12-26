@@ -1,0 +1,95 @@
+{
+ "name": "Abomination of Llanowar",
+ "cost": "{1}{B}{G}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elf",
+  "Horror"
+ ],
+ "colors": [
+  "B",
+  "G"
+ ],
+ "p": "*",
+ "t": "*",
+ "oracle": "Vigilance; menace (This creature can't be blocked except by two or more creatures.)\nAbomination of Llanowar's power and toughness are each equal to the number of Elves you control plus the number of Elf cards in your graveyard.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "keyword",
+   "name": "Menace"
+  },
+  {
+   "kind": "static",
+   "text": "Abomination of Llanowar's power and toughness are each equal to the number of Elves you control plus the number of Elf cards in your graveyard.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "cda": 1,
+    "parts": [
+     {
+      "layer": "7a",
+      "op": "setPT",
+      "p": {
+       "sum": [
+        {
+         "count": {
+          "subtypes": [
+           "Elf"
+          ],
+          "controller": "you"
+         }
+        },
+        {
+         "zoneCountF": [
+          "you",
+          "graveyard",
+          {
+           "subtypes": [
+            "Elf"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "t": {
+       "sum": [
+        {
+         "count": {
+          "subtypes": [
+           "Elf"
+          ],
+          "controller": "you"
+         }
+        },
+        {
+         "zoneCountF": [
+          "you",
+          "graveyard",
+          {
+           "subtypes": [
+            "Elf"
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

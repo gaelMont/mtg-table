@@ -1,0 +1,85 @@
+{
+ "name": "Aeon Chronicler",
+ "cost": "{3}{U}{U}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Avatar"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": "*",
+ "t": "*",
+ "oracle": "Aeon Chronicler's power and toughness are each equal to the number of cards in your hand.\nSuspend X—{X}{3}{U}. X can't be 0.\nWhenever a time counter is removed from Aeon Chronicler while it's exiled, draw a card.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Suspend {X}"
+  },
+  {
+   "kind": "static",
+   "text": "Aeon Chronicler's power and toughness are each equal to the number of cards in your hand.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "7a",
+      "op": "setPT",
+      "p": {
+       "zoneCountF": [
+        "you",
+        "hand",
+        {}
+       ]
+      },
+      "t": {
+       "zoneCountF": [
+        "you",
+        "hand",
+        {}
+       ]
+      }
+     }
+    ],
+    "cda": 1
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a time counter is removed from Aeon Chronicler while it's exiled, draw a card.",
+   "on": {
+    "event": "countersRemoved",
+    "who": "self",
+    "ctype": "time",
+    "exile": 1,
+    "each": 1
+   },
+   "zones": [
+    "exile"
+   ],
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full",
+ "specials": [
+  {
+   "k": "suspend",
+   "n": "X",
+   "xMin": 1,
+   "label": "Suspendre X - {X}{3}{U} : exiler avec X marqueur(s) temps, X ne peut pas valoir 0 (702.62a)",
+   "mana": "{X}{3}{U}",
+   "extra": []
+  }
+ ]
+}

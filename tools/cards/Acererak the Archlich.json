@@ -1,0 +1,75 @@
+{
+ "name": "Acererak the Archlich",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Zombie",
+  "Wizard"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "When Acererak the Archlich enters, if you haven't completed Tomb of Annihilation, return Acererak the Archlich to its owner's hand and venture into the dungeon.\nWhenever Acererak the Archlich attacks, for each opponent, you create a 2/2 black Zombie creature token unless that player sacrifices a creature.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Acererak the Archlich enters, if you haven't completed Tomb of Annihilation, return Acererak the Archlich to its owner's hand and venture into the dungeon.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "if": {
+    "not": {
+     "completedDungeon": "Tomb of Annihilation"
+    }
+   },
+   "do": [
+    {
+     "do": "bounce",
+     "to": "self"
+    },
+    {
+     "do": "venture",
+     "who": "you"
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Acererak the Archlich attacks, for each opponent, you create a 2/2 black Zombie creature token unless that player sacrifices a creature.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "forEachPlayer",
+     "who": "opps",
+     "then": [
+      {
+       "do": "unlessPay",
+       "payer": "iterPlayer",
+       "cost": "Sac<1/Creature>",
+       "then": [
+        {
+         "do": "token",
+         "name": "tk:b_2_2_zombie",
+         "n": 1
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

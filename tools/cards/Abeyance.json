@@ -1,0 +1,67 @@
+{
+ "name": "Abeyance",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Until end of turn, target player can't cast instant or sorcery spells, and that player can't activate abilities that aren't mana abilities.\nDraw a card.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "effect",
+    "name": "Abeyance",
+    "duration": "eot",
+    "statics": [
+     {
+      "kind": "static",
+      "text": "Le joueur ciblé ne peut pas lancer d'éphémères ni de rituels.",
+      "rule": {
+       "type": "cantBeCast",
+       "caster": "remembered",
+       "filter": {
+        "anyTypes": [
+         "Instant",
+         "Sorcery"
+        ]
+       }
+      }
+     },
+     {
+      "kind": "static",
+      "text": "Le joueur ciblé ne peut activer que des capacités de mana.",
+      "rule": {
+       "type": "cantActivate",
+       "activator": "remembered",
+       "nonMana": 1,
+       "anyZone": 1
+      }
+     }
+    ],
+    "triggers": [],
+    "reps": [],
+    "remember": "targets"
+   },
+   {
+    "do": "draw",
+    "who": "you",
+    "n": 1
+   }
+  ],
+  "target": {
+   "playersOnly": 1
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Until end of turn, target player can't cast instant or sorcery spells, and that player can't activate abilities that aren't mana abilities."
+  }
+ ],
+ "cov": "full"
+}
