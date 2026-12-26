@@ -1,0 +1,56 @@
+{
+ "name": "Shakedown Heavy",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Ogre",
+  "Warrior"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 6,
+ "t": 4,
+ "oracle": "Menace\nWhenever Shakedown Heavy attacks, defending player may have you draw a card. If they do, untap Shakedown Heavy and remove it from combat.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Menace"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Shakedown Heavy attacks, defending player may have you draw a card. If they do, untap Shakedown Heavy and remove it from combat.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "playerMay",
+     "who": "defender",
+     "needDraw": 1,
+     "q": "faire piocher une carte à son contrôleur ? (il sera dégagé et retiré du combat)",
+     "then": [
+      {
+       "do": "draw",
+       "who": "you",
+       "n": 1
+      },
+      {
+       "do": "untap",
+       "to": "self"
+      },
+      {
+       "do": "removeFromCombat",
+       "to": "self"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

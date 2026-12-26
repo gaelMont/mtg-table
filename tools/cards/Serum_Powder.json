@@ -12,8 +12,6 @@
    "text": "{T}: Add {C}."
   }
  ],
- "cov": "partial",
- "gaps": [
-  "mulligan avec Serum Powder (exiler la main et repiocher)"
- ]
+ "cov": "full",
+ "mulliganPowder": 1
 }
