@@ -1,0 +1,5 @@
+main1 déclenchements 1
+Frontier Siege : déclenchement se résout. Toi ajoute {G}{G} à sa réserve de mana (106.4). Elle se vide à la fin de l'étape (500.5) ; le simulateur l'utilise en priorité pour payer, le mana restreint d'abord. La capacité cesse d'exister (608.2n).
+main2 déclenchements 1
+Frontier Siege : déclenchement se résout. Toi ajoute {G}{G} à sa réserve de mana (106.4). Elle se vide à la fin de l'étape (500.5) ; le simulateur l'utilise en priorité pour payer, le mana restreint d'abord. La capacité cesse d'exister (608.2n).
+blessures sur l'ours adverse 4 ; blessures sur l'Ange 2

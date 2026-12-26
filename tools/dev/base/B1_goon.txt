@@ -1,0 +1,4 @@
+raison 1 contre 1 ne peut bloquer que si son contrôleur a plus de créatures que le joueur attaquant (509.1b)
+1 contre 1, attaque interdit blocage interdit
+2 contre 1, attaque permis blocage permis
+refus restant aucune

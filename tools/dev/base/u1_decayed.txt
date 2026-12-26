@@ -6,4 +6,4 @@ present avant la fin du combat : true
  etape damage
  etape ecombat
 present apres la fin du combat : false
-Ghouls Night Out : parties accordees static,triggered
+Ghouls Night Out : parties accordees 

@@ -1,0 +1,4 @@
+p1 attaque p2 : menace oui
+p1 attaque le planeswalker de p2 : menace oui
+p2 attaque p1 : menace non
+p2 attaque le planeswalker de p1 : menace non

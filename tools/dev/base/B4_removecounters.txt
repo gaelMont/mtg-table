@@ -1,0 +1,4 @@
+un : questions 1 restent {"+1/+1":1,"charge":2,"shield":2}
+trois : questions 2 restent {"+1/+1":0,"charge":1,"shield":2}
+dix : questions 0 restent {"+1/+1":0,"charge":0,"shield":0}
+jusqu'à 3 : questions 2 restent {"+1/+1":0,"charge":1,"shield":2}

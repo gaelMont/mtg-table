@@ -1,0 +1,8 @@
+Protector : ours 0 ange 1 géant adverse 1
+après son départ : ours 1
+Winnower, F=E seulement : aucune
+Winnower, avec Mur (0/4) et Elfe : Wall of Omens
+Gandalf, porteur lui-même : cartes piochées 0
+Gandalf, porteur autre : cartes piochées 1
+après Glorious End : étape cleanup pile 0 perdu false différées 1
+à la prochaine étape de fin : perdu true (joueur actif p1)

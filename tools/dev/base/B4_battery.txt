@@ -1,0 +1,2 @@
+Black Mana Battery : réserve {B}×3 marqueurs 1
+Blue Mana Battery : réserve {B}×3, {U}×3 marqueurs 1

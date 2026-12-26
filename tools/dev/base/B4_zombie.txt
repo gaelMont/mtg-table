@@ -1,0 +1,10 @@
+Rise from the Grave : Grizzly Bears [p1] Bear/Zombie GB +0
+Ever After : Grizzly Bears [p1] Bear/Zombie GB +0
+Necromantic Selection : Grizzly Bears [p1] Bear/Zombie GB +0
+Grave Betrayal : Grave Betrayal [p1]  B +0 ; Grizzly Bears [p1] Bear/Zombie GB +1
+Lim-Dûl : Grizzly Bears [p1] Bear/Zombie G +0
+Liliana : Liliana, Death's Majesty [p1] Liliana B +0 ; Serra Angel [p1] Angel/Zombie WB +0
+Ratadrabik : Isamaru, Hound of Konda [p1] Dog/Zombie WB +0 ; Ratadrabik of Urborg [p1] Zombie/Wizard WB +0
+Ghouls' Night Out : Grizzly Bears [p1] Bear/Zombie GB +0 ; Serra Angel [p1] Angel/Zombie WB +0 true,true
+normal : 1 Angel Warrior [p1] Angel/Warrior W +0
+prévu X=3 : 3 Angel Warrior [p1] Angel/Warrior W +0

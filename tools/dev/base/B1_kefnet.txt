@@ -1,0 +1,8 @@
+ ? God-Eternal Kefnet : déclenchement : « You may rev [["yes","Oui"],["no","Non"]]
+boucle freeHand / Divination -2 exile
+main Divination
+coût de la copie "{U}"
+renvoi en main : déclencheurs 0
+exil : déclencheurs 1
+bibliothèque God-Eternal Kefnet ; exil Divination
+mort : bibliothèque Plains,Forest,God-Eternal Kefnet,Island

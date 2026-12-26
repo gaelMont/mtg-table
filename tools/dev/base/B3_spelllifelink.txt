@@ -1,0 +1,5 @@
+Lightning Strike : déclenchements 0 , PV p1/p2 23/17
+Chaplain's Blessing : déclenchements 1 , PV p1/p2 28/14
+Lightning Helix : déclenchements 2 , PV p1/p2 34/5
+Pyroclasm : déclenchements 0 , PV p1/p2 42/5
+Pyroclasm : un seul gain de PV, marqueurs sur Pridemate 1
