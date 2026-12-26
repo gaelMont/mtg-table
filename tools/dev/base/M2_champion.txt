@@ -1,0 +1,5 @@
+sans marqueur : blessures 3, marqueurs 0
+effet : blessures 0, marqueurs 1
+combat, 1re source : blessures 0, marqueurs 0
+combat, 2e source : blessures 0, marqueurs 0
+tour suivant : blessures 3, marqueurs 0

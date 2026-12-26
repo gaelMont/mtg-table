@@ -1,0 +1,3 @@
+{B} 2 PV, dont phyrexian 0
+{G/P}{B} 4 PV, dont phyrexian 1
+un Swamp, {B}{B/P} 2 PV, dont phyrexian 0

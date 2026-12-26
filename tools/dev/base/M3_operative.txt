@@ -1,0 +1,2 @@
+copie chez p1 : Grizzly Bears bouclier 1
+copie chez p2 : Grizzly Bears bouclier 0

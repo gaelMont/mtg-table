@@ -1,0 +1,9 @@
+moi, 2 marqueurs : 4
+adversaire, 3 sur sa créature : 1
+adversaire, 1 de plus : 1
+poison p2 (posé par moi) : 4 poison p1 (posé par p2) : 1
+Jace arrive chez p1 : loyauté 6
+Jace arrive chez p2 : loyauté 1
+Saga chez p1 : savoir 2 chapitres 2
+Saga chez p2 : savoir 0 chapitres 0
+avec Doubling Season, 1 marqueur par un effet : 4

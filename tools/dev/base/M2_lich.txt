@@ -1,0 +1,5 @@
+main Lightning Bolt | cimetière Swamp,Grizzly Bears | biblio Forest
+une seule carte : main Lightning Bolt,Forest | biblio vide
+vide : perdra false
+étape de pioche : choix proposé 3
+main Forest

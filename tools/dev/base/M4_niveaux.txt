@@ -1,0 +1,10 @@
+niveau 0 Beastbreaker 2/2  | Coralhelm 2/2  | Merfolk 2/1 
+niveau 1 Beastbreaker 4/4  | Coralhelm 2/2  | Merfolk 2/1 
+niveau 2 Beastbreaker 4/4  | Coralhelm 3/3 Flying | Merfolk 2/1 
+niveau 4 Beastbreaker 6/6 Trample | Coralhelm 4/4 Flying | Merfolk 3/2 
+niveau 0 Purists 0/3  PV 16
+niveau 1 Purists 1/4  PV 17
+niveau 5 Purists 2/5  PV 18
+gratte-ciel niveau 0 {T}: Add {C}.
+gratte-ciel niveau 1 {T}: Add {C}. / {T}: Add {W}, {B}, {G}, or {C}.
+gratte-ciel niveau 8 {T}: Add {C}. / {T}: Add {W}, {B}, {G}, or {C}.

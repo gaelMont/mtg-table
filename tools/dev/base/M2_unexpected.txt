@@ -1,0 +1,3 @@
+Forest oui | terrain posé 1 | main Unexpected Results | cimetière vide | lancer 0
+Forest non | terrain posé 0 | main vide | cimetière Unexpected Results | lancer 0
+Grizzly Bears oui | terrain posé 0 | main vide | cimetière vide | lancer 1

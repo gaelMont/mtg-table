@@ -1,0 +1,3 @@
+ma créature légendaire : carte légendaire de p1, jeton de p1
+créature adverse : carte légendaire de p2
+cible partie avant résolution : jeton de p1

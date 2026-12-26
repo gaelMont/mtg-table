@@ -1,0 +1,4 @@
+Zombie (4) : PV 40 biblio 2
+cimetière p2 : Swamp,Swamp,Swamp
+exil p2 : 1 jetons Zombie : 1
+non-Zombie (2) : PV 38 biblio 2

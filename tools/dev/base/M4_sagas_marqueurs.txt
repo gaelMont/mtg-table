@@ -1,0 +1,6 @@
+sans arrivée {"lore":1,"chap":1}
+ phase principale {"lore":2,"chap":1}
+Doubling Season arrivée {"lore":2,"chap":2}
+ phase principale {"lore":3,"chap":1}
+Vorinclex, Monstrous Raider arrivée {"lore":2,"chap":2}
+ phase principale {"lore":4,"chap":1}
