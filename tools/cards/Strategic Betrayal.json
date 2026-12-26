@@ -1,0 +1,52 @@
+{
+ "name": "Strategic Betrayal",
+ "cost": "{1}{B}",
+ "mv": 2,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Target opponent exiles a creature they control and their graveyard.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "pickObj",
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "ctlTargetCtl": 1
+    },
+    "n": 1,
+    "byTarget": 1
+   },
+   {
+    "do": "zoneAll",
+    "from": [
+     "graveyard"
+    ],
+    "who": "targetPlayer",
+    "dest": "exile"
+   },
+   {
+    "do": "exile",
+    "to": "chosen"
+   }
+  ],
+  "target": {
+   "playersOnly": 1,
+   "oppOnly": 1
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Target opponent exiles a creature they control and their graveyard."
+  }
+ ],
+ "cov": "full"
+}
