@@ -1,0 +1,106 @@
+{
+ "name": "Lavamancer's Skill",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has \"{T}: This creature deals 1 damage to target creature.\"\nAs long as enchanted creature is a Wizard, it has \"{T}: This creature deals 2 damage to target creature.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{T}: This creature deals 1 damage to target creature.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: ~ deals 1 damage to target creature.",
+       "act": {
+        "label": "{T}: ~ deals 1 damage to target creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "static",
+   "text": "If enchanted creature is a Wizard, it has \"{T}: This creature deals 2 damage to target creature.\"",
+   "effect": {
+    "affects": {
+     "attached": 1,
+     "attF": {
+      "subtypes": [
+       "Wizard"
+      ]
+     }
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: ~ deals 2 damage to target creature.",
+       "act": {
+        "label": "{T}: ~ deals 2 damage to target creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 2,
+          "to": "target"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

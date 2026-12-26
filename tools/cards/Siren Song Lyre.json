@@ -1,0 +1,76 @@
+{
+ "name": "Siren Song Lyre",
+ "cost": "{2}",
+ "mv": 2,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature has \"{2}, {T}: Tap target creature.\"\nEquip {2}",
+ "activations": [
+  {
+   "label": "Équiper {2} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{2}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {2}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has \"{2}, {T}: Tap target creature.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{T}: Tap target creature.",
+       "act": {
+        "label": "{2}{T}: Tap target creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "tap",
+          "to": "target"
+         }
+        ],
+        "mana": "{2}",
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

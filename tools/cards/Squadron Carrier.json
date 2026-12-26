@@ -1,0 +1,148 @@
+{
+ "name": "Squadron Carrier",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Spacecraft"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Spacecraft you control have \"Exhaust — {W}: Conjure a card named Starfighter Pilot onto the battlefield.\"\nStation\nSTATION 10+\nCreatures you control have flying.",
+ "activations": [
+  {
+   "label": "Station : engager une autre créature dégagée que tu contrôles, mettre autant de marqueurs charge que sa force (702.184a)",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "counters",
+     "kind": "charge",
+     "n": {
+      "costVal": "power"
+     },
+     "to": "self"
+    }
+   ],
+   "extra": [
+    {
+     "kind": "tapOther",
+     "n": 1,
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "other": 1
+     }
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Station"
+  },
+  {
+   "kind": "static",
+   "text": "Spacecraft you control have \"Exhaust — {W}: Conjure a card named Starfighter Pilot onto the battlefield.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Spacecraft"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{W}: Conjure a card named Starfighter Pilot onto the battlefield.",
+       "act": {
+        "label": "{W}: Conjure a card named Starfighter Pilot onto the battlefield.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "conjure",
+          "names": [
+           "Starfighter Pilot"
+          ],
+          "zone": "battlefield",
+          "n": 1
+         }
+        ],
+        "mana": "{W}",
+        "exhaust": 1
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "static",
+   "text": "STATION 10+ Creatures you control have flying.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "4",
+      "op": "addTypes",
+      "types": [
+       "Creature"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "static",
+       "text": "Creatures you control have flying.",
+       "effect": {
+        "affects": {
+         "all": 1,
+         "types": [
+          "Creature"
+         ],
+         "controller": "you"
+        },
+        "parts": [
+         {
+          "layer": "6",
+          "op": "addAbility",
+          "ability": {
+           "kind": "keyword",
+           "name": "Flying"
+          }
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "charge",
+       "op": "GE",
+       "n": 10
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

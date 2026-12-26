@@ -1,0 +1,102 @@
+{
+ "name": "Mortarpod",
+ "cost": "{2}",
+ "mv": 2,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Living weapon (When this Equipment enters, create a 0/0 black Phyrexian Germ creature token, then attach this to it.)\nEquipped creature gets +0/+1 and has \"Sacrifice this creature: This creature deals 1 damage to any target.\"\nEquip {2}",
+ "activations": [
+  {
+   "label": "Équiper {2} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{2}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Living Weapon"
+  },
+  {
+   "kind": "triggered",
+   "text": "Arme vivante : quand cet Équipement arrive, crée un jeton de créature 0/0 noire Phyrexian Germ, puis attache-lui cet Équipement (702.92a).",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "livingWeapon"
+    }
+   ]
+  },
+  {
+   "kind": "activated",
+   "text": "Equip {2}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature gets +0/+1 and has \"Sacrifice this creature: This creature deals 1 damage to any target.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "sacrifier ~: ~ deals 1 damage to any target.",
+       "act": {
+        "label": "sacrifier ~: ~ deals 1 damage to any target.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "sacSelf": 1
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 0,
+      "t": 1
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

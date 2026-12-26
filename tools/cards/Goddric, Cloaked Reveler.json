@@ -1,0 +1,107 @@
+{
+ "name": "Goddric, Cloaked Reveler",
+ "cost": "{1}{R}{R}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Noble"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Haste\nCelebration — As long as two or more nonland permanents entered the battlefield under your control this turn, Goddric, Cloaked Reveler is a Dragon with base power and toughness 4/4, flying, and \"{R}: Dragons you control get +1/+0 until end of turn.\" (It loses all other creature types.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "static",
+   "text": "Celebration — As long as two or more nonland permanents entered the battlefield under your control this turn, Goddric, Cloaked Reveler is a Dragon with base power and toughness 4/4, flying, and \"{R}: Dragons you control get +1/+0 until end of turn.\" (It loses all other creature types.)",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "4",
+      "op": "addTypes",
+      "types": [],
+      "replaceCreatureTypes": 1,
+      "subtypes": [
+       "Dragon"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Flying"
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{R}: Dragons you control get +1/+0 until end of turn.",
+       "act": {
+        "label": "{R}: Dragons you control get +1/+0 until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 1,
+          "t": 0
+         }
+        ],
+        "actions": [],
+        "mana": "{R}",
+        "affects": {
+         "all": 1,
+         "subtypes": [
+          "Dragon"
+         ],
+         "controller": "you"
+        }
+       }
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 4,
+      "t": 4
+     }
+    ],
+    "condition": {
+     "cmp": [
+      {
+       "enteredCount": {
+        "notTypes": [
+         "Instant",
+         "Land",
+         "Sorcery"
+        ],
+        "controller": "you"
+       }
+      },
+      "GE",
+      2
+     ]
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

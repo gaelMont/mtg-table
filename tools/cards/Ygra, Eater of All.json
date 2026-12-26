@@ -1,0 +1,97 @@
+{
+ "name": "Ygra, Eater of All",
+ "cost": "{3}{B}{G}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elemental",
+  "Cat"
+ ],
+ "colors": [
+  "B",
+  "G"
+ ],
+ "p": 6,
+ "t": 6,
+ "oracle": "Ward—Sacrifice a Food.\nOther creatures are Food artifacts in addition to their other types and have \"{2}, {T}, Sacrifice this permanent: You gain 3 life.\"\nWhenever a Food is put into a graveyard from the battlefield, put two +1/+1 counters on Ygra, Eater of All.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Ward (Sac<1/Food>)"
+  },
+  {
+   "kind": "static",
+   "text": "Other creatures are Food artifacts in addition to their other types and have \"{2}, {T}, Sacrifice this permanent: You gain 3 life.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "other": 1
+    },
+    "parts": [
+     {
+      "layer": "4",
+      "op": "addTypes",
+      "types": [
+       "Artifact"
+      ],
+      "subtypes": [
+       "Food"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{T}, sacrifier ~: You gain 3 life.",
+       "act": {
+        "label": "{2}{T}, sacrifier ~: You gain 3 life.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "gainLife",
+          "who": "you",
+          "n": 3
+         }
+        ],
+        "mana": "{2}",
+        "tap": 1,
+        "sacSelf": 1
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a Food is put into a graveyard from the battlefield, put two +1/+1 counters on Ygra, Eater of All.",
+   "on": {
+    "event": "toGraveyard",
+    "who": {
+     "subtypes": [
+      "Food"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 2,
+     "to": "self"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

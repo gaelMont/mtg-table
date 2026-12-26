@@ -1,0 +1,71 @@
+{
+ "name": "Deviant Glee",
+ "cost": "{B}",
+ "mv": 1,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature gets +2/+1 and has \"{R}: This creature gains trample until end of turn.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature gets +2/+1 and has \"{R}: This creature gains trample until end of turn.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{R}: This creature gains trample until end of turn.",
+       "act": {
+        "label": "{R}: This creature gains trample until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "6",
+          "op": "addAbility",
+          "ability": {
+           "kind": "keyword",
+           "name": "Trample"
+          }
+         }
+        ],
+        "actions": [],
+        "mana": "{R}",
+        "affects": {
+         "self": 1
+        }
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 2,
+      "t": 1
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

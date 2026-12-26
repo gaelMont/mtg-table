@@ -1,0 +1,103 @@
+{
+ "name": "Sedge Sliver",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "All Sliver creatures have \"This creature gets +1/+1 as long as you control a Swamp.\"\nAll Slivers have \"{B}: Regenerate this permanent.\" (The next time it would be destroyed this turn, instead tap it, remove it from combat, and heal all damage on it.)",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Sliver creatures have \"This creature gets +1/+1 as long as you control a Swamp.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "static",
+       "text": "~ gets +1/+1 as long as you control a Swamp.",
+       "effect": {
+        "affects": {
+         "self": 1
+        },
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 1,
+          "t": 1
+         }
+        ],
+        "condition": {
+         "count": {
+          "of": {
+           "subtypes": [
+            "Swamp"
+           ],
+           "controller": "you"
+          },
+          "min": 1
+         }
+        }
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{B}: Regenerate this permanent.\" (The next time it would be destroyed this turn, instead tap it, remove it from combat, and heal all damage on it.)",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{B}: Regenerate ~.",
+       "act": {
+        "label": "{B}: Regenerate ~.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "regenerate",
+          "to": "self"
+         }
+        ],
+        "mana": "{B}"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

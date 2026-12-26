@@ -1,0 +1,126 @@
+{
+ "name": "Thornbite Staff",
+ "cost": "{2}",
+ "mv": 2,
+ "types": [
+  "Kindred",
+  "Artifact"
+ ],
+ "sub": [
+  "Shaman",
+  "Equipment"
+ ],
+ "oracle": "Equipped creature has \"{2}, {T}: This creature deals 1 damage to any target\" and \"Whenever a creature dies, untap this creature.\"\nWhenever a Shaman creature enters, you may attach Thornbite Staff to it.\nEquip {4}",
+ "activations": [
+  {
+   "label": "Équiper {4} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{4}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {4}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has \"{2}, {T}: This creature deals 1 damage to any target\" and \"Whenever a creature dies, untap this creature.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{T}: ~ deals 1 damage to any target.",
+       "act": {
+        "label": "{2}{T}: ~ deals 1 damage to any target.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "mana": "{2}",
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "tap": 1
+       }
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "triggered",
+       "text": "Whenever a creature dies, untap equipped creature.",
+       "on": {
+        "event": "dies",
+        "who": {
+         "types": [
+          "Creature"
+         ]
+        }
+       },
+       "do": [
+        {
+         "do": "untap",
+         "to": "self"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a Shaman creature enters, you may attach Thornbite Staff to it.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "subtypes": [
+      "Shaman"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "attach",
+     "to": "eventObj"
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}

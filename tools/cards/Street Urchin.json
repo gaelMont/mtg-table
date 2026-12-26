@@ -1,0 +1,79 @@
+{
+ "name": "Street Urchin",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Background"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Commander creatures you own have \"{1}, Sacrifice another creature or an artifact: This creature deals 1 damage to any target.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Commander creatures you own have \"{1}, Sacrifice another creature or an artifact: This creature deals 1 damage to any target.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "commander": 1,
+     "owner": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}, sacrifier 1 autre créature(s) ou artefact(s): This creature deals 1 damage to any target.",
+       "act": {
+        "label": "{1}, sacrifier 1 autre créature(s) ou artefact(s): This creature deals 1 damage to any target.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "mana": "{1}",
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "extra": [
+         {
+          "kind": "sac",
+          "n": 1,
+          "filter": {
+           "anyTypes": [
+            "Creature",
+            "Artifact"
+           ],
+           "other": 1
+          }
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

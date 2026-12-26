@@ -1,0 +1,105 @@
+{
+ "name": "Dragon Throne of Tarkir",
+ "cost": "{4}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature has defender and \"{2}, {T}: Other creatures you control gain trample and get +X/+X until end of turn, where X is this creature's power.\"\nEquip {3}",
+ "activations": [
+  {
+   "label": "Équiper {3} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{3}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {3}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has defender and \"{2}, {T}: Other creatures you control gain trample and get +X/+X until end of turn, where X is this creature's power.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Defender"
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{T}: Other creatures you control gain trample and get +X/+X until end of turn, where X is ~'s power.",
+       "act": {
+        "label": "{2}{T}: Other creatures you control gain trample and get +X/+X until end of turn, where X is ~'s power.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": {
+           "powerOf": "self"
+          },
+          "t": {
+           "powerOf": "self"
+          },
+          "fix": 1
+         },
+         {
+          "layer": "6",
+          "op": "addAbility",
+          "ability": {
+           "kind": "keyword",
+           "name": "Trample"
+          }
+         }
+        ],
+        "actions": [],
+        "mana": "{2}",
+        "affects": {
+         "all": 1,
+         "types": [
+          "Creature"
+         ],
+         "controller": "you",
+         "other": 1
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

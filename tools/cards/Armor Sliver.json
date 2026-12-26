@@ -1,0 +1,62 @@
+{
+ "name": "Armor Sliver",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "All Sliver creatures have \"{2}: This creature gets +0/+1 until end of turn.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Sliver creatures have \"{2}: This creature gets +0/+1 until end of turn.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}: ~ gets +0/+1 until end of turn.",
+       "act": {
+        "label": "{2}: ~ gets +0/+1 until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 0,
+          "t": 1
+         }
+        ],
+        "actions": [],
+        "mana": "{2}",
+        "affects": {
+         "self": 1
+        }
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

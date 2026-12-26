@@ -1,0 +1,56 @@
+{
+ "name": "Darkheart Sliver",
+ "cost": "{B}{G}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "B",
+  "G"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "All Slivers have \"Sacrifice this permanent: You gain 3 life.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"Sacrifice this permanent: You gain 3 life.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "sacrifier ~: You gain 3 life.",
+       "act": {
+        "label": "sacrifier ~: You gain 3 life.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "gainLife",
+          "who": "you",
+          "n": 3
+         }
+        ],
+        "sacSelf": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

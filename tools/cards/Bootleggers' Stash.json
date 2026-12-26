@@ -1,0 +1,51 @@
+{
+ "name": "Bootleggers' Stash",
+ "cost": "{5}{G}",
+ "mv": 6,
+ "types": [
+  "Artifact"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Lands you control have \"{T}: Create a Treasure token.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Lands you control have \"{T}: Create a Treasure token.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Land"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Create a Treasure token.",
+       "act": {
+        "label": "{T}: Create a Treasure token.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "token",
+          "name": "tk:c_a_treasure_sac",
+          "n": 1
+         }
+        ],
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

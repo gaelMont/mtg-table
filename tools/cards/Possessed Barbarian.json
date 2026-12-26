@@ -1,0 +1,82 @@
+{
+ "name": "Possessed Barbarian",
+ "cost": "{2}{R}{R}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Barbarian",
+  "Horror"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "First strike\nThreshold — As long as there are seven or more cards in your graveyard, Possessed Barbarian gets +1/+1, is black, and has \"{2}{B}, {T}: Destroy target red creature.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "First strike"
+  },
+  {
+   "kind": "static",
+   "text": "Threshold — As long as there are seven or more cards in your graveyard, Possessed Barbarian gets +1/+1, is black, and has \"{2}{B}, {T}: Destroy target red creature.\"",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "5",
+      "op": "setColors",
+      "colors": [
+       "B"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{B}{T}: Destroy target red creature.",
+       "act": {
+        "label": "{2}{B}{T}: Destroy target red creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "destroy",
+          "to": "target"
+         }
+        ],
+        "mana": "{2}{B}",
+        "target": {
+         "types": [
+          "Creature"
+         ],
+         "colors": [
+          "R"
+         ]
+        },
+        "tap": 1
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     }
+    ],
+    "condition": {
+     "threshold": 1
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

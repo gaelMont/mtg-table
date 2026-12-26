@@ -1,0 +1,81 @@
+{
+ "name": "Screaming Shield",
+ "cost": "{1}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature gets +0/+3 and has \"{2}, {T}: Target player mills three cards.\"\nEquip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.)",
+ "activations": [
+  {
+   "label": "Équiper {3} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{3}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {3}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature gets +0/+3 and has \"{2}, {T}: Target player mills three cards.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{T}: Target player mills three cards.",
+       "act": {
+        "label": "{2}{T}: Target player mills three cards.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "mill",
+          "who": "targetPlayer",
+          "n": 3
+         }
+        ],
+        "mana": "{2}",
+        "target": {
+         "playersOnly": 1
+        },
+        "tap": 1
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 0,
+      "t": 3
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}
