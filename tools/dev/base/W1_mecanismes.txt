@@ -1,0 +1,17 @@
+Hill Giant contre Runeclaw Bear ; réflexive : oui
+ après Hill Giant 4/3, Gilded Lotus
+Runeclaw Bear contre Hill Giant ; réflexive : non
+ après Sol Ring, Gilded Lotus
+Typhoid Rats contre Hill Giant ; réflexive : oui
+ après Gilded Lotus
+Hill Giant contre Typhoid Rats ; réflexive : oui
+ après Gilded Lotus
+bibli ["Sol Ring","Grizzly Bears","Hill Giant","Forest"]
+ ? Sol Ring | Grizzly Bears | Hill Giant
+main ["Hill Giant"] cim ["Sol Ring","Grizzly Bears","Reviving Vapors"] bibli ["Forest"] PV 24
+ ? Ne rien faire | Défausser une carte, puis piocher une carte | À la place : renvoyer Retriever Phoenix du cimetière sur le champ de bataille
+bf Retriever Phoenix 2/2 main ["Forest"] cim []
+ ? Hill Giant
+etb : bf Hill Giant 4/4, Runeclaw Bear 2/2, Serra Angel 4/4, Resplendent Marshal 3/3 exil ["Hill Giant"]
+ ? Grizzly Bears
+mort : bf Hill Giant 4/4, Runeclaw Bear 3/3, Serra Angel 4/4 cim ["Resplendent Marshal"] exil ["Hill Giant","Grizzly Bears"]

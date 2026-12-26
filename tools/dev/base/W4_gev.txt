@@ -1,0 +1,4 @@
+aucune perte : 0
+seul le contrôleur a perdu : 0
+un adversaire : 1
+deux adversaires : 2

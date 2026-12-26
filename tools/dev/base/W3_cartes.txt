@@ -1,0 +1,9 @@
+Scramble champ : Colossal Dreadmaw@p1 | biblio dessus : Sol Ring | nb 4
+ question : Adversaire choisit 1 permanent(s) (Creature)
+Riches : Grizzly Bears contrôlé par p2, Hill Giant contrôlé par p1 | exil : Rags
+Rakdos champ : Darksteel Myr@p2, Hill Giant@p2, Rakdos, the Showstopper@p1, Raphael, Fiendish Savior@p1
+Raphael (carte de créature au cimetière) :
+  pile : Raphael, Fiendish Savior : déclenchement
+  champ : Darksteel Myr@p2, Devil@p1, Hill Giant@p2, Rakdos, the Showstopper@p1, Raphael, Fiendish Savior@p1
+Raphael (aucune) :
+  pile : vide

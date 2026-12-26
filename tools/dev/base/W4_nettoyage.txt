@@ -1,0 +1,4 @@
+après déclenchement : tour 3 cleanup main=9
+nouveau nettoyage : tour 3 cleanup main=9 choix=true
+résolu : tour 3 cleanup main=7
+ensuite : tour 4 upkeep

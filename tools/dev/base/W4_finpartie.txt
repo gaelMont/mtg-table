@@ -1,0 +1,7 @@
+perte par effet : sortis=p2 résultat=- permanents=0
+puis p1 à 0 PV : sortis=p1,p2 résultat=p3
+étape après la fin : main1 | La partie est terminée (104.1).
+bouton passer désactivé : true
+4 à 0 PV : sortis=p1,p2,p3,p4 résultat=draw
+actif éliminé : sortis=p1 résultat=- priorité=p2
+après trois passes : bcombat priorité=p2

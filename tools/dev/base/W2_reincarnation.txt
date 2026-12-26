@@ -1,0 +1,3 @@
+choix Colossal Dreadmaw,Grizzly Bears
+retour Grizzly Bears p2
+cimetière p2 Colossal Dreadmaw différées 0
