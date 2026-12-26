@@ -1,0 +1,3 @@
+en attente 1 | pile Demigod of Revenge
+pile après mise en pile Demigod of Revenge:spell,Demigod of Revenge : déclenchement:trigger
+champ 3 | cim p1 Grizzly Bears | cim p2 1 | pile Demigod of Revenge:spell

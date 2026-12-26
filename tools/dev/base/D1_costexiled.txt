@@ -1,0 +1,2 @@
+Grizzly Bears : Grizzly Bears 1/1 Creature Artifact Bear Construct célérité=true ; exil = 1
+Tarmogoyf : Tarmogoyf 1/1 Creature Artifact Lhurgoyf Construct célérité=true ; exil = 1

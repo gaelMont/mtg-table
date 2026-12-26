@@ -1,0 +1,4 @@
+face visible : sonde bleue, sonde créature ; historique [["Willbender",["U"],2]]
+ arrivé : Willbender 1/2 faceDown=false
+face cachée : sonde créature ; historique [["",[],0]]
+ arrivé : (sans nom) 2/2 faceDown=true

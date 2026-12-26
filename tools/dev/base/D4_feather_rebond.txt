@@ -1,0 +1,4 @@
+choix demandé : true
+r : Giant Growth (rebond) ; différées 0
+choix demandé : true
+f : Giant Growth (Feather) ; différées 1

@@ -1,0 +1,4 @@
+rien : PV p2 = 40 ; Ange en jeu = true
+Dragon contrôlé : PV p2 = 37 ; Ange en jeu = true
+Dragon parti avant résolution : PV p2 = 37 ; Ange en jeu = true
+carte Dragon révélée : PV p2 = 37 ; Ange en jeu = true

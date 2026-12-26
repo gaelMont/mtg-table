@@ -1,0 +1,1 @@
+créature=true bleue=true incolore=false nommée=true créature=true bleue=false incolore=true nommée=false

@@ -1,0 +1,4 @@
+face visible : Willbender Creature couleurs=U vm=2
+face cachée  : (sans nom) Creature couleurs= vm=0
+résolu face visible : Willbender|U|2 -> Willbender 1/2 couleurs=U
+résolu face cachée : ||0 -> (sans nom) 2/2 couleurs=

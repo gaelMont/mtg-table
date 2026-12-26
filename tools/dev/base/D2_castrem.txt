@@ -1,0 +1,10 @@
+Llanowar Elves cast : biblio Llanowar Elves,Forest | exil - | pile Descendants' Path | lançables 1
+  après : biblio Forest | exil - | pile Llanowar Elves | lançables aucun processus
+Llanowar Elves non : biblio Llanowar Elves,Forest | exil - | pile Descendants' Path | lançables 1
+  après : biblio Forest,Llanowar Elves | exil - | pile - | lançables aucun processus
+Grizzly Bears pas de type commun : biblio Forest,Grizzly Bears | exil - | pile - | lançables aucun processus
+  après : biblio Forest,Grizzly Bears | exil - | pile - | lançables aucun processus
+Sphinx cast : biblio Forest | exil Lightning Bolt,Grizzly Bears | pile Dazzling Sphinx | lançables 1
+  après : 2 cartes en biblio p2 | dessus Forest | exil 0 | pile Lightning Bolt (p1)
+Sphinx non : biblio Forest | exil Lightning Bolt,Grizzly Bears | pile Dazzling Sphinx | lançables 1
+  après : 3 cartes en biblio p2 | dessus Forest | exil 0 | pile -

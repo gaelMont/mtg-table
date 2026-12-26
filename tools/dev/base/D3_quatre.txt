@@ -1,0 +1,6 @@
+question Crashing Boars : déclenchement : Adversaire choisit une créature dégagée qu'il contrôle, elle doit bloquer (509.1c)
+blocage exigé Hill Giant > Crashing Boars
+illégal sans bloqueur Hill Giant doit bloquer Crashing Boars si possible (509.1c)
+géant {"Flying":1}
+géant {"Flying":1,"First strike":1}
+géant complet {"Flying":1,"First strike":1,"Deathtouch":1,"Hexproof":1,"Lifelink":1,"Menace":1,"Reach":1,"Trample":1,"Vigilance":1,"+1/+1":1}
