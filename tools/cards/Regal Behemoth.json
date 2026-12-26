@@ -1,0 +1,56 @@
+{
+ "name": "Regal Behemoth",
+ "cost": "{4}{G}{G}",
+ "mv": 6,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dinosaur"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "Trample\nWhen Regal Behemoth enters, you become the monarch.\nWhenever you tap a land for mana while you're the monarch, add an additional one mana of any color.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Regal Behemoth enters, you become the monarch.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "monarch",
+     "who": "you"
+    }
+   ]
+  },
+  {
+   "kind": "static",
+   "text": "Whenever you tap a land for mana while you're the monarch, add an additional one mana of any color.",
+   "rule": {
+    "type": "manaTrigger",
+    "filter": {
+     "types": [
+      "Land"
+     ]
+    },
+    "activator": "you",
+    "add": "any",
+    "n": 1,
+    "condition": {
+     "monarch": 1
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

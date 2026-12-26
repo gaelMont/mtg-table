@@ -1,0 +1,54 @@
+{
+ "name": "Repeated Reverberation",
+ "cost": "{2}{R}{R}",
+ "mv": 4,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "When you next cast an instant spell, cast a sorcery spell, or activate a loyalty ability this turn, copy that spell or ability twice. You may choose new targets for the copies.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "delayedCast",
+    "who": "you",
+    "thisTurn": 1,
+    "orLoyalty": 1,
+    "filter": {
+     "any": [
+      {
+       "types": [
+        "Instant"
+       ]
+      },
+      {
+       "types": [
+        "Sorcery"
+       ]
+      }
+     ]
+    },
+    "text": "Quand tu lances ton prochain sort d'éphémère ou de rituel, ou actives ta prochaine capacité de loyauté ce tour-ci, copie-le deux fois. Tu peux choisir de nouvelles cibles pour les copies.",
+    "then": [
+     {
+      "do": "copySpell",
+      "to": "eventSpell",
+      "n": 2,
+      "chooseNew": 1
+     }
+    ]
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "When you next cast an instant spell, cast a sorcery spell, or activate a loyalty ability this turn, copy that spell or ability twice. You may choose new targets for the copies."
+  }
+ ],
+ "cov": "full"
+}
