@@ -1,5 +1,4 @@
-Puca's Mischief (cibles liées) : l'interface laisse choisir une première cible sans seconde légale (601.2c), le moteur la remplace sans le dire ; filtrer les premières cibles à la sélection.
-Quintorius (« au-dessous de la bibliothèque au lieu du cimetière ») face à Rest in Peace : proposer le choix 616.1 comme pour Soulfire, tester.
-Permanents arrivant simultanément : vérifier qu'ils ne se voient pas l'un l'autre pour les remplacements d'arrivée (614.12), tester.
-Krark's Thumb : laisser le joueur choisir la pièce ignorée quand le choix n'est pas évident (gagner/perdre ambigu).
-Déclencheurs « chaque fois que tu gagnes un pile ou face » (Tavern Scoundrel, Zndrsplt, Okaun…) : vérifier présence et automatiser.
+Phyrexian Dreadnought : un total de force insuffisant choisi doit être refusé ou re-demandé (pas de paiement partiel), tester.
+Karplusan Minotaur : entretien cumulatif payé par pile ou face mal géré ; automatiser.
+Chira, All In : déclencheurs manquants ; automatiser.
+Pile ou face : vérifier 705.1-705.3 (« flip a coin » sans appel = qui gagne ? ; Krark's Thumb sur flipEach), rulings par WebSearch.
