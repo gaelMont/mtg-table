@@ -1,0 +1,50 @@
+{
+ "name": "Scalelord Reckoner",
+ "cost": "{3}{W}{W}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dragon"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Flying\nWhenever a Dragon you control becomes the target of a spell or ability an opponent controls, destroy target nonland permanent that player controls.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a Dragon you control becomes the target of a spell or ability an opponent controls, destroy target nonland permanent that player controls.",
+   "on": {
+    "event": "becomesTarget",
+    "who": {
+     "subtypes": [
+      "Dragon"
+     ],
+     "controller": "you"
+    },
+    "byOpp": 1
+   },
+   "do": [
+    {
+     "do": "destroy",
+     "to": "target"
+    }
+   ],
+   "target": {
+    "notTypes": [
+     "Land"
+    ],
+    "ctlEvBy": 1
+   }
+  }
+ ],
+ "cov": "full"
+}
