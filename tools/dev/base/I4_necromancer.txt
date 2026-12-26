@@ -1,5 +1,5 @@
-  question Young Necromancer : déclenchement : payer exiler 2 carte(s) de ton cimetière ? (
-  question Si tu paies : Exiler de ton cimetière : 2 (0/2 choisi)
+  question Young Necromancer : déclenchement : exiler 2 carte(s) de ton cimetière ? (118.12
+  question Si oui : Exiler de ton cimetière : 2 (0/2 choisi)
 champ : ["Grizzly Bears","Young Necromancer"] cimetière : 0 exil : 2
-  question Young Necromancer : déclenchement : payer exiler 2 carte(s) de ton cimetière ? (
+  question Young Necromancer : déclenchement : exiler 2 carte(s) de ton cimetière ? (118.12
 champ : ["Young Necromancer"] cimetière : 1 exil : 0

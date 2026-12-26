@@ -1,0 +1,4 @@
+sélection par défaut : (choisis une cible)
+sans choix : pile 0 , en attente 1
+après choix : Cible : Adversaire (joueur)
+pile 1 cible P:p2
