@@ -1,0 +1,4 @@
+en attente Voldaren Epicure | Strict Proctor
+pile (haut en dernier) Voldaren Epicure : déclenchement | Strict Proctor : déclenchement
+pile après 0 sang 0 vie p1 40
+payé : sang 1

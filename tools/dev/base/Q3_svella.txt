@@ -1,0 +1,5 @@
+cast : biblio Island (dessus, 5) | fond Forest,Grizzly Bears,Llanowar Elves,Mountain | pile Svella, Ice Shaper | lançables 2
+  après : biblio Forest (dessus, 4) | fond Island,Llanowar Elves,Mountain | pile Grizzly Bears | lançables -
+non : biblio Island (dessus, 5) | fond Forest,Grizzly Bears,Llanowar Elves,Mountain | pile Svella, Ice Shaper | lançables 2
+  après : biblio Forest (dessus, 5) | fond Grizzly Bears,Island,Llanowar Elves,Mountain | pile - | lançables -
+jeton : Icy Manalith Snow 0 cap. 

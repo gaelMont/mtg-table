@@ -1,0 +1,9 @@
+loyauté sans PV / avec PV 0 5/3
+4 terrains, coût 5 avec {G/U/P} {"n":1,"sans":0}
+pile Tamiyo, Compleated Sage 1 PV 38
+loyauté 3
++1 true 0 true loyauté 4
+ 1er dégagement : engagé true
+ 2e : engagé false
+-X=2 Grizzly Bears jetons 1 loyauté 2
+-7 Grizzly Bears,Tamiyo's Notebook

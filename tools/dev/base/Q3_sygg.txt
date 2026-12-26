@@ -1,0 +1,6 @@
+perdu 2 tour de p1 : déclenchées 0
+  main p1 0 | attente 0
+perdu 3 tour de p1 : déclenchées 1
+  main p1 1 | attente 0
+perdu 4 tour de p2 : déclenchées 1
+  main p1 1 | attente 0

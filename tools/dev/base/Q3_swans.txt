@@ -1,0 +1,3 @@
+3 de combat par p2 mains 0/3 | blessures 0
+2 hors combat par p1 mains 2/3 | blessures 0
+imprévenables, 1 par p2 mains 2/3 | blessures 1

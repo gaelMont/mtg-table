@@ -1,0 +1,3 @@
+sang 2
+sang après 0
+vampire true p2 true

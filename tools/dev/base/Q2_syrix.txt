@@ -1,0 +1,5 @@
+carte adverse ou non-créature false
+ma carte de créature true
+PV p2 après la fin de tour 37
+sans départ : déclenchements 0
+Phénix mort : Ashen Rider,Syrix, Carrier of the Flame (cimetière)

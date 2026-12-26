@@ -1,0 +1,8 @@
+défense 5 | protecteur p2
+après 2 blessures : 3
+pile/attente Siège vaincu : exilez-le, puis vous pouv
+en jeu false | exil Invasion of Dominaria (Siège)
+lançable true -1
+arrivé Serra Faithkeeper 4/4
+protecteur p1 | attaque refusée au protecteur true
+choix proposé true

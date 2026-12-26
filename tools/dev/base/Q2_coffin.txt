@@ -1,0 +1,6 @@
+dégagement : exil Holy Strength|Grizzly Bears différé 1
+  toujours engagé, différé 1
+  retour Grizzly Bears p2 5/6 engagé {"+1/+1":2} ; Holy Strength p1 sur Grizzly Bears
+départ : exil Holy Strength|Grizzly Bears différé 1
+  toujours engagé, différé 1
+  retour Grizzly Bears p2 5/6 engagé {"+1/+1":2} ; Holy Strength p1 sur Grizzly Bears
