@@ -1,0 +1,122 @@
+{
+ "name": "Vraska, Betrayal's Sting",
+ "cost": "{4}{B}{B/P}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Planeswalker"
+ ],
+ "sub": [
+  "Vraska"
+ ],
+ "colors": [
+  "B"
+ ],
+ "loyalty": 6,
+ "oracle": "Compleated ({B/P} can be paid with {B} or 2 life. If life was paid, this planeswalker enters with two fewer loyalty counters.)\n[0]: You draw a card and you lose 1 life. Proliferate.\n[-2]: Target creature becomes a Treasure artifact with \"{T}, Sacrifice this artifact: Add one mana of any color\" and loses all other card types and abilities.\n[-9]: If target player has fewer than nine poison counters, they get a number of poison counters equal to the difference.",
+ "activations": [
+  {
+   "label": "0 : You draw a card and you lose 1 life. Proliferate.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    },
+    {
+     "do": "loseLife",
+     "who": "you",
+     "n": 1
+    },
+    {
+     "do": "proliferate"
+    }
+   ],
+   "loyalty": 0
+  },
+  {
+   "label": "-2 : Target creature becomes a Treasure artifact with \"{T}, Sacrifice this ",
+   "duration": "perm",
+   "parts": [
+    {
+     "layer": "4",
+     "op": "addTypes",
+     "types": [
+      "Artifact"
+     ],
+     "subtypes": [
+      "Treasure"
+     ],
+     "replaceCardTypes": 1
+    },
+    {
+     "layer": "6",
+     "op": "removeAllAbilities"
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "mana",
+      "text": "{T}, Sacrifice this artifact: Add one mana of any color."
+     }
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "loyalty": -2
+  },
+  {
+   "label": "-9 : If target player has fewer than nine poison counters, they get a numbe",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "playerCounter",
+     "kind": "poison",
+     "who": "targetPlayer",
+     "n": {
+      "sum": [
+       9,
+       {
+        "neg": {
+         "tgtPoison": 1
+        }
+       }
+      ]
+     }
+    }
+   ],
+   "loyalty": -9,
+   "target": {
+    "playersOnly": 1
+   }
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Compleated"
+  },
+  {
+   "kind": "activated",
+   "text": "AddCounter 0 LOYALTY: You draw a card and you lose 1 life. Proliferate."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 2 LOYALTY: Target creature becomes a Treasure artifact with \"{T}, Sacrifice this artifact: Add one mana of any color\" and loses all other card types and abilities."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 9 LOYALTY: If target player has fewer than nine poison counters, they get a number of poison counters equal to the difference."
+  }
+ ],
+ "cov": "full"
+}
