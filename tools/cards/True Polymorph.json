@@ -1,0 +1,62 @@
+{
+ "name": "True Polymorph",
+ "cost": "{4}{U}{U}",
+ "mv": 6,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Target artifact or creature becomes a copy of another target artifact or creature.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "target": {
+   "any": [
+    {
+     "types": [
+      "Artifact"
+     ]
+    },
+    {
+     "types": [
+      "Creature"
+     ]
+    }
+   ]
+  },
+  "target2": {
+   "any": [
+    {
+     "types": [
+      "Artifact"
+     ]
+    },
+    {
+     "types": [
+      "Creature"
+     ]
+    }
+   ],
+   "tc": {
+    "unique": 1
+   }
+  },
+  "minTargets2": 1,
+  "actions": [
+   {
+    "do": "clone",
+    "who": "target",
+    "from": "target2"
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Target artifact or creature becomes a copy of another target artifact or creature."
+  }
+ ],
+ "cov": "full"
+}
