@@ -1,0 +1,81 @@
+{
+ "name": "Loki, the Deceiver",
+ "cost": "{1}{U}{B}{R}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "God",
+  "Sorcerer",
+  "Villain"
+ ],
+ "colors": [
+  "U",
+  "B",
+  "R"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Whenever Loki attacks, create a tapped and attacking token that's a copy of another target Villain you control, except it isn't legendary and it's an Illusion in addition to its other types. Sacrifice that token at the beginning of the next end step.\nWhenever one or more Villains you control deal combat damage to a player, draw a card.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever Loki attacks, create a tapped and attacking token that's a copy of another target Villain you control, except it isn't legendary and it's an Illusion in addition to its other types. Sacrifice that token at the beginning of the next end step.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "copyToken",
+     "to": "target",
+     "n": 1,
+     "except": {
+      "addTypes": [],
+      "addSubtypes": [
+       "Illusion"
+      ],
+      "nonLegendary": 1
+     },
+     "atEot": "sac",
+     "tapped": 1,
+     "attacking": "choose"
+    }
+   ],
+   "target": {
+    "subtypes": [
+     "Villain"
+    ],
+    "other": 1,
+    "controller": "you"
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more Villains you control deal combat damage to a player, draw a card.",
+   "on": {
+    "event": "damagedOnce",
+    "tgt": "player",
+    "srcWho": {
+     "subtypes": [
+      "Villain"
+     ],
+     "controller": "you"
+    },
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

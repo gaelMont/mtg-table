@@ -1,0 +1,80 @@
+{
+ "name": "Fireflux Squad",
+ "cost": "{3}{R}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Soldier"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 4,
+ "t": 3,
+ "oracle": "Haste\nWhenever Fireflux Squad attacks, you may exile another target attacking creature you control. If you do, reveal cards from the top of your library until you reveal a creature card. Put that card onto the battlefield tapped and attacking and the rest on the bottom of your library in a random order.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Fireflux Squad attacks, you may exile another target attacking creature you control. If you do, reveal cards from the top of your library until you reveal a creature card. Put that card onto the battlefield tapped and attacking and the rest on the bottom of your library in a random order.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "exile",
+     "to": "target",
+     "remember": 1
+    },
+    {
+     "do": "if",
+     "cond": {
+      "cmp": [
+       {
+        "remCount": 1
+       },
+       "GE",
+       1
+      ]
+     },
+     "then": [
+      {
+       "do": "digUntil",
+       "who": "you",
+       "filter": {
+        "types": [
+         "Creature"
+        ]
+       },
+       "n": 1,
+       "found": "battlefield",
+       "revealed": "library",
+       "bottomRandom": true,
+       "shuffle": false,
+       "tapped": true,
+       "remember": false,
+       "attacking": "choose"
+      }
+     ]
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "attacking": 1,
+    "other": 1,
+    "controller": "you"
+   },
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}

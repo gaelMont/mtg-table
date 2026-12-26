@@ -1,1 +1,99 @@
-{"name": "Invasion of Pyrulea", "cost": "{G}{U}", "mv": 2, "types": ["Battle"], "sub": ["Siege"], "colors": ["U", "G"], "oracle": "(As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)\nWhen Invasion of Pyrulea enters, scry 3, then reveal the top card of your library. If it's a land or double-faced card, draw a card.", "abilities": [{"kind": "triggered", "text": "When Invasion of Pyrulea enters, scry 3, then reveal the top card of your library. If it's a land or double-faced card, draw a card.", "on": {"event": "etb", "who": "self"}, "do": [{"do": "scry", "who": "you", "n": 3}, {"do": "dig", "who": "you", "n": 1, "take": 99, "dest": "library", "rest": "top", "libPos": "top", "filter": {}, "remember": 1}, {"do": "manual", "text": "suite de l'effet"}]}], "back": {"name": "Gargantuan Slabhorn", "mv": 0, "types": ["Creature"], "sub": ["Beast"], "colors": ["U", "G"], "p": 4, "t": 4, "abilities": [{"kind": "keyword", "name": "Trample"}, {"kind": "keyword", "name": "Ward {2}"}, {"kind": "static", "text": "Other transformed permanents you control have trample and ward {2}.", "effect": {"affects": {"all": 1, "transformedP": 1, "other": 1, "controller": "you", "notTypes": ["Instant", "Sorcery"]}, "parts": [{"layer": "6", "op": "addAbility", "ability": {"kind": "keyword", "name": "Trample"}}, {"layer": "6", "op": "addAbility", "ability": {"kind": "keyword", "name": "Ward {2}"}}]}}]}, "altMode": "DoubleFaced", "gaps": ["ETB : regard 3 fait à part, la pioche si la carte révélée est un terrain ou une carte recto verso est manuelle"], "cov": "manual", "defense": 4}
+{
+ "name": "Invasion of Pyrulea",
+ "cost": "{G}{U}",
+ "mv": 2,
+ "types": [
+  "Battle"
+ ],
+ "sub": [
+  "Siege"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "oracle": "(As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)\nWhen Invasion of Pyrulea enters, scry 3, then reveal the top card of your library. If it's a land or double-faced card, draw a card.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Invasion of Pyrulea enters, scry 3, then reveal the top card of your library. If it's a land or double-faced card, draw a card.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "scry",
+     "who": "you",
+     "n": 3
+    },
+    {
+     "do": "revealTopDraw"
+    }
+   ]
+  }
+ ],
+ "back": {
+  "name": "Gargantuan Slabhorn",
+  "mv": 0,
+  "types": [
+   "Creature"
+  ],
+  "sub": [
+   "Beast"
+  ],
+  "colors": [
+   "U",
+   "G"
+  ],
+  "p": 4,
+  "t": 4,
+  "abilities": [
+   {
+    "kind": "keyword",
+    "name": "Trample"
+   },
+   {
+    "kind": "keyword",
+    "name": "Ward {2}"
+   },
+   {
+    "kind": "static",
+    "text": "Other transformed permanents you control have trample and ward {2}.",
+    "effect": {
+     "affects": {
+      "all": 1,
+      "transformedP": 1,
+      "other": 1,
+      "controller": "you",
+      "notTypes": [
+       "Instant",
+       "Sorcery"
+      ]
+     },
+     "parts": [
+      {
+       "layer": "6",
+       "op": "addAbility",
+       "ability": {
+        "kind": "keyword",
+        "name": "Trample"
+       }
+      },
+      {
+       "layer": "6",
+       "op": "addAbility",
+       "ability": {
+        "kind": "keyword",
+        "name": "Ward {2}"
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "altMode": "DoubleFaced",
+ "cov": "full",
+ "defense": 4
+}

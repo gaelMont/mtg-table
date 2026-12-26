@@ -1,0 +1,78 @@
+{
+ "name": "Ilharg, the Raze-Boar",
+ "cost": "{3}{R}{R}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Boar",
+  "God"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 6,
+ "t": 6,
+ "oracle": "Trample\nWhenever Ilharg, the Raze-Boar attacks, you may put a creature card from your hand onto the battlefield tapped and attacking. Return that creature to your hand at the beginning of the next end step.\nWhen Ilharg, the Raze-Boar dies or is put into exile from the battlefield, you may put it into its owner's library third from the top.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Ilharg, the Raze-Boar attacks, you may put a creature card from your hand onto the battlefield tapped and attacking. Return that creature to your hand at the beginning of the next end step.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "hand"
+     ],
+     "who": "you",
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "controller": "you"
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": false,
+     "tapped": 1,
+     "attacking": "choose"
+    },
+    {
+     "do": "atEotFate",
+     "fate": "hand",
+     "to": "moved"
+    }
+   ],
+   "may": 1
+  },
+  {
+   "kind": "triggered",
+   "text": "When Ilharg, the Raze-Boar dies or is put into exile from the battlefield, you may put it into its owner's library third from the top.",
+   "on": {
+    "event": "leaves",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "library",
+     "to": "eventObj",
+     "pos": 2
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}

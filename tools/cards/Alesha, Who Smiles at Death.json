@@ -1,0 +1,66 @@
+{
+ "name": "Alesha, Who Smiles at Death",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Warrior"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 2,
+ "oracle": "First strike\nWhenever Alesha, Who Smiles at Death attacks, you may pay {W/B}{W/B}. If you do, return target creature card with power 2 or less from your graveyard to the battlefield tapped and attacking.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "First strike"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Alesha, Who Smiles at Death attacks, you may pay {W/B}{W/B}. If you do, return target creature card with power 2 or less from your graveyard to the battlefield tapped and attacking.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "{W/B}{W/B}",
+     "pc": {
+      "mana": "{W/B}{W/B}",
+      "extra": []
+     },
+     "then": [
+      {
+       "do": "moveCard",
+       "dest": "battlefield",
+       "tapped": 1,
+       "attacking": "choose"
+      }
+     ]
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "pMax": 2
+    },
+    "own": "you"
+   }
+  }
+ ],
+ "cov": "full"
+}

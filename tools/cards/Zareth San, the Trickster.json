@@ -1,0 +1,97 @@
+{
+ "name": "Zareth San, the Trickster",
+ "cost": "{3}{U}{B}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Merfolk",
+  "Rogue"
+ ],
+ "colors": [
+  "U",
+  "B"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Flash\n{2}{U}{B}, Return an unblocked attacking Rogue you control to its owner's hand: Put Zareth San, the Trickster from your hand onto the battlefield tapped and attacking.\nWhenever Zareth San deals combat damage to a player, you may put target permanent card from that player's graveyard onto the battlefield under your control.",
+ "zoneActs": [
+  {
+   "label": "{2}{U}{B}, renvoyer en main 1 Rogue(s) : Put Zareth San, the Trickster from your hand onto the battlefield tapped and attacking.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "moveSelf",
+     "from": [
+      "hand"
+     ],
+     "dest": "battlefield",
+     "tapped": 1,
+     "attacking": "choose"
+    }
+   ],
+   "mana": "{2}{U}{B}",
+   "extra": [
+    {
+     "kind": "bounce",
+     "n": 1,
+     "filter": {
+      "subtypes": [
+       "Rogue"
+      ],
+      "unblocked": 1,
+      "attacking": 1,
+      "controller": "you"
+     }
+    }
+   ],
+   "zone": "hand"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Zareth San deals combat damage to a player, you may put target permanent card from that player's graveyard onto the battlefield under your control.",
+   "on": {
+    "event": "damage",
+    "who": "self",
+    "to": "player",
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield",
+     "gainCtl": 1
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    },
+    "ownEv": "trig"
+   },
+   "may": 1
+  },
+  {
+   "kind": "activated",
+   "text": "{2}{U}{B}, renvoyer en main 1 Rogue(s): Put Zareth San, the Trickster from your hand onto the battlefield tapped and attacking."
+  }
+ ],
+ "cov": "full"
+}

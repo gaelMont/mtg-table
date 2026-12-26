@@ -1,0 +1,53 @@
+{
+ "name": "Jet, Rebel Leader",
+ "cost": "{3}{W}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Rebel",
+  "Ally"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "Whenever Jet attacks, look at the top five cards of your library. You may put a creature card with mana value 3 or less from among them onto the battlefield tapped and attacking. Put the rest on the bottom of your library in a random order.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever Jet attacks, look at the top five cards of your library. You may put a creature card with mana value 3 or less from among them onto the battlefield tapped and attacking. Put the rest on the bottom of your library in a random order.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "dig",
+     "who": "you",
+     "n": 5,
+     "take": 1,
+     "dest": "battlefield",
+     "rest": "bottom",
+     "randomRest": 1,
+     "tapped": 1,
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "mvMax": 3
+     },
+     "upTo": 1,
+     "attacking": "choose"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

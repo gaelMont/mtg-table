@@ -1,0 +1,61 @@
+{
+ "name": "Warcry Phoenix",
+ "cost": "{3}{R}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Phoenix"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Flying, haste\nWhenever you attack with three or more creatures, you may pay {2}{R}. If you do, return Warcry Phoenix from your graveyard to the battlefield tapped and attacking.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you attack with three or more creatures, you may pay {2}{R}. If you do, return Warcry Phoenix from your graveyard to the battlefield tapped and attacking.",
+   "zones": [
+    "graveyard"
+   ],
+   "on": {
+    "event": "attackersDeclared",
+    "who": "you",
+    "amountGE": 3
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "{2}{R}",
+     "pc": {
+      "mana": "{2}{R}",
+      "extra": []
+     },
+     "then": [
+      {
+       "do": "moveSelf",
+       "from": [
+        "graveyard"
+       ],
+       "dest": "battlefield",
+       "tapped": 1,
+       "attacking": "choose"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

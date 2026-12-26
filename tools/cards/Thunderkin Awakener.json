@@ -1,0 +1,61 @@
+{
+ "name": "Thunderkin Awakener",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elemental",
+  "Shaman"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 1,
+ "t": 2,
+ "oracle": "Haste\nWhenever Thunderkin Awakener attacks, choose target Elemental creature card in your graveyard with toughness less than Thunderkin Awakener's toughness. Return that card to the battlefield tapped and attacking. Sacrifice it at the beginning of the next end step.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Thunderkin Awakener attacks, choose target Elemental creature card in your graveyard with toughness less than Thunderkin Awakener's toughness. Return that card to the battlefield tapped and attacking. Sacrifice it at the beginning of the next end step.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield",
+     "tapped": 1,
+     "attacking": "choose"
+    },
+    {
+     "do": "atEotFate",
+     "fate": "sac",
+     "to": "moved"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "subtypes": [
+      "Elemental"
+     ],
+     "tX": "LT"
+    },
+    "own": "you"
+   }
+  }
+ ],
+ "cov": "full"
+}

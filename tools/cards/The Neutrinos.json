@@ -1,0 +1,94 @@
+{
+ "name": "The Neutrinos",
+ "cost": "{2}{R}{W}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elf",
+  "Rebel"
+ ],
+ "colors": [
+  "W",
+  "R"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "Flying\nAlliance — Whenever another creature you control enters, The Neutrinos get +1/+0 until end of turn.\nWhenever The Neutrinos attack, exile up to one target creature you own, then return it to the battlefield under your control tapped and attacking.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "Alliance — Whenever another creature you control enters, The Neutrinos get +1/+0 until end of turn.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "other": 1,
+     "controller": "you"
+    }
+   },
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 1,
+     "t": 0
+    }
+   ],
+   "duration": "eot",
+   "affects": {
+    "self": 1
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever The Neutrinos attack, exile up to one target creature you own, then return it to the battlefield under your control tapped and attacking.",
+   "on": {
+    "event": "attacks",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "isSelf": 1
+    }
+   },
+   "do": [
+    {
+     "do": "exile",
+     "to": "target",
+     "remember": 1
+    },
+    {
+     "do": "returnMoved",
+     "from": [
+      "exile",
+      "graveyard",
+      "hand",
+      "library"
+     ],
+     "dest": "battlefield",
+     "tapped": 1,
+     "attacking": "choose"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "owner": "you"
+   },
+   "minTargets": 0
+  }
+ ],
+ "cov": "full"
+}

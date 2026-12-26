@@ -1,0 +1,76 @@
+{
+ "name": "Shadowfax, Lord of Horses",
+ "cost": "{3}{R}{W}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Horse"
+ ],
+ "colors": [
+  "W",
+  "R"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Horses you control have haste. (They can attack and {T} as soon as they come under your control.)\nWhenever Shadowfax, Lord of Horses attacks, you may put a creature card with lesser power from your hand onto the battlefield tapped and attacking.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Horses you control have haste. (They can attack and {T} as soon as they come under your control.)",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Horse"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Haste"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Shadowfax, Lord of Horses attacks, you may put a creature card with lesser power from your hand onto the battlefield tapped and attacking.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "hand"
+     ],
+     "who": "you",
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "controller": "you",
+      "powerLtSrc": 1
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": false,
+     "tapped": 1,
+     "attacking": "choose"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,49 @@
+{
+ "name": "Sandstorm Crasher",
+ "cost": "{3}{R}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Minotaur",
+  "Berserker",
+  "Wizard"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "Trample\nYou may exert Sandstorm Crasher as it attacks. When you do, create a tapped and attacking token that's a copy of target creature you control. Sacrifice the token at the beginning of the next end step. (An exerted creature won't untap during your next untap step.)",
+ "exert": {
+  "text": "You may exert ~ as it attacks. When you do, create a tapped and attacking token that's a copy of target creature you control. Sacrifice the token at the beginning of the next end step. (An exerted creature won't untap during your next untap step.)",
+  "then": [
+   {
+    "do": "copyToken",
+    "to": "target",
+    "n": 1,
+    "atEot": "sac",
+    "tapped": 1,
+    "attacking": "choose"
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ],
+   "controller": "you"
+  }
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "other",
+   "text": "You may exert Sandstorm Crasher as it attacks. When you do, create a tapped and attacking token that's a copy of target creature you control. Sacrifice the token at the beginning of the next end step. (An exerted creature won't untap during your next untap step.)"
+  }
+ ],
+ "cov": "full"
+}

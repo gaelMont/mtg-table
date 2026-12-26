@@ -1,0 +1,75 @@
+{
+ "name": "Sauron, the Necromancer",
+ "cost": "{3}{B}{B}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Avatar",
+  "Horror"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Menace\nWhenever Sauron, the Necromancer attacks, exile target creature card from your graveyard. Create a tapped and attacking token that's a copy of that card, except it's a 3/3 black Wraith with menace. At the beginning of the next end step, exile that token unless Sauron is your Ring-bearer.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Menace"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Sauron, the Necromancer attacks, exile target creature card from your graveyard. Create a tapped and attacking token that's a copy of that card, except it's a 3/3 black Wraith with menace. At the beginning of the next end step, exile that token unless Sauron is your Ring-bearer.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "exile",
+     "remember": 1
+    },
+    {
+     "do": "copyToken",
+     "to": "remembered",
+     "n": 1,
+     "except": {
+      "setSub": [
+       "Wraith"
+      ],
+      "p": 3,
+      "t": 3,
+      "addKws": [
+       "Menace"
+      ],
+      "colors": [
+       "B"
+      ]
+     },
+     "atEot": "exile",
+     "tapped": 1,
+     "attacking": "choose"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "own": "you"
+   }
+  }
+ ],
+ "cov": "full"
+}

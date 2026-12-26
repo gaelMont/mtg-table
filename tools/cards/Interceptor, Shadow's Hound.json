@@ -1,0 +1,91 @@
+{
+ "name": "Interceptor, Shadow's Hound",
+ "cost": "{2}{B}{B}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dog"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 4,
+ "t": 3,
+ "oracle": "Menace\nAssassins you control have menace.\nWhenever you attack with one or more legendary creatures, you may pay {2}{B}. If you do, return this card from your graveyard to the battlefield tapped and attacking.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Menace"
+  },
+  {
+   "kind": "static",
+   "text": "Assassins you control have menace.",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Assassin"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Menace"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you attack with one or more legendary creatures, you may pay {2}{B}. If you do, return this card from your graveyard to the battlefield tapped and attacking.",
+   "zones": [
+    "graveyard"
+   ],
+   "on": {
+    "event": "attackersDeclared",
+    "who": "you",
+    "attFilter": {
+     "types": [
+      "Creature"
+     ],
+     "supertypes": [
+      "Legendary"
+     ],
+     "controller": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "{2}{B}",
+     "pc": {
+      "mana": "{2}{B}",
+      "extra": []
+     },
+     "then": [
+      {
+       "do": "moveSelf",
+       "from": [
+        "graveyard"
+       ],
+       "dest": "battlefield",
+       "tapped": 1,
+       "attacking": "choose"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

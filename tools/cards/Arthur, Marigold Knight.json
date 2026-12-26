@@ -1,0 +1,83 @@
+{
+ "name": "Arthur, Marigold Knight",
+ "cost": "{2}{U}{R}{W}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Mouse",
+  "Knight"
+ ],
+ "colors": [
+  "W",
+  "U",
+  "R"
+ ],
+ "p": 4,
+ "t": 5,
+ "oracle": "Haste\nWhenever Arthur, Marigold Knight and at least one other creature attack, look at the top six cards of your library. You may put a creature card from among them onto the battlefield tapped and attacking. Put the rest on the bottom of your library in a random order. Return that creature to its owner's hand at end of combat.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Arthur, Marigold Knight and at least one other creature attack, look at the top six cards of your library. You may put a creature card from among them onto the battlefield tapped and attacking. Put the rest on the bottom of your library in a random order. Return that creature to its owner's hand at end of combat.",
+   "if": {
+    "count": {
+     "of": {
+      "types": [
+       "Creature"
+      ],
+      "attacking": 1,
+      "other": 1
+     },
+     "min": 1
+    }
+   },
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "dig",
+     "who": "you",
+     "n": 6,
+     "take": 1,
+     "dest": "battlefield",
+     "rest": "bottom",
+     "randomRest": 1,
+     "tapped": 1,
+     "filter": {
+      "types": [
+       "Creature"
+      ]
+     },
+     "upTo": 1,
+     "remember": 1,
+     "attacking": "choose"
+    },
+    {
+     "do": "delayed",
+     "step": "ecombat",
+     "whose": "each",
+     "then": [
+      {
+       "do": "bounce",
+       "to": "remembered"
+      }
+     ],
+     "text": "Return that creature to its owner's hand at end of combat.",
+     "remember": "moved"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,70 @@
+{
+ "name": "Grim Reaper, Lethal Legionnaire",
+ "cost": "{3}{B}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Villain"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "Whenever Grim Reaper attacks, you may pay {3}{B}. When you do, return target creature card from your graveyard to the battlefield tapped and attacking with a finality counter on it. (If a creature with a finality counter on it would die, exile it instead.)",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever Grim Reaper attacks, you may pay {3}{B}. When you do, return target creature card from your graveyard to the battlefield tapped and attacking with a finality counter on it. (If a creature with a finality counter on it would die, exile it instead.)",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "{3}{B}",
+     "pc": {
+      "mana": "{3}{B}",
+      "extra": []
+     },
+     "then": [
+      {
+       "do": "reflexive",
+       "ab": {
+        "kind": "triggered",
+        "text": "Capacité réflexive",
+        "do": [
+         {
+          "do": "moveCard",
+          "dest": "battlefield",
+          "tapped": 1,
+          "attacking": "choose"
+         }
+        ],
+        "target": {
+         "zone": [
+          "graveyard"
+         ],
+         "filter": {
+          "types": [
+           "Creature"
+          ]
+         },
+         "own": "you"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
