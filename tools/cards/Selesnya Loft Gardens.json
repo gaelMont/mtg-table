@@ -1,0 +1,45 @@
+{
+ "name": "Selesnya Loft Gardens",
+ "mv": 0,
+ "types": [
+  "Plane"
+ ],
+ "sub": [
+  "Ravnica"
+ ],
+ "oracle": "If an effect would create one or more tokens, it creates twice that many of those tokens instead.\nIf an effect would put one or more counters on a permanent, it puts twice that many of those counters on that permanent instead.\nWhenever chaos ensues, until end of turn, whenever you tap a land for mana, add one mana of any type that land produced.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever chaos ensues, until end of turn, whenever you tap a land for mana, add one mana of any type that land produced."
+  },
+  {
+   "kind": "replacement",
+   "text": "If an effect would create one or more tokens, it creates twice that many of those tokens instead.",
+   "rep": {
+    "type": "token",
+    "who": "you",
+    "mult": 2
+   }
+  },
+  {
+   "kind": "replacement",
+   "text": "If an effect would put one or more counters on a permanent, it puts twice that many of those counters on that permanent instead.",
+   "rep": {
+    "type": "counter",
+    "filter": {
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    },
+    "mult": 2,
+    "effectOnly": true
+   }
+  }
+ ],
+ "gaps": [
+  "déclencheur ChaosEnsues"
+ ],
+ "cov": "partial"
+}

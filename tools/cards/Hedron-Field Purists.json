@@ -1,0 +1,153 @@
+{
+ "name": "Hedron-Field Purists",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Cleric"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 0,
+ "t": 3,
+ "oracle": "Level up {2}{W} ({2}{W}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 1-4\n1/4\nIf a source would deal damage to you or a creature you control, prevent 1 of that damage.\nLEVEL 5+\n2/5\nIf a source would deal damage to you or a creature you control, prevent 2 of that damage.",
+ "activations": [
+  {
+   "label": "Niveau supérieur {2}{W} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{2}{W}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {2}{W}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 1-4 1/4 prevent 1",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "replacement",
+       "text": "If a source would deal damage to you or a creature you control, prevent 1 of that damage.",
+       "rep": {
+        "type": "damage",
+        "target": {
+         "players": "you",
+         "objs": {
+          "types": [
+           "Creature"
+          ],
+          "controller": "you"
+         }
+        },
+        "mode": "modify",
+        "plus": -1,
+        "prevention": 1
+       }
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 1,
+      "t": 4
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 1
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 4
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 5+ 2/5 prevent 2",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "replacement",
+       "text": "If a source would deal damage to you or a creature you control, prevent 2 of that damage.",
+       "rep": {
+        "type": "damage",
+        "target": {
+         "players": "you",
+         "objs": {
+          "types": [
+           "Creature"
+          ],
+          "controller": "you"
+         }
+        },
+        "mode": "modify",
+        "plus": -2,
+        "prevention": 1
+       }
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 2,
+      "t": 5
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 5
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

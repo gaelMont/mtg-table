@@ -1,0 +1,40 @@
+{
+ "name": "Doubling Season",
+ "cost": "{4}{G}",
+ "mv": 5,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead.\nIf an effect would put one or more counters on a permanent you control, it puts twice that many of those counters on that permanent instead.",
+ "abilities": [
+  {
+   "kind": "replacement",
+   "text": "If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead.",
+   "rep": {
+    "type": "token",
+    "who": "you",
+    "mult": 2
+   }
+  },
+  {
+   "kind": "replacement",
+   "text": "If an effect would put one or more counters on a permanent you control, it puts twice that many of those counters on that permanent instead.",
+   "rep": {
+    "type": "counter",
+    "filter": {
+     "controller": "you",
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    },
+    "mult": 2,
+    "effectOnly": true
+   }
+  }
+ ],
+ "cov": "full"
+}
