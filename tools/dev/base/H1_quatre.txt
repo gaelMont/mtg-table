@@ -1,0 +1,8 @@
+arbiter 31,31
+p2 cherche (son effet) 0
+p2 cherche (effet de p1) 1
+p1 cherche 1
+arena cible2 {"types":["Creature"],"controller":"opp"} opp
+arena Hill Giant:T:2
+hand sans défausse alt:false noCost=1 après défausse alt:true noCost=1
+command sans défausse alt:false noCost=1 après défausse alt:true noCost=1

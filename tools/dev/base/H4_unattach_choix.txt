@@ -1,0 +1,3 @@
+sans équipement, pioche : 0
+avec équipement, pioche : 1
+attaché=false engagé=true indestructible=true autre=false

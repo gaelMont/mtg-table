@@ -1,0 +1,4 @@
+PV après 2 blessures de combat 42 / 40
+sans attaque p1 en jeu, p2 en jeu
+54 PV p1 en jeu, p2 en jeu
+55 PV, p2 attaqué p1 en jeu, p2 perdu

@@ -1,0 +1,4 @@
+Grizzly Bears après -3 : contrôleur p1 ; engagée false ; différées 1
+Grizzly Bears étape de fin : partie
+Colossal Dreadmaw après -3 : contrôleur p1 ; engagée false ; différées 1
+Colossal Dreadmaw étape de fin : contrôleur p1 ; engagée false

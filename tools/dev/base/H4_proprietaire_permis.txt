@@ -1,0 +1,2 @@
+exil p2=Grizzly Bears permission=p2
+adversaire depuis la main : 0 ; depuis l'exil : 1 ; moi depuis l'exil : 0

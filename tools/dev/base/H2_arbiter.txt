@@ -1,0 +1,4 @@
+sans sort, bloqué : false
+après un sort, adversaire bloqué : true ; contrôleur bloqué : false
+sort interdit avant attaque : false
+après attaque : true
