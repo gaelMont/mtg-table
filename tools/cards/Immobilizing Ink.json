@@ -1,0 +1,71 @@
+{
+ "name": "Immobilizing Ink",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature doesn't untap during its controller's untap step.\nEnchanted creature has \"{1}, Discard a card: Untap this creature.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{1}, Discard a card: Untap this creature.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}, défausser 1 carte(s): Untap ~.",
+       "act": {
+        "label": "{1}, défausser 1 carte(s): Untap ~.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "untap",
+          "to": "self"
+         }
+        ],
+        "mana": "{1}",
+        "extra": [
+         {
+          "kind": "discard",
+          "n": 1
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature doesn't untap during its controller's untap step.",
+   "rule": {
+    "type": "noUntapAttached"
+   }
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,61 @@
+{
+ "name": "Victual Sliver",
+ "cost": "{G}{W}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "W",
+  "G"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "All Slivers have \"{2}, Sacrifice this permanent: You gain 4 life.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{2}, Sacrifice this permanent: You gain 4 life.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}, sacrifier ~: You gain 4 life.",
+       "act": {
+        "label": "{2}, sacrifier ~: You gain 4 life.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "gainLife",
+          "who": "you",
+          "n": 4
+         }
+        ],
+        "mana": "{2}",
+        "extra": [
+         {
+          "kind": "sacSelf"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

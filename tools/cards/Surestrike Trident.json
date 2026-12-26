@@ -1,0 +1,69 @@
+{
+ "name": "Surestrike Trident",
+ "cost": "{2}",
+ "mv": 2,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature has first strike and \"{T}, Unattach Surestrike Trident: This creature deals damage equal to its power to target player or planeswalker.\"\nEquip {4} ({4}: Attach to target creature you control. Equip only as a sorcery. This card enters unattached and stays on the battlefield if the creature leaves.)",
+ "activations": [
+  {
+   "label": "Équiper {4} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{4}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {4}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has first strike and \"{T}, Unattach Surestrike Trident: This creature deals damage equal to its power to target player or planeswalker.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "First strike"
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T} Unattach<OriginalHost/Surestrike Trident>: ~ deals damage equal to its power to target player or planeswalker."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "Capacité accordée non activable : le coût « détacher cet équipement » (701.3d) n'existe pas comme coût d'activation dans le moteur."
+ ]
+}

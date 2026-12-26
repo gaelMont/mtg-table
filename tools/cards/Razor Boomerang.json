@@ -1,0 +1,61 @@
+{
+ "name": "Razor Boomerang",
+ "cost": "{3}",
+ "mv": 3,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature has \"{T}, Unattach Razor Boomerang: It deals 1 damage to any target. Return Razor Boomerang to its owner's hand.\"\nEquip {2}",
+ "activations": [
+  {
+   "label": "Équiper {2} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{2}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {2}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has \"{T}, Unattach Razor Boomerang: It deals 1 damage to any target. Return Razor Boomerang to its owner's hand.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T} Unattach<OriginalHost/Razor Boomerang>: It deals 1 damage to any target. Return ORIGINALHOST to its owner's hand."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "Capacité accordée non activable : le coût « détacher cet équipement » (701.3d) n'existe pas comme coût d'activation dans le moteur."
+ ]
+}

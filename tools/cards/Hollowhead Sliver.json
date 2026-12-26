@@ -1,0 +1,65 @@
+{
+ "name": "Hollowhead Sliver",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Sliver creatures you control have \"{T}, Discard a card: Draw a card.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Sliver creatures you control have \"{T}, Discard a card: Draw a card.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "subtypes": [
+      "Sliver"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}, défausser 1 carte(s): Draw a card.",
+       "act": {
+        "label": "{T}, défausser 1 carte(s): Draw a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "discard",
+          "n": 1
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

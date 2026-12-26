@@ -1,0 +1,82 @@
+{
+ "name": "Possessed Nomad",
+ "cost": "{2}{W}{W}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Nomad",
+  "Horror"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Vigilance\nThreshold — As long as there are seven or more cards in your graveyard, Possessed Nomad gets +1/+1, is black, and has \"{2}{B}, {T}: Destroy target white creature.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "static",
+   "text": "Threshold — As long as there are seven or more cards in your graveyard, Possessed Nomad gets +1/+1, is black, and has \"{2}{B}, {T}: Destroy target white creature.\"",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "5",
+      "op": "setColors",
+      "colors": [
+       "B"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{B}{T}: Destroy target white creature.",
+       "act": {
+        "label": "{2}{B}{T}: Destroy target white creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "destroy",
+          "to": "target"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ],
+         "colors": [
+          "W"
+         ]
+        },
+        "tap": 1,
+        "mana": "{2}{B}"
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     }
+    ],
+    "condition": {
+     "threshold": 1
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

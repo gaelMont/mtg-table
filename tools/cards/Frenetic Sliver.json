@@ -1,0 +1,83 @@
+{
+ "name": "Frenetic Sliver",
+ "cost": "{1}{U}{R}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "U",
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "All Slivers have \"{0}: If this permanent is on the battlefield, flip a coin. If you win the flip, exile this permanent and return it to the battlefield under its owner's control at the beginning of the next end step. If you lose the flip, sacrifice it.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{0}: If this permanent is on the battlefield, flip a coin. If you win the flip, exile this permanent and return it to the battlefield under its owner's control at the beginning of the next end step. If you lose the flip, sacrifice it.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{0}: If this permanent is on the battlefield, flip a coin. If you win the flip, exile this permanent and return it to the battlefield under its owner's control at the beginning of the next end step. If you lose the flip, sacrifice it.",
+       "act": {
+        "label": "{0}: If this permanent is on the battlefield, flip a coin. If you win the flip, exile this permanent and return it to the battlefield under its owner's control at the beginning of the next end step. If you lose the flip, sacrifice it.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "flipCoin",
+          "n": 1,
+          "win": [
+           {
+            "do": "exile",
+            "to": "self",
+            "remember": 1
+           },
+           {
+            "do": "delayed",
+            "step": "end",
+            "whose": "each",
+            "then": [
+             {
+              "do": "returnMoved",
+              "from": [
+               "exile"
+              ],
+              "dest": "battlefield"
+             }
+            ],
+            "text": "Renvoyez ce permanent sur le champ de bataille sous le contrôle de son propriétaire au début de la prochaine étape de fin.",
+            "remember": "moved"
+           }
+          ],
+          "lose": [
+           {
+            "do": "sacrificeSelf"
+           }
+          ]
+         }
+        ],
+        "mana": "{0}"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

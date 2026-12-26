@@ -1,0 +1,83 @@
+{
+ "name": "Ocular Halo",
+ "cost": "{3}{U}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has \"{T}: Draw a card.\"\n{W}: Enchanted creature gains vigilance until end of turn.",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "activations": [
+  {
+   "label": "{W} : Enchanted creature gains vigilance until end of turn.",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Vigilance"
+     }
+    }
+   ],
+   "affects": {
+    "attached": 1
+   },
+   "mana": "{W}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{T}: Draw a card.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Draw a card.",
+       "act": {
+        "label": "{T}: Draw a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "activated",
+   "text": "{W}: Enchanted creature gains vigilance until end of turn."
+  }
+ ],
+ "cov": "full"
+}

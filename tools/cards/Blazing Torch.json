@@ -1,0 +1,125 @@
+{
+ "name": "Blazing Torch",
+ "cost": "{1}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature can't be blocked by Vampires or Zombies.\nEquipped creature has \"{T}, Sacrifice Blazing Torch: Blazing Torch deals 2 damage to any target.\"\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+ "activations": [
+  {
+   "label": "Équiper {1} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{1}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {1}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature can't be blocked by Vampires or Zombies.",
+   "rule": {
+    "type": "cantBlockBy",
+    "attacker": {
+     "attached": 1
+    },
+    "blocker": {
+     "any": [
+      {
+       "types": [
+        "Creature"
+       ],
+       "subtypes": [
+        "Vampire"
+       ]
+      },
+      {
+       "types": [
+        "Creature"
+       ],
+       "subtypes": [
+        "Zombie"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has \"{T}, Sacrifice Blazing Torch: Blazing Torch deals 2 damage to any target.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T} Sac 1 OriginalHost Torch>: ORIGINALHOST deals 2 damage to any target.",
+       "act": {
+        "label": "{T} Sac 1 OriginalHost Torch>: ORIGINALHOST deals 2 damage to any target.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 2,
+          "to": "target"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "sac",
+          "n": 1,
+          "filter": {
+           "name": "Blazing Torch",
+           "attachedToF": {
+            "self": 1
+           }
+          },
+          "desc": "Blazing Torch attachée"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "La source des blessures devrait être Blazing Torch (dernière information connue) et non la créature équipée : pas de sélecteur de source pour un permanent sacrifié en coût."
+ ]
+}
