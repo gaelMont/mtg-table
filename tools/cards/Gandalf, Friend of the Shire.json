@@ -1,0 +1,57 @@
+{
+ "name": "Gandalf, Friend of the Shire",
+ "cost": "{3}{U}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Avatar",
+  "Wizard"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "Flash\nYou may cast sorcery spells as though they had flash.\nWhenever the Ring tempts you, if you chose a creature other than Gandalf, Friend of the Shire as your Ring-bearer, draw a card.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "static",
+   "text": "You may cast sorcery spells as though they had flash.",
+   "rule": {
+    "type": "castWithFlash",
+    "caster": "you",
+    "filter": {
+     "types": [
+      "Sorcery"
+     ]
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever the Ring tempts you, if you chose a creature other than Gandalf, Friend of the Shire as your Ring-bearer, draw a card.",
+   "on": {
+    "event": "ringTempts",
+    "who": "you",
+    "bearerOther": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,78 @@
+{
+ "name": "Glorious Protector",
+ "cost": "{2}{W}{W}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Angel",
+  "Cleric"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "Flash\nFlying\nWhen Glorious Protector enters, you may exile any number of non-Angel creatures you control until Glorious Protector leaves the battlefield.\nForetell {2}{W}",
+ "specials": [
+  {
+   "k": "foretell",
+   "label": "Prévoir {2} : exiler face cachée (702.143a)",
+   "mana": "{2}"
+  }
+ ],
+ "ways": [
+  {
+   "k": "foretell",
+   "zone": "exile",
+   "label": "Prévoyance : {2}{W} (702.143a)",
+   "mana": "{2}{W}",
+   "extra": []
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Foretell {2}{W}"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Glorious Protector enters, you may exile any number of non-Angel creatures you control until Glorious Protector leaves the battlefield.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "chooseCard",
+     "who": "you",
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "notSubtypes": [
+       "Angel"
+      ]
+     },
+     "n": 99,
+     "min": 0
+    },
+    {
+     "do": "exile",
+     "to": "chosen",
+     "until": "hostLeaves"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
