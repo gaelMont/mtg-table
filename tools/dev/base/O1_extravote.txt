@@ -1,0 +1,2 @@
+A p1 deux indices, p2 trésor votes p1,p1:x1,p2 Indices 2 Trésors 1
+B sans vote en plus votes p1,p1:x1,p2 Indices 0 Trésors 2

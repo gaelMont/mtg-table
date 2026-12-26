@@ -1,0 +1,4 @@
+réserve {W}×2 (neige), {W}×1
+dépensé pour {2}{W} mana de neige 2
+{S}{S}{S} false
+{S}{S} true

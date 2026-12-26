@@ -1,0 +1,7 @@
+biblio Forest,Grizzly Bears,Forest,Grizzly Bears,Island
+pile Grizzly Bears | Grizzly Bears (ondulation) : déclenchement
+question Ondulation : révéler les 4 cartes du dessus de ta bibliothèque ?
+boucle ripple 2
+pile Grizzly Bears | Grizzly Bears (ondulation) : déclenchement | Grizzly Bears
+biblio Island,Forest,Forest,Grizzly Bears
+pile finale Grizzly Bears | Grizzly Bears | Grizzly Bears (ondulation) : déclenchement

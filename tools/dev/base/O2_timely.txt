@@ -1,0 +1,2 @@
+moins de PV et de créatures : PV 16, Soldats 3
+PV égaux, plus de créatures : PV 20, Soldats 3

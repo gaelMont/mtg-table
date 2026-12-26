@@ -1,0 +1,3 @@
+en dessous 0 exil vide | bibliothèque 5
+en dessous 1 exil Forest | bibliothèque 4
+jouable true

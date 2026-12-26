@@ -1,0 +1,4 @@
+coûts : libSelf / {2}{U}{U}
+sur le champ de bataille : false
+dernière carte de la bibliothèque : Timestream Navigator
+tours supplémentaires : p1

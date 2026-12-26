@@ -1,0 +1,6 @@
+non bloquée  | Jace 3, contrôleur 4
+bloquée  | bloqueur 2, Jace 3, contrôleur 2, bloqueur 2
+non bloquée + ours | Jace 2, Jace 1, contrôleur 6
+bloquée  | bloqueur 2, Jace 3, contrôleur 2, bloqueur 2
+interdit 2
+PV p2 38 | Jace en jeu false

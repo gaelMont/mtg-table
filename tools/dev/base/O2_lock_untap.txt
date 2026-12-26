@@ -1,0 +1,4 @@
+engagée par l'arrivée : true
+reste engagée au dégagement 1 : true
+reste engagée au dégagement 2 : true
+après le départ de la source, encore engagée : false
