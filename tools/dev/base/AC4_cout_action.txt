@@ -1,0 +1,6 @@
+piocher 1 carte ? [Oui]
+défausser 1 carte(s) ? [Oui]
+réunir des preuves 4 ? [Oui]
+payer 2 PV ? [Oui, payer]
+payer {2}{U} ? [Oui, payer]
+question : Moon-Circuit Hacker : déclenchement : piocher 1 carte ? (118.12)
