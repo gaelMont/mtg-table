@@ -47,15 +47,29 @@
       "op": "addAbility",
       "ability": {
        "kind": "activated",
-       "text": "Unattach<OriginalHost/Blinding Powder>: Prevent all combat damage that would be dealt to ~ this turn."
+       "text": "Détacher Blinding Powder : prévenez toutes les blessures de combat qui seraient infligées à cette créature ce tour-ci.",
+       "act": {
+        "label": "Détacher Blinding Powder : prévenez toutes les blessures de combat qui seraient infligées à cette créature ce tour-ci.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damageShield",
+          "prot": "self",
+          "combat": 1
+         }
+        ],
+        "extra": [
+         {
+          "kind": "unattachGranter"
+         }
+        ]
+       }
       }
      }
     ]
    }
   }
  ],
- "cov": "partial",
- "gaps": [
-  "Coût « détacher Blinding Powder » : le moteur ne sait détacher que la source de la capacité, pas l'Équipement qui l'accorde."
- ]
+ "cov": "full"
 }

@@ -47,15 +47,43 @@
       "op": "addAbility",
       "ability": {
        "kind": "activated",
-       "text": "{T} Unattach<OriginalHost/Razor Boomerang>: It deals 1 damage to any target. Return ORIGINALHOST to its owner's hand."
+       "text": "{T}, détacher Razor Boomerang : il inflige 1 blessure à n'importe quelle cible. Renvoyez-le dans la main de son propriétaire.",
+       "act": {
+        "label": "{T}, détacher Razor Boomerang : il inflige 1 blessure à n'importe quelle cible. Renvoyez-le dans la main de son propriétaire.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 1,
+          "to": "target",
+          "from": "granter"
+         },
+         {
+          "do": "bounce",
+          "to": "granter"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "unattachGranter"
+         }
+        ]
+       }
       }
      }
     ]
    }
   }
  ],
- "cov": "partial",
- "gaps": [
-  "Capacité accordée non activable : le coût « détacher cet équipement » (701.3d) n'existe pas comme coût d'activation dans le moteur."
- ]
+ "cov": "full"
 }

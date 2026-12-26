@@ -1,0 +1,127 @@
+{
+ "name": "Lighthouse Chronologist",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Wizard"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 1,
+ "t": 3,
+ "oracle": "Level up {U} ({U}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 4-6\n2/4\nLEVEL 7+\n3/5\nAt the beginning of each end step, if it's not your turn, take an extra turn after this one.",
+ "activations": [
+  {
+   "label": "Niveau supérieur {U} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{U}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {U}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 4-6 2/4",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 2,
+      "t": 4
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 4
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 6
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 7+ 3/5 At the beginning of each end step, if it's not your turn, take an extra turn after this one.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "triggered",
+       "text": "At the beginning of each end step, if it's not your turn, take an extra turn after this one.",
+       "on": {
+        "event": "step",
+        "step": "end",
+        "whose": "each"
+       },
+       "do": [
+        {
+         "do": "extraTurn",
+         "who": "you",
+         "n": 1
+        }
+       ]
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 3,
+      "t": 5
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 7
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

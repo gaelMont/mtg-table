@@ -1,0 +1,122 @@
+{
+ "name": "Hexdrinker",
+ "cost": "{G}",
+ "mv": 1,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Snake"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 2,
+ "t": 1,
+ "oracle": "Level up {1} ({1}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 3-7\n4/4\nProtection from instants\nLEVEL 8+\n6/6\nProtection from everything",
+ "activations": [
+  {
+   "label": "Niveau supérieur {1} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{1}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {1}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 3-7 4/4 Protection from instants",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Protection from instants"
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 4,
+      "t": 4
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 3
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LT",
+         "n": 8
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 8+ 6/6 Protection from everything",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Protection from everything"
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 6,
+      "t": 6
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 8
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

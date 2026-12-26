@@ -1,0 +1,123 @@
+{
+ "name": "Student of Warfare",
+ "cost": "{W}",
+ "mv": 1,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Knight"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Level up {W} ({W}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 2-6\n3/3\nFirst strike\nLEVEL 7+\n4/4\nDouble strike",
+ "activations": [
+  {
+   "label": "Niveau supérieur {W} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{W}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {W}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 2-6 3/3 First strike",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "First strike"
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 3,
+      "t": 3
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 2
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 6
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 7+ 4/4 Double strike",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Double strike"
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 4,
+      "t": 4
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 7
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

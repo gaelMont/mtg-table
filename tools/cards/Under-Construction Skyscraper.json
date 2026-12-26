@@ -1,0 +1,84 @@
+{
+ "name": "Under-Construction Skyscraper",
+ "mv": 0,
+ "types": [
+  "Land"
+ ],
+ "oracle": "Level up {1} ({1}: Put a level counter on this. Level up only as a sorcery.)\n{T}: Add {C}.\nLEVEL 1-7\n{T}: Add {W}, {B}, {G}, or {C}.\nLEVEL 8+\n{T}: Add {W}, {B}, {G}, or {C}. Scry 1.",
+ "activations": [
+  {
+   "label": "Niveau supérieur {1} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{1}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {1}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 1-7 {T}: Add {W}, {B}, {G}, or {C}.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "mana",
+       "text": "{T}: Add {W}, {B}, {G}, or {C}."
+      }
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 1
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 7
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "other",
+   "text": "LEVEL 8+ {T}: Add {W}, {B}, {G}, or {C}. Scry 1."
+  },
+  {
+   "kind": "mana",
+   "text": "{T}: Add {C}."
+  }
+ ],
+ "gaps": [
+  "capacité de mana : effet Scry"
+ ],
+ "cov": "partial"
+}

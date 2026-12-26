@@ -47,7 +47,29 @@
       "op": "addAbility",
       "ability": {
        "kind": "activated",
-       "text": "{T} Unattach<OriginalHost/Heartseeker>: Destroy target creature."
+       "text": "{T}, détacher Heartseeker : détruisez la créature ciblée.",
+       "act": {
+        "label": "{T}, détacher Heartseeker : détruisez la créature ciblée.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "destroy",
+          "to": "target"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "unattachGranter"
+         }
+        ]
+       }
       }
      },
      {
@@ -60,8 +82,5 @@
    }
   }
  ],
- "cov": "partial",
- "gaps": [
-  "Capacité accordée non activable : le coût « détacher cet équipement » (701.3d) n'existe pas comme coût d'activation dans le moteur."
- ]
+ "cov": "full"
 }

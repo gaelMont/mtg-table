@@ -47,15 +47,62 @@
       "op": "addAbility",
       "ability": {
        "kind": "activated",
-       "text": "{T} Unattach<OriginalHost/Shuriken>: ORIGINALHOST deals 2 damage to target creature. That creature's controller gains control of ORIGINALHOST unless it was unattached from a Ninja."
+       "text": "{T}, détacher Shuriken : Shuriken inflige 2 blessures à la créature ciblée. Le contrôleur de cette créature acquiert le contrôle de Shuriken, sauf s'il a été détaché d'un Ninja.",
+       "act": {
+        "label": "{T}, détacher Shuriken : Shuriken inflige 2 blessures à la créature ciblée. Le contrôleur de cette créature acquiert le contrôle de Shuriken, sauf s'il a été détaché d'un Ninja.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 2,
+          "to": "target",
+          "from": "granter"
+         },
+         {
+          "do": "if",
+          "cond": {
+           "not": {
+            "unattachedIs": {
+             "subtypes": [
+              "Ninja"
+             ]
+            }
+           }
+          },
+          "then": [
+           {
+            "do": "parts",
+            "to": "granter",
+            "duration": "perm",
+            "parts": [
+             {
+              "layer": "2",
+              "op": "setController",
+              "who": "targetController"
+             }
+            ]
+           }
+          ]
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "unattachGranter"
+         }
+        ]
+       }
       }
      }
     ]
    }
   }
  ],
- "cov": "partial",
- "gaps": [
-  "Capacité accordée non activable : coût « détacher Shuriken » (l'Équipement qui accorde, pas le porteur), Shuriken comme source des blessures et changement de contrôle"
- ]
+ "cov": "full"
 }

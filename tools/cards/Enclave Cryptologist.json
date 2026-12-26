@@ -55,6 +55,7 @@
         "label": "{T}: Draw a card, then discard a card.",
         "duration": "eot",
         "parts": [],
+        "tap": 1,
         "actions": [
          {
           "do": "draw",
@@ -66,20 +67,32 @@
           "who": "you",
           "n": 1
          }
-        ],
-        "tap": 1
+        ]
        }
       }
      }
     ],
     "condition": {
-     "selfIs": {
-      "counters": {
-       "kind": "level",
-       "op": "LE",
-       "n": 2
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 1
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 2
+        }
+       }
       }
-     }
+     ]
     }
    }
   },
@@ -101,14 +114,14 @@
         "label": "{T}: Draw a card.",
         "duration": "eot",
         "parts": [],
+        "tap": 1,
         "actions": [
          {
           "do": "draw",
           "who": "you",
           "n": 1
          }
-        ],
-        "tap": 1
+        ]
        }
       }
      }

@@ -47,15 +47,34 @@
       "op": "addAbility",
       "ability": {
        "kind": "activated",
-       "text": "{T} Unattach<OriginalHost/Leonin Bola>: Tap target creature."
+       "text": "{T}, détacher Leonin Bola : engagez la créature ciblée.",
+       "act": {
+        "label": "{T}, détacher Leonin Bola : engagez la créature ciblée.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "tap",
+          "to": "target"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "unattachGranter"
+         }
+        ]
+       }
       }
      }
     ]
    }
   }
  ],
- "cov": "partial",
- "gaps": [
-  "Capacité accordée « {T}, détacher Leonin Bola : engagez la créature ciblée » : le moteur n'a pas de coût qui détache l'équipement d'origine depuis la créature équipée (701.3d)."
- ]
+ "cov": "full"
 }

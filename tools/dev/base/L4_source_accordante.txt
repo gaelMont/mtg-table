@@ -1,0 +1,36 @@
+shuriken activée
+  {"p2":40,"perms":["Grizzly Bears(T)","Shuriken [p2]","Hill Giant blessé 2 [p2]"],"cim":[],"main":[]}
+shuriken ninja activée
+  {"p2":40,"perms":["Ninja of the Deep Hours(T)","Shuriken","Hill Giant blessé 2 [p2]"],"cim":[],"main":[]}
+torche activée
+  {"p2":38,"perms":["Grizzly Bears(T)"],"cim":["Blazing Torch"],"main":[]}
+ source true
+kunai activée
+  {"p2":37,"perms":["Grizzly Bears(T)"],"cim":["Ninja's Kunai"],"main":[]}
+boomerang activée
+  {"p2":39,"perms":["Grizzly Bears(T)"],"cim":[],"main":["Razor Boomerang"]}
+trident activée
+  {"p2":38,"perms":["Grizzly Bears(T)","Surestrike Trident"],"cim":[],"main":[]}
+bola activée
+  {"p2":40,"perms":["Grizzly Bears(T)","Leonin Bola","Hill Giant(T) [p2]"],"cim":[],"main":[]}
+coeur activée
+  {"p2":40,"perms":["Grizzly Bears(T)","Heartseeker"],"cim":[],"main":[]}
+poudre activée
+  {"p2":40,"perms":["Grizzly Bears","Blinding Powder"],"cim":[],"main":[]}
+fleches incolore activée
+  {"p2":40,"perms":["Grizzly Bears(T)","Pathway Arrows(att)","Juggernaut(T) blessé 1 [p2]"],"cim":[],"main":[]}
+fleches colorée activée
+  {"p2":40,"perms":["Grizzly Bears(T)","Pathway Arrows(att)","Hill Giant blessé 1 [p2]"],"cim":[],"main":[]}
+hankyu activée
+  {"p2":37,"perms":["Grizzly Bears(T)","Hankyu(att)"],"cim":[],"main":[]}
+hankyu visée activée
+  {"p2":37,"perms":["Grizzly Bears(T)","Hankyu(att) aim=1"],"cim":[],"main":[]}
+archerie activée
+  {"p2":40,"perms":["Grizzly Bears(T)","Archery Training(att) arrow=2","Hill Giant blessé 2 [p2]"],"cim":[],"main":[]}
+Brimstone Mage niveau 0 {"act":1,"pt":"2/2","mana":0}
+Brimstone Mage niveau 1 {"act":2,"pt":"2/3","mana":0}
+Brimstone Mage niveau 3 {"act":2,"pt":"2/4","mana":0}
+Student of Warfare niveau 0 {"act":1,"pt":"1/1","mana":0}
+Student of Warfare niveau 2 {"act":1,"pt":"3/3","mana":0}
+Joraga Treespeaker niveau 0 {"act":1,"pt":"1/1","mana":0}
+Joraga Treespeaker niveau 1 {"act":1,"pt":"1/2","mana":1}
