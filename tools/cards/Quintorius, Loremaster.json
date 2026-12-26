@@ -1,0 +1,121 @@
+{
+ "name": "Quintorius, Loremaster",
+ "cost": "{3}{R}{W}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elephant",
+  "Cleric"
+ ],
+ "colors": [
+  "W",
+  "R"
+ ],
+ "p": 3,
+ "t": 5,
+ "oracle": "Vigilance\nAt the beginning of your end step, exile target noncreature, nonland card from your graveyard. Create a 3/2 red and white Spirit creature token.\n{1}{R}{W}, {T}, Sacrifice a Spirit: Choose target card exiled with Quintorius. You may cast that card this turn without paying its mana cost. If that spell would be put into a graveyard, put it on the bottom of its owner's library instead.",
+ "activations": [
+  {
+   "label": "{1}{R}{W}{T}, sacrifier 1 Spirit(s) : Choose target card exiled with Quintorius. You may cast that card this t",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "effect",
+     "name": "Effet",
+     "duration": "eot",
+     "remember": "targets",
+     "statics": [
+      {
+       "kind": "static",
+       "text": "Tu peux lancer cette carte ce tour-ci sans payer son coût de mana. Si ce sort devait aller au cimetière, mets-le au-dessous de la bibliothèque de son propriétaire.",
+       "rule": {
+        "type": "mayPlay",
+        "zone": "exile",
+        "remembered": 1,
+        "filter": {
+         "notTypes": [
+          "Land"
+         ]
+        },
+        "free": 1,
+        "gyBottom": 1
+       }
+      }
+     ],
+     "triggers": [],
+     "reps": []
+    }
+   ],
+   "target": {
+    "zone": [
+     "exile"
+    ],
+    "filter": {
+     "exiledWithSrc": 1
+    }
+   },
+   "mana": "{1}{R}{W}",
+   "tap": 1,
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 1,
+     "filter": {
+      "subtypes": [
+       "Spirit"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your end step, exile target noncreature, nonland card from your graveyard. Create a 3/2 red and white Spirit creature token.",
+   "on": {
+    "event": "step",
+    "step": "end",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "exile"
+    },
+    {
+     "do": "token",
+     "name": "tk:rw_3_2_spirit",
+     "n": 1
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "notTypes": [
+      "Creature",
+      "Land"
+     ]
+    },
+    "own": "you"
+   }
+  },
+  {
+   "kind": "activated",
+   "text": "{1}{R}{W}{T}, sacrifier 1 Spirit(s): Choose target card exiled with Quintorius. You may cast that card this turn without paying its mana cost. If that spell would be put into a graveyard, put it on the bottom of its owner's library instead."
+  }
+ ],
+ "cov": "full"
+}

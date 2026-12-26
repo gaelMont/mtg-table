@@ -1,0 +1,104 @@
+{
+ "name": "Radiant Scrollwielder",
+ "cost": "{2}{R}{W}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dwarf",
+  "Cleric"
+ ],
+ "colors": [
+  "W",
+  "R"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "Instant and sorcery spells you control have lifelink.\nAt the beginning of your upkeep, exile an instant or sorcery card at random from your graveyard. You may cast it this turn. If a spell cast this way would be put into your graveyard, exile it instead.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Instant and sorcery spells you control have lifelink.",
+   "rule": {
+    "type": "spellLifelink",
+    "filter": {
+     "any": [
+      {
+       "types": [
+        "Instant"
+       ]
+      },
+      {
+       "types": [
+        "Sorcery"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your upkeep, exile an instant or sorcery card at random from your graveyard. You may cast it this turn. If a spell cast this way would be put into your graveyard, exile it instead.",
+   "on": {
+    "event": "step",
+    "step": "upkeep",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "graveyard"
+     ],
+     "who": "you",
+     "filter": {
+      "any": [
+       {
+        "types": [
+         "Instant"
+        ]
+       },
+       {
+        "types": [
+         "Sorcery"
+        ]
+       }
+      ]
+     },
+     "n": 1,
+     "dest": "exile",
+     "random": true,
+     "shuffle": false
+    },
+    {
+     "do": "effect",
+     "name": "Effet",
+     "duration": "eot",
+     "remember": "moved",
+     "statics": [
+      {
+       "kind": "static",
+       "text": "Tu peux lancer cette carte ce tour-ci. Si un sort lancé ainsi devait aller au cimetière, exile-le à la place.",
+       "rule": {
+        "type": "mayPlay",
+        "zone": "exile",
+        "remembered": 1,
+        "filter": {
+         "notTypes": [
+          "Land"
+         ]
+        },
+        "exileAfter": 1
+       }
+      }
+     ],
+     "triggers": [],
+     "reps": []
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

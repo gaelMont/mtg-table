@@ -1,0 +1,64 @@
+{
+ "name": "Purifying Dragon",
+ "cost": "{3}{R}{R}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dragon"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 4,
+ "t": 3,
+ "oracle": "Flying\nWhenever Purifying Dragon attacks, it deals 1 damage to target creature defending player controls. If that creature is a Zombie, Purifying Dragon deals 2 damage to that creature instead.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Purifying Dragon attacks, it deals 1 damage to target creature defending player controls. If that creature is a Zombie, Purifying Dragon deals 2 damage to that creature instead.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "if",
+     "cond": {
+      "targetIs": {
+       "subtypes": [
+        "Zombie"
+       ]
+      }
+     },
+     "then": [
+      {
+       "do": "damage",
+       "n": 2,
+       "to": "target"
+      }
+     ],
+     "else": [
+      {
+       "do": "damage",
+       "n": 1,
+       "to": "target"
+      }
+     ]
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "ctlDefending": 1
+   }
+  }
+ ],
+ "cov": "full"
+}
