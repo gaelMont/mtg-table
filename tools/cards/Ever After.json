@@ -1,0 +1,55 @@
+{
+ "name": "Ever After",
+ "cost": "{4}{B}{B}",
+ "mv": 6,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Return up to two target creature cards from your graveyard to the battlefield. Each of those creatures is a black Zombie in addition to its other colors and types. Put Ever After on the bottom of its owner's library.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "moveCard",
+    "dest": "battlefield",
+    "becomes": {
+     "subtypes": [
+      "Zombie"
+     ],
+     "colors": [
+      "B"
+     ]
+    }
+   },
+   {
+    "do": "exileSpellSelf",
+    "dest": "library",
+    "bottom": 1
+   }
+  ],
+  "target": {
+   "zone": [
+    "graveyard"
+   ],
+   "filter": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "own": "you"
+  },
+  "maxTargets": 2,
+  "minTargets": 0
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Return up to two target creature cards from your graveyard onto the battlefield. Each of those creatures is a black Zombie in addition to its other colors and types."
+  }
+ ],
+ "cov": "full"
+}

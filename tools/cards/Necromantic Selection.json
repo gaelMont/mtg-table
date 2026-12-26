@@ -1,0 +1,74 @@
+{
+ "name": "Necromantic Selection",
+ "cost": "{4}{B}{B}{B}",
+ "mv": 7,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Destroy all creatures, then return a creature card put into a graveyard this way to the battlefield under your control. It's a black Zombie in addition to its other colors and types. Exile Necromantic Selection.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "destroy",
+    "to": "affected",
+    "remember": 1
+   },
+   {
+    "do": "chooseZ",
+    "zones": [
+     "graveyard"
+    ],
+    "chooser": "you",
+    "whose": "all",
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "token": false,
+     "remembered": 1
+    },
+    "n": 1,
+    "imprint": 1
+   },
+   {
+    "do": "returnMoved",
+    "imp": 1,
+    "from": [
+     "graveyard"
+    ],
+    "dest": "battlefield",
+    "gainCtl": 1,
+    "becomes": {
+     "subtypes": [
+      "Zombie"
+     ],
+     "colors": [
+      "B"
+     ]
+    }
+   },
+   {
+    "do": "exileSpellSelf",
+    "dest": "exile"
+   }
+  ],
+  "affects": {
+   "all": 1,
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Destroy all creatures, then return a creature card put into a graveyard this way to the battlefield under your control. It's a black Zombie in addition to its other colors and types. Exile Necromantic Selection."
+  }
+ ],
+ "cov": "full"
+}

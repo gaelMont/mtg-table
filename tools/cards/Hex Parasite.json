@@ -1,0 +1,66 @@
+{
+ "name": "Hex Parasite",
+ "cost": "{1}",
+ "mv": 1,
+ "types": [
+  "Artifact",
+  "Creature"
+ ],
+ "sub": [
+  "Phyrexian",
+  "Insect"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "{X}{B/P}: Remove up to X counters from target permanent. For each counter removed this way, Hex Parasite gets +1/+0 until end of turn. ({B/P} can be paid with either {B} or 2 life.)",
+ "activations": [
+  {
+   "label": "{X}{B/P} : Remove up to X counters from target permanent. For each counter remove",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "removeCounters",
+     "to": "target",
+     "ctype": "any",
+     "n": {
+      "xPaid": 1
+     },
+     "upTo": 1
+    },
+    {
+     "do": "parts",
+     "parts": [
+      {
+       "layer": "7c",
+       "op": "modPT",
+       "p": {
+        "remCount": 1
+       },
+       "t": 0
+      }
+     ],
+     "to": "affected",
+     "affects": {
+      "self": 1
+     },
+     "duration": "eot"
+    }
+   ],
+   "target": {
+    "notTypes": [
+     "Instant",
+     "Sorcery"
+    ]
+   },
+   "mana": "{X}{B/P}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{X}{B/P}: Remove up to X counters from target permanent. For each counter removed this way, Hex Parasite gets +1/+0 until end of turn."
+  }
+ ],
+ "cov": "full"
+}

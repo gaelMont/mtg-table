@@ -1,0 +1,99 @@
+{
+ "name": "Glissa Sunslayer",
+ "cost": "{1}{B}{G}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Phyrexian",
+  "Zombie",
+  "Elf"
+ ],
+ "colors": [
+  "B",
+  "G"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "First strike, deathtouch\nWhenever Glissa Sunslayer deals combat damage to a player, choose one —\n• You draw a card and you lose 1 life.\n• Destroy target enchantment.\n• Remove up to three counters from target permanent.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "First strike"
+  },
+  {
+   "kind": "keyword",
+   "name": "Deathtouch"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Glissa Sunslayer deals combat damage to a player, ABILITY",
+   "on": {
+    "event": "damage",
+    "who": "self",
+    "to": "player",
+    "combat": 1
+   },
+   "modes": [
+    {
+     "label": "You draw a card and you lose 1 life.",
+     "duration": "eot",
+     "parts": [],
+     "actions": [
+      {
+       "do": "draw",
+       "who": "you",
+       "n": 1
+      },
+      {
+       "do": "loseLife",
+       "who": "you",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "label": "Destroy target enchantment.",
+     "duration": "eot",
+     "parts": [],
+     "actions": [
+      {
+       "do": "destroy",
+       "to": "target"
+      }
+     ],
+     "target": {
+      "types": [
+       "Enchantment"
+      ]
+     }
+    },
+    {
+     "label": "Remove up to three counters from target permanent.",
+     "duration": "eot",
+     "parts": [],
+     "actions": [
+      {
+       "do": "removeCounters",
+       "to": "target",
+       "ctype": "any",
+       "n": 3,
+       "upTo": 1
+      }
+     ],
+     "target": {
+      "notTypes": [
+       "Instant",
+       "Sorcery"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

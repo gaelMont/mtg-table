@@ -1,0 +1,61 @@
+{
+ "name": "Mabel, Bitter Recluse",
+ "cost": "{B}",
+ "mv": 1,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Mouse",
+  "Warlock"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Deathtouch\nWhen Mabel enters, remove up to three counters from another target creature or planeswalker.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Deathtouch"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Mabel enters, remove up to three counters from another target creature or planeswalker.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "removeCounters",
+     "to": "target",
+     "ctype": "any",
+     "n": 3,
+     "upTo": 1
+    }
+   ],
+   "target": {
+    "any": [
+     {
+      "types": [
+       "Creature"
+      ],
+      "other": 1
+     },
+     {
+      "types": [
+       "Planeswalker"
+      ],
+      "other": 1
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,53 @@
+{
+ "name": "Price of Betrayal",
+ "cost": "{B}",
+ "mv": 1,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Remove up to five counters from target artifact, creature, planeswalker, or opponent.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "removeCounters",
+    "to": "target",
+    "ctype": "any",
+    "n": 5,
+    "upTo": 1
+   }
+  ],
+  "target": {
+   "any": [
+    {
+     "types": [
+      "Artifact"
+     ]
+    },
+    {
+     "types": [
+      "Creature"
+     ]
+    },
+    {
+     "types": [
+      "Planeswalker"
+     ]
+    }
+   ],
+   "players": 1,
+   "oppOnly": 1
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Remove up to five counters from target artifact, creature, planeswalker, or opponent."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,86 @@
+{
+ "name": "Lim-Dûl the Necromancer",
+ "cost": "{5}{B}{B}",
+ "mv": 7,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Wizard"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Whenever a creature an opponent controls dies, you may pay {1}{B}. If you do, return that card to the battlefield under your control. If it's a creature, it's a Zombie in addition to its other creature types.\n{1}{B}: Regenerate target Zombie.",
+ "activations": [
+  {
+   "label": "{1}{B} : Regenerate target Zombie.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "regenerate",
+     "to": "target"
+    }
+   ],
+   "target": {
+    "subtypes": [
+     "Zombie"
+    ]
+   },
+   "mana": "{1}{B}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature an opponent controls dies, you may pay {1}{B}. If you do, return that card to the battlefield under your control. If it's a creature, it's a Zombie in addition to its other creature types.",
+   "on": {
+    "event": "dies",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "opp"
+    }
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "{1}{B}",
+     "pc": {
+      "mana": "{1}{B}",
+      "extra": []
+     },
+     "then": [
+      {
+       "do": "moveEvent",
+       "from": [
+        "graveyard"
+       ],
+       "dest": "battlefield",
+       "gainCtl": 1,
+       "becomes": {
+        "subtypes": [
+         "Zombie"
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "may": 1
+  },
+  {
+   "kind": "activated",
+   "text": "{1}{B}: Regenerate target Zombie."
+  }
+ ],
+ "cov": "full"
+}

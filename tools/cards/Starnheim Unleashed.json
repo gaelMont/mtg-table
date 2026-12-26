@@ -1,0 +1,67 @@
+{
+ "name": "Starnheim Unleashed",
+ "cost": "{2}{W}{W}",
+ "mv": 4,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Create a 4/4 white Angel Warrior creature token with flying and vigilance. If this spell was foretold, create X of those tokens instead.\nForetell {X}{X}{W} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)",
+ "specials": [
+  {
+   "k": "foretell",
+   "label": "Prévoir {2} : exiler face cachée (702.143a)",
+   "mana": "{2}"
+  }
+ ],
+ "ways": [
+  {
+   "k": "foretell",
+   "zone": "exile",
+   "label": "Prévoyance : {X}{X}{W} (702.143a)",
+   "mana": "{X}{X}{W}",
+   "extra": []
+  }
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "if",
+    "cond": {
+     "foretold": 1
+    },
+    "then": [
+     {
+      "do": "token",
+      "name": "tk:w_4_4_angel_warrior_flying_vigilance",
+      "n": {
+       "xPaid": 1
+      }
+     }
+    ],
+    "else": [
+     {
+      "do": "token",
+      "name": "tk:w_4_4_angel_warrior_flying_vigilance",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Foretell {X}{X}{W}"
+  },
+  {
+   "kind": "other",
+   "text": "Create a 4/4 white Angel Warrior creature token with flying and vigilance. If this spell was foretold, create X of those tokens instead."
+  }
+ ],
+ "cov": "full"
+}

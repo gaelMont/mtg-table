@@ -1,0 +1,106 @@
+{
+ "name": "Liliana, Death's Majesty",
+ "cost": "{3}{B}{B}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Planeswalker"
+ ],
+ "sub": [
+  "Liliana"
+ ],
+ "colors": [
+  "B"
+ ],
+ "loyalty": 5,
+ "oracle": "[+1]: Create a 2/2 black Zombie creature token. Mill two cards.\n[-3]: Return target creature card from your graveyard to the battlefield. That creature is a black Zombie in addition to its other colors and types.\n[-7]: Destroy all non-Zombie creatures.",
+ "activations": [
+  {
+   "label": "+1 : Create a 2/2 black Zombie creature token. Mill two cards.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:b_2_2_zombie",
+     "n": 1
+    },
+    {
+     "do": "mill",
+     "who": "you",
+     "n": 2
+    }
+   ],
+   "loyalty": 1
+  },
+  {
+   "label": "-3 : Return target creature card from your graveyard to the battlefield. Th",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield",
+     "becomes": {
+      "subtypes": [
+       "Zombie"
+      ],
+      "colors": [
+       "B"
+      ]
+     }
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "own": "you"
+   },
+   "loyalty": -3
+  },
+  {
+   "label": "-7 : Destroy all non-Zombie creatures.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "destroy",
+     "to": "affected"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "notSubtypes": [
+     "Zombie"
+    ]
+   },
+   "loyalty": -7
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "AddCounter 1 LOYALTY: Create a 2/2 black Zombie creature token. Mill two cards."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 3 LOYALTY: Return target creature card from your graveyard to the battlefield. That creature is a black Zombie in addition to its other colors and types."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 7 LOYALTY: Destroy all non-Zombie creatures."
+  }
+ ],
+ "cov": "full"
+}
