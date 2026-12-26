@@ -1,0 +1,5 @@
+ ? Adversaire choisit jusqu'à 1 carte(s) (Artifact ou Creature ou Land) dans la main et les met sur le champ de bataille [Grizzly Bears, Island]
+p2 champ : Grizzly Bears ; main : Island, Shock
+p1 main : Grizzly Bears, Island, Shock
+ ? Toi choisit jusqu'à 1 carte(s) (Artifact ou Creature ou Land) dans la main et les met sur le champ de bataille [Grizzly Bears, Island]
+p1 refuse ; main : Grizzly Bears, Island, Shock

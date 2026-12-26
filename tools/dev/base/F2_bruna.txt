@@ -1,0 +1,2 @@
+options ["Pacifism (champ de bataille)","Rancor (main)","Holy Strength (cimetière)"]
+attachées Holy Strength/p1,Pacifism/p2,Rancor/p1 main Spreading Seas

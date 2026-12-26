@@ -1,0 +1,8 @@
+ ? Choisis un joueur [Adversaire]
+ ? Toi : choisis jusqu'à 3 carte(s) Plains (bibliothèque) pour Boreas Charger : déclenchement [Plains, Plains, Plains, Plains]
+ ? Boreas Charger : déclenchement : Toi choisit la carte mise sur le champ de bataille engagée ; les autres vont dans la main [Plains, Plains, Plains]
+1 contre 4 : champ Plains (engagé) ; main Plains, Plains ; biblio 2
+ ? Choisis un joueur [Adversaire]
+ ? Toi : choisis jusqu'à 1 carte(s) Plains (bibliothèque) pour Boreas Charger : déclenchement [Plains, Plains, Plains, Plains]
+2 contre 3 : champ Plains (engagé) ; main - ; biblio 4
+3 contre 3 : champ - ; main - ; biblio 5

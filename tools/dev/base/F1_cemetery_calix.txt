@@ -1,0 +1,16 @@
+Protector : exil Grizzly Bears lié=true
+Forest jetons 0
+Dryad Arbor jetons 1
+Shock jetons 1
+Elvish Mystic jetons 2
+Shock : non
+Elvish Mystic : oui
+après un sort lancé, Grizzly Bears : non
+tour suivant, Grizzly Bears : oui
+Aristocrat Protection from white
+cibles légales true,false,true,false
+Calix -3 champ=0 exil=1
+Calix parti champ=0 exil=1
+enchantement parti champ=1 exil=0
+cibles légales true,false,true,false
+enchantement parti avant résolution champ=1 exil=0

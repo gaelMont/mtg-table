@@ -1,0 +1,2 @@
+retraits : stun:1 shield:1 time:1
+Chandra (ajustement manuel) : loyalty:1 ; déclenchements 1

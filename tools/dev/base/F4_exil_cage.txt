@@ -1,0 +1,4 @@
+zones : Shock:library>exile ; Forest:library>exile ; Grizzly Bears:library>exile ; Forest:exile>library ; Grizzly Bears:exile>library
+bibliothèque : Forest, Grizzly Bears | exil : Shock
+manifester Forest sous la Cage : false Forest
+manifester Grizzly Bears sous la Cage : false Grizzly Bears

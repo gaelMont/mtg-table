@@ -1,0 +1,4 @@
+seul 2
+avec ours, sort ciblant 0
+sort sans ciblage 2
+pas un sort 2
