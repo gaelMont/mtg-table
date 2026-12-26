@@ -1,0 +1,95 @@
+{
+ "name": "Ninja's Kunai",
+ "cost": "{1}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature has \"{1}, {T}, Sacrifice Ninja's Kunai: Ninja's Kunai deals 3 damage to any target.\"\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+ "activations": [
+  {
+   "label": "Équiper {1} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{1}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {1}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has \"{1}, {T}, Sacrifice Ninja's Kunai: Ninja's Kunai deals 3 damage to any target.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}, {T}, sacrifier Ninja's Kunai : 3 blessures à n'importe quelle cible.",
+       "act": {
+        "label": "{1}, {T}, sacrifier Ninja's Kunai : 3 blessures à n'importe quelle cible.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 3,
+          "to": "target"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "mana": "{1}",
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "sac",
+          "n": 1,
+          "filter": {
+           "name": "Ninja's Kunai",
+           "attachedToF": {
+            "self": 1
+           }
+          }
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "Les blessures doivent avoir Ninja's Kunai (sacrifié) pour source ; le moteur les attribue à la créature équipée."
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "name": "Quilled Sliver",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "All Slivers have \"{T}: This permanent deals 1 damage to target attacking or blocking creature.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{T}: This permanent deals 1 damage to target attacking or blocking creature.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: This permanent deals 1 damage to target attacking or blocking creature.",
+       "act": {
+        "label": "{T}: This permanent deals 1 damage to target attacking or blocking creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "target": {
+         "any": [
+          {
+           "types": [
+            "Creature"
+           ],
+           "attacking": 1
+          },
+          {
+           "types": [
+            "Creature"
+           ],
+           "blocking": 1
+          }
+         ]
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,244 @@
+{
+ "name": "Arlinn Kord",
+ "cost": "{2}{R}{G}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Planeswalker"
+ ],
+ "sub": [
+  "Arlinn"
+ ],
+ "colors": [
+  "R",
+  "G"
+ ],
+ "loyalty": 3,
+ "oracle": "[+1]: Until end of turn, up to one target creature gets +2/+2 and gains vigilance and haste.\n[0]: Create a 2/2 green Wolf creature token. Transform Arlinn Kord.",
+ "activations": [
+  {
+   "label": "+1 : Until end of turn, up to one target creature gets +2/+2 and gains vigi",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 2,
+     "t": 2
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Vigilance"
+     }
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Haste"
+     }
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "minTargets": 0,
+   "loyalty": 1
+  },
+  {
+   "label": "0 : Create a 2/2 green Wolf creature token. Transform Arlinn Kord.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:g_2_2_wolf",
+     "n": 1
+    },
+    {
+     "do": "transform",
+     "to": "self"
+    }
+   ],
+   "loyalty": 0
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "AddCounter 1 LOYALTY: Until end of turn, up to one target creature gets +2/+2 and gains vigilance and haste."
+  },
+  {
+   "kind": "activated",
+   "text": "AddCounter 0 LOYALTY: Create a 2/2 green Wolf creature token. Transform Arlinn Kord."
+  }
+ ],
+ "back": {
+  "name": "Arlinn, Embraced by the Moon",
+  "mv": 0,
+  "super": [
+   "Legendary"
+  ],
+  "types": [
+   "Planeswalker"
+  ],
+  "sub": [
+   "Arlinn"
+  ],
+  "colors": [
+   "R",
+   "G"
+  ],
+  "loyalty": 0,
+  "activations": [
+   {
+    "label": "+1 : Creatures you control get +1/+1 and gain trample until end of turn.",
+    "duration": "eot",
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Trample"
+      }
+     }
+    ],
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    },
+    "loyalty": 1
+   },
+   {
+    "label": "-1 : Arlinn, Embraced by the Moon deals 3 damage to any target. Transform Arlinn, Embraced by the Moon.",
+    "duration": "eot",
+    "parts": [],
+    "actions": [
+     {
+      "do": "damage",
+      "n": 3,
+      "to": "target"
+     },
+     {
+      "do": "transform",
+      "to": "self"
+     }
+    ],
+    "target": {
+     "anyTypes": [
+      "Creature",
+      "Planeswalker",
+      "Battle"
+     ],
+     "players": 1
+    },
+    "loyalty": -1
+   },
+   {
+    "label": "-6 : You get an emblem with \"Creatures you control have haste and '{T}: Thi",
+    "duration": "eot",
+    "parts": [],
+    "actions": [
+     {
+      "do": "effect",
+      "name": "Emblem — Arlinn, Embraced by the Moon",
+      "duration": "perm",
+      "statics": [
+       {
+        "kind": "static",
+        "text": "Creatures you control have haste and \"{T}: This creature deals damage equal to its power to any target.\"",
+        "effect": {
+         "affects": {
+          "all": 1,
+          "types": [
+           "Creature"
+          ],
+          "controller": "you"
+         },
+         "parts": [
+          {
+           "layer": "6",
+           "op": "addAbility",
+           "ability": {
+            "kind": "keyword",
+            "name": "Haste"
+           }
+          },
+          {
+           "layer": "6",
+           "op": "addAbility",
+           "ability": {
+            "kind": "activated",
+            "text": "{T}: This creature deals damage equal to its power to any target.",
+            "act": {
+             "label": "{T}: This creature deals damage equal to its power to any target.",
+             "duration": "eot",
+             "parts": [],
+             "actions": [
+              {
+               "do": "damage",
+               "n": {
+                "powerOf": "self"
+               },
+               "to": "target"
+              }
+             ],
+             "target": {
+              "anyTypes": [
+               "Creature",
+               "Planeswalker",
+               "Battle"
+              ],
+              "players": 1
+             },
+             "tap": 1
+            }
+           }
+          }
+         ]
+        }
+       }
+      ],
+      "triggers": [],
+      "reps": []
+     }
+    ],
+    "loyalty": -6
+   }
+  ],
+  "abilities": [
+   {
+    "kind": "activated",
+    "text": "AddCounter 1 LOYALTY: Creatures you control get +1/+1 and gain trample until end of turn."
+   },
+   {
+    "kind": "activated",
+    "text": "SubCounter 1 LOYALTY: Arlinn, Embraced by the Moon deals 3 damage to any target. Transform Arlinn, Embraced by the Moon."
+   },
+   {
+    "kind": "activated",
+    "text": "SubCounter 6 LOYALTY: You get an emblem with \"Creatures you control have haste and '{T}: This creature deals damage equal to its power to any target.'\""
+   }
+  ]
+ },
+ "altMode": "DoubleFaced",
+ "cov": "full"
+}

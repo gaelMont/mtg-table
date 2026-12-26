@@ -1,0 +1,63 @@
+{
+ "name": "Shameless Charlatan",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Background"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Commander creatures you own have \"{2}{U}: This creature becomes a copy of another target creature.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Commander creatures you own have \"{2}{U}: This creature becomes a copy of another target creature.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "commander": 1,
+     "owner": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{U}: This creature becomes a copy of another target creature.",
+       "act": {
+        "label": "{2}{U}: This creature becomes a copy of another target creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "clone",
+          "from": "target"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ],
+         "other": 1
+        },
+        "mana": "{2}{U}"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

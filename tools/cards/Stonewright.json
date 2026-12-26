@@ -1,0 +1,61 @@
+{
+ "name": "Stonewright",
+ "cost": "{R}",
+ "mv": 1,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Shaman"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Soulbond (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.)\nAs long as Stonewright is paired with another creature, each of those creatures has \"{R}: This creature gets +1/+0 until end of turn.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Soulbond"
+  },
+  {
+   "kind": "static",
+   "text": "As long as Stonewright is paired with another creature, each of those creatures have \"{R}: This creature gets +1/+0 until end of turn.\"",
+   "effect": {
+    "affects": {
+     "pairedPair": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{R}: this permanent gets +1/+0 until end of turn.",
+       "act": {
+        "label": "{R}: this permanent gets +1/+0 until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 1,
+          "t": 0
+         }
+        ],
+        "actions": [],
+        "affects": {
+         "self": 1
+        },
+        "mana": "{R}"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

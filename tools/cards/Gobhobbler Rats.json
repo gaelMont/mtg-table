@@ -1,0 +1,61 @@
+{
+ "name": "Gobhobbler Rats",
+ "cost": "{B}{R}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Rat"
+ ],
+ "colors": [
+  "B",
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Hellbent — As long as you have no cards in hand, Gobhobbler Rats gets +1/+0 and has \"{B}: Regenerate Gobhobbler Rats.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Hellbent — As long as you have no cards in hand, Gobhobbler Rats gets +1/+0 and has \"{B}: Regenerate Gobhobbler Rats.\"",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{B}: Regenerate this permanent.",
+       "act": {
+        "label": "{B}: Regenerate this permanent.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "regenerate",
+          "to": "self"
+         }
+        ],
+        "mana": "{B}"
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 0
+     }
+    ],
+    "condition": {
+     "hellbent": 1
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

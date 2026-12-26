@@ -1,0 +1,104 @@
+{
+ "name": "Rowan's Talent",
+ "cost": "{2}{R}{R}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Enchant planeswalker\nEnchanted planeswalker has \"[+1]: Up to one target creature gets +2/+0 and gains first strike and trample until end of turn.\"\nWhenever you activate a loyalty ability of enchanted planeswalker, copy that ability. You may choose new targets for the copy.",
+ "enchant": {
+  "types": [
+   "Planeswalker"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Planeswalker"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted planeswalker has \"[+1]: Up to one target creature gets +2/+0 and gains first strike and trample until end of turn.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "+1 : Up to one target creature gets +2/+0 and gains first strike and trample until end of turn.",
+       "act": {
+        "label": "+1 : Up to one target creature gets +2/+0 and gains first strike and trample until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 2,
+          "t": 0
+         },
+         {
+          "layer": "6",
+          "op": "addAbility",
+          "ability": {
+           "kind": "keyword",
+           "name": "First strike"
+          }
+         },
+         {
+          "layer": "6",
+          "op": "addAbility",
+          "ability": {
+           "kind": "keyword",
+           "name": "Trample"
+          }
+         }
+        ],
+        "actions": [],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "minTargets": 0,
+        "loyalty": 1
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you activate a loyalty ability of enchanted planeswalker, copy that ability. You may choose new targets for the copy.",
+   "on": {
+    "event": "activated",
+    "player": "you",
+    "loyalty": 1,
+    "who": {
+     "types": [
+      "Planeswalker"
+     ],
+     "attachedToSrc": 1
+    }
+   },
+   "do": [
+    {
+     "do": "copySpell",
+     "to": "eventSpell",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,75 @@
+{
+ "name": "Clan Crafter",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Background"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Commander creatures you own have \"{2}, Sacrifice an artifact: Put a +1/+1 counter on this creature and draw a card.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Commander creatures you own have \"{2}, Sacrifice an artifact: Put a +1/+1 counter on this creature and draw a card.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "commander": 1,
+     "owner": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}, sacrifier 1 artefact(s): Put a +1/+1 counter on this creature and draw a card.",
+       "act": {
+        "label": "{2}, sacrifier 1 artefact(s): Put a +1/+1 counter on this creature and draw a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "counters",
+          "kind": "+1/+1",
+          "n": 1,
+          "to": "self"
+         },
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "mana": "{2}",
+        "extra": [
+         {
+          "kind": "sac",
+          "n": 1,
+          "filter": {
+           "types": [
+            "Artifact"
+           ]
+          }
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,59 @@
+{
+ "name": "Crypt Sliver",
+ "cost": "{1}{B}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "All Slivers have \"{T}: Regenerate target Sliver.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{T}, Regenerate target Sliver.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Regenerate a target Sliver.",
+       "act": {
+        "label": "{T}: Regenerate a target Sliver.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "regenerate",
+          "to": "target"
+         }
+        ],
+        "target": {
+         "subtypes": [
+          "Sliver"
+         ]
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

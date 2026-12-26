@@ -1,0 +1,89 @@
+{
+ "name": "Hankyu",
+ "cost": "{1}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature has \"{T}: Put an aim counter on Hankyu\" and \"{T}, Remove all aim counters from Hankyu: This creature deals damage to any target equal to the number of aim counters removed this way.\"\nEquip {4} ({4}: Attach to target creature you control. Equip only as a sorcery.)",
+ "activations": [
+  {
+   "label": "Équiper {4} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{4}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {4}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has \"{T}: Put an aim counter on Hankyu\" and \"{T}, Remove all aim counters from Hankyu: This creature deals damage to any target equal to the number of aim counters removed this way.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T} : Put an aim counter on Hankyu.",
+       "act": {
+        "label": "{T} : Put an aim counter on Hankyu.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "counters",
+          "kind": "aim",
+          "n": 1,
+          "to": "affected",
+          "affects": {
+           "name": "Hankyu",
+           "attachedToF": {
+            "self": 1
+           }
+          }
+         }
+        ],
+        "tap": 1
+       }
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T} SubCounter<All/AIM/OriginalHost/Hankyu>: ~ deals damage to any target equal to the number of aim counters removed this way."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "Capacité « retirer tous les marqueurs aim de Hankyu : autant de blessures » : coût absent du moteur (retirer tous les marqueurs d'un autre permanent, X = nombre retiré)."
+ ]
+}

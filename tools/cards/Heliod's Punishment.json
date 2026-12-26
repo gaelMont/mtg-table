@@ -1,0 +1,121 @@
+{
+ "name": "Heliod's Punishment",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant creature\nHeliod's Punishment enters with four task counters on it.\nEnchanted creature can't attack or block. It loses all abilities and has \"{T}: Remove a task counter from Heliod's Punishment. Then if it has no task counters on it, destroy Heliod's Punishment.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "etbCounters": {
+  "task": 4
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "other",
+   "text": "Arrive avec des marqueurs (TASK:4)"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature can't attack or block.",
+   "rule": {
+    "type": "cantAttackBlock",
+    "affects": {
+     "attached": 1
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "It loses all abilities and has \"{T}: Remove a task counter from Heliod's Punishment. Then if it has no task counters on it, destroy Heliod's Punishment.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "removeAllAbilities"
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Remove a task counter from ORIGINALHOST. Then if it has no task counters on it, destroy ORIGINALHOST.",
+       "act": {
+        "label": "{T}: Remove a task counter from ORIGINALHOST. Then if it has no task counters on it, destroy ORIGINALHOST.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "removeCounters",
+          "to": "affected",
+          "affects": {
+           "name": "Heliod's Punishment",
+           "attachedToF": {
+            "self": 1
+           }
+          },
+          "ctype": "task",
+          "n": 1
+         },
+         {
+          "do": "if",
+          "cond": {
+           "cmp": [
+            {
+             "count": {
+              "name": "Heliod's Punishment",
+              "attachedToF": {
+               "self": 1
+              },
+              "counters": {
+               "kind": "task",
+               "op": "GE",
+               "n": 1
+              }
+             }
+            },
+            "EQ",
+            0
+           ]
+          },
+          "then": [
+           {
+            "do": "destroy",
+            "to": "affected",
+            "affects": {
+             "name": "Heliod's Punishment",
+             "attachedToF": {
+              "self": 1
+             }
+            }
+           }
+          ]
+         }
+        ],
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,114 @@
+{
+ "name": "Swashbuckler's Whip",
+ "cost": "{1}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature has reach, \"{2}, {T}: Tap target artifact or creature,\" and \"{8}, {T}: Discover 10.\" (Exile cards from the top of your library until you exile a nonland card with mana value 10 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)\nEquip {1}",
+ "activations": [
+  {
+   "label": "Équiper {1} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{1}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {1}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has reach, \"{2}, {T}: Tap target artifact or creature,\" and \"{8}, {T}: Discover 10.\" (Exile cards from the top of your library until you exile a nonland card with mana value 10 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Reach"
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{T}: Tap target artifact or creature.",
+       "act": {
+        "label": "{2}{T}: Tap target artifact or creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "tap",
+          "to": "target"
+         }
+        ],
+        "target": {
+         "any": [
+          {
+           "types": [
+            "Artifact"
+           ]
+          },
+          {
+           "types": [
+            "Creature"
+           ]
+          }
+         ]
+        },
+        "mana": "{2}",
+        "tap": 1
+       }
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{8}{T}: Discover 10.",
+       "act": {
+        "label": "{8}{T}: Discover 10.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "discover",
+          "n": 10
+         }
+        ],
+        "mana": "{8}",
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

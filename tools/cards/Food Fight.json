@@ -1,0 +1,70 @@
+{
+ "name": "Food Fight",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Artifacts you control have \"{2}, Sacrifice this artifact: It deals damage to any target equal to 1 plus the number of permanents named Food Fight you control.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Artifacts you control have \"{2}, Sacrifice this artifact: It deals damage to any target equal to 1 plus the number of permanents named Food Fight you control.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Artifact"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}, sacrifier this permanent: It deals damage to any target equal to 1 plus the number of permanents named Food Fight you control.",
+       "act": {
+        "label": "{2}, sacrifier this permanent: It deals damage to any target equal to 1 plus the number of permanents named Food Fight you control.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": {
+           "sum": [
+            1,
+            {
+             "count": {
+              "name": "Food Fight",
+              "controller": "you"
+             }
+            }
+           ]
+          },
+          "to": "target"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "mana": "{2}",
+        "sacSelf": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

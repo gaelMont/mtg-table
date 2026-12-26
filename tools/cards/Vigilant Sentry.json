@@ -1,0 +1,79 @@
+{
+ "name": "Vigilant Sentry",
+ "cost": "{1}{W}{W}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Nomad"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Threshold — As long as there are seven or more cards in your graveyard, Vigilant Sentry gets +1/+1 and has \"{T}: Target attacking or blocking creature gets +3/+3 until end of turn.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Threshold — As long as there are seven or more cards in your graveyard, Vigilant Sentry gets +1/+1 and has \"{T}: Target attacking or blocking creature gets +3/+3 until end of turn.\"",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Target attacking or blocking creature gets +3/+3 until end of turn.",
+       "act": {
+        "label": "{T}: Target attacking or blocking creature gets +3/+3 until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 3,
+          "t": 3
+         }
+        ],
+        "actions": [],
+        "target": {
+         "any": [
+          {
+           "types": [
+            "Creature"
+           ],
+           "attacking": 1
+          },
+          {
+           "types": [
+            "Creature"
+           ],
+           "blocking": 1
+          }
+         ]
+        },
+        "tap": 1
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     }
+    ],
+    "condition": {
+     "threshold": 1
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

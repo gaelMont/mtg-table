@@ -1,0 +1,100 @@
+{
+ "name": "Sliv-Mizzet, Hivemind",
+ "cost": "{2}{U}{U}{R}{R}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dragon",
+  "Sliver"
+ ],
+ "colors": [
+  "U",
+  "R"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Slivers you control have flying and \"Whenever you draw a card, this creature deals 1 damage to any target\" and \"{T}: Draw a card.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Slivers you control have flying and \"Whenever you draw a card, this creature deals 1 damage to any target\" and \"{T}: Draw a card.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ],
+     "controller": "you",
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Flying"
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Draw a card.",
+       "act": {
+        "label": "{T}: Draw a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "tap": 1
+       }
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "triggered",
+       "text": "Whenever you draw a card, ~ deals 1 damage to any target.",
+       "on": {
+        "event": "draw",
+        "who": "you"
+       },
+       "do": [
+        {
+         "do": "damage",
+         "n": 1,
+         "to": "target"
+        }
+       ],
+       "target": {
+        "anyTypes": [
+         "Creature",
+         "Planeswalker",
+         "Battle"
+        ],
+        "players": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

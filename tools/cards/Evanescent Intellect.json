@@ -1,0 +1,63 @@
+{
+ "name": "Evanescent Intellect",
+ "cost": "{U}",
+ "mv": 1,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has \"{1}{U}, {T}: Target player mills three cards.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{1}{U}, {T}: Target player mills three cards.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}{U}{T}: Target player mills three cards.",
+       "act": {
+        "label": "{1}{U}{T}: Target player mills three cards.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "mill",
+          "who": "target",
+          "n": 3
+         }
+        ],
+        "target": {
+         "players": 1
+        },
+        "mana": "{1}{U}",
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

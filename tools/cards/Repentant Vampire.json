@@ -1,0 +1,94 @@
+{
+ "name": "Repentant Vampire",
+ "cost": "{3}{B}{B}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Vampire"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Flying\nWhenever a creature dealt damage by Repentant Vampire this turn dies, put a +1/+1 counter on Repentant Vampire.\nThreshold — As long as there are seven or more cards in your graveyard, Repentant Vampire is white and has \"{T}: Destroy target black creature.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "static",
+   "text": "Threshold — As long as there are seven or more cards in your graveyard, Repentant Vampire is white and has \"{T}: Destroy target black creature.\"",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "5",
+      "op": "setColors",
+      "colors": [
+       "W"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Destroy target black creature.",
+       "act": {
+        "label": "{T}: Destroy target black creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "destroy",
+          "to": "target"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ],
+         "colors": [
+          "B"
+         ]
+        },
+        "tap": 1
+       }
+      }
+     }
+    ],
+    "condition": {
+     "threshold": 1
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature dealt damage by Repentant Vampire this turn dies, put a +1/+1 counter on Repentant Vampire.",
+   "on": {
+    "event": "dies",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "damagedBySrc": "self"
+    }
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

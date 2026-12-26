@@ -1,0 +1,76 @@
+{
+ "name": "Way of the Deathbringer",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "When Way of the Deathbringer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[-1]: Surveil 1\" and \"[-3]: Draw a card.\")\nPlaneswalkers you control have \"[-2]: You may sacrifice a creature. If you do, create a 4/4 green Beast creature token with trample.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Planeswalkers you control have \"[-2]: You may sacrifice a creature. If you do, create a 4/4 green Beast creature token with trample.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Planeswalker"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "-2 : You may sacrifice a creature. If you do, create a 4/4 green Beast creature token with trample.",
+       "act": {
+        "label": "-2 : You may sacrifice a creature. If you do, create a 4/4 green Beast creature token with trample.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "unlessPay",
+          "payer": "you",
+          "cost": "Sac<1/Creature>",
+          "then": [
+           {
+            "do": "token",
+            "name": "tk:g_4_4_beast_trample",
+            "n": 1
+           }
+          ],
+          "switched": 1
+         }
+        ],
+        "loyalty": -2
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When Way of the Deathbringer enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[-1]: Surveil 1\" and \"[-3]: Draw a card.\")",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "empower",
+     "n": 5
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

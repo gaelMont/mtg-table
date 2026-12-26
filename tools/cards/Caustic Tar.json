@@ -1,0 +1,67 @@
+{
+ "name": "Caustic Tar",
+ "cost": "{4}{B}{B}",
+ "mv": 6,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Enchant land\nEnchanted land has \"{T}: Target player loses 3 life.\"",
+ "enchant": {
+  "types": [
+   "Land"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Land"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted land has \"{T}: Target player loses 3 life.\"",
+   "effect": {
+    "affects": {
+     "attached": 1,
+     "attF": {
+      "types": [
+       "Land"
+      ]
+     }
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Target player loses 3 life.",
+       "act": {
+        "label": "{T}: Target player loses 3 life.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "loseLife",
+          "who": "target",
+          "n": 3
+         }
+        ],
+        "target": {
+         "players": 1
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

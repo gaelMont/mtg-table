@@ -1,0 +1,79 @@
+{
+ "name": "Sporoloth Ancient",
+ "cost": "{3}{G}{G}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Fungus"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "At the beginning of your upkeep, put a spore counter on Sporoloth Ancient.\nCreatures you control have \"Remove two spore counters from this creature: Create a 1/1 green Saproling creature token.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Creatures you control have \"Remove two spore counters from this creature: Create a 1/1 green Saproling creature token.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "Retirer deux marqueurs spore : créer un jeton Saprobionte 1/1 verte.",
+       "act": {
+        "label": "Retirer deux marqueurs spore : créer un jeton Saprobionte 1/1 verte.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "token",
+          "name": "tk:g_1_1_saproling",
+          "n": 1
+         }
+        ],
+        "extra": [
+         {
+          "kind": "removeCounter",
+          "n": 2,
+          "ctype": "spore"
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your upkeep, put a spore counter on Sporoloth Ancient.",
+   "on": {
+    "event": "step",
+    "step": "upkeep",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "spore",
+     "n": 1,
+     "to": "self"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

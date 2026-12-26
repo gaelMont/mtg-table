@@ -1,0 +1,128 @@
+{
+ "name": "Fishing Pole",
+ "cost": "{1}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature has \"{1}, {T}, Tap Fishing Pole: Put a bait counter on Fishing Pole.\"\nWhenever equipped creature becomes untapped, remove a bait counter from this Equipment. If you do, create a 1/1 blue Fish creature token.\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+ "activations": [
+  {
+   "label": "Équiper {2} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{2}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {2}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has \"{1}, {T}, Tap Fishing Pole: Put a bait counter on Fishing Pole.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}, {T}, engager Fishing Pole : Put a bait counter on Fishing Pole.",
+       "act": {
+        "label": "{1}, {T}, engager Fishing Pole : Put a bait counter on Fishing Pole.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "counters",
+          "kind": "bait",
+          "n": 1,
+          "to": "affected",
+          "affects": {
+           "name": "Fishing Pole",
+           "attachedToF": {
+            "self": 1
+           }
+          }
+         }
+        ],
+        "mana": "{1}",
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "tapOther",
+          "n": 1,
+          "filter": {
+           "name": "Fishing Pole",
+           "attachedToF": {
+            "self": 1
+           }
+          }
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever equipped creature becomes untapped, remove a bait counter from this Equipment. If you do, create a 1/1 blue Fish creature token.",
+   "on": {
+    "event": "untapped",
+    "who": {
+     "attachedToSrc": 1
+    }
+   },
+   "do": [
+    {
+     "do": "removeCounters",
+     "to": "self",
+     "ctype": "bait",
+     "n": 1
+    },
+    {
+     "do": "if",
+     "cond": {
+      "cmp": [
+       {
+        "remCount": 1
+       },
+       "GE",
+       1
+      ]
+     },
+     "then": [
+      {
+       "do": "token",
+       "name": "tk:u_1_1_fish",
+       "n": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

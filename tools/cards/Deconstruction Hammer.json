@@ -1,0 +1,106 @@
+{
+ "name": "Deconstruction Hammer",
+ "cost": "{W}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Equipped creature gets +1/+1 and has \"{3}, {T}, Sacrifice Deconstruction Hammer: Destroy target artifact or enchantment.\"\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+ "activations": [
+  {
+   "label": "Équiper {1} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{1}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {1}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature gets +1/+1 and has \"{3}, {T}, Sacrifice Deconstruction Hammer: Destroy target artifact or enchantment.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{3}, {T}, sacrifier Deconstruction Hammer : Destroy target artifact or enchantment.",
+       "act": {
+        "label": "{3}, {T}, sacrifier Deconstruction Hammer : Destroy target artifact or enchantment.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "destroy",
+          "to": "target"
+         }
+        ],
+        "target": {
+         "any": [
+          {
+           "types": [
+            "Artifact"
+           ]
+          },
+          {
+           "types": [
+            "Enchantment"
+           ]
+          }
+         ]
+        },
+        "mana": "{3}",
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "sac",
+          "n": 1,
+          "filter": {
+           "name": "Deconstruction Hammer",
+           "attachedToF": {
+            "self": 1
+           }
+          }
+         }
+        ]
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

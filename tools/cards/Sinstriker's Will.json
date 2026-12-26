@@ -1,0 +1,77 @@
+{
+ "name": "Sinstriker's Will",
+ "cost": "{3}{W}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has \"{T}: This creature deals damage equal to its power to target attacking or blocking creature.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{T}: This creature deals damage equal to its power to target attacking or blocking creature.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: This creature deals damage equal to its power to target attacking or blocking creature.",
+       "act": {
+        "label": "{T}: This creature deals damage equal to its power to target attacking or blocking creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": {
+           "powerOf": "self"
+          },
+          "to": "target"
+         }
+        ],
+        "target": {
+         "any": [
+          {
+           "types": [
+            "Creature"
+           ],
+           "attacking": 1
+          },
+          {
+           "types": [
+            "Creature"
+           ],
+           "blocking": 1
+          }
+         ]
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

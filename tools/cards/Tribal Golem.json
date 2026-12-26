@@ -1,0 +1,180 @@
+{
+ "name": "Tribal Golem",
+ "cost": "{6}",
+ "mv": 6,
+ "types": [
+  "Artifact",
+  "Creature"
+ ],
+ "sub": [
+  "Golem"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Tribal Golem has trample as long as you control a Beast, haste as long as you control a Goblin, first strike as long as you control a Soldier, flying as long as you control a Wizard, and \"{B}: Regenerate Tribal Golem\" as long as you control a Zombie.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Tribal Golem has trample as long as you control a Beast,",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Trample"
+      }
+     }
+    ],
+    "condition": {
+     "count": {
+      "of": {
+       "subtypes": [
+        "Beast"
+       ],
+       "controller": "you"
+      },
+      "min": 1
+     }
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Tribal Golem has haste as long as you control a Goblin,",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Haste"
+      }
+     }
+    ],
+    "condition": {
+     "count": {
+      "of": {
+       "subtypes": [
+        "Goblin"
+       ],
+       "controller": "you"
+      },
+      "min": 1
+     }
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Tribal Golem has first strike as long as you control a Soldier,",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "First strike"
+      }
+     }
+    ],
+    "condition": {
+     "count": {
+      "of": {
+       "subtypes": [
+        "Soldier"
+       ],
+       "controller": "you"
+      },
+      "min": 1
+     }
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Tribal Golem has flying as long as you control a Wizard,",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Flying"
+      }
+     }
+    ],
+    "condition": {
+     "count": {
+      "of": {
+       "subtypes": [
+        "Wizard"
+       ],
+       "controller": "you"
+      },
+      "min": 1
+     }
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Tribal Golem has \"{B}: Regenerate Tribal Golem\" as long as you control a Zombie.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{B}: Regenerate this permanent.",
+       "act": {
+        "label": "{B}: Regenerate this permanent.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "regenerate",
+          "to": "self"
+         }
+        ],
+        "mana": "{B}"
+       }
+      }
+     }
+    ],
+    "condition": {
+     "count": {
+      "of": {
+       "subtypes": [
+        "Zombie"
+       ],
+       "controller": "you"
+      },
+      "min": 1
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

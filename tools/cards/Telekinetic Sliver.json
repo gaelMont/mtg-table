@@ -1,0 +1,55 @@
+{
+ "name": "Telekinetic Sliver",
+ "cost": "{2}{U}{U}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "All Slivers have \"{T}: Tap target permanent.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{T}: Tap target permanent.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Tap target permanent.",
+       "act": {
+        "label": "{T}: Tap target permanent.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "tap",
+          "to": "target"
+         }
+        ],
+        "target": {},
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

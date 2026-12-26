@@ -1,0 +1,101 @@
+{
+ "name": "In Too Deep",
+ "cost": "{U}{U}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Split second (As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)\nEnchant creature, planeswalker, or Clue\nEnchanted permanent is a colorless Clue artifact with \"{2}, Sacrifice this artifact: Draw a card\" and loses all other abilities. (It's no longer a creature or planeswalker.)",
+ "enchant": {
+  "any": [
+   {
+    "types": [
+     "Creature"
+    ]
+   },
+   {
+    "types": [
+     "Planeswalker"
+    ]
+   },
+   {
+    "subtypes": [
+     "Clue"
+    ]
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Split second"
+  },
+  {
+   "kind": "other",
+   "text": "Enchant creature, planeswalker, or Clue"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted permanent is a colorless Clue artifact with \"{2}, Sacrifice this artifact: Draw a card\" and loses all other abilities. (It's no longer a creature or planeswalker.)",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "4",
+      "op": "setTypes",
+      "types": [
+       "Artifact"
+      ]
+     },
+     {
+      "layer": "4",
+      "op": "addSubtypes",
+      "subtypes": [
+       "Clue"
+      ]
+     },
+     {
+      "layer": "5",
+      "op": "setColors",
+      "colors": []
+     },
+     {
+      "layer": "6",
+      "op": "removeAllAbilities"
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}, sacrifier this permanent: Draw a card.",
+       "act": {
+        "label": "{2}, sacrifier this permanent: Draw a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "mana": "{2}",
+        "sacSelf": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

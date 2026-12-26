@@ -1,0 +1,70 @@
+{
+ "name": "Frondland Felidar",
+ "cost": "{2}{G}{W}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Cat",
+  "Beast"
+ ],
+ "colors": [
+  "W",
+  "G"
+ ],
+ "p": 3,
+ "t": 5,
+ "oracle": "Vigilance\nCreatures you control with vigilance have \"{1}, {T}: Tap target creature.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "static",
+   "text": "Creatures you control with vigilance have \"{1}, {T}: Tap target creature.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "controller": "you",
+     "withKw": [
+      "Vigilance"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}{T}: Tap target creature.",
+       "act": {
+        "label": "{1}{T}: Tap target creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "tap",
+          "to": "target"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "mana": "{1}",
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

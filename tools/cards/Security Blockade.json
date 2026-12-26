@@ -1,0 +1,79 @@
+{
+ "name": "Security Blockade",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant land\nWhen Security Blockade enters, create a 2/2 white Knight creature token with vigilance.\nEnchanted land has \"{T}: Prevent the next 1 damage that would be dealt to you this turn.\"",
+ "enchant": {
+  "types": [
+   "Land"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Land"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted land has \"{T}: Prevent the next 1 damage that would be dealt to you this turn.\"",
+   "effect": {
+    "affects": {
+     "attached": 1,
+     "attF": {
+      "types": [
+       "Land"
+      ]
+     }
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Prevent the next 1 damage that would be dealt to you this turn.",
+       "act": {
+        "label": "{T}: Prevent the next 1 damage that would be dealt to you this turn.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "shield",
+          "n": 1,
+          "to": "you"
+         }
+        ],
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When Security Blockade enters, create a 2/2 white Knight creature token with vigilance.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:w_2_2_knight_vigilance",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
