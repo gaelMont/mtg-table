@@ -1,4 +1,4 @@
-pile : Xanathar, Guild Kingpin : déclenchement thisAb,remembered,effSrc,uid,kind,name,text,card,controller,src,srcUid,perm,fromPend,units,params,ev,may,ifCond
+pile : Xanathar, Guild Kingpin : déclenchement thisAb,remembered,effSrc,uid,kind,name,text,card,controller,src,srcUid,perm,fromPend,units,params,ev,may,ifCond,srcWasUntapped
 effets : Xanathar, Guild Kingpin ["P:p2"] p1
 dessus : Forest : p1 {"why":"Xanathar, Guild Kingpin (jusqu'à la fin du tour, zone de Adversaire)","foreign":1,"anyMana":1} ; p2 null ; lanceur p1
 jouer le terrain :

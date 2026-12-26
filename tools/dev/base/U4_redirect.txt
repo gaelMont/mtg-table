@@ -1,0 +1,5 @@
+Rest in Peace buyback h choix h,g | main 1 exil 0 rebond 0 cim 0
+Rest in Peace buyback g choix h,g | main 0 exil 1 rebond 0 cim 0
+Leyline of the Void rebound r choix r,g | main 0 exil 1 rebond 1 cim 0
+Leyline of the Void rebound g choix r,g | main 0 exil 1 rebond 0 cim 0
+Rest in Peace seul  choix aucun | main 0 exil 1 rebond 0 cim 0

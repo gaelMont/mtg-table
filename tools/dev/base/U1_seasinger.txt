@@ -1,0 +1,6 @@
+sans île adverse, ciblable false
+avec île adverse, ciblable true
+résolue : contrôleur p1
+Seasinger dégagée : contrôleur p2
+dégagée puis réengagée avant résolution : contrôleur p2
+île perdue avant résolution : contrôleur p2

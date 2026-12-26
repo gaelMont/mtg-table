@@ -1,0 +1,17 @@
+Scaleguard sans Dragon {}
+Scaleguard Dragon contrôlé {"+1/+1":1}
+Scaleguard Dragon en main révélé {"+1/+1":1}
+Berserker renommée false PV p2 20
+Berserker renommée true PV p2 18
+Sarkhan sans Dragon, Trésors 0
+Sarkhan Dragon en main, Trésors 1
+après Dragon 3/3 Human,Druid,Dragon Flying
+Spy VM 4 PV 20 main 0
+Spy VM 6 PV 18 main 1
+Saruman cimetière p2 Time Warp exil p2 Divination
+boucle {"k":"freeHand","l":["Divination"]}
+copie sur la pile Hill Giant,Saruman of Many Colors : déclenchement,Divination
+Adversaire lance Shock en ciblant Saruman of Many Colors. // Toi met sur la pile : Saruman of Many Colors (« Garde (Discard<1/Enchantment;Instant;Sorcery/enchantment, instant or sorcery card>) : contrer Shock sauf si Adversaire paie (Discard<1/Enchantment;Instant;Sorcery/enchantme // Saruman of Many Colors : déclenchement se résout. Shock est contré (701.6a) et va au cimetière. La capacité cesse d'exister (608.2n).
+Garde payée 0 : main p2 Divination gy p2 Shock blessures 0
+Adversaire lance Shock en ciblant Saruman of Many Colors. // Toi met sur la pile : Saruman of Many Colors (« Garde (Discard<1/Enchantment;Instant;Sorcery/enchantment, instant or sorcery card>) : contrer Shock sauf si Adversaire paie (Discard<1/Enchantment;Instant;Sorcery/enchantme // Shock se résout. Shock inflige 2 à Saruman of Many Colors. Le sort va au cimetière (608.2n).
+Garde payée 1 : main p2  gy p2 Divination,Shock blessures 2

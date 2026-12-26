@@ -1,0 +1,7 @@
+manifeste : Akroma, Angel of Fury 2/2 mue {3}{R}{R}{R} mana {5}{R}{R}{R} ; main 0
+retournement par coût de mana : Akroma, Angel of Fury cachée false
+PV 15/4 Scourge 5/5 15/4
+toile Scarlet Spider, Ben Reilly 5 ; main Serra Angel
+normal Scarlet Spider, Ben Reilly {}
+pile [["Lightning Bolt",["Scalelord Reckoner"]],["Scalelord Reckoner : déclenchement",["Serra Angel"]]]
+après p1:Grizzly Bears, p1:Scalelord Reckoner, p2:Forest, p3:Hill Giant
