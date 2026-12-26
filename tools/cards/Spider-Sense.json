@@ -1,0 +1,76 @@
+{
+ "name": "Spider-Sense",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Web-slinging {U} (You may cast this spell for {U} if you also return a tapped creature you control to its owner's hand.)\nCounter target instant spell, sorcery spell, or triggered ability.",
+ "ways": [
+  {
+   "k": "webslinging",
+   "label": "Toile {U} : en renvoyant en main une créature engagée que tu contrôles (702.188a)",
+   "mana": "{U}",
+   "extra": [
+    {
+     "kind": "bounce",
+     "n": 1,
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "tapped": true
+     }
+    }
+   ]
+  }
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "counterTarget"
+   }
+  ],
+  "target": {
+   "stack": 1,
+   "kinds": [
+    "spell",
+    "trigger"
+   ],
+   "filter": {
+    "any": [
+     {
+      "types": [
+       "Instant"
+      ]
+     },
+     {
+      "types": [
+       "Sorcery"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Web-slinging {U}"
+  },
+  {
+   "kind": "other",
+   "text": "Counter target instant spell, sorcery spell, or triggered ability."
+  },
+  {
+   "kind": "other",
+   "text": "Toile (702.188a)"
+  }
+ ],
+ "cov": "full"
+}
