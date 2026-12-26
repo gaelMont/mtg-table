@@ -1,0 +1,5 @@
+Sol Ring -> Mox Ruby non payé : {"bf":["Mox Ruby"],"gy":["Sol Ring","Transmute Artifact"],"lib":0}
+Sol Ring -> Gilded Lotus payé : {"bf":["Gilded Lotus"],"gy":["Sol Ring","Transmute Artifact"],"lib":0}
+Sol Ring -> Gilded Lotus non payé : {"bf":[],"gy":["Gilded Lotus","Sol Ring","Transmute Artifact"],"lib":0}
+Sol Ring -> Gilded Lotus payé : {"bf":[],"gy":["Gilded Lotus","Sol Ring","Transmute Artifact"],"lib":0}
+rien -> Mox Ruby non payé : {"bf":[],"gy":["Transmute Artifact"],"lib":1}

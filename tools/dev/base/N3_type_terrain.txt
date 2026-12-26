@@ -1,0 +1,3 @@
+question Traveler's Cloak arrive : choisis un type de terrain (614.12, 205.3i) 17 types
+choix Désert ["Grizzly Bears a Landwalk:Desert et le joueur défenseur contrôle un terrain correspondant (Desert) : elle ne peut pas être bloquée (702.14c)."]
+choix Portail []

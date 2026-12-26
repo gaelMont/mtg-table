@@ -1,0 +1,3 @@
+deux noms false Sacrifier 3 de noms différents : seulement 2 nom(s) disponible(s), coût impayable (201.2b, 118.3)
+noms en double false les permanents sacrifiés doivent avoir des noms différents (201.2b)
+trois noms true Sacrifier Artifact de noms différents : 3 (3/3 choisis)

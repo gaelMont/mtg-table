@@ -1,0 +1,3 @@
+bloqueur : 2/5 dégagée
+bloquée : 2/2 engagée bloquée au dégagement ; non bloquée : 2/2 engagée
+au tour suivant, déclenchées : 0 ; différées restantes : 0

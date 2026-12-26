@@ -1,0 +1,2 @@
+en attente 1
+PV p1 40 p2 38
