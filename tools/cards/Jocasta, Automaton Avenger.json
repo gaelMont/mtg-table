@@ -1,0 +1,80 @@
+{
+ "name": "Jocasta, Automaton Avenger",
+ "cost": "{3}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Artifact",
+  "Creature"
+ ],
+ "sub": [
+  "Robot",
+  "Hero"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Flying\nWhenever your commander deals combat damage to a player, put a +1/+1 counter on Jocasta.\nWhenever you attack with your commander, if this card is in your graveyard, you may return it to the battlefield tapped and attacking.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever your commander deals combat damage to a player, put a +1/+1 counter on Jocasta.",
+   "on": {
+    "event": "damage",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "commander": 1,
+     "owner": "you"
+    },
+    "to": "player",
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you attack with your commander, if this card is in your graveyard, you may return it to the battlefield tapped and attacking.",
+   "zones": [
+    "graveyard"
+   ],
+   "on": {
+    "event": "attackersDeclared",
+    "who": "any",
+    "attFilter": {
+     "types": [
+      "Creature"
+     ],
+     "commander": 1,
+     "owner": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "moveSelf",
+     "from": [
+      "graveyard"
+     ],
+     "dest": "battlefield",
+     "tapped": 1,
+     "attacking": "choose"
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}

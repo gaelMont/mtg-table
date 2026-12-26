@@ -1,0 +1,71 @@
+{
+ "name": "Phoenix Chick",
+ "cost": "{R}",
+ "mv": 1,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Phoenix"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Flying, haste\nPhoenix Chick can't block.\nWhenever you attack with three or more creatures, you may pay {R}{R}. If you do, return Phoenix Chick from your graveyard to the battlefield tapped and attacking with a +1/+1 counter on it.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "static",
+   "text": "Phoenix Chick can't block.",
+   "rule": {
+    "type": "cantBlock",
+    "affects": {
+     "self": 1
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you attack with three or more creatures, you may pay {R}{R}. If you do, return Phoenix Chick from your graveyard to the battlefield tapped and attacking with a +1/+1 counter on it.",
+   "zones": [
+    "graveyard"
+   ],
+   "on": {
+    "event": "attackersDeclared",
+    "who": "you",
+    "amountGE": 3
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "{R}{R}",
+     "pc": {
+      "mana": "{R}{R}",
+      "extra": []
+     },
+     "then": [
+      {
+       "do": "moveSelf",
+       "from": [
+        "graveyard"
+       ],
+       "dest": "battlefield",
+       "tapped": 1,
+       "attacking": "choose"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,97 @@
+{
+ "name": "Mirror-Style Master",
+ "cost": "{4}{R}{R}",
+ "mv": 6,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Warrior"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Backup 1 (When this creature enters, put a +1/+1 counter on target creature. If that's another creature, it gains the following ability until end of turn.)\nWhenever this creature attacks, for each attacking modified creature you control, create a tapped and attacking token that's a copy of that creature. Exile those tokens at end of combat. (Equipment, Auras you control, and counters are modifications.)",
+ "backup": {
+  "n": 1
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Backup {1}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Renfort 1 : quand cette créature arrive, mets 1 marqueur +1/+1 sur une créature ciblée. Si c'est une autre créature, elle gagne les capacités qui suivent jusqu'à la fin du tour (702.165a).",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "target"
+    },
+    {
+     "do": "backupGrant",
+     "to": "target"
+    }
+   ],
+   "backup": 1
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever this creature attacks, for each attacking modified creature you control, create a tapped and attacking token that's a copy of that creature. Exile those tokens at end of combat. (Equipment, Auras you control, and counters are modifications.)",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "forEachCard",
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "attacking": 1,
+      "modified": 1,
+      "controller": "you"
+     },
+     "then": [
+      {
+       "do": "copyToken",
+       "to": "remembered",
+       "n": 1,
+       "tapped": 1,
+       "attacking": "choose"
+      }
+     ]
+    },
+    {
+     "do": "delayed",
+     "step": "ecombat",
+     "whose": "each",
+     "then": [
+      {
+       "do": "exile",
+       "to": "remembered"
+      }
+     ],
+     "text": "Exile those tokens at end of combat.",
+     "remember": "moved"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

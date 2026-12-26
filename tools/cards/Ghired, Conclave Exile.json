@@ -1,0 +1,69 @@
+{
+ "name": "Ghired, Conclave Exile",
+ "cost": "{2}{R}{G}{W}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Shaman"
+ ],
+ "colors": [
+  "W",
+  "R",
+  "G"
+ ],
+ "p": 2,
+ "t": 5,
+ "oracle": "When Ghired, Conclave Exile enters, create a 4/4 green Rhino creature token with trample.\nWhenever Ghired attacks, populate. The token enters tapped and attacking. (To populate, create a token that's a copy of a creature token you control.)",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Ghired, Conclave Exile enters, create a 4/4 green Rhino creature token with trample.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:g_4_4_rhino_trample",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Ghired, Conclave Exile attacks, populate. The token enters tapped and attacking. (To populate, create a token that's a copy of a creature token you control.)",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "pickObj",
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "token": true,
+      "controller": "you"
+     },
+     "n": 1
+    },
+    {
+     "do": "copyToken",
+     "to": "chosen",
+     "n": 1,
+     "tapped": 1,
+     "attacking": "choose"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

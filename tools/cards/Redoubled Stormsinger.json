@@ -1,0 +1,52 @@
+{
+ "name": "Redoubled Stormsinger",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Orc",
+  "Wizard"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "First strike\nWhenever this creature attacks, for each creature token you control that entered this turn, create a tapped and attacking token that's a copy of that token. At the beginning of the next end step, sacrifice those tokens.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "First strike"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever this creature attacks, for each creature token you control that entered this turn, create a tapped and attacking token that's a copy of that token. At the beginning of the next end step, sacrifice those tokens.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "copyToken",
+     "to": "affected",
+     "n": 1,
+     "atEot": "sac",
+     "tapped": 1,
+     "attacking": "choose"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "token": true,
+    "controller": "you",
+    "enteredTurn": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

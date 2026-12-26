@@ -1,0 +1,88 @@
+{
+ "name": "Shark Shredder, Killer Clone",
+ "cost": "{2}{B}{B}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Shark",
+  "Octopus",
+  "Ninja"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Sneak {3}{B}{B}\nFirst strike\nWhenever Shark Shredder deals combat damage to a player, put up to one target creature card from that player's graveyard onto the battlefield under your control. It enters tapped and attacking that player.",
+ "ways": [
+  {
+   "k": "sneak",
+   "label": "Ruse {3}{B}{B} : pendant ton étape de déclaration des bloqueurs, en renvoyant en main une créature attaquante non bloquée (702.190a)",
+   "mana": "{3}{B}{B}",
+   "extra": [
+    {
+     "kind": "bounce",
+     "n": 1,
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "unblockedAttacker": 1
+     }
+    }
+   ],
+   "sneak": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Sneak {3}{B}{B}"
+  },
+  {
+   "kind": "other",
+   "text": "Ruse (702.190a)"
+  },
+  {
+   "kind": "keyword",
+   "name": "First strike"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Shark Shredder deals combat damage to a player, put up to one target creature card from that player's graveyard onto the battlefield under your control. It enters tapped and attacking that player.",
+   "on": {
+    "event": "damage",
+    "who": "self",
+    "to": "player",
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield",
+     "tapped": 1,
+     "gainCtl": 1,
+     "attacking": "eventPlayer"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "ownEv": "trig"
+   },
+   "minTargets": 0
+  }
+ ],
+ "cov": "full"
+}

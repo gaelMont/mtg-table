@@ -1,0 +1,50 @@
+{
+ "name": "Yore-Tiller Nephilim",
+ "cost": "{W}{U}{B}{R}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Nephilim"
+ ],
+ "colors": [
+  "W",
+  "U",
+  "B",
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Whenever Yore-Tiller Nephilim attacks, return target creature card from your graveyard to the battlefield tapped and attacking.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever Yore-Tiller Nephilim attacks, return target creature card from your graveyard to the battlefield tapped and attacking.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield",
+     "tapped": 1,
+     "attacking": "choose"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "own": "you"
+   }
+  }
+ ],
+ "cov": "full"
+}

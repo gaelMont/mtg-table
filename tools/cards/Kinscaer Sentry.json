@@ -1,0 +1,67 @@
+{
+ "name": "Kinscaer Sentry",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Kithkin",
+  "Soldier"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "First strike, lifelink\nWhenever this creature attacks, you may put a creature card with mana value X or less from your hand onto the battlefield tapped and attacking, where X is the number of attacking creatures you control.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "First strike"
+  },
+  {
+   "kind": "keyword",
+   "name": "Lifelink"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever this creature attacks, you may put a creature card with mana value X or less from your hand onto the battlefield tapped and attacking, where X is the number of attacking creatures you control.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "hand"
+     ],
+     "who": "you",
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "mvX": "LE",
+      "xv": {
+       "count": {
+        "types": [
+         "Creature"
+        ],
+        "controller": "you",
+        "attacking": 1
+       }
+      }
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": false,
+     "tapped": 1,
+     "optional": 1,
+     "attacking": "choose"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

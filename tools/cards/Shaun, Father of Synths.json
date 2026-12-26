@@ -1,0 +1,86 @@
+{
+ "name": "Shaun, Father of Synths",
+ "cost": "{3}{U}{R}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Scientist"
+ ],
+ "colors": [
+  "U",
+  "R"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "Whenever you attack, you may create a tapped and attacking token that's a copy of target attacking legendary creature you control other than Shaun, except it's not legendary and it's a Synth artifact creature in addition to its other types.\nWhen Shaun leaves the battlefield, exile all Synth tokens you control.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever you attack, you may create a tapped and attacking token that's a copy of target attacking legendary creature you control other than Shaun, except it's not legendary and it's a Synth artifact creature in addition to its other types.",
+   "on": {
+    "event": "attackersDeclared",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "copyToken",
+     "to": "target",
+     "n": 1,
+     "except": {
+      "addTypes": [
+       "Artifact",
+       "Creature"
+      ],
+      "addSubtypes": [
+       "Synth"
+      ],
+      "nonLegendary": 1
+     },
+     "tapped": 1,
+     "attacking": "choose"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "attacking": 1,
+    "other": 1,
+    "supertypes": [
+     "Legendary"
+    ],
+    "controller": "you"
+   },
+   "may": 1
+  },
+  {
+   "kind": "triggered",
+   "text": "When Shaun leaves the battlefield, exile all Synth tokens you control.",
+   "on": {
+    "event": "leaves",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "exile",
+     "to": "affected"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "subtypes": [
+     "Synth"
+    ],
+    "controller": "you",
+    "token": true
+   }
+  }
+ ],
+ "cov": "full"
+}

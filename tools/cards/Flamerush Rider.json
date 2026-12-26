@@ -1,0 +1,58 @@
+{
+ "name": "Flamerush Rider",
+ "cost": "{4}{R}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Warrior"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Whenever Flamerush Rider attacks, create a token that's a copy of another target attacking creature and that's tapped and attacking. Exile the token at end of combat.\nDash {2}{R}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",
+ "ways": [
+  {
+   "k": "dash",
+   "label": "Précipitation (702.109a) : {2}{R}{R}",
+   "mana": "{2}{R}{R}",
+   "extra": []
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Dash {2}{R}{R}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Flamerush Rider attacks, create a token that's a copy of another target attacking creature and that's tapped and attacking. Exile the token at end of combat. Exile the token at the end of combat.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "copyToken",
+     "to": "target",
+     "n": 1,
+     "atEot": "exileCombat",
+     "tapped": 1,
+     "attacking": "choose"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "attacking": 1,
+    "other": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

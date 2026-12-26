@@ -1,0 +1,85 @@
+{
+ "name": "Nick Fury, Spymaster",
+ "cost": "{4}{W}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Spy",
+  "Hero"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "First strike\nWhenever a creature you control attacks alone, draw a card. Then you may put a creature card with mana value 3 or less from your hand onto the battlefield. It enters tapped and attacking and gains indestructible until end of turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "First strike"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature you control attacks alone, draw a card. Then you may put a creature card with mana value 3 or less from your hand onto the battlefield. It enters tapped and attacking and gains indestructible until end of turn.",
+   "on": {
+    "event": "attacks",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    },
+    "alone": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    },
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "hand"
+     ],
+     "who": "you",
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "mvMax": 3,
+      "owner": "you"
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": false,
+     "tapped": 1,
+     "remember": 1,
+     "optional": 1,
+     "attacking": "choose"
+    }
+   ],
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Indestructible"
+     }
+    }
+   ],
+   "duration": "eot",
+   "affects": {
+    "rememberedSel": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

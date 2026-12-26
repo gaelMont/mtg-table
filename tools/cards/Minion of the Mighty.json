@@ -1,0 +1,72 @@
+{
+ "name": "Minion of the Mighty",
+ "cost": "{R}",
+ "mv": 1,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Kobold"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 0,
+ "t": 1,
+ "oracle": "Menace\nPack tactics — Whenever Minion of the Mighty attacks, if you attacked with creatures with total power 6 or greater this combat, you may put a Dragon creature card from your hand onto the battlefield tapped and attacking.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Menace"
+  },
+  {
+   "kind": "triggered",
+   "text": "Pack tactics — Whenever Minion of the Mighty attacks, if you attacked with creatures with total power 6 or greater this combat, you may put a Dragon creature card from your hand onto the battlefield tapped and attacking.",
+   "if": {
+    "cmp": [
+     {
+      "sumOf": [
+       "p",
+       {
+        "types": [
+         "Creature"
+        ],
+        "attacking": 1
+       }
+      ]
+     },
+     "GE",
+     6
+    ]
+   },
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "hand"
+     ],
+     "who": "you",
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "subtypes": [
+       "Dragon"
+      ],
+      "controller": "you"
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": false,
+     "tapped": 1,
+     "attacking": "choose"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
