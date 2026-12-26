@@ -1,3 +1,5 @@
-Gardes (ward) à coût composé (mana + PV, défausse) : vérifier par script toutes les cartes ward non-mana et tester.
-Pertes de PV « chaque joueur » appliquées une par une au lieu de simultanément (Scourge of the Skyclaves etc.) : vérifier 120.3/104.4a (égalité si tous à 0) et corriger.
-Folie face à Rest in Peace / Leyline of the Void : discardEv cherche la carte au cimetière, la folie n'est donc pas proposée (616.1) ; à corriger et tester.
+Sloppity Bilepiper : texte affiché « noncreature » mais le filtre prend les créatures ; vérifier l'oracle et corriger.
+Gev, Scaled Scorch : données sans coût ni force/endurance, marqueurs à l'arrivée manquants ; corriger les données (www/db / override) et automatiser.
+Fin de partie (égalité ou vainqueur) : l'annonce ne bloque pas la suite de la partie ; vérifier à 3-4 joueurs (104.4a, 800.4).
+Nettoyage : après un déclenchement pendant l'étape de nettoyage, priorité puis nouvelle étape de nettoyage (514.3a) ; implémenter et tester.
+Pull from Eternity, Runic Repetition : même cible « carte exilée face visible » que Riftsweeper (V3) ; corriger et automatiser.
