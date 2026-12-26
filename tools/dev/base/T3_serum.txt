@@ -1,0 +1,4 @@
+bouton true
+main Forest,Forest,Forest,Forest,Forest,Forest,Forest
+exil 7 mulligans 2 biblio 33
+bouton après false

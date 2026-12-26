@@ -1,0 +1,7 @@
+dessus : Mountain Grizzly Bears
+exil : Mountain* / Grizzly Bears*
+p1 actif : p1 sur carte de p2 oui (toute couleur) · p2 sur sa carte non
+p2 actif : p2 sur carte de p1 oui (toute couleur) · p1 non
+après terrain : jeu Mountain p2 · exil  / Grizzly Bears*+Forest*
+2e jeu ce tour : non
+terrain joué de la main : exil  / Grizzly Bears*+Forest*

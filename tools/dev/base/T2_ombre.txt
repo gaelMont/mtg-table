@@ -1,0 +1,3 @@
+hâte : true
+Shifting Shadow sur Hill Giant, Hill Giant | cim: Grizzly Bears | bib: Forest
+sans créature dans la bibliothèque :  | cim: Grizzly Bears,Hill Giant,Shifting Shadow | bib: Forest

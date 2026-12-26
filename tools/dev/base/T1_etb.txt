@@ -1,0 +1,5 @@
+Skullmulcher : pioche 2 | marqueurs 2
+Shadowsage mode 0 : PV p1 40 p2 36
+Shadowsage mode 1 : PV p1 44 p2 40
+Skizzik kické false : reste false
+Skizzik kické true : reste true

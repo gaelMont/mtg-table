@@ -1,0 +1,4 @@
+choix proposés : r,h
+h : main 1 ; exil avec rebond 0
+choix proposés : r,h
+r : main 0 ; exil avec rebond 1

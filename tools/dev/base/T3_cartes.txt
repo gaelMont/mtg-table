@@ -1,0 +1,9 @@
+main après Shadow Forest
+avec T Serra Bestiary | sans T libre
+attaque true
+mana auto false
+refus : 0 carte(s), engagé true, au combat true
+accord : 1 carte(s), engagé false, au combat false
+différés end ours []
+retour ["p1"] différés ctlWatch
+après départ de Seraph []
