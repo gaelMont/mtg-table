@@ -1,0 +1,53 @@
+{
+ "name": "Profane Transfusion",
+ "cost": "{6}{B}{B}{B}",
+ "mv": 9,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Two target players exchange life totals. You create an X/X colorless Horror artifact creature token, where X is the difference between those players' life totals.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "exchangeLife",
+    "pair": "targets"
+   },
+   {
+    "do": "if",
+    "cond": {
+     "exchKnown": 1
+    },
+    "then": [
+     {
+      "do": "token",
+      "name": "tk:c_x_x_a_horror",
+      "n": 1,
+      "setP": {
+       "exchDiff": 1
+      },
+      "setT": {
+       "exchDiff": 1
+      }
+     }
+    ]
+   }
+  ],
+  "target": {
+   "playersOnly": 1
+  },
+  "maxTargets": 2,
+  "minTargets": 2
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Two target players exchange life totals. You create an X/X colorless Horror artifact creature token, where X is the difference between those players' life totals."
+  }
+ ],
+ "cov": "full"
+}

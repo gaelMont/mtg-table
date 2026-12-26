@@ -1,0 +1,60 @@
+{
+ "name": "Primal Empathy",
+ "cost": "{1}{G}{U}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "oracle": "At the beginning of your upkeep, draw a card if you control a creature with the greatest power among creatures on the battlefield. Otherwise, put a +1/+1 counter on a creature you control.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your upkeep, draw a card if you control a creature with the greatest power among creatures on the battlefield. Otherwise, put a +1/+1 counter on a creature you control.",
+   "on": {
+    "event": "step",
+    "step": "upkeep",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "if",
+     "cond": {
+      "youGreatestPower": 1
+     },
+     "then": [
+      {
+       "do": "draw",
+       "who": "you",
+       "n": 1
+      }
+     ],
+     "else": [
+      {
+       "do": "chooseCard",
+       "who": "you",
+       "filter": {
+        "types": [
+         "Creature"
+        ],
+        "controller": "you"
+       },
+       "n": 1,
+       "ask": 1
+      },
+      {
+       "do": "counters",
+       "kind": "+1/+1",
+       "n": 1,
+       "to": "chosen"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

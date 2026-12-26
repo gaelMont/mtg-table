@@ -1,0 +1,73 @@
+{
+ "name": "Primordial Mist",
+ "cost": "{4}{U}",
+ "mv": 5,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "At the beginning of your end step, you may manifest the top card of your library. (Put it onto the battlefield face down as a 2/2 creature. Turn it face up any time for its mana cost if it's a creature card.)\nExile a face-down permanent you control face up: You may play that card this turn. (You still pay its costs. Timing rules still apply.)",
+ "activations": [
+  {
+   "label": "Exiler face visible un permanent face cachée : vous pouvez le jouer ce tour-ci",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "effect",
+     "name": "Effet",
+     "duration": "eot",
+     "statics": [
+      {
+       "kind": "static",
+       "text": "Vous pouvez jouer cette carte ce tour-ci.",
+       "rule": {
+        "type": "mayPlay",
+        "zone": "exile",
+        "remembered": 1,
+        "filter": {}
+       }
+      }
+     ],
+     "triggers": [],
+     "reps": [],
+     "remember": "costExiled"
+    }
+   ],
+   "extra": [
+    {
+     "kind": "exileBF",
+     "n": 1,
+     "filter": {
+      "faceDown": 1
+     }
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your end step, you may manifest the top card of your library.",
+   "on": {
+    "event": "step",
+    "step": "end",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "manifest",
+     "n": 1
+    }
+   ],
+   "may": 1
+  },
+  {
+   "kind": "activated",
+   "text": "Exiler face visible un permanent face cachée que vous contrôlez : vous pouvez jouer cette carte ce tour-ci."
+  }
+ ],
+ "cov": "full"
+}
