@@ -4,4 +4,4 @@ monarque {G}×1, {R}×1
 coût normal Ours 2/2 2/1
 déferlement Ours 3/2 2/1
 déferlement, parti avant résolution Ours 3/2 
-paiement auto {G}{R} avec la seule Forêt false
+paiement auto {G}{R} avec la seule Forêt true

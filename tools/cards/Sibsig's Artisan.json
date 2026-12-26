@@ -1,0 +1,1 @@
+{"name":"Sibsig's Artisan","cost":"{1}{B}","mv":2,"types":["Creature"],"sub":["Human","Artificer"],"colors":["B"],"p":3,"t":2,"oracle":"Renew — {1}{B}{B}, Exile this card from your graveyard: Put three +1/+1 counters on target creature you control. It perpetually gains this ability. Activate only as a sorcery.","abilities":[],"gaps":["erreur RecursionError"],"cov":"partial"}
