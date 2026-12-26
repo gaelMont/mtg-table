@@ -1,0 +1,3 @@
+liste : true | saisie libre : false | Elf, Time Lord : true | Forest : false
+type inexistant : question maintenue true
+choisi : Elf | fini true

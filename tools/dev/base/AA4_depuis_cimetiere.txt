@@ -1,0 +1,8 @@
+Phyrexian Dragon Engine | main: aucun | cimetière: Phyrexian Dragon Engine
+Canoptek Tomb Sentinel | main: aucun | cimetière: Canoptek Tomb Sentinel
+Treacherous Pit-Dweller | main: aucun | cimetière: Treacherous Pit-Dweller
+Triarch Praetorian | main: aucun | cimetière: Triarch Praetorian
+Dredging Claw | ours de la main: aucun | du cimetière: Dredging Claw
+River Kelpie | ours de la main: aucun | du cimetière: River Kelpie
+Flayer of the Hatebound | ours de la main: aucun | du cimetière: Flayer of the Hatebound
+Prized Amalgam | ours de la main: aucun | du cimetière: Prized Amalgam (cimetière)

@@ -1,0 +1,7 @@
+libre : attaque oui | obligation 1
+Silent Arbiter : attaque non | obligation 0
+Ghostly Prison : attaque en payant oui | sans payer non | obligation 0
+compagne taxée : en payant oui | sans payer non
+bloc libre : oui | sans payer oui
+bloc Silent Arbiter : non | sans payer non
+bloc compagne taxée : oui | sans payer non

@@ -1,0 +1,6 @@
+sans Oath : 1
+un Oath : 2
+deux Oath : 2
+Oath + Chain Veil : 3
+exilé : Grizzly Bears
+retour (Oath parti) : Grizzly Bears

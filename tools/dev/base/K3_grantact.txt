@@ -8,7 +8,7 @@ phénax : ok | meule 2
 maître zombie : {B}: Regenerate this permanent. | ok
 nid : ok | Forest(T), Forest(T), Forest(T), Tarmogoyf, Tarmogoyf Nest
 sucre : ok | PV 43 | Island(T), Island(T)
-katilda : couleurs du soldat W | capacités de mana 1 | réserve {"W|":1} true 
+katilda : couleurs du soldat W | capacités de mana 1 | réserve {"W||c":1} true 
 navigateur : {1}{U}: Exile this creature, then return it t | ok | Deadeye Navigator, Grizzly Bears, Island, Island(T)
 seigneur : ok | PV p2 38 | loyauté 4 | Jace Beleren, Way of the Warlord
 bénédiction : ok

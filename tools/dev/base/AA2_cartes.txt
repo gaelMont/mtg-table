@@ -1,0 +1,18 @@
+équiper 2/2 : rien
+équiper 3/3 : géant 6
+AÉ à 6 : aucune
+AÉ force 5 (base 2) : aucune
+AÉ force 2 : 704.5n
+jetons : engagé/p2 engagé/p2
+aucun bloc : 3 ; deux sur un : 3 ; un sur deux Nacatl : 0 ; un seul bloc, l autre libre : 2
+un seul défenseur, il bloque : 0
+après étape de fin : 1 Nacatl
+terrains 1 ; main 2 ; en plus 2
+nouveau terrain engagé : true
+refus : pile 1 ; lançables Lightning Bolt (library)
+biblio : Forest, Grizzly Bears, Island, Lightning Bolt
+après refus : Forest, Grizzly Bears | dessous Island, Lightning Bolt
+2e sort du tour, déclencheurs : 0
+lancement : pile 1 ; lançables Lightning Bolt (library)
+pile après lancement : Neera, Wild Mage : déclenchement, Lightning Bolt ; en attente 0
+fin : pile Lightning Bolt ; biblio 3 ; loop false

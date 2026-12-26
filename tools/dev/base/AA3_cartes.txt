@@ -1,0 +1,15 @@
+effet en attente 1
+arrive : Grizzly Bears 2/2, Grizzly Bears 2/2
+suivante normale : Grizzly Bears 2/2, Grizzly Bears 2/2, Colossal Dreadmaw 6/6
+au cimetière : Mystic Reflection 0,Colossal Dreadmaw 0
+deux jetons à la fois : Grizzly Bears(j) 2/2, Grizzly Bears(j) 2/2
+Mysterio : Mysterio, Master of Illusion 3/3, Illusion Villain(j) 3/3
+Mysterio parti : rien
+parti avant résolution : jetons 0 différés 0
+Sol Ring seul : false
+réserve sans origine : false
+réserve de créature : true
+deux Elfes : true
+réserve après Elfe : {G}×1 (de créature)
+y PV 18 Island engagé=undefined {T}: Add {U}.
+n PV 20 Island engagé=true {T}: Add {U}.
