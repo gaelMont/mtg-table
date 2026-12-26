@@ -1,1 +1,162 @@
-{"name": "Invasion of New Capenna", "cost": "{W}{B}", "mv": 2, "types": ["Battle"], "sub": ["Siege"], "colors": ["W", "B"], "oracle": "(As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)\nWhen Invasion of New Capenna enters, you may sacrifice an artifact or creature. When you do, exile target artifact or creature an opponent controls.", "abilities": [{"kind": "triggered", "text": "When Invasion of New Capenna enters, you may sacrifice an artifact or creature. When you do, exile target artifact or creature an opponent controls.", "on": {"event": "etb", "who": "self"}, "do": [{"do": "payToDo", "cost": "sacrifier 1 artefact(s) ou créature(s)", "pc": {"mana": "", "extra": [{"kind": "sac", "n": 1, "filter": {"any": [{"types": ["Artifact"]}, {"types": ["Creature"]}]}, "desc": "artifact or creature"}]}, "then": [{"do": "reflexive", "ab": {"kind": "triggered", "text": "When you do, exile target artifact or creature an opponent controls.", "do": [{"do": "exile", "to": "target"}], "target": {"any": [{"types": ["Artifact"], "controller": "opp"}, {"types": ["Creature"], "controller": "opp"}]}}}]}]}], "back": {"name": "Holy Frazzle-Cannon", "mv": 0, "types": ["Artifact"], "sub": ["Equipment"], "colors": ["W", "B"], "activations": [{"label": "Équiper {1} (702.6a)", "duration": "perm", "parts": [], "actions": [{"do": "attach"}], "target": {"types": ["Creature"], "controller": "you"}, "sorcery": 1, "mana": "{1}"}], "abilities": [{"kind": "activated", "text": "Equip {1}"}, {"kind": "triggered", "text": "Whenever equipped creature attacks, put a +1/+1 counter on that creature and each other creature you control that shares a creature type with it.", "on": {"event": "attacks", "who": {"attachedToSrc": 1}}, "do": [{"do": "manual"}]}]}, "altMode": "DoubleFaced", "gaps": ["face arrière Holy Frazzle-Cannon : le partage des marqueurs avec les créatures du même type que l'attaquant est manuel"], "cov": "partial", "defense": 4}
+{
+ "name": "Invasion of New Capenna",
+ "cost": "{W}{B}",
+ "mv": 2,
+ "types": [
+  "Battle"
+ ],
+ "sub": [
+  "Siege"
+ ],
+ "colors": [
+  "W",
+  "B"
+ ],
+ "oracle": "(As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)\nWhen Invasion of New Capenna enters, you may sacrifice an artifact or creature. When you do, exile target artifact or creature an opponent controls.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Invasion of New Capenna enters, you may sacrifice an artifact or creature. When you do, exile target artifact or creature an opponent controls.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "sacrifier 1 artefact(s) ou créature(s)",
+     "pc": {
+      "mana": "",
+      "extra": [
+       {
+        "kind": "sac",
+        "n": 1,
+        "filter": {
+         "any": [
+          {
+           "types": [
+            "Artifact"
+           ]
+          },
+          {
+           "types": [
+            "Creature"
+           ]
+          }
+         ]
+        },
+        "desc": "artifact or creature"
+       }
+      ]
+     },
+     "then": [
+      {
+       "do": "reflexive",
+       "ab": {
+        "kind": "triggered",
+        "text": "When you do, exile target artifact or creature an opponent controls.",
+        "do": [
+         {
+          "do": "exile",
+          "to": "target"
+         }
+        ],
+        "target": {
+         "any": [
+          {
+           "types": [
+            "Artifact"
+           ],
+           "controller": "opp"
+          },
+          {
+           "types": [
+            "Creature"
+           ],
+           "controller": "opp"
+          }
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "back": {
+  "name": "Holy Frazzle-Cannon",
+  "mv": 0,
+  "types": [
+   "Artifact"
+  ],
+  "sub": [
+   "Equipment"
+  ],
+  "colors": [
+   "W",
+   "B"
+  ],
+  "activations": [
+   {
+    "label": "Équiper {1} (702.6a)",
+    "duration": "perm",
+    "parts": [],
+    "actions": [
+     {
+      "do": "attach"
+     }
+    ],
+    "target": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    },
+    "sorcery": 1,
+    "mana": "{1}"
+   }
+  ],
+  "abilities": [
+   {
+    "kind": "activated",
+    "text": "Equip {1}"
+   },
+   {
+    "kind": "triggered",
+    "text": "Whenever equipped creature attacks, put a +1/+1 counter on that creature and each other creature you control that shares a creature type with it.",
+    "on": {
+     "event": "attacks",
+     "who": {
+      "attachedToSrc": 1
+     }
+    },
+    "do": [
+     {
+      "do": "counters",
+      "kind": "+1/+1",
+      "n": 1,
+      "to": "affected",
+      "affects": {
+       "controller": "you",
+       "types": [
+        "Creature"
+       ],
+       "sharesCTEv": 1,
+       "notEv": 1
+      }
+     },
+     {
+      "do": "counters",
+      "kind": "+1/+1",
+      "n": 1,
+      "to": "eventObj"
+     }
+    ]
+   }
+  ]
+ },
+ "altMode": "DoubleFaced",
+ "cov": "full",
+ "defense": 4
+}
