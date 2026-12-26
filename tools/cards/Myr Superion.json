@@ -1,0 +1,1 @@
+{"name": "Myr Superion", "cost": "{2}", "mv": 2, "types": ["Artifact", "Creature"], "sub": ["Myr"], "p": 5, "t": 6, "oracle": "Spend only mana produced by creatures to cast this spell.", "abilities": [{"kind": "other", "text": "Spend only mana produced by creatures to cast this spell."}], "cov": "full", "onlyCreatureMana": 1}
