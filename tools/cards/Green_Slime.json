@@ -1,0 +1,79 @@
+{
+ "name": "Green Slime",
+ "cost": "{2}{G}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Ooze"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Flash\nWhen Green Slime enters, counter target activated or triggered ability from an artifact or enchantment source. If a permanent's ability is countered this way, destroy that permanent.\nForetell {G}",
+ "specials": [
+  {
+   "k": "foretell",
+   "label": "Prévoir {2} : exiler face cachée (702.143a)",
+   "mana": "{2}"
+  }
+ ],
+ "ways": [
+  {
+   "k": "foretell",
+   "zone": "exile",
+   "label": "Prévoyance : {G} (702.143a)",
+   "mana": "{G}",
+   "extra": []
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "keyword",
+   "name": "Foretell {G}"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Green Slime enters, counter target activated or triggered ability from an artifact or enchantment source. If a permanent's ability is countered this way, destroy that permanent.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "counterTarget",
+     "destroyPermanent": 1
+    }
+   ],
+   "target": {
+    "stack": 1,
+    "kinds": [
+     "ability",
+     "trigger"
+    ],
+    "filter": {
+     "any": [
+      {
+       "types": [
+        "Artifact"
+       ]
+      },
+      {
+       "types": [
+        "Enchantment"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

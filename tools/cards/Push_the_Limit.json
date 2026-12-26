@@ -1,0 +1,92 @@
+{
+ "name": "Push the Limit",
+ "cost": "{5}{R}{R}",
+ "mv": 7,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Return all Mount and Vehicle cards from your graveyard to the battlefield. Sacrifice them at the beginning of the next end step.\nVehicles you control become artifact creatures until end of turn. Creatures you control gain haste until end of turn.",
+ "spell": {
+  "duration": "eot",
+  "parts": [
+   {
+    "layer": "4",
+    "op": "addTypes",
+    "types": [
+     "Artifact",
+     "Creature"
+    ]
+   }
+  ],
+  "actions": [
+   {
+    "do": "zoneAll",
+    "from": [
+     "graveyard"
+    ],
+    "who": "all",
+    "filter": {
+     "any": [
+      {
+       "subtypes": [
+        "Mount"
+       ],
+       "owner": "you"
+      },
+      {
+       "subtypes": [
+        "Vehicle"
+       ],
+       "owner": "you"
+      }
+     ]
+    },
+    "dest": "battlefield"
+   },
+   {
+    "do": "atEotFate",
+    "fate": "sac",
+    "to": "moved"
+   },
+   {
+    "do": "parts",
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Haste"
+      }
+     }
+    ],
+    "to": "affected",
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    },
+    "duration": "eot"
+   }
+  ],
+  "affects": {
+   "all": 1,
+   "subtypes": [
+    "Vehicle"
+   ],
+   "controller": "you"
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Return all Mount and Vehicle cards from your graveyard to the battlefield. Sacrifice them at the beginning of the next end step. Vehicles you control become artifact creatures until end of turn. Creatures you control gain haste until end of turn."
+  }
+ ],
+ "cov": "full"
+}

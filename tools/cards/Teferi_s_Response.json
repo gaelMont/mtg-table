@@ -1,0 +1,46 @@
+{
+ "name": "Teferi's Response",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Counter target spell or ability an opponent controls that targets a land you control. If a permanent's ability is countered this way, destroy that permanent.\nDraw two cards.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "counterTarget",
+    "destroyPermanent": 1
+   },
+   {
+    "do": "draw",
+    "who": "you",
+    "n": 2
+   }
+  ],
+  "target": {
+   "stack": 1,
+   "kinds": [
+    "spell",
+    "ability",
+    "trigger"
+   ],
+   "filter": {
+    "controller": "opp"
+   },
+   "tgtsMyLand": 1
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Counter target spell or ability an opponent controls that targets a land you control. If a permanent's ability is countered this way, destroy that permanent. Draw two cards."
+  }
+ ],
+ "cov": "full"
+}

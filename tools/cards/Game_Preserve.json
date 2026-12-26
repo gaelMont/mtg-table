@@ -1,0 +1,69 @@
+{
+ "name": "Game Preserve",
+ "cost": "{2}{G}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "At the beginning of your upkeep, each player reveals the top card of their library. If all cards revealed this way are creature cards, put those cards onto the battlefield under their owners' control.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your upkeep, each player reveals the top card of their library. If all cards revealed this way are creature cards, put those cards onto the battlefield under their owners'control.",
+   "on": {
+    "event": "step",
+    "step": "upkeep",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "peek",
+     "who": "all",
+     "n": 1,
+     "reveal": true,
+     "remember": true,
+     "optional": false,
+     "revealValid": null
+    },
+    {
+     "do": "if",
+     "cond": {
+      "cmp": [
+       {
+        "zoneCountF": [
+         "all",
+         "library",
+         {
+          "notTypes": [
+           "Creature"
+          ],
+          "remembered": 1
+         }
+        ]
+       },
+       "EQ",
+       0
+      ]
+     },
+     "then": [
+      {
+       "do": "zoneAll",
+       "from": [
+        "library"
+       ],
+       "who": "all",
+       "filter": {
+        "remembered": 1
+       },
+       "dest": "battlefield"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

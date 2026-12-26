@@ -1,0 +1,80 @@
+{
+ "name": "Thoughtweft Trio",
+ "cost": "{2}{W}{W}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Kithkin",
+  "Soldier"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "First strike, vigilance\nChampion a Kithkin (When this enters, sacrifice it unless you exile another Kithkin you control. When this leaves the battlefield, that card returns to the battlefield.)\nThoughtweft Trio can block any number of creatures.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "First strike"
+  },
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "keyword",
+   "name": "Champion Kithkin"
+  },
+  {
+   "kind": "triggered",
+   "text": "Champion de Kithkin : quand ce permanent arrive, sacrifie-le à moins d'exiler un autre Kithkin que tu contrôles (702.72a).",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "championExile",
+     "filter": {
+      "subtypes": [
+       "Kithkin"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Quand ce permanent quitte le champ de bataille, la carte exilée revient sur le champ de bataille sous le contrôle de son propriétaire (702.72a).",
+   "on": {
+    "event": "leaves",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "returnExiledWith"
+    }
+   ]
+  },
+  {
+   "kind": "static",
+   "text": "Thoughtweft Trio can block any number of creatures.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "blockExtra",
+      "n": 999
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

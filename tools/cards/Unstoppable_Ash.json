@@ -1,0 +1,94 @@
+{
+ "name": "Unstoppable Ash",
+ "cost": "{3}{G}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Treefolk",
+  "Warrior"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "Trample\nChampion a Treefolk or Warrior (When this enters, sacrifice it unless you exile another Treefolk or Warrior you control. When this leaves the battlefield, that card returns to the battlefield.)\nWhenever a creature you control becomes blocked, it gets +0/+5 until end of turn.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "keyword",
+   "name": "Champion Treefolk,Warrior"
+  },
+  {
+   "kind": "triggered",
+   "text": "Champion de Treefolk ou Warrior : quand ce permanent arrive, sacrifie-le à moins d'exiler un autre Treefolk ou Warrior que tu contrôles (702.72a).",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "championExile",
+     "filter": {
+      "any": [
+       {
+        "subtypes": [
+         "Treefolk"
+        ]
+       },
+       {
+        "subtypes": [
+         "Warrior"
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Quand ce permanent quitte le champ de bataille, la carte exilée revient sur le champ de bataille sous le contrôle de son propriétaire (702.72a).",
+   "on": {
+    "event": "leaves",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "returnExiledWith"
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature you control becomes blocked, it gets +0/+5 until end of turn.",
+   "on": {
+    "event": "becomesBlocked",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    }
+   },
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 0,
+     "t": 5
+    }
+   ],
+   "duration": "eot",
+   "affects": {
+    "eventObj": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

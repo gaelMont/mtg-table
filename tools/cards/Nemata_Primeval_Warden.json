@@ -1,0 +1,116 @@
+{
+ "name": "Nemata, Primeval Warden",
+ "cost": "{2}{B}{G}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Treefolk"
+ ],
+ "colors": [
+  "B",
+  "G"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "Reach\nIf a creature an opponent controls would die, exile it instead. When you do, create a 1/1 green Saproling creature token.\n{G}, Sacrifice a Saproling: Nemata, Primeval Warden gets +2/+2 until end of turn.\n{1}{B}, Sacrifice two Saprolings: Draw a card.",
+ "activations": [
+  {
+   "label": "{G}, sacrifier 1 Saproling(s) : Nemata, Primeval Warden gets +2/+2 until end of turn.",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 2,
+     "t": 2
+    }
+   ],
+   "affects": {
+    "self": 1
+   },
+   "mana": "{G}",
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 1,
+     "filter": {
+      "subtypes": [
+       "Saproling"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "label": "{1}{B}, sacrifier 2 Saproling(s) : Draw a card.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ],
+   "mana": "{1}{B}",
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 2,
+     "filter": {
+      "subtypes": [
+       "Saproling"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Reach"
+  },
+  {
+   "kind": "activated",
+   "text": "{G}, sacrifier 1 Saproling(s): Nemata, Primeval Warden gets +2/+2 until end of turn."
+  },
+  {
+   "kind": "activated",
+   "text": "{1}{B}, sacrifier 2 Saproling(s): Draw a card."
+  },
+  {
+   "kind": "replacement",
+   "text": "If a creature an opponent controls would die, exile it instead. When you do, create a 1/1 green Saproling creature token.",
+   "rep": {
+    "type": "gyInstead",
+    "dest": "exile",
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "opp"
+    },
+    "fromBattlefield": 1,
+    "then": {
+     "reflexive": {
+      "text": "Quand tu fais ainsi, crée un jeton.",
+      "do": [
+       {
+        "do": "token",
+        "name": "tk:g_1_1_saproling",
+        "n": 1
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

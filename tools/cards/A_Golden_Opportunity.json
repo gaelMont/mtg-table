@@ -1,0 +1,135 @@
+{
+ "name": "A Golden Opportunity",
+ "cost": "{2}{G}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Saga"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Conjure a card named Gilded Goose onto the battlefield.\nII, III — You may tap an untapped Bird you control and sacrifice an artifact. If you do, conjure a card named Golden Egg onto the battlefield.",
+ "saga": 3,
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Chapitre 1 : Conjure a card named Gilded Goose onto the battlefield.",
+   "on": {
+    "event": "chapter",
+    "n": 1
+   },
+   "do": [
+    {
+     "do": "conjure",
+     "names": [
+      "Gilded Goose"
+     ],
+     "zone": "battlefield",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Chapitre 2 : You may tap an untapped Bird you control and sacrifice an artifact. If you do, conjure a card named Golden Egg onto the battlefield.",
+   "on": {
+    "event": "chapter",
+    "n": 2
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "engager 1 Bird dégagé et sacrifier 1 artefact",
+     "pc": {
+      "mana": "",
+      "extra": [
+       {
+        "kind": "tapOther",
+        "n": 1,
+        "filter": {
+         "subtypes": [
+          "Bird"
+         ]
+        }
+       },
+       {
+        "kind": "sac",
+        "n": 1,
+        "filter": {
+         "types": [
+          "Artifact"
+         ]
+        }
+       }
+      ]
+     },
+     "then": [
+      {
+       "do": "conjure",
+       "names": [
+        "Golden Egg"
+       ],
+       "zone": "battlefield",
+       "n": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Chapitre 3 : You may tap an untapped Bird you control and sacrifice an artifact. If you do, conjure a card named Golden Egg onto the battlefield.",
+   "on": {
+    "event": "chapter",
+    "n": 3
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "engager 1 Bird dégagé et sacrifier 1 artefact",
+     "pc": {
+      "mana": "",
+      "extra": [
+       {
+        "kind": "tapOther",
+        "n": 1,
+        "filter": {
+         "subtypes": [
+          "Bird"
+         ]
+        }
+       },
+       {
+        "kind": "sac",
+        "n": 1,
+        "filter": {
+         "types": [
+          "Artifact"
+         ]
+        }
+       }
+      ]
+     },
+     "then": [
+      {
+       "do": "conjure",
+       "names": [
+        "Golden Egg"
+       ],
+       "zone": "battlefield",
+       "n": 1
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "preloadNames": [
+  "Gilded Goose",
+  "Golden Egg"
+ ],
+ "cov": "full"
+}

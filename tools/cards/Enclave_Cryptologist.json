@@ -1,0 +1,129 @@
+{
+ "name": "Enclave Cryptologist",
+ "cost": "{U}",
+ "mv": 1,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Merfolk",
+  "Wizard"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 0,
+ "t": 1,
+ "oracle": "Level up {1}{U} ({1}{U}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 1-2\n0/1\n{T}: Draw a card, then discard a card.\nLEVEL 3+\n0/1\n{T}: Draw a card.",
+ "activations": [
+  {
+   "label": "Niveau supérieur {1}{U} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{1}{U}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {1}{U}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 1-2 {T}: Draw a card, then discard a card.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Draw a card, then discard a card.",
+       "act": {
+        "label": "{T}: Draw a card, then discard a card.",
+        "duration": "eot",
+        "parts": [],
+        "tap": 1,
+        "actions": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         },
+         {
+          "do": "discard",
+          "who": "you",
+          "n": 1
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "LE",
+       "n": 2
+      }
+     }
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 3+ {T}: Draw a card.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Draw a card.",
+       "act": {
+        "label": "{T}: Draw a card.",
+        "duration": "eot",
+        "parts": [],
+        "tap": 1,
+        "actions": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ]
+       }
+      }
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 3
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

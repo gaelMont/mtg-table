@@ -1,0 +1,102 @@
+{
+ "name": "Wren's Run Packmaster",
+ "cost": "{3}{G}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elf",
+  "Warrior"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "Champion an Elf (When this creature enters, sacrifice it unless you exile another Elf you control. When this creature leaves the battlefield, that card returns to the battlefield.)\n{2}{G}: Create a 2/2 green Wolf creature token.\nWolves you control have deathtouch.",
+ "activations": [
+  {
+   "label": "{2}{G} : Create a 2/2 green Wolf creature token.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:g_2_2_wolf",
+     "n": 1
+    }
+   ],
+   "mana": "{2}{G}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Champion Elf"
+  },
+  {
+   "kind": "triggered",
+   "text": "Champion de Elf : quand ce permanent arrive, sacrifie-le à moins d'exiler un autre Elf que tu contrôles (702.72a).",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "championExile",
+     "filter": {
+      "subtypes": [
+       "Elf"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Quand ce permanent quitte le champ de bataille, la carte exilée revient sur le champ de bataille sous le contrôle de son propriétaire (702.72a).",
+   "on": {
+    "event": "leaves",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "returnExiledWith"
+    }
+   ]
+  },
+  {
+   "kind": "static",
+   "text": "Wolves you control have deathtouch.",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Wolf"
+     ],
+     "controller": "you",
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Deathtouch"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "activated",
+   "text": "{2}{G}: Create a 2/2 green Wolf creature token."
+  }
+ ],
+ "cov": "full"
+}

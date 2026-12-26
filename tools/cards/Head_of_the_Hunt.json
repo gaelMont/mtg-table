@@ -1,0 +1,51 @@
+{
+ "name": "Head of the Hunt",
+ "cost": "{2}{B}{B}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Wolf"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 4,
+ "t": 3,
+ "oracle": "Flash\nIf a creature an opponent controls would die, exile it instead. When you do, create a 2/2 green Wolf creature token.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "replacement",
+   "text": "If a creature an opponent controls would die, exile it instead. When you do, create a 2/2 green Wolf creature token.",
+   "rep": {
+    "type": "gyInstead",
+    "dest": "exile",
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "opp"
+    },
+    "fromBattlefield": 1,
+    "then": {
+     "reflexive": {
+      "text": "Quand tu fais ainsi, crée un jeton.",
+      "do": [
+       {
+        "do": "token",
+        "name": "tk:g_2_2_wolf",
+        "n": 1
+       }
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

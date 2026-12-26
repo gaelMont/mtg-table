@@ -1,0 +1,93 @@
+{
+ "name": "Wanderwine Prophets",
+ "cost": "{4}{U}{U}",
+ "mv": 6,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Merfolk",
+  "Wizard"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Champion a Merfolk (When this enters, sacrifice it unless you exile another Merfolk you control. When this leaves the battlefield, that card returns to the battlefield.)\nWhenever Wanderwine Prophets deals combat damage to a player, you may sacrifice a Merfolk. If you do, take an extra turn after this one.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Champion Merfolk"
+  },
+  {
+   "kind": "triggered",
+   "text": "Champion de Merfolk : quand ce permanent arrive, sacrifie-le à moins d'exiler un autre Merfolk que tu contrôles (702.72a).",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "championExile",
+     "filter": {
+      "subtypes": [
+       "Merfolk"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Quand ce permanent quitte le champ de bataille, la carte exilée revient sur le champ de bataille sous le contrôle de son propriétaire (702.72a).",
+   "on": {
+    "event": "leaves",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "returnExiledWith"
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Wanderwine Prophets deals combat damage to a player, you may sacrifice a Merfolk. If you do, take an extra turn after this one.",
+   "on": {
+    "event": "damage",
+    "who": "self",
+    "to": "player",
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "sacrifice",
+     "who": "you",
+     "n": 1,
+     "filter": {
+      "subtypes": [
+       "Merfolk"
+      ]
+     },
+     "remember": 1
+    },
+    {
+     "do": "if",
+     "cond": {
+      "remIs": {}
+     },
+     "then": [
+      {
+       "do": "extraTurn",
+       "who": "you",
+       "n": 1
+      }
+     ]
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}

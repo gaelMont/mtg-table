@@ -1,0 +1,60 @@
+{
+ "name": "Nova Chaser",
+ "cost": "{3}{R}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elemental",
+  "Warrior"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 10,
+ "t": 2,
+ "oracle": "Trample\nChampion an Elemental (When this enters, sacrifice it unless you exile another Elemental you control. When this leaves the battlefield, that card returns to the battlefield.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "keyword",
+   "name": "Champion Elemental"
+  },
+  {
+   "kind": "triggered",
+   "text": "Champion de Elemental : quand ce permanent arrive, sacrifie-le à moins d'exiler un autre Elemental que tu contrôles (702.72a).",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "championExile",
+     "filter": {
+      "subtypes": [
+       "Elemental"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Quand ce permanent quitte le champ de bataille, la carte exilée revient sur le champ de bataille sous le contrôle de son propriétaire (702.72a).",
+   "on": {
+    "event": "leaves",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "returnExiledWith"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

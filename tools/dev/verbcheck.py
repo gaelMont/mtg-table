@@ -47,7 +47,9 @@ def walk(o,tags,oracles):
             walk(v,tags,oracles)
     elif isinstance(o,list):
         for v in o: walk(v,tags,oracles)
-EXCEPT={'untap':{'Fiery Gambit'}}  # porté par la boucle « fiery » du moteur
+EXCEPT={'untap':{'Fiery Gambit'},  # porté par la boucle « fiery » du moteur
+        'sacrifice':{'Runesword',"The Toymaker's Trap"},  # actions dédiées runesword et numberGuess
+        'draw':{"The Toymaker's Trap"}}
 def scan():
     res={v:[] for v in V}
     for f in sorted(glob.glob(R+'/www/db/cards_?.json')):

@@ -1,0 +1,136 @@
+{
+ "name": "Kazandu Tuskcaller",
+ "cost": "{1}{G}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Shaman"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Level up {1}{G} ({1}{G}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 2-5\n1/1\n{T}: Create a 3/3 green Elephant creature token.\nLEVEL 6+\n1/1\n{T}: Create two 3/3 green Elephant creature tokens.",
+ "activations": [
+  {
+   "label": "Niveau supérieur {1}{G} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{1}{G}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {1}{G}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 2-5 1/1 {T}: Create a 3/3 green Elephant creature token.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Create a 3/3 green Elephant creature token.",
+       "act": {
+        "label": "{T}: Create a 3/3 green Elephant creature token.",
+        "duration": "eot",
+        "parts": [],
+        "tap": 1,
+        "actions": [
+         {
+          "do": "token",
+          "name": "tk:g_3_3_elephant",
+          "n": 1
+         }
+        ]
+       }
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 1,
+      "t": 1
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "LE",
+       "n": 5
+      }
+     }
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 6+ 1/1 {T}: Create two 3/3 green Elephant creature tokens.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Create two 3/3 green Elephant creature tokens.",
+       "act": {
+        "label": "{T}: Create two 3/3 green Elephant creature tokens.",
+        "duration": "eot",
+        "parts": [],
+        "tap": 1,
+        "actions": [
+         {
+          "do": "token",
+          "name": "tk:g_3_3_elephant",
+          "n": 2
+         }
+        ]
+       }
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 1,
+      "t": 1
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 6
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

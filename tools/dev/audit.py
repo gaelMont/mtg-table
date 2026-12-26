@@ -167,6 +167,29 @@ for cat in CATS:
     print(f"[{cat}] valeurs inconnues : {len(d)} ; cartes full touchées : {len(cards)}")
     for v,(cs,ex) in sorted(d.items(),key=lambda kv:-len(kv[1][0]))[:(999 if os.environ.get('AUDIT_ALL') else 10)]: print('  ',repr(v)[:70],len(cs),'carte(s) ex:',ex)
 
+# ---- Clés de filtres inconnues de match() (y compris imbriquées : count, any, filter d'actions) ----
+# « clés de filtres » ci-dessus accepte tout identifiant du moteur (ex. « sub ») : ici, seules les clés lues par match comptent.
+_i=eng.index('function match(o,f,X,ctx)');_j=re.compile(r'\n(?:async )?function ').search(eng,_i+10).start()
+MK=set(re.findall(r'\bf\??\.([A-Za-z_]\w*)',eng[_i:_j]))|{'attached','greatestPower'}  # ces deux-là sont lues hors de match
+FK={'filter','srcFilter','attFilter','tgtFilter','objFilter','zoneFilter','toFilter','attachedToF','srcF','attachF','attF'}
+def fkeys(o,inf,name,bad):
+    if isinstance(o,dict):
+        if inf:
+            for k in o:
+                if k not in MK: bad[k].add(name)
+        for k,v in o.items():
+            if k in('zoneCountF','remCountF') and isinstance(v,list):
+                for x in v: fkeys(x,isinstance(x,dict),name,bad)
+            else: fkeys(v,k in FK or k=='count' and isinstance(v,dict) and 'of' not in v or inf and k in('any','allOf'),name,bad)
+    elif isinstance(o,list):
+        for v in o: fkeys(v,inf,name,bad)
+bad=collections.defaultdict(set)
+for f in glob.glob(R+'/www/db/cards_?.json'):
+    for name,c in json.load(open(f,encoding='utf-8')).items():
+        if c.get('cov')=='full': fkeys(c,False,name,bad)
+print(f"[clés lues par match] inconnues : {len(bad)}")
+for k,v in sorted(bad.items()): print('  ',repr(k),len(v),'carte(s) :','; '.join(sorted(v)[:4]))
+
 import subprocess,sys
 subprocess.run([sys.executable,R+"/tools/dev/oncecheck.py","--summary"])
 
