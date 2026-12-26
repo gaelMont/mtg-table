@@ -6,5 +6,5 @@ module.exports=async(W,h)=>{
   await h.add("Mishra's Command",'hand','p1');
   h.js(`openCheck(Z('p1','hand')[0].card,'p1','cast',null,null,Z('p1','hand')[0].id);pick.x=2;pick.modeSel=[0,1];pick.sel={'0':['P:p2'],'1':['${b}']};render();doStack();resolveTop();0`);
   for(let g=0;g<4&&h.js(`!!pick&&pick.mode==='choice'`);g++){const q=h.js(`pick.qs[pick.i]`);h.log(' ?',q.q);h.js(`answer(${JSON.stringify(q.opts.slice(0,q.pickN).map(o=>o[0]))})`);}
-  h.log(h.js(`'p2 main '+Z('p2','hand').length+' cim '+Z('p2','graveyard').length+' | bears '+S.perms.some(p=>p.uid==='${b}')+' dmg '+(S.perms.find(p=>p.uid==='${b}')?.damage||0)+' gy '+Z('p2','graveyard').map(e=>e.card.name).join(',')+' log '+(S.log||[]).slice(-4).map(l=>l.t||l.msg||l).join(' / ')`));
+  h.log(h.js(`'p2 main '+Z('p2','hand').length+' cim '+Z('p2','graveyard').length+' | bears '+S.perms.some(p=>p.uid==='${b}')+' dmg '+(S.perms.find(p=>p.uid==='${b}')?.damage||0)`));
 };
