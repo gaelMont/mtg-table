@@ -1,0 +1,6 @@
+X=0 refusé : true (X minimum)
+X=2 : en exil 1 marqueurs 2 main 0
+après retrait : marqueurs 1 déclenchements 1
+pioché : main 1
+après retrait : marqueurs 0 déclenchements 1
+pioché : main 2

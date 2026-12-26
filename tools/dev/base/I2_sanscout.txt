@@ -1,0 +1,24 @@
+Ancestral Vision depuis la main : false Pas de coût de mana : ce sort ne se lance que par un coût alternatif (118.6)
+  suspension : false Choisis une cible
+  cascade (gratuit) : false Choisis une cible
+Living End depuis la main : false Pas de coût de mana : ce sort ne se lance que par un coût alternatif (118.6)
+  suspension : true Légal
+  cascade (gratuit) : true Légal
+Restore Balance depuis la main : false Pas de coût de mana : ce sort ne se lance que par un coût alternatif (118.6)
+  suspension : true Légal
+  cascade (gratuit) : true Légal
+Hypergenesis depuis la main : false Pas de coût de mana : ce sort ne se lance que par un coût alternatif (118.6)
+  suspension : true Légal
+  cascade (gratuit) : true Légal
+Lotus Bloom depuis la main : false Pas de coût de mana : ce sort ne se lance que par un coût alternatif (118.6)
+  suspension : true Légal
+Wheel of Fate depuis la main : false Pas de coût de mana : ce sort ne se lance que par un coût alternatif (118.6)
+  suspension : true Légal
+  cascade (gratuit) : true Légal
+Evermind depuis la main : false Pas de coût de mana : ce sort ne se lance que par un coût alternatif (118.6)
+  cascade (gratuit) : true Légal
+Asmoranomardicadaistinaculdacar depuis la main : false Pas de coût de mana : ce sort ne se lance que par un coût alternatif (118.6)
+  cascade (gratuit) : true Légal
+Ornithopter depuis la main : true Légal
+évasion accordée à Living End : Pas de coût de mana : ce sort ne se lance que par un coût alternatif (118.6)
+cartes de labo sans coût (hors terrains) : Treasure

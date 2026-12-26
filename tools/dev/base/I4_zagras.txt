@@ -1,0 +1,2 @@
+hors combat, planeswalker présent : true
+au combat, planeswalker présent : false

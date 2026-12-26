@@ -1,0 +1,5 @@
+1 terrains, arrivé ce tour-ci true : capacité 0 Primo []
+3 terrains, arrivé ce tour-ci true : capacité 1 Primo [3]
+4 terrains, arrivé ce tour-ci true : capacité 0 Primo []
+5 terrains, arrivé ce tour-ci true : capacité 1 Primo [5]
+5 terrains, arrivé ce tour-ci false : capacité 0 Primo []

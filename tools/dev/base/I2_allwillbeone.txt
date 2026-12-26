@@ -1,0 +1,8 @@
+3 marqueurs sur ma créature : All Will Be One n=3
+2 poison à un joueur : All Will Be One n=2
+4 énergie sur moi : All Will Be One n=4
+posé par l’adversaire : rien
+deux sortes en même temps : All Will Be One n=3
+planeswalker qui arrive : All Will Be One n=3
+cible choisie chez l’adversaire : true false
+effet : inflige 5 à Grizzly Bears

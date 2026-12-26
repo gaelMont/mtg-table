@@ -1,0 +1,6 @@
+aucun donjon : true ; autre donjon : true ; Tombe terminée : false
+terminée 0 : déclenchements 1 ; champ 0 ; main 1 ; donjon oui
+terminée 1 : déclenchements 0 ; champ 1 ; main 0 ; donjon non
+Abomination seule 1/1
+p1:Abomination of Llanowar, p1:Llanowar Elves, p2:Llanowar Elves | p1 cim Llanowar Elves+Grizzly Bears ; p2 cim Llanowar Elves
+avec 1 Elfe contrôlé et 1 au cimetière 3/3

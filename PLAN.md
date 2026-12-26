@@ -156,7 +156,7 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Cartes de Forge pas encore sorties, classées « non sortie » et exclues du décompte : les 8 cartes Dune du Secret Lair « My Arrakis, My Superdrop » (sortie annoncée le 30/11/2026) et Borg Queen, One Who Is Many (prévue pour la Beginner Box Star Trek, annulée ; pas de n° 131 dans Star Trek Commander chez MTGJSON). Les 2 différences d'orthographe (Ratonhnhaké:ton, All Good Things...) sont réglées.
 
 ### Où on en est (v0.9.0)
-- Papier (cartes légales en tournoi selon MTGJSON) :29 166 automatisées sur 32 659 (89,3 %), 1 438 partielles, 2 054 à la main (v0.79.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
+- Papier (cartes légales en tournoi selon MTGJSON) :29 174 automatisées sur 32 659 (89,3 %), 1 431 partielles, 2 053 à la main (v0.80.0). Les v0.19.0 à v0.27.0 ont retiré plus de 1 000 cartes comptées à tort comme automatisées (corrigées ou repassées en partielles).
 - Fantaisie : 209 sur 464 (45,0 %). En ligne : 93 sur 665 (14,0 %).
 - Extensions récentes : Star Trek 77,8 %, Star Trek Commander 82,5 %, Reality Fracture 78,9 %, The Hobbit 76,2 %, Marvel Super Heroes 76,2 %.
 - Historique : 69,3 % au début de la passe, 72,1 % en v0.7.0, 72,6 % en v0.8.0, 73,7 % en v0.9.0.
@@ -165,6 +165,12 @@ Principe : une table de jeu complète où tu contrôles seul tous les joueurs. L
 - Les 8 448 cartes restantes butent sur 2 997 manques différents. 2 457 de ces manques touchent trois cartes ou moins.
 - 7 593 cartes n'ont qu'un seul manque. Traiter les 30 manques les plus fréquents en débloquerait environ 1 200, les 100 premiers environ 2 600. Au-delà, c'est du cas par cas.
 - Certaines cartes comptées « automatisées » ne l'étaient pas vraiment : le traducteur ignorait un détail sans le signaler. Trois groupes trouvés et corrigés en v0.9.0 (restrictions d'activation, « ne peut attaquer que si le défenseur contrôle… », effets « jusqu'à ton prochain tour »). Il peut en rester d'autres.
+
+### Fait en v0.80.0
+
+- Audit verbcheck.py (oracle vs actions) : 80 cartes full qui oubliaient de dégager (famille Threaten : Act of Treason, Threaten, Mob Rule…) corrigées, plus Imperial Edict, Wei Assassins, Varchild's Crusader…
+- Cartes sans coût de mana (Living End, Ancestral Vision, Restore Balance, Hypergenesis, Lotus Bloom…) plus lançables gratuitement depuis la main (118.6) ; événement unique de pose de marqueurs (122.6).
+- 8 cartes : All Will Be One, Aeon Chronicler, Acererak, Abomination of Llanowar, Abeyance, Zimone, Zagras, Young Necromancer ; suspension X.
 
 ### Fait en v0.79.0
 

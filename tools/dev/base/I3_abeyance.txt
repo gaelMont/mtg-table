@@ -1,0 +1,4 @@
+avant : rituel permis ; capacité permis ; recyclage permis
+main p1 1
+p2 éphémère interdit ; rituel interdit ; créature permis ; p1 éphémère permis
+p2 capacité interdit ; recyclage interdit ; mana permis
