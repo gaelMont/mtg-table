@@ -1,0 +1,64 @@
+{
+ "name": "Pyre of Heroes",
+ "cost": "{2}",
+ "mv": 2,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "{2}, {T}, Sacrifice a creature: Search your library for a creature card that shares a creature type with the sacrificed creature and has mana value equal to 1 plus that creature's mana value. Put that card onto the battlefield, then shuffle. Activate only as a sorcery.",
+ "activations": [
+  {
+   "label": "{2}{T}, sacrifier 1 créature(s) : Search your library for a creature card that shares a creature type wi",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "library"
+     ],
+     "who": "you",
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "mvX": "EQ",
+      "xv": {
+       "sum": [
+        {
+         "costVal": "mv"
+        },
+        1
+       ]
+      },
+      "sharesCTSac": 1
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": true
+    }
+   ],
+   "mana": "{2}",
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 1,
+     "filter": {
+      "types": [
+       "Creature"
+      ]
+     }
+    }
+   ],
+   "tap": 1,
+   "sorcery": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{2}{T}, sacrifier 1 créature(s): Search your library for a creature card that shares a creature type with the sacrificed creature and has mana value equal to 1 plus that creature's mana value. Put that card onto the battlefield, then shuffle. Activate only as a sorcery."
+  }
+ ],
+ "cov": "full"
+}
