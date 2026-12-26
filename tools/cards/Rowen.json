@@ -1,0 +1,38 @@
+{
+ "name": "Rowen",
+ "cost": "{2}{G}{G}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Reveal the first card you draw each turn. Whenever you reveal a basic land card this way, draw a card.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Reveal the first card you draw each turn.",
+   "rule": {
+    "type": "revealFirstDraw"
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you reveal a basic land card this way, draw a card.",
+   "on": {
+    "event": "revealFirst",
+    "who": "self",
+    "basicLand": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
