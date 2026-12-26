@@ -13,3 +13,16 @@ module.exports=async(W,h)=>{
   if(h.js(`!!pick`))h.js(`pick.sel={'0':['${b}']};render();doStack();0`);
   h.js(`resolveTop();0`);h.log('Zealous Conscripts |',etat(b));
 };
+// Verbes manquants corrigés : « détruire » choisi par l'adversaire, gain de vie d'une capacité de mana, sacrifice différé.
+const base=module.exports;
+module.exports=async(W,h)=>{
+  await base(W,h);
+  const reset=()=>h.js(`S.perms=[];S.stack=[];S.pending=[];S.effects=[];S.delayed=[];S.active='p1';S.phase='main1';pick=null;0`);
+  const vu=(u)=>h.js(`S.perms.some(p=>p.uid==='${u}')`)?'présent':'parti';
+  for(const indes of [0,1]){reset();const b=await h.add(indes?'Darksteel Myr':'Grizzly Bears','battlefield','p2');const c=await h.add('Imperial Edict','hand','p1');
+    h.js(`openCheck(Z('p1','hand').find(e=>e.id==='${c}').card,'p1','cast',null,null,'${c}');pick.sel={'0':['P:p2']};render();doStack();resolveTop();0`);
+    h.log('Imperial Edict',indes?'(indestructible)':'','|',vu(b));}
+  reset();const v=await h.add("Varchild's Crusader",'battlefield','p1');
+  h.js(`openCheck(null,null,'ability','${v}',0);render();doStack();resolveTop();0`);
+  h.js(`fireDelayed('end');pushPending();resolveTop();0`);h.log("Varchild's Crusader à l'étape de fin |",vu(v));
+};

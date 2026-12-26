@@ -1,0 +1,50 @@
+Rapport verbcheck (cas non corrigés). « confirmé » = fiche lue, action absente ; « à vérifier » = heuristique non tranchée.
+Ces cartes restent marquées full : à passer en partial si elles ne sont pas corrigées vite.
+
+Confirmés (action absente de la fiche) :
+- The Toymaker's Trap : seul le choix du nombre existe (ni devinette, ni pioche, ni sacrifice)
+- A Golden Opportunity : chapitres II et III sans engagement ni sacrifice (conjure gratuit)
+- Head of the Hunt, Nemata, Primeval Warden : le remplacement exile mais ne crée pas le jeton
+- Teferi's Response, Green Slime : le permanent dont la capacité est contrecarrée n'est pas détruit (counterTarget sans option)
+- Intrude on the Mind : pas de jeton Thopter après les deux piles
+- Push the Limit : pas de sacrifice à la prochaine étape de fin
+
+À vérifier :
+- capacités accordées sans action (texte seul) : Enclave Cryptologist, Kazandu Tuskcaller, Avishkar Raceway (cartes à niveaux et vitesse max : famille probable)
+- Welcome to Mini-apolis : copySpell perd probablement l'exception 1/1
+- Serum Powder (mulligan), Runesword (porté par l'action runesword ?), The Darkness Crystal, Spinal Embrace
+
+Faux positifs connus : replacement/loop portant l'effet (Szadek, Planar Overlay).
+Non couvert : les cartes intégrées à tools/lab/index.html (liste cat:...) priment sur www/db et ne sont pas auditées (Act of Treason en était une).
+
+Liste brute des suspects (python3 -I tools/dev/verbcheck.py --liste) :
+untap : 0 suspects
+tap : 0 suspects
+draw : 4 suspects
+   Avishkar Raceway |  your engines!   /   add {c}. /   draw a card.
+   Enclave Cryptologist | l up {1}{u}   / level 1-2 / 0/1 /   draw a card, then discard a card. / level 3+ / 0/1 /   draw a card.
+   Serum Powder | he cards from your hand, then draw that many cards.  
+   The Toymaker's Trap | e number they guessed and you draw a card. if they guessed right, sacrifice the toymaker's 
+gainLife : 1 suspects
+   The Darkness Crystal | t. /   instead exile it and you gain 2 life. /   put target creature card exiled with the darkn
+loseLife : 0 suspects
+token : 5 suspects
+   Head of the Hunt | flash /   exile it instead.   create a 2/2 green wolf creature token.
+   Intrude on the Mind | he other into your graveyard. create a 0/0 colorless thopter artifact creature token with flying, then put a +
+   Kazandu Tuskcaller | l up {1}{g}   / level 2-5 / 1/1 /   create a 3/3 green elephant creature token. / level 6+ / 1/1 /   create tw
+   Nemata, Primeval Warden | reach /   exile it instead.   create a 1/1 green saproling creature token. /   nemata, primeval warden gets +2
+   Welcome to Mini-apolis |   create a token that's a copy of it, except it's 1/1.
+destroy : 2 suspects
+   Green Slime | bility is countered this way, destroy that permanent. / foretell {g}
+   Teferi's Response | bility is countered this way, destroy that permanent. / draw two cards.
+exile : 0 suspects
+bounce : 0 suspects
+scry : 0 suspects
+surveil : 0 suspects
+mill : 0 suspects
+counter : 0 suspects
+sacrifice : 4 suspects
+   A Golden Opportunity | untapped bird you control and sacrifice an artifact. if you do, conjure a card named golde
+   Push the Limit | graveyard to the battlefield. sacrifice them at the beginning of the next end step. / vehicl
+   Runesword | ts +2/+0 until end of turn.   sacrifice runesword. if the creature deals damage to a creat
+   The Toymaker's Trap |  card. if they guessed right, sacrifice the toymaker's trap.
