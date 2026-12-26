@@ -1,0 +1,2 @@
+avant contrôle p1
+pile 0 aura false contrôle p2 main p1 2 main p2  cim p2 Swamp,Island main p1 Mountain,Forest

@@ -1,0 +1,5 @@
+seul défenseur | d20 fin | jetons attaquent p2 | relance possible false
+planeswalker | choix proposés 2 | jetons avant choix 0
+planeswalker | d20 fin | jetons attaquent planeswalker | relance possible false
+relance | choix proposés 2 | jetons avant choix 0
+relance | d20 17 | jetons attaquent p2 | relance possible true

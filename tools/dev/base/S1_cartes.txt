@@ -1,0 +1,19 @@
+cible spell Lightning Bolt true
+cible spell Divination true
+cible spell Grizzly Bears false
+cible trigger X true
+cible ability Y false
+rien joué déclencheurs 0
+terrain de la main déclencheurs 0
+terrain du cimetière déclencheurs 1
+vie p2 38
+sort de la main déclencheurs 0
+sort depuis exil déclencheurs 1
+castFrom graveyard
+flashback déclencheurs 1
+cible elle-même false
+cible Pacifism true
+cible Short Sword true
+cible Grizzly Bears false
+cible Short Sword adverse false
+main Short Sword exil Spectral Steel

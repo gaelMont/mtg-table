@@ -1,0 +1,3 @@
+ours 0 jace 4 poison 0 énergie 0
+saga savoir 0 chapitres 0
+arrivée {"+1/+1":0}

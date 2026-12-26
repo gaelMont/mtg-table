@@ -1,0 +1,6 @@
+Gruul Scrapper Forest,Forest,Forest,Mountain | sur le champ true | célérité true | artefact p2 false
+Gruul Scrapper Forest,Forest,Forest,Forest | sur le champ true | célérité false | artefact p2 false
+Azorius Herald Plains,Plains,Island | sur le champ true | célérité false | artefact p2 false
+Azorius Herald Plains,Plains,Plains | sur le champ false | célérité false | artefact p2 false
+Tin Street Hooligan Mountain,Forest | sur le champ true | célérité false | artefact p2 false
+Tin Street Hooligan Mountain,Mountain | sur le champ true | célérité false | artefact p2 true
