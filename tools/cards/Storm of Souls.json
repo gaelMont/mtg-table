@@ -1,0 +1,52 @@
+{
+ "name": "Storm of Souls",
+ "cost": "{4}{W}{W}",
+ "mv": 6,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Return all creature cards from your graveyard to the battlefield. Each of them is a 1/1 Spirit with flying in addition to its other types. Exile Storm of Souls.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "zoneAll",
+    "from": [
+     "graveyard"
+    ],
+    "who": "you",
+    "filter": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "dest": "battlefield",
+    "becomes": {
+     "subtypes": [
+      "Spirit"
+     ],
+     "keywords": [
+      "Flying"
+     ],
+     "p": 1,
+     "t": 1
+    }
+   },
+   {
+    "do": "exileSpellSelf",
+    "dest": "exile"
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Return all creature cards from your graveyard to the battlefield. Each of them is a 1/1 Spirit with flying in addition to its other types."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,70 @@
+{
+ "name": "Stormchaser Chimera",
+ "cost": "{2}{U}{R}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Chimera"
+ ],
+ "colors": [
+  "U",
+  "R"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "Flying\n{2}{U}{R}: Scry 1, then reveal the top card of your library. Stormchaser Chimera gets +X/+0 until end of turn, where X is that card's mana value. (To scry 1, look at the top card of your library, then you may put that card on the bottom.)",
+ "activations": [
+  {
+   "label": "{2}{U}{R} : Scry 1, then reveal the top card of your library. Stormchaser Chimera gets +X/+0 until e",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "scry",
+     "who": "you",
+     "n": 1
+    },
+    {
+     "do": "peek",
+     "who": "you",
+     "n": 1,
+     "reveal": true,
+     "mandatory": true,
+     "remember": true
+    },
+    {
+     "do": "parts",
+     "parts": [
+      {
+       "layer": "7c",
+       "op": "modPT",
+       "p": {
+        "remVal": "mv"
+       },
+       "t": 0
+      }
+     ],
+     "to": "affected",
+     "affects": {
+      "self": 1
+     },
+     "duration": "eot"
+    }
+   ],
+   "mana": "{2}{U}{R}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "activated",
+   "text": "{2}{U}{R}: Scry 1, then reveal the top card of your library. Stormchaser Chimera gets +X/+0 until end of turn, where X is that card's mana value. (To scry 1, look at the top card of your library, then you may put that card on the bottom.)"
+  }
+ ],
+ "cov": "full"
+}
