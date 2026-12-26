@@ -1,0 +1,152 @@
+{
+ "name": "Basri Ket",
+ "cost": "{1}{W}{W}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Planeswalker"
+ ],
+ "sub": [
+  "Basri"
+ ],
+ "colors": [
+  "W"
+ ],
+ "loyalty": 3,
+ "oracle": "[+1]: Put a +1/+1 counter on up to one target creature. It gains indestructible until end of turn.\n[-2]: Whenever one or more nontoken creatures attack this turn, create that many 1/1 white Soldier creature tokens that are tapped and attacking.\n[-6]: You get an emblem with \"At the beginning of combat on your turn, create a 1/1 white Soldier creature token, then put a +1/+1 counter on each creature you control.\"",
+ "activations": [
+  {
+   "label": "+1 : Put a +1/+1 counter on up to one target creature. It gains indestructi",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Indestructible"
+     }
+    }
+   ],
+   "actions": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "minTargets": 0,
+   "loyalty": 1
+  },
+  {
+   "label": "-2 : Whenever one or more nontoken creatures attack this turn, create that ",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "effect",
+     "name": "Basri Ket",
+     "duration": "eot",
+     "statics": [],
+     "reps": [],
+     "triggers": [
+      {
+       "kind": "triggered",
+       "text": "Whenever one or more nontoken creatures attack this turn, create that many 1/1 white Soldier creature tokens that are tapped and attacking.",
+       "on": {
+        "event": "attackersDeclared",
+        "attFilter": {
+         "types": [
+          "Creature"
+         ],
+         "token": false
+        }
+       },
+       "do": [
+        {
+         "do": "token",
+         "name": "tk:w_1_1_soldier",
+         "n": {
+          "evAttN": 1
+         },
+         "tapped": 1,
+         "attacking": "choose"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "loyalty": -2
+  },
+  {
+   "label": "-6 : You get an emblem with \"At the beginning of combat on your turn, creat",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "effect",
+     "name": "Emblem — Basri Ket",
+     "duration": "perm",
+     "statics": [],
+     "triggers": [
+      {
+       "kind": "triggered",
+       "text": "At the beginning of combat on your turn, create a 1/1 white Soldier creature token, then put a +1/+1 counter on each creature you control.",
+       "on": {
+        "event": "step",
+        "step": "bcombat",
+        "whose": "you"
+       },
+       "do": [
+        {
+         "do": "token",
+         "name": "tk:w_1_1_soldier",
+         "n": 1
+        },
+        {
+         "do": "counters",
+         "kind": "+1/+1",
+         "n": 1,
+         "to": "affected",
+         "affects": {
+          "all": 1,
+          "types": [
+           "Creature"
+          ],
+          "controller": "you"
+         }
+        }
+       ]
+      }
+     ],
+     "reps": []
+    }
+   ],
+   "loyalty": -6
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "AddCounter 1 LOYALTY: Put a +1/+1 counter on up to one target creature. It gains indestructible until end of turn."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 2 LOYALTY: Whenever one or more nontoken creatures attack this turn, create that many 1/1 white Soldier creature tokens that are tapped and attacking."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 6 LOYALTY: You get an emblem with \"At the beginning of combat on your turn, create a 1/1 white Soldier creature token, then put a +1/+1 counter on each creature you control.\""
+  }
+ ],
+ "cov": "full"
+}

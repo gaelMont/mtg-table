@@ -1,0 +1,91 @@
+{
+ "name": "Battle Angels of Tyr",
+ "cost": "{2}{W}{W}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Angel",
+  "Knight"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Flying, myriad\nWhenever Battle Angels of Tyr deals combat damage to a player, draw a card if that player has more cards in hand than each other player. Then you create a Treasure token if that player controls more lands than each other player. Then you gain 3 life if that player has more life than each other player.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Myriad"
+  },
+  {
+   "kind": "triggered",
+   "text": "Myriade : chaque fois que cette créature attaque, pour chaque adversaire autre que le joueur défenseur, tu peux créer un jeton copie engagé et attaquant ce joueur ; exile les jetons à la fin du combat (702.116a).",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "myriad"
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Battle Angels of Tyr deals combat damage to a player, draw a card if that player has more cards in hand than each other player. Then you create a Treasure token if that player controls more lands than each other player. Then you gain 3 life if that player has more life than each other player.",
+   "on": {
+    "event": "damage",
+    "who": "self",
+    "to": "player",
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "if",
+     "cond": {
+      "evPlayerMost": "hand"
+     },
+     "then": [
+      {
+       "do": "draw",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "do": "if",
+     "cond": {
+      "evPlayerMost": "lands"
+     },
+     "then": [
+      {
+       "do": "token",
+       "name": "tk:c_a_treasure_sac",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "do": "if",
+     "cond": {
+      "evPlayerMost": "life"
+     },
+     "then": [
+      {
+       "do": "gainLife",
+       "n": 3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
