@@ -1,4 +1,3 @@
-Phyrexian Dreadnought : un total de force insuffisant choisi doit être refusé ou re-demandé (pas de paiement partiel), tester.
-Karplusan Minotaur : entretien cumulatif payé par pile ou face mal géré ; automatiser.
-Chira, All In : déclencheurs manquants ; automatiser.
-Pile ou face : vérifier 705.1-705.3 (« flip a coin » sans appel = qui gagne ? ; Krark's Thumb sur flipEach), rulings par WebSearch.
+Choix d'un type de créature (Patriarch's Bidding et autres) : saisie libre non validée ; proposer une liste des types de créature (205.3m) au lieu d'un texte libre, pour toutes les cartes « choose a creature type ».
+Origine « depuis un cimetière » (fromGy) ignorée par 7 cartes full : Phyrexian Dragon Engine, Dredging Claw, Canoptek Tomb Sentinel, River Kelpie, Flayer of the Hatebound, Treacherous Pit-Dweller, Triarch Praetorian ; corriger et rechercher les autres par script.
+Groupes d'attaque/blocage (Okk, Orcish Conscripts) : le test d'existence d'un groupe légal ignore les restrictions et coûts des autres créatures (508.1c-d) ; compléter.
