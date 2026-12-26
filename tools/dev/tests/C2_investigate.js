@@ -3,8 +3,8 @@ module.exports=async(W,h)=>{
   h.js(`S.perms=[];S.stack=[];S.pending=[];S.active='p1';S.phase='main1';S.ts={drawn:{},spells:{}};0`);
   await h.add('Erdwal Illuminator','battlefield','p1');
   const clues=()=>h.js(`S.perms.filter(p=>p.card.name==='Clue').length`);
-  const inv=(n,text)=>h.js(`S.stack.push({uid:'s'+(S.nextId++),kind:'ability',name:'x',text:'${text}',controller:'p1',src:{controller:'p1',colors:[],types:[],name:'x',kws:[]},srcUid:null,units:[{actions:[{do:'token',name:'tk:c_a_clue_draw',n:${n}}],parts:[],targets:[],targets2:[],label:''}],params:{}});resolveTop();for(let i=0;i<5&&(S.pending.length||S.stack.length);i++){pushPending();if(S.stack.length)resolveTop();}0`);
-  inv(1,'Create a Clue token.');h.log('Indice sans investiguer :',clues());
+  const inv=(n,text,flag=true)=>h.js(`S.stack.push({uid:'s'+(S.nextId++),kind:'ability',name:'x',text:'${text}',controller:'p1',src:{controller:'p1',colors:[],types:[],name:'x',kws:[]},srcUid:null,units:[{actions:[{do:'token',name:'tk:c_a_clue_draw',n:${n},investigate:${flag}}],parts:[],targets:[],targets2:[],label:''}],params:{}});resolveTop();for(let i=0;i<5&&(S.pending.length||S.stack.length);i++){pushPending();if(S.stack.length)resolveTop();}0`);
+  inv(1,'Investigate (le mot seul ne suffit pas).',false);h.log('Indice sans investiguer :',clues());
   inv(2,'Investigate twice.');h.log('première investigation (x2) :',clues());
   inv(1,'Investigate.');h.log('deuxième du tour :',clues());
   h.js(`S.ts={drawn:{},spells:{}};0`);
