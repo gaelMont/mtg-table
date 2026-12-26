@@ -1,0 +1,6 @@
+lien de vie, PV 43/37 graveyard:Lightning Bolt exile:
+entretien graveyard:Grizzly Bears exile:Lightning Bolt
+permission true
+résolu : PV 43/37 graveyard:Grizzly Bears exile:Lightning Bolt
+contré graveyard: exile:Lightning Bolt
+tour suivant, permission false

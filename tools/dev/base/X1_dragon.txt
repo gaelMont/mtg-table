@@ -1,0 +1,3 @@
+cible à soi (illégale) : blessures 0
+ours : blessures 1
+zombie : mort

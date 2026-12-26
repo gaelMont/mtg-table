@@ -1,0 +1,4 @@
+10 et 27 : PV 27/10 jetons 17/17
+égaux : PV 15/15 jetons aucun
+p1 gagne (permis) : PV 27/10 jetons 17/17
+p2 ne peut pas gagner de vie : PV 27/10 jetons 17/17

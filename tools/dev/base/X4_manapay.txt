@@ -1,0 +1,10 @@
+2 forêts {G}{G}{G}{G} oui, 2 source(s), reste 
+Wake {G}{G}{G}{G} oui, 2 source(s), reste 
+Wake {2} oui, 1 source(s), reste 
+Wake {1} oui, 1 source(s), reste C
+réserve {C}×1 engagés 1
+Reflection {G}{G} oui, 1 source(s), reste  | {G}{G}{G} non
+Behemoth sans monarque {G}{W} non
+monarque {G}{W} oui, 1 source(s), reste 
+Resurgent {G}{G} oui, 1 source(s), reste  | {G}{W} non
+bicolore {G}{G} oui, 1 source(s), reste  | {W}{W} oui, 1 source(s), reste  | {G}{W} non

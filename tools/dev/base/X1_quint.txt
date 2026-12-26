@@ -1,0 +1,9 @@
+étape de fin graveyard: exile:Lightning Bolt | dessous:Carte inconnue Esprits 1
+ activée : Esprits 0 permission gratuite 1
+éphémère résolu graveyard: exile: | dessous:Lightning Bolt PV p2 37
+étape de fin graveyard: exile:Sol Ring | dessous:Lightning Bolt Esprits 1
+ activée : Esprits 0 permission gratuite 1
+artefact contré graveyard: exile: | dessous:Sol Ring
+étape de fin graveyard: exile:Sol Ring | dessous:Sol Ring Esprits 1
+ activée : Esprits 0 permission gratuite 1
+artefact résolu graveyard: exile: | dessous:Sol Ring sur le champ true

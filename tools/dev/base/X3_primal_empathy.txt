@@ -1,0 +1,4 @@
+ex æquo : main 1 choix 0 | p1:Hill Giant 3, p2:Hill Giant 3
+plus petite : main 0 choix 2 | p1:Grizzly Bears 2, p1:Llanowar Elves 2, p2:Craw Wurm 6
+sans créature : main 0 choix 0 | p2:Craw Wurm 6
+aucune créature : main 0 choix 0 | 

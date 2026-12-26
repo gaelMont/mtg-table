@@ -1,0 +1,4 @@
+cards_index.json Asmoranomardicadaistinaculdacar
+search.json Asmoranomardicadaistinaculdacar
+Anavolver {3}{G} 4 3/3
+The Fourteenth Doctor {R/G}{W}{U} 3 3/4

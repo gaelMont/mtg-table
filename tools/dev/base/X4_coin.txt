@@ -1,0 +1,8 @@
+sans pouce false,true
+garde face true
+garde pile false
+deux piles false
+adversaire false
+flipEach p2
+flipCoin Pile ou face : face (705.2), Toi gagne le tirage. Tirage aléatoire du simulateur.
+flipMany 3

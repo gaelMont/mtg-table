@@ -1,0 +1,3 @@
+condition posée {"count":{"of":{"types":["Creature"],"controller":"opp"},"min":1}}
+source présente p1
+source retirée juste avant p2

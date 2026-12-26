@@ -1,0 +1,7 @@
+Execution Grizzly Bears : cible parti ; autre 2/4 ; la mienne 4/4 ; arrivée ensuite 4/4
+Execution Darksteel Myr : cible 0/1 ; autre 2/4 ; la mienne 4/4 ; arrivée ensuite 4/4
+sans carte exilée : 0 illégal
+exil : Solemn Simulacrum (liée)
+activation : X = 4 légal
+engagé true ; terrains engagés 4
+jeton (Portail parti) : Solemn Simulacrum ; exil 1 ; déclencheurs en attente 1

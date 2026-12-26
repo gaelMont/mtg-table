@@ -1,0 +1,3 @@
+exil Lightning Bolt | faces cachées 0
+jouable true | par p2 false
+après le tour false

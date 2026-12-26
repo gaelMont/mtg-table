@@ -1,0 +1,10 @@
+normal : pile 1 ["Grizzly Bears"]
+ ours de p1 -> p2 ; ange de p2 -> p2 ; ours de p2 -> p1
+aucune cible : pile 0 []
+ ours de p1 -> p1 ; ange de p2 -> p2 
+mv change : pile 1 ["Grizzly Bears"]
+ ours de p1 -> p1 ; ange de p2 -> p2 ; ours de p2 -> p2
+PV 20 15  -> 15 20
+PV 20 14  -> 20 14
+PV 2 -3  -> -3 2
+PV 18 20 (Emperion) -> 18 20

@@ -1,0 +1,2 @@
+choix Elvish Visionary,Woodland Changeling
+champ Elvish Visionary,Pyre of Heroes engagé true
