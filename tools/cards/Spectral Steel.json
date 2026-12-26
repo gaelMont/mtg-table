@@ -1,0 +1,89 @@
+{
+ "name": "Spectral Steel",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature gets +2/+2.\n{1}{W}, Exile Spectral Steel from your graveyard: Return another target Aura or Equipment card from your graveyard to your hand.",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "zoneActs": [
+  {
+   "label": "{1}{W}, exiler cette carte : Return another target Aura or Equipment card from your graveyard to yo",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "moveCard",
+     "dest": "hand"
+    }
+   ],
+   "mana": "{1}{W}",
+   "extra": [
+    {
+     "kind": "exileSelf"
+    }
+   ],
+   "zone": "graveyard",
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "own": "you",
+    "filter": {
+     "any": [
+      {
+       "subtypes": [
+        "Aura"
+       ]
+      },
+      {
+       "subtypes": [
+        "Equipment"
+       ]
+      }
+     ],
+     "other": 1
+    }
+   }
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature gets +2/+2.",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 2,
+      "t": 2
+     }
+    ]
+   }
+  },
+  {
+   "kind": "activated",
+   "text": "{1}{W}, exiler cette carte: Return another target Aura or Equipment card from your graveyard to your hand."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,89 @@
+{
+ "name": "Spider-Man 2099",
+ "cost": "{U}{R}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Spider",
+  "Human",
+  "Hero"
+ ],
+ "colors": [
+  "U",
+  "R"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "From the Future — You can't cast Spider-Man 2099 during your first, second, or third turns of the game.\nDouble strike, vigilance\nAt the beginning of your end step, if you've played a land or cast a spell this turn from anywhere other than your hand, Spider-Man 2099 deals damage equal to his power to any target.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Double strike"
+  },
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "static",
+   "text": "You can't cast Spider-Man 2099 during your first, second, or third turns of the game.",
+   "rule": {
+    "type": "cantBeCast",
+    "caster": "active",
+    "filter": {
+     "self": 1
+    },
+    "condition": {
+     "cmp": [
+      {
+       "yourTurns": 1
+      },
+      "LE",
+      3
+     ]
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your end step, if you've played a land or cast a spell this turn from anywhere other than your hand, Spider-Man 2099 deals damage equal to his power to any target.",
+   "on": {
+    "event": "step",
+    "step": "end",
+    "whose": "you"
+   },
+   "if": {
+    "cmp": [
+     {
+      "playedNotFromHand": 1
+     },
+     "GE",
+     1
+    ]
+   },
+   "do": [
+    {
+     "do": "damage",
+     "n": {
+      "powerOf": "self"
+     },
+     "to": "target"
+    }
+   ],
+   "target": {
+    "anyTypes": [
+     "Creature",
+     "Planeswalker",
+     "Battle"
+    ],
+    "players": 1
+   }
+  }
+ ],
+ "cov": "full"
+}
