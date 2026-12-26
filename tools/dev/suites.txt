@@ -1,3 +1,5 @@
 Sorrow's Path (rulings Scryfall 2009-10-01) : les « chaque fois que X bloque » se redéclenchent (une fois par bloqueur), les « devient bloquée » non ; si toutes les créatures bloquées par l'une ont quitté le combat, l'autre est réputée pouvoir les bloquer ; cas où la 2e créature est retirée sans revenir (ne bloque rien). Vérifier S3_ et corriger.
 Delina : exil du jeton = capacité du jeton (copiable), pas un déclenchement retardé.
 Soulfire Grand Master + rebond : deux effets de remplacement, le contrôleur choisit l'ordre (616.1), proposer le choix.
+Choix 616.1 entre Soulfire/rachat/rebond et une redirection de cimetière (Rest in Peace, Leyline of the Void) : à vérifier et tester.
+Shadow of the Grave + folie refusée : vérifier le ruling (la carte défaussée exilée puis mise au cimetière devrait revenir) et corriger.
