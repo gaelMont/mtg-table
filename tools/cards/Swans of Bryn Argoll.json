@@ -1,0 +1,41 @@
+{
+ "name": "Swans of Bryn Argoll",
+ "cost": "{2}{W/U}{W/U}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Bird",
+  "Spirit"
+ ],
+ "colors": [
+  "W",
+  "U"
+ ],
+ "p": 4,
+ "t": 3,
+ "oracle": "Flying\nIf a source would deal damage to Swans of Bryn Argoll, prevent that damage. The source's controller draws cards equal to the damage prevented this way.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "replacement",
+   "text": "If a source would deal damage to Swans of Bryn Argoll, prevent that damage. The source's controller draws cards equal to the damage prevented this way.",
+   "rep": {
+    "type": "damage",
+    "source": null,
+    "target": {
+     "self": 1
+    },
+    "mode": "prevent",
+    "then": {
+     "srcDraw": 1
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

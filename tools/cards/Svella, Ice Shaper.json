@@ -1,0 +1,84 @@
+{
+ "name": "Svella, Ice Shaper",
+ "cost": "{1}{R}{G}",
+ "mv": 3,
+ "super": [
+  "Legendary",
+  "Snow"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Troll",
+  "Warrior"
+ ],
+ "colors": [
+  "R",
+  "G"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "{3}, {T}: Create a colorless snow artifact token named Icy Manalith with \"{T}: Add one mana of any color.\"\n{6}{R}{G}, {T}: Look at the top four cards of your library. You may cast a spell from among them without paying its mana cost. Put the rest on the bottom of your library in a random order.",
+ "activations": [
+  {
+   "label": "{3}{T} : Create a colorless snow artifact token named Icy Manalith with \"{T}: A",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:icy_manalith",
+     "n": 1
+    }
+   ],
+   "mana": "{3}",
+   "tap": 1
+  },
+  {
+   "label": "{6}{R}{G}{T} : Look at the top four cards of your library. You may cast a spell from ",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "peek",
+     "who": "you",
+     "n": 4,
+     "reveal": false,
+     "remember": true
+    },
+    {
+     "do": "castRem",
+     "zone": "library",
+     "filter": {}
+    },
+    {
+     "do": "zoneAll",
+     "who": "you",
+     "from": [
+      "library"
+     ],
+     "filter": {
+      "remembered": 1
+     },
+     "dest": "library",
+     "pos": "bottom",
+     "random": 1
+    }
+   ],
+   "mana": "{6}{R}{G}",
+   "tap": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{3}{T}: Create a colorless snow artifact token named Icy Manalith with \"{T}: Add one mana of any color.\""
+  },
+  {
+   "kind": "activated",
+   "text": "{6}{R}{G}{T}: Look at the top four cards of your library. You may cast a spell from among them without paying its mana cost. Put the rest on the bottom of your library in a random order."
+  }
+ ],
+ "cov": "full"
+}
