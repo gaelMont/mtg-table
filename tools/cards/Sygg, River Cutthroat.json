@@ -1,0 +1,45 @@
+{
+ "name": "Sygg, River Cutthroat",
+ "cost": "{U/B}{U/B}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Merfolk",
+  "Rogue"
+ ],
+ "colors": [
+  "U",
+  "B"
+ ],
+ "p": 1,
+ "t": 3,
+ "oracle": "At the beginning of each end step, if an opponent lost 3 or more life this turn, you may draw a card. (Damage causes loss of life.)",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "At the beginning of each end step, if an opponent lost 3 or more life this turn, you may draw a card. (Damage causes loss of life.)",
+   "on": {
+    "event": "step",
+    "step": "end",
+    "whose": "each"
+   },
+   "if": {
+    "oppLostLife": 3
+   },
+   "may": 1,
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
