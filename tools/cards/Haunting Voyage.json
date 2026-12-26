@@ -1,0 +1,92 @@
+{
+ "name": "Haunting Voyage",
+ "cost": "{4}{B}{B}",
+ "mv": 6,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Choose a creature type. Return up to two creature cards of that type from your graveyard to the battlefield. If this spell was foretold, return all creature cards of that type from your graveyard to the battlefield instead.\nForetell {5}{B}{B} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)",
+ "specials": [
+  {
+   "k": "foretell",
+   "label": "Prévoir {2} : exiler face cachée (702.143a)",
+   "mana": "{2}"
+  }
+ ],
+ "ways": [
+  {
+   "k": "foretell",
+   "zone": "exile",
+   "label": "Prévoyance : {5}{B}{B} (702.143a)",
+   "mana": "{5}{B}{B}",
+   "extra": []
+  }
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "chooseParam",
+    "param": "chosenType",
+    "kind": "type",
+    "typeOf": "Creature"
+   },
+   {
+    "do": "if",
+    "cond": {
+     "foretold": 1
+    },
+    "then": [
+     {
+      "do": "zoneAll",
+      "from": [
+       "graveyard"
+      ],
+      "who": "you",
+      "filter": {
+       "types": [
+        "Creature"
+       ],
+       "chosenType": 1
+      },
+      "dest": "battlefield"
+     }
+    ],
+    "else": [
+     {
+      "do": "chooseFromZone",
+      "from": [
+       "graveyard"
+      ],
+      "who": "you",
+      "filter": {
+       "types": [
+        "Creature"
+       ],
+       "chosenType": 1
+      },
+      "n": 2,
+      "dest": "battlefield",
+      "shuffle": false,
+    "optional": 1
+     }
+    ]
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Foretell {5}{B}{B}"
+  },
+  {
+   "kind": "other",
+   "text": "Choose a creature type. Return up to two creature cards of that type from your graveyard to the battlefield. If this spell was foretold, return all creature cards of that type from your graveyard to the battlefield instead."
+  }
+ ],
+ "cov": "full"
+}
