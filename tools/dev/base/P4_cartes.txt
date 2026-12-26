@@ -1,0 +1,10 @@
+Surging Flame | pile Surging Flame | Surging Flame (ondulation) : déclenchement | lançables 1
+Surging Dementia | pile Surging Dementia | Surging Dementia (ondulation) : déclenchement | lançables 1
+Surging Sentinels | pile Surging Sentinels | Surging Sentinels (ondulation) : déclenchement | lançables 1
+Surging Might | pile Surging Might | Surging Might (ondulation) : déclenchement | lançables 1
+Surging Aether | pile Surging Aether | Surging Aether (ondulation) : déclenchement | lançables 1
+blessures 3 1 3 3
+prolifère 3 poison 3
+étape de fin : mains 1 1
+attaque de p1 | trêve en jeu false
+attaque de p2 | trêve en jeu false

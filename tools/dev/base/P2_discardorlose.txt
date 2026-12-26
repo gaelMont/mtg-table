@@ -1,0 +1,3 @@
+question : The Death of Gwen Stacy : Toi choisit jusqu'à 1 carte(s) que Toi défausse (facultatif) (70
+question : The Death of Gwen Stacy : Adversaire choisit jusqu'à 1 carte(s) que Adversaire défausse (f
+p1 PV 20 main 0 cim. 1 | p2 PV 17 main 1 cim. 0

@@ -1,0 +1,7 @@
+0 carte : autorisé
+1 carte : interdit
+7 cartes : autorisé
+Lightning Bolt [true] questions 1 : hand=Lightning Bolt ; library= ; graveyard=
+Lightning Bolt [false,true] questions 2 : hand= ; library= ; graveyard=Lightning Bolt
+Lightning Bolt [false,false] questions 2 : hand= ; library=Lightning Bolt ; graveyard=
+Grizzly Bears [true] questions 1 : hand= ; library= ; graveyard=Grizzly Bears

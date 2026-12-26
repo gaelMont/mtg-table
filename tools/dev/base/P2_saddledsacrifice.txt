@@ -1,0 +1,5 @@
+ question : The Gitrog, Ravenous Ride : déclenchement : payer sacrifier une créatu
+ question : Toi : choisis jusqu'à 3 carte(s) Land (main) pour The Gitrog, Ravenous
+sellé par le Géant : BF Forest (engagé),Grizzly Bears,Island (engagé),Swamp (engagé),The Gitrog, Ravenous Ride | main 3 | cim. Hill Giant
+ question : The Gitrog, Ravenous Ride : déclenchement : payer sacrifier une créatu
+non sellé : BF Grizzly Bears,Hill Giant,The Gitrog, Ravenous Ride | main 3 | cim. 

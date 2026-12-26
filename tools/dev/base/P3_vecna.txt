@@ -1,0 +1,4 @@
+fin de tour, 1 PV perdu 0
+fin de tour, 2 PV perdus 1
+champ : Vecna ; vie 38
+déclenchées de Vecna : 4

@@ -1,0 +1,4 @@
+question : Toi choisit jusqu'à 99 carte(s) (Land) dans la main et les met sur le champ de b | Forest
+question : Adversaire : choisis jusqu'à 99 carte(s) Land (main) pour The Great Aurora | Island
+p1 BF Forest | main Grizzly Bears,Lightning Bolt,Mountain | bibl. 0 | exil The Great Aurora
+p2 BF Island | main  | bibl. 1 | exil 

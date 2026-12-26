@@ -1,0 +1,2 @@
+non attelée, déclenchements 0
+attelée true déclenchements 1

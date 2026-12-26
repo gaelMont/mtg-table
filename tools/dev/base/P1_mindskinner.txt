@@ -1,0 +1,5 @@
+avant p1 pv 40 cim 0 | p2 pv 40 cim 0
+2 blessures à l'adversaire p1 pv 40 cim 0 | p2 pv 40 cim 2
+1 à soi-même p1 pv 39 cim 0 | p2 pv 40 cim 2
+1 d'une source adverse p1 pv 38 cim 0 | p2 pv 40 cim 2
+1 à une créature adverse : marquées 1 p1 pv 38 cim 0 | p2 pv 40 cim 2

@@ -1,0 +1,12 @@
+Grizzly Bears non bloquée | attaquante true | aucune
+PV p2 40
+Grizzly Bears bloquée | attaquante true | bloqueur 2, bloqueur 2
+PV p2 40
+Colossal Dreadmaw non bloquée | attaquante true | aucune
+PV p2 40
+Colossal Dreadmaw bloquée | attaquante true | bloqueur 6, bloqueur 2
+PV p2 40
+Thrasta, Tempest's Roar non bloquée | attaquante true | joueur 7
+PV p2 33
+Thrasta, Tempest's Roar bloquée | attaquante true | bloqueur 2, joueur 5, bloqueur 2
+PV p2 35

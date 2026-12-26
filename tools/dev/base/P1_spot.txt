@@ -1,0 +1,3 @@
+p1 hand: graveyard: exile: library:Swamp | p2 hand: graveyard: exile:Grizzly Bears/Colossal Dreadmaw library:
+déclenchements 1
+p1 hand: graveyard: exile: library:Swamp/The Spot, Living Portal | p2 hand:Grizzly Bears/Colossal Dreadmaw graveyard: exile: library:
