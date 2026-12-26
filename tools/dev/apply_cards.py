@@ -16,12 +16,15 @@ for n,c in over.items():
 for k,cs in by.items():
     p=f'{DB}/cards_{k}.json';d=json.load(open(p,encoding='utf-8'));d.update(cs)
     json.dump(d,open(p,'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+allc={}
+for f in glob.glob(DB+'/cards_?.json'): allc.update(json.load(open(f,encoding='utf-8')))
 for p,i in ((DB+'/cards_index.json',None),(DB+'/search.json','rows')):
     d=json.load(open(p,encoding='utf-8'));rows=d[i] if i else d
     for r in rows:
         if r[0] in over: r[3]=CODE[over[r[0]]['cov']]
-        if not i and r[0] in over and not r[1]:  # ligne d'index sans coût ni ligne de type : reprise de la carte corrigée
-            c=over[r[0]];r[1]=c.get('cost','');r[2]=' '.join(c.get('super',[])+c.get('types',[]))+(' - '+' '.join(c['sub']) if c.get('sub') else '')
+        if not r[1] and allc.get(r[0],{}).get('cost'):  # ligne sans coût (traduction plantée, ou ligne jamais remplie) : coût, type, couleurs et valeur de mana repris de la carte
+            c=allc[r[0]];r[1]=c['cost'];r[2]=' '.join(c.get('super',[])+c.get('types',[]))+(' - '+' '.join(c['sub']) if c.get('sub') else '')
+            if i: r[4]=''.join(c.get('colors',[]));r[5]=c.get('mv',0)
     json.dump(d,open(p,'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 # « investigate » (701.16a) : la base ne garde que « crée un jeton Indice » ; on marque l'action qui investigue
 # (liste tirée des scripts Forge : DB$/SP$/AB$ Investigate ; une carte corrigée peut aussi écrire "investigate":true).

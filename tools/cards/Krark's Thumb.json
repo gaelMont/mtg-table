@@ -1,0 +1,1 @@
+{"name":"Krark's Thumb","cost":"{2}","mv":2,"super":["Legendary"],"types":["Artifact"],"oracle":"If you would flip a coin, instead flip two coins and ignore one.","abilities":[{"kind":"replacement","text":"If you would flip a coin, instead flip two coins and ignore one.","rep":{"type":"flipDouble","who":"you"}}],"cov":"full"}
