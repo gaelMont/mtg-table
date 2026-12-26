@@ -1,0 +1,2 @@
+sans contact mortel, planeswalker présent : true
+avec contact mortel, planeswalker présent : false

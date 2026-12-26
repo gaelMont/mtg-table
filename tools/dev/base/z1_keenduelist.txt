@@ -1,0 +1,4 @@
+dessus p1 Grizzly Bears (2) ; dessus p2 Colossal Dreadmaw (6)
+PV p1 34 PV p2 38
+main p1 Grizzly Bears ; main p2 Colossal Dreadmaw
+biblio 1 1

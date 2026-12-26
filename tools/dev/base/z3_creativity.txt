@@ -1,0 +1,3 @@
+p2 : Serra Angel, Sol Ring
+p1 : Darksteel Myr | biblio p1 1
+biblio p2 : Forest, Island, Plains | exil 0

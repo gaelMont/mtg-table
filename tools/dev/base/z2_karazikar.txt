@@ -1,0 +1,4 @@
+départ (cartes/PV) 0/40 0/40 0/40
+p2 attaque p3 : 1/39 1/39 0/40
+p3 attaque p2 : 2/38 1/39 1/39
+p2 attaque Karazikar (pas « un autre ») : 2/38 1/39 1/39

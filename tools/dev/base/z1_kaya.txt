@@ -1,0 +1,3 @@
+sans Kaya | Bogle adverse false | joueur p2 false | p2 cible mon Bogle false
+avec Kaya | Bogle adverse true | joueur p2 true | p2 cible mon Bogle false
+Kaya partie | Bogle adverse false | joueur p2 false | p2 cible mon Bogle false

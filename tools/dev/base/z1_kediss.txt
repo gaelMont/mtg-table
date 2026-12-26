@@ -1,0 +1,4 @@
+non commandant : déclencheurs 0 PV 40/40/40
+commandant, hors combat : déclencheurs 0 PV 40/40/40
+commandant au combat sur p2 : déclencheurs 1 PV 40/40/37
+commandant au combat sur soi : déclencheurs 0 PV 40/40/37

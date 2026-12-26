@@ -1,0 +1,3 @@
+0 fois : valeur 0 ; Adversary 3/1 ; Ours allié 2/2 ; Ours adverse 2/2
+2 fois : valeur 2 ; Adversary 5/3 ; Ours allié 4/4 ; Ours adverse 2/2
+3 fois : valeur 3 ; Adversary 6/4 ; Ours allié 5/5 ; Ours adverse 2/2

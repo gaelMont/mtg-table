@@ -1,0 +1,2 @@
+normal : main 3 ; taille max 4 ; emblèmes 1
+fendu  : main 6 ; taille max 7 ; emblèmes 0

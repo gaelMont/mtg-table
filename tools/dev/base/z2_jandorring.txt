@@ -1,0 +1,9 @@
+aucune pioche ce tour :
+ payable : false
+pioche 2 cartes, main Swamp,Island
+on tente la première carte piochée :
+ payable : false
+ main Swamp,Island cimetière 
+la dernière :
+ payable : true
+ main Swamp,Forest cimetière Island

@@ -1,0 +1,4 @@
+avant blessure, cible légale : false
+blessure hors combat, cible légale : false
+blessure de combat, cible légale : true
+p2 éphémère : interdit ; p2 créature : permis ; p1 éphémère : permis

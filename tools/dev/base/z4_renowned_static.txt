@@ -1,0 +1,2 @@
+avant : PT 1/1 ; vigilance false ; mana 0
+après : PT 2/2 ; vigilance true ; mana 1

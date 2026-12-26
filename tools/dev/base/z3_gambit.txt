@@ -1,0 +1,7 @@
+lançable : adversaire aux bloqueurs oui | attaquant non | hors bloqueurs non
+avant : 1 attaquant(s), engagé true
+après : 0 attaquant(s), engagé false
+phase attack | effets 1
+contre p2 : Grizzly Bears ne peut pas attaquer Adversaire (Illusionist's Gambit, 508.1c)
+contre p3 : légal
+sans attaquer : Grizzly Bears doit attaquer si possible (Illusionist's Gambit, 508.1d)
