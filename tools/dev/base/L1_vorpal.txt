@@ -1,0 +1,2 @@
+activée false | PV p2 36 | perdu false | deathtouch true | force 4
+activée true | PV p2 36 | perdu true | deathtouch true | force 4

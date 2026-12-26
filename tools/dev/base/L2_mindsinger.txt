@@ -1,0 +1,4 @@
+kicks 0 force 2 Bears p2 Ange p2
+kicks 1 force 4 Bears p1 Ange p2
+kicks 2 force 6 Bears p2 Ange p1
+Mindsinger volé : Ange p2

@@ -1,0 +1,9 @@
+phyrexian par PV false | 6 terrains | payable true | loyauté 6 | PV 40 | terrains engagés 6
+phyrexian par PV true | 6 terrains | payable true | loyauté 4 | PV 38 | terrains engagés 5
+phyrexian par PV false | 5 terrains | payable true | loyauté 4 | PV 38 | terrains engagés 5
+phyrexian par PV true | 5 terrains | payable true | loyauté 4 | PV 38 | terrains engagés 5
+phyrexian par PV true | 4 terrains | payable false | loyauté - | PV 40 | terrains engagés 0
+-2 : Artifact | Treasure | P/T 4 | mana {T}, Sacrifice this artifact: Add one mana of any color.
+-9 : poison 0 -> 9
+-9 : poison 4 -> 9
+-9 : poison 11 -> 11

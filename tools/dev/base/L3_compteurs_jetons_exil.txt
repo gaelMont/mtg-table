@@ -1,0 +1,12 @@
+Vivien question Vigilance/Reach/Trample
+Bête {"Reach":1} portée=true
+Vish Kal avant 8/8 6/4
+retirés 3 après 5/5 3/1
+sans marqueur, retirés 0 2/2
+rien joué depuis l exil : condition true
+terrain de l exil : false
+sort de l exil : false
+sort de la main, adversaire de l exil : true
+pierre de puissance powerstone false,true,true
+terrain joué depuis l exil, compte 1
+créature lancée : déclenchements 1 puis 0

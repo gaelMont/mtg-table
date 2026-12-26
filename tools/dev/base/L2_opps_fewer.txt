@@ -1,0 +1,4 @@
+autres créatures : moi 0 adversaire 0 ; pioche 1
+autres créatures : moi 0 adversaire 1 ; pioche 0
+autres créatures : moi 1 adversaire 1 ; pioche 1
+autres créatures : moi 2 adversaire 1 ; pioche 1
