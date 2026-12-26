@@ -75,7 +75,6 @@
      "dest": "battlefield",
      "shuffle": true,
      "optional": 1,
-     "shuffleIfLib": 1
     }
    ],
    "may": 1
