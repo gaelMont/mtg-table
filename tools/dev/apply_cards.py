@@ -21,4 +21,20 @@ for p,i in ((DB+'/cards_index.json',None),(DB+'/search.json','rows')):
     for r in rows:
         if r[0] in over: r[3]=CODE[over[r[0]]['cov']]
     json.dump(d,open(p,'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+# « investigate » (701.16a) : la base ne garde que « crée un jeton Indice » ; on marque l'action qui investigue
+# (liste tirée des scripts Forge : DB$/SP$/AB$ Investigate ; une carte corrigée peut aussi écrire "investigate":true).
+INV=set(json.load(open(os.path.dirname(os.path.abspath(__file__))+'/investigate.json',encoding='utf-8')))
+def mark(o):
+    ch=False
+    if isinstance(o,dict):
+        if o.get('do')=='token' and o.get('name')=='tk:c_a_clue_draw' and not o.get('investigate'): o['investigate']=True;ch=True
+        for v in o.values(): ch=mark(v) or ch
+    elif isinstance(o,list):
+        for v in o: ch=mark(v) or ch
+    return ch
+for f in sorted(glob.glob(DB+'/cards_?.json')):
+    d=json.load(open(f,encoding='utf-8'));ch=False
+    for n,c in d.items():
+        if n in INV: ch=mark(c) or ch
+    if ch: json.dump(d,open(f,'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 print(len(over),'carte(s) appliquée(s)')
