@@ -1,2 +1,1 @@
-Choix 616.1 entre Soulfire/rachat/rebond et une redirection de cimetière (Rest in Peace, Leyline of the Void) : à vérifier et tester.
-Shadow of the Grave + folie refusée : vérifier le ruling (la carte défaussée exilée puis mise au cimetière devrait revenir) et corriger.
+Folie face à Rest in Peace / Leyline of the Void : discardEv cherche la carte au cimetière, la folie n'est donc pas proposée (616.1) ; à corriger et tester.
