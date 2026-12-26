@@ -1,0 +1,7 @@
+Lightning Strike : déclenchements 0
+ ne cible pas ta créature : hand= ; graveyard=Lightning Strike ; exile=
+Giant Growth : déclenchements 1
+ résolu : hand= ; graveyard=Lightning Strike ; exile=Giant Growth ; différées 1
+ étape de fin : hand=Giant Growth ; graveyard=Lightning Strike ; exile=
+Giant Growth : déclenchements 1
+ cible partie : hand=Giant Growth ; graveyard=Lightning Strike,Grizzly Bears,Giant Growth ; exile= ; différées 0

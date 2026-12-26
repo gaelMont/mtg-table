@@ -1,0 +1,4 @@
+permanent, dessous : haut=Forest bas=Grizzly Bears cim= pile=
+cimetière, dessus : haut=Hill Giant bas=Grizzly Bears cim= pile=
+sort, dessous : haut=Hill Giant bas=Lightning Bolt cim= pile=
+ciblables : créature true | carte au cimetière true | terrain false

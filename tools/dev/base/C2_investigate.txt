@@ -1,0 +1,4 @@
+Indice sans investiguer : 1
+première investigation (x2) : 4
+deuxième du tour : 5
+nouveau tour, Thraben Inspector : 7

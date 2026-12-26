@@ -1,0 +1,4 @@
+adversaire : aucun
+2 cartes : engagé
+encore, même tour : engagé
+tour suivant : engagé,engagé

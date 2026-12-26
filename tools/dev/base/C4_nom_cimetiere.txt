@@ -1,0 +1,6 @@
+cimetière vide : 0
+mon cimetière seulement : 0
+son cimetière : 1
+face cachée : 0
+éphémère : 0
+vie perdue : 10

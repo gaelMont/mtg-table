@@ -1,0 +1,4 @@
+choix Flying/First strike/Lifelink/Vigilance
+marqueurs {"+1/+1":1,"Lifelink":1} true
+sans cible, questions : 0
+-3 : Grizzly Bears bouclier=1 bibliothèque 2

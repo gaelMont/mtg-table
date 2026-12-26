@@ -1,0 +1,5 @@
+revenues : Grizzly Bears [p1] Bear/Zombie GB +0 ; Hill Giant [p2] Giant R +0 ; Serra Angel [p1] Angel/Zombie WB +0
+mot-clé / capacités : true static,triggered
+peut bloquer : non
+présente avant la fin du combat : true
+présente après la fin du combat : false | Serra Angel reste : true
