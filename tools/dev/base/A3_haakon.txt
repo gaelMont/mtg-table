@@ -1,0 +1,6 @@
+ Haakon depuis graveyard : autorisé
+ Haakon depuis hand : interdit
+ Haakon depuis exile : interdit
+ Haakon depuis command : interdit
+ Haakon en jeu, Grizzly Bears : autorisé
+ chevalier du cimetière : permis

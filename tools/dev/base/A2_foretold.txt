@@ -1,0 +1,6 @@
+ ? Choisis un type de créature
+ ? Toi : choisis jusqu'à 2 carte(s) Creature (cimetière) pour H
+normal champ Grizzly Bears,Grizzly Bears
+ ? Choisis un type de créature
+prévu champ Grizzly Bears,Grizzly Bears,Grizzly Bears
+sort prévu noté true

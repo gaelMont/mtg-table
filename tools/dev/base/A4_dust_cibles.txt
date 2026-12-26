@@ -1,0 +1,1 @@
+face Dust | cibles max 22 | min 0

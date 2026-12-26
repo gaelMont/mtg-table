@@ -1,0 +1,6 @@
+shaman Forest,Hiveheart Shaman,Island ; biblio Forest
+rite 10 -> 0
+rite 11 -> 11
+kaldra incomplet : 0 jeton ; Helm of Kaldra>- | Sword of Kaldra>-
+kaldra complet : 1 jeton ; Helm of Kaldra>Kaldra | Sword of Kaldra>Kaldra | Shield of Kaldra>Kaldra
+blademaster Short Sword>Heavenly Blademaster | Holy Strength>Heavenly Blademaster | Short Sword>- ; PT 5/9

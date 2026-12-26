@@ -1,0 +1,4 @@
+ Guile à p1 : exil p2 Lightning Bolt | cim p2 - | processus counterPlay p1 | pile Counterspell
+ permission : gratuit
+ après fin : exil p2 Lightning Bolt | cim p2 - | processus aucun | pile 
+ Guile à p2, contresort de p1 : exil p2 - | cim p2 Lightning Bolt | processus aucun | pile 

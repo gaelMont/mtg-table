@@ -1,0 +1,4 @@
+normal | déclenchée 0 | Ours rendu à p2 0
+madness | déclenchée 1 | Ours rendu à p2 1
+Scrabbler parti avant la résolution :
+madness | déclenchée 1 | Ours rendu à p2 1

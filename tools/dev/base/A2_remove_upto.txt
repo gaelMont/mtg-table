@@ -1,0 +1,4 @@
+détruire : Bears avec marqueurs false Dreadmaw sans true
+ ? combien de marqueurs +1/+1 retirer de Grizzly Bears (0 à 2, 3 au plus au total) ?
+ ? combien de marqueurs stun retirer de Grizzly Bears (0 à 2, 2 au plus au total) ?
+restent {"+1/+1":1,"stun":0}
