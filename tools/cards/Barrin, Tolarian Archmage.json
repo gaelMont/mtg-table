@@ -1,0 +1,73 @@
+{
+ "name": "Barrin, Tolarian Archmage",
+ "cost": "{1}{U}{U}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Wizard"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "When Barrin, Tolarian Archmage enters, return up to one other target creature or planeswalker to its owner's hand.\nAt the beginning of your end step, if a permanent was put into your hand from the battlefield this turn, draw a card.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Barrin, Tolarian Archmage enters, return up to one other target creature or planeswalker to its owner's hand.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "bounce",
+     "to": "target"
+    }
+   ],
+   "target": {
+    "any": [
+     {
+      "types": [
+       "Creature"
+      ],
+      "other": 1
+     },
+     {
+      "types": [
+       "Planeswalker"
+      ],
+      "other": 1
+     }
+    ]
+   },
+   "minTargets": 0
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your end step, if a permanent was put into your hand from the battlefield this turn, draw a card.",
+   "on": {
+    "event": "step",
+    "step": "end",
+    "whose": "you"
+   },
+   "if": {
+    "bfToHand": 1
+   },
+   "do": [
+    {
+     "do": "draw",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
