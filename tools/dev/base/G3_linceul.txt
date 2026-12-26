@@ -1,0 +1,4 @@
+avant false false
+après false true
+tour suivant false false
+activation [{"do":"ignoreShroud","who":"targetPlayer"}]

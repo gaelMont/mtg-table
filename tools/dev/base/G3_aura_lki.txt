@@ -1,0 +1,4 @@
+choix Pacifism
+présent champ Auratouched Mage,Pacifism (attachée) | main 
+choix Pacifism
+parti champ  | main Pacifism

@@ -1,0 +1,4 @@
+question Athreos, God of Passage : déclenchement : Adversaire paie-t-il PayLife<3> ?
+notpaid main Grizzly Bears vie p2 20
+question Athreos, God of Passage : déclenchement : Adversaire paie-t-il PayLife<3> ?
+paid main  vie p2 17

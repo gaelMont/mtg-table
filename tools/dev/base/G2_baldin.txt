@@ -1,0 +1,2 @@
+ton tour : E. Honda, Sumo Champion=7, Wall of Stone=8
+tour adverse : E. Honda, Sumo Champion=0, Wall of Stone=0

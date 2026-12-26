@@ -1,0 +1,4 @@
+soldats=2 attaquants=4 engagés=2
+jeton du défenseur : attaquants=4
++1 : marqueurs=1
+emblème : Grizzly Bears 4/4, Soldier 2/2

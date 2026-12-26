@@ -1,0 +1,3 @@
+égalité : main p1=0 trésors=0 vie p1=16 vie p2=16
+p2 devant en tout : main p1=1 trésors=1 vie p1=23 vie p2=36
+p2 devant en cartes seulement : main p1=1 trésors=0 vie p1=20 vie p2=6

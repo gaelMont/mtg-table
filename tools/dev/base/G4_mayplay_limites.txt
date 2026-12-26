@@ -1,0 +1,21 @@
+Lurrus avant oui oui
+Lurrus après un sort non
+Lurrus tour suivant oui
+Muldrotha : artefact lancé, créature oui artefact-créature oui
+Muldrotha : créature lancée, autre créature non artefact-créature non terrain oui
+Muldrotha : terrain joué, second terrain non
+Ornithopter en emplacement artefact : créature oui artefact non
+Serra : terrain joué, sort non
+Serra : sort lancé, autre sort non terrain non
+Serra : capacité sur la créature 1
+Serra : sort de la main sans capacité 0 oui
+Zaffai : coût gratuit offert 1
+Zaffai : après usage 0
+Kess : second non exilé Divination
+Maestros : sacrifice exigé 1
+Arcade sans compteur non
+Arcade 1 compteur oui
+Serra Paragon -> Grizzly Bears:1
+Serra Paragon -> Forest:1
+The Eighth Doctor -> Sol Ring:1
+Rivaz of the Claw -> Shivan Dragon:1

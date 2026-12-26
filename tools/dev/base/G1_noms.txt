@@ -1,0 +1,3 @@
+doublon refusé : Les cibles doivent avoir des noms différents (201.2).
+noms différents : ""
+champ de bataille : Grizzly Bears, Serra Angel ; cimetière : Behold the Sinister Six!, Grizzly Bears

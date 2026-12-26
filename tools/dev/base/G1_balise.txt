@@ -1,0 +1,4 @@
+PV p2 : 26 ; bibliothèque + 1
+W : PV p1 20 p2 20 ; brouillard true
+B : PV p1 20 p2 18 ; brouillard false
+WB : PV p1 20 p2 18 ; brouillard true
