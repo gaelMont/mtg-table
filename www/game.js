@@ -126,6 +126,8 @@ function finishStart(){const fmt=S.format,life=G.preLife;const cmdF=fmt==='cmd';
  render();
 }
 function mullAct(a){const M=G.mull;const pid=M.order[M.i];
+ // Serum Powder (103.5b) : au lieu d'un mulligan, exiler toute la main puis piocher autant ; le nombre de mulligans ne change pas
+ if(a==='powder'){const H=Z(pid,'hand');const n=H.length;if(M.bottom||!H.some(e=>e.card.mulliganPowder))return;Z(pid,'exile').push(...H.splice(0));const got=Z(pid,'library').splice(0,n);H.push(...got);if(got.length<n){const p=S.players.find(x=>x.id===pid);p.drewEmpty=true;}logm(`${pname(pid)} utilise Serum Powder : sa main de ${n} cartes est exilée et il en pioche ${got.length} (103.5b). Cela ne compte pas comme un mulligan.`);}
  if(a==='mull'){const H=Z(pid,'hand');Z(pid,'library').push(...H.splice(0));shuffleLib(pid);H.push(...Z(pid,'library').splice(0,7));M.n[pid]++;logm(`${pname(pid)} prend un mulligan (${M.n[pid]}) : il remélange sa main et pioche sept cartes (103.5).`);}
  if(a==='keep'){const free=S.players.length>2?1:0;const k=Math.max(0,M.n[pid]-free);if(k>0){M.bottom=k;M.sel=[];}else nextMull(`${pname(pid)} garde sa main.`);}
  if(a==='bottom'){const k=M.bottom;if(M.sel.length!==k)return;const H=Z(pid,'hand');const L=Z(pid,'library');const put=[];for(const id of M.sel){const i=H.findIndex(e=>e.id===id);if(i>=0){put.push(H[i].card.name);L.push(...H.splice(i,1));}}
@@ -201,7 +203,7 @@ function setupHTML(){const D=decks();const st=G.setup||(G.setup={n:4,fmt:'cmd',s
 function mullHTML(){const M=G.mull;const pid=M.order[M.i];const H=Z(pid,'hand');const free=S.players.length>2?1:0;const nb=Math.max(0,M.n[pid]+1-free);
  return`<div class="g-page"><h2>Main de départ : ${esc(pname(pid))}</h2><p class="g-sub">${M.n[pid]?`Mulligan ${M.n[pid]}. `:''}${M.bottom?`Choisis ${M.bottom} carte${M.bottom>1?'s':''} à mettre sous ta bibliothèque (${M.sel.length}/${M.bottom}).`:'Garde ta main ou prends un mulligan (mulligan de Londres, 103.5).'}</p>
  <div class="g-mhand">${H.map(e=>`<button class="g-mc ${M.sel.includes(e.id)?'sel':''}" data-g="${M.bottom?'msel':'zoomh'}" data-c="${e.id}">${cardFace(e.card,null,'',`normal`)}</button>`).join('')}</div>
- <div class="g-row">${M.bottom?`<button class="gbtn pri big" data-g="mbottom" ${M.sel.length===M.bottom?'':'disabled'}>Mettre en dessous</button>`:`<button class="gbtn pri big" data-g="mkeep">Garder</button><button class="gbtn big" data-g="mmull">Mulligan${nb?` (garder ${7-nb})`:' (gratuit)'}</button>`}</div>
+ <div class="g-row">${M.bottom?`<button class="gbtn pri big" data-g="mbottom" ${M.sel.length===M.bottom?'':'disabled'}>Mettre en dessous</button>`:`<button class="gbtn pri big" data-g="mkeep">Garder</button><button class="gbtn big" data-g="mmull">Mulligan${nb?` (garder ${7-nb})`:' (gratuit)'}</button>${H.some(e=>e.card.mulliganPowder)?'<button class="gbtn big" data-g="mpowder">Serum Powder : exiler la main et repiocher</button>':''}`}</div>
  <p class="g-note">Joueur ${M.i+1} sur ${M.order.length}. Ordre : ${M.order.map(pname).map(esc).join(', ')}.</p></div>`;}
 
 function permTile(p,small){const o=R.X.objs[p.uid];if(!o)return'';const atk=S.combat?.attackers?.[p.uid];const blk=S.combat?.blockers?.[p.uid];const cnt=Object.entries(p.counters||{}).filter(([k,v])=>v&&k!=='loyalty');
@@ -277,7 +279,7 @@ document.addEventListener('click',async ev=>{const b=ev.target.closest('[data-g]
  case'dcheck':{keepEdit();const p=parseList(G.edit.text);if(!G.edit.name&&p.name)G.edit.name=p.name;G.msg='Vérification…';renderGame();const r=await checkList(p);G.check={...r,guess:!!p.cmdGuess};G.msg='';break;}
  case'dcmd':{const c=G.check;for(const r of c.ok)if(r.sec==='cmd')r.sec='main';const r=c.ok.find(x=>x.name===d.n);if(r)r.sec='cmd';c.guess=false;break;}
  case'dsave':{keepEdit();const c=G.check;const L=decks();const id=G.edit.id||('d'+Date.now());const dk={id,name:G.edit.name||(c.ok.find(r=>r.sec==='cmd')?.name)||'Deck',url:G.edit.url||'',text:G.edit.text,cards:c.ok.map(r=>({q:r.q,name:r.name,set:r.set,num:r.num,sec:r.sec}))};const i=L.findIndex(x=>x.id===id);if(i>=0)L[i]=dk;else L.push(dk);saveDecks(L);G.edit=null;G.check=null;G.msg=`Deck « ${dk.name} » enregistré.`;break;}
- case'psel':preAct('sel',d.c);return;case'pok':preAct('ok');return;case'pskip':preAct('skip');return;case'mkeep':mullAct('keep');return;case'mmull':mullAct('mull');return;case'mbottom':mullAct('bottom');return;
+ case'psel':preAct('sel',d.c);return;case'pok':preAct('ok');return;case'pskip':preAct('skip');return;case'mkeep':mullAct('keep');return;case'mpowder':mullAct('powder');return;case'mmull':mullAct('mull');return;case'mbottom':mullAct('bottom');return;
  case'msel':{const M=G.mull;const i=M.sel.indexOf(d.c);if(i>=0)M.sel.splice(i,1);else if(M.sel.length<M.bottom)M.sel.push(d.c);break;}
  case'zoomh':break;
  case'focus':G.focus=d.p;G.detail=null;break;

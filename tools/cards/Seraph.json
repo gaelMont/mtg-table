@@ -1,0 +1,72 @@
+{
+ "name": "Seraph",
+ "cost": "{6}{W}",
+ "mv": 7,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Angel"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Flying\nWhenever a creature dealt damage by Seraph this turn dies, put that card onto the battlefield under your control at the beginning of the next end step. Sacrifice the creature when you lose control of Seraph.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature dealt damage by Seraph this turn dies, put that card onto the battlefield under your control at the beginning of the next end step. Sacrifice the creature when you lose control of Seraph.",
+   "on": {
+    "event": "dies",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "damagedBySrc": "self"
+    }
+   },
+   "do": [
+    {
+     "do": "delayed",
+     "step": "end",
+     "whose": "each",
+     "then": [
+      {
+       "do": "returnMoved",
+       "from": [
+        "graveyard"
+       ],
+       "dest": "battlefield",
+       "gainCtl": 1,
+       "onlyZone": "graveyard"
+      },
+      {
+       "do": "ctlWatch",
+       "regain": 1,
+       "text": "Sacrifice the creature when you lose control of Seraph.",
+       "then": [
+        {
+         "do": "sacrificeAll",
+         "to": "remembered",
+         "filter": {
+          "controller": "you"
+         }
+        }
+       ]
+      }
+     ],
+     "text": "Return that card to the battlefield at the beginning of the next end step.",
+     "remember": "deadCard",
+     "srcRef": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

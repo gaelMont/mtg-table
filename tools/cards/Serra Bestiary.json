@@ -1,0 +1,70 @@
+{
+ "name": "Serra Bestiary",
+ "cost": "{W}{W}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant creature\nAt the beginning of your upkeep, sacrifice Serra Bestiary unless you pay {W}{W}.\nEnchanted creature can't attack or block, and its activated abilities with {T} in their costs can't be activated.",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature can't attack or block, and its activated abilities with {T} in their costs can't be activated.",
+   "rule": {
+    "type": "cantAttackBlock",
+    "affects": {
+     "attached": 1
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature's activated abilities with {T} in their costs can't be activated.",
+   "rule": {
+    "type": "cantActivate",
+    "activator": "any",
+    "tapOnly": 1,
+    "filter": {
+     "attachedToSrc": 1
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your upkeep, sacrifice Serra Bestiary unless you pay {W}{W}.",
+   "on": {
+    "event": "step",
+    "step": "upkeep",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "unlessPay",
+     "payer": "you",
+     "cost": "{W}{W}",
+     "then": [
+      {
+       "do": "sacrificeSelf"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

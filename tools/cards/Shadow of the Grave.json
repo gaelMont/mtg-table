@@ -1,0 +1,35 @@
+{
+ "name": "Shadow of the Grave",
+ "cost": "{1}{B}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Return to your hand all cards in your graveyard that you cycled or discarded this turn.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "zoneAll",
+    "who": "you",
+    "from": [
+     "graveyard"
+    ],
+    "dest": "hand",
+    "filter": {},
+    "discardedThisTurn": 1
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Return to your hand all cards in your graveyard that you cycled or discarded this turn."
+  }
+ ],
+ "cov": "full"
+}
