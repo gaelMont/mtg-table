@@ -1,0 +1,55 @@
+{
+ "name": "Tundra Fumarole",
+ "cost": "{1}{R}{R}",
+ "mv": 3,
+ "super": [
+  "Snow"
+ ],
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Tundra Fumarole deals 4 damage to target creature or planeswalker. Add {C} for each {S} spent to cast this spell. Until end of turn, you don't lose this mana as steps and phases end. ({S} is mana from a snow source.)",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "damage",
+    "n": 4,
+    "to": "target"
+   },
+   {
+    "do": "addMana",
+    "fixed": "C",
+    "n": {
+     "castSnow": 1
+    },
+    "persist": true
+   }
+  ],
+  "target": {
+   "any": [
+    {
+     "types": [
+      "Creature"
+     ]
+    },
+    {
+     "types": [
+      "Planeswalker"
+     ]
+    }
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Tundra Fumarole deals 4 damage to target creature or planeswalker. Add {C} for each {S} spent to cast this spell. Until end of turn, you don't lose this mana as steps and phases end."
+  }
+ ],
+ "cov": "full"
+}

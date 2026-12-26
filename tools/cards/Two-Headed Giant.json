@@ -1,0 +1,73 @@
+{
+ "name": "Two-Headed Giant",
+ "cost": "{2}{R}{R}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Giant",
+  "Warrior"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Whenever Two-Headed Giant attacks, flip two coins. If both coins come up heads, Two-Headed Giant gains double strike until end of turn. If both coins come up tails, Two-Headed Giant gains menace until end of turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever Two-Headed Giant attacks, flip two coins. If both come up heads, Two-Headed Giant gains double strike until end of turn. If both come up tails, Two-Headed Giant gains menace until end of turn.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "flipCoin",
+     "coins": 2,
+     "allHeads": [
+      {
+       "do": "parts",
+       "parts": [
+        {
+         "layer": "6",
+         "op": "addAbility",
+         "ability": {
+          "kind": "keyword",
+          "name": "Double strike"
+         }
+        }
+       ],
+       "duration": "eot",
+       "affects": {
+        "self": 1
+       }
+      }
+     ],
+     "allTails": [
+      {
+       "do": "parts",
+       "parts": [
+        {
+         "layer": "6",
+         "op": "addAbility",
+         "ability": {
+          "kind": "keyword",
+          "name": "Menace"
+         }
+        }
+       ],
+       "duration": "eot",
+       "affects": {
+        "self": 1
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

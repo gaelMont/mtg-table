@@ -1,0 +1,45 @@
+{
+ "name": "Turn to Slag",
+ "cost": "{3}{R}{R}",
+ "mv": 5,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Turn to Slag deals 5 damage to target creature. Destroy all Equipment attached to that creature.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "damage",
+    "n": 5,
+    "to": "target"
+   },
+   {
+    "do": "destroy",
+    "to": "affected",
+    "affects": {
+     "subtypes": [
+      "Equipment"
+     ],
+     "attachedToTgt": 1
+    }
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Turn to Slag deals 5 damage to target creature. Destroy all Equipment attached to that creature."
+  }
+ ],
+ "cov": "full"
+}
