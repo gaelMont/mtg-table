@@ -1,0 +1,102 @@
+{
+ "name": "Syrix, Carrier of the Flame",
+ "cost": "{2}{B}{R}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Phoenix"
+ ],
+ "colors": [
+  "B",
+  "R"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Flying, haste\nAt the beginning of each end step, if a creature card left your graveyard this turn, target Phoenix you control deals damage equal to its power to any target.\nWhenever another Phoenix you control dies, you may cast Syrix, Carrier of the Flame from your graveyard.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of each end step, if a creature card left your graveyard this turn, target Phoenix you control deals damage equal to its power to any target.",
+   "on": {
+    "event": "step",
+    "step": "end",
+    "whose": "each"
+   },
+   "if": {
+    "stat": [
+     "gyCreLeft",
+     "GE",
+     1
+    ]
+   },
+   "do": [
+    {
+     "do": "damage",
+     "n": {
+      "targetPower": 1
+     },
+     "to": "target2",
+     "from": "target",
+     "pt": 1
+    }
+   ],
+   "target": {
+    "subtypes": [
+     "Phoenix"
+    ],
+    "controller": "you"
+   },
+   "target2": {
+    "anyTypes": [
+     "Creature",
+     "Planeswalker",
+     "Battle"
+    ],
+    "players": 1
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever another Phoenix you control dies, you may cast Syrix, Carrier of the Flame from your graveyard.",
+   "zones": [
+    "graveyard"
+   ],
+   "on": {
+    "event": "dies",
+    "who": {
+     "subtypes": [
+      "Phoenix"
+     ],
+     "other": 1,
+     "controller": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "loop",
+     "kind": "freeHand",
+     "filter": {},
+     "n": 1,
+     "zone": "graveyard",
+     "fromSelf": 1,
+     "free": 0
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}

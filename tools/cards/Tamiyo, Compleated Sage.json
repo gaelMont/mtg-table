@@ -1,0 +1,116 @@
+{
+ "name": "Tamiyo, Compleated Sage",
+ "cost": "{2}{G}{G/U/P}{U}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Planeswalker"
+ ],
+ "sub": [
+  "Tamiyo"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "loyalty": 5,
+ "oracle": "Compleated ({G/U/P} can be paid with {G}, {U}, or 2 life. If life was paid, this planeswalker enters with two fewer loyalty counters.)\n[+1]: Tap up to one target artifact or creature. It doesn't untap during its controller's next untap step.\n[-X]: Exile target nonland permanent card with mana value X from your graveyard. Create a token that's a copy of that card.\n[-7]: Create Tamiyo's Notebook, a legendary colorless Book artifact token with \"Spells you cast cost {2} less to cast\" and \"{T}: Draw a card.\"",
+ "activations": [
+  {
+   "label": "+1 : Tap up to one target artifact or creature. It doesn't untap during its",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "tap",
+     "to": "target"
+    },
+    {
+     "do": "noUntapNext",
+     "to": "target"
+    }
+   ],
+   "target": {
+    "any": [
+     {
+      "types": [
+       "Artifact"
+      ]
+     },
+     {
+      "types": [
+       "Creature"
+      ]
+     }
+    ]
+   },
+   "minTargets": 0,
+   "loyalty": 1
+  },
+  {
+   "label": "-X : Exile target nonland permanent card with mana value X from your gravey",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "moveCard",
+     "dest": "exile"
+    },
+    {
+     "do": "copyToken",
+     "to": "target",
+     "n": 1
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "notTypes": [
+      "Instant",
+      "Land",
+      "Sorcery"
+     ],
+     "mvX": "EQ"
+    },
+    "own": "you"
+   },
+   "loyalty": "-X"
+  },
+  {
+   "label": "-7 : Create Tamiyo's Notebook, a legendary colorless artifact token with \"S",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:tamiyos_notebook",
+     "n": 1
+    }
+   ],
+   "loyalty": -7
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Compleated"
+  },
+  {
+   "kind": "activated",
+   "text": "AddCounter 1 LOYALTY: Tap up to one target artifact or creature. It doesn't untap during its controller's next untap step."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter<X/LOYALTY>: Exile target nonland permanent card with mana value X from your graveyard."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 7 LOYALTY: Create Tamiyo's Notebook, a legendary colorless artifact token with \"Spells you cast cost {2} less to cast\" and \"{T}: Draw a card.\""
+  }
+ ],
+ "cov": "full"
+}
