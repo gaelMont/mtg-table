@@ -1,0 +1,2 @@
+ ? Adversaire choisit jusqu'à 2 carte(s) que Adversaire défausse (facultatif) (701.9)
+p2 main 3 cim 2 | bears true dmg 2

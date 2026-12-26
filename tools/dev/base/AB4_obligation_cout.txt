@@ -1,0 +1,4 @@
+sans coût, pas attaqué : Ours doit attaquer Adversaire ce tour-ci si possible (rappel, 702.141a, 508.1d)
+taxe partout, pas attaqué : rien
+« attaque si possible » avec taxe : rien
+« attaque si possible » sans taxe : Ours doit attaquer si possible (Grand Melee, 508.1d)

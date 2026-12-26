@@ -1,0 +1,5 @@
+0 contre 0 : ne peut attaquer que si son contrôleur a plus de terrains que le joueur défenseur (508.1c)
+3 contre 2 : peut | attaque légale
+3 contre 3 : Monstrous Hound ne peut pas attaquer Adversaire : il faut contrôler plus de terrains que le joueur défenseur (508.1c)
+blocage 3 contre 3 : ne peut bloquer que si son contrôleur a plus de terrains que le joueur attaquant (509.1b)
+blocage 4 contre 3 : bloque

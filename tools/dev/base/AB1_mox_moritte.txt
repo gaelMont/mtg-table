@@ -1,0 +1,6 @@
+sans terrain : bf  | main  | cim Mox Diamond | choix false
+options Forest
+refus : bf  | main Forest,Grizzly Bears | cim Mox Diamond,Mox Diamond
+défausse : bf Mox Diamond | main Grizzly Bears | cim Mox Diamond,Mox Diamond,Forest
+Moritte/ours : Grizzly Bears | Legendary Snow Creature 4/4 | tous types true | changelin true
+Moritte/mox : Mox Diamond | Legendary Snow Artifact null/null | tous types false | changelin false

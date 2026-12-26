@@ -1,0 +1,9 @@
+noms Insectile Aberration, Elite Vanguard, Grizzly Bears, Young Wolf
+PV perdus (ours empêché, loup non) : 1
+  question Moon-Circuit Hacker : déclenchement : payer piocher 1 carte ? (118.12)
+arrivé ce tour (pas de défausse) : main 3 cim 0
+  question Moon-Circuit Hacker : déclenchement : payer piocher 1 carte ? (118.12)
+  question Moon-Circuit Hacker : déclenchement : Toi choisit 1 carte(s) que Toi d
+arrivé avant (défausse) : main 3 cim 1
+  question Moon-Circuit Hacker : déclenchement : payer piocher 1 carte ? (118.12)
+arrivé ce tour puis parti (pas de défausse) : main 4 cim 1

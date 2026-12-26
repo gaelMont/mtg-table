@@ -1,0 +1,26 @@
+ question pv
+Blood Crypt y | Blood Crypt dégagé | PV 38
+ question pv
+Breeding Pool y | Breeding Pool dégagé | PV 38
+ question pv
+Godless Shrine y | Godless Shrine dégagé | PV 38
+ question pv
+Hallowed Fountain y | Hallowed Fountain dégagé | PV 38
+ question pv
+Overgrown Tomb y | Overgrown Tomb dégagé | PV 38
+ question pv
+Sacred Foundry y | Sacred Foundry dégagé | PV 38
+ question pv
+Steam Vents y | Steam Vents dégagé | PV 38
+ question pv
+Stomping Ground y | Stomping Ground dégagé | PV 38
+ question pv
+Temple Garden y | Temple Garden dégagé | PV 38
+ question pv
+Watery Grave y | Watery Grave dégagé | PV 38
+ question pv
+Hallowed Fountain n | Hallowed Fountain engagé | PV 40
+ question pv
+Agadeem's Awakening y | Agadeem's Awakening dégagé | PV 37
+ question pv
+recherche | Hallowed Fountain dégagé | PV 38

@@ -1,0 +1,2 @@
+exil : Faerie Seer
+terrains p2 engagés : true,true | terrain p1 engagé : false
