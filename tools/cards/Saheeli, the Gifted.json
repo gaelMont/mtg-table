@@ -1,0 +1,110 @@
+{
+ "name": "Saheeli, the Gifted",
+ "cost": "{2}{U}{R}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Planeswalker"
+ ],
+ "sub": [
+  "Saheeli"
+ ],
+ "colors": [
+  "U",
+  "R"
+ ],
+ "loyalty": 4,
+ "oracle": "[+1]: Create a 1/1 colorless Servo artifact creature token.\n[+1]: The next spell you cast this turn has affinity for artifacts. (It costs {1} less to cast for each artifact you control as you cast it.)\n[-7]: For each artifact you control, create a token that's a copy of it. Those tokens gain haste. Exile those tokens at the beginning of the next end step.\nSaheeli, the Gifted can be your commander.",
+ "activations": [
+  {
+   "label": "+1 : Create a 1/1 colorless Servo artifact creature token.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "token",
+     "name": "tk:c_1_1_a_servo",
+     "n": 1
+    }
+   ],
+   "loyalty": 1
+  },
+  {
+   "label": "+1 : The next spell you cast this turn has affinity for artifacts. (It cost",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "effect",
+     "name": "Effet",
+     "duration": "eot",
+     "statics": [
+      {
+       "kind": "static",
+       "text": "The next spell you cast this turn has affinity for artifacts.",
+       "rule": {
+        "type": "spellKw",
+        "filter": {
+         "controller": "you"
+        },
+        "kws": [
+         "Affinity for artifacts"
+        ],
+        "once": 1
+       }
+      }
+     ],
+     "triggers": [],
+     "reps": []
+    }
+   ],
+   "loyalty": 1
+  },
+  {
+   "label": "-7 : For each artifact you control, create a token that's a copy of it. Tho",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "copyToken",
+     "to": "affected",
+     "n": 1,
+     "kws": [
+      "Haste"
+     ],
+     "kwDur": "perm",
+     "atEot": "exile"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Artifact"
+    ],
+    "controller": "you"
+   },
+   "loyalty": -7
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Saheeli, the Gifted can be your commander."
+  },
+  {
+   "kind": "activated",
+   "text": "AddCounter 1 LOYALTY: Create a 1/1 colorless Servo artifact creature token."
+  },
+  {
+   "kind": "activated",
+   "text": "AddCounter 1 LOYALTY: The next spell you cast this turn has affinity for artifacts. (It costs {1} less to cast for each artifact you control as you cast it.)"
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 7 LOYALTY: For each artifact you control, create a token that's a copy of it. Those tokens gain haste. Exile those tokens at the beginning of the next end step."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,84 @@
+{
+ "name": "Sanctum of All",
+ "cost": "{W}{U}{B}{R}{G}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Shrine"
+ ],
+ "colors": [
+  "W",
+  "U",
+  "B",
+  "R",
+  "G"
+ ],
+ "oracle": "At the beginning of your upkeep, you may search your library and/or graveyard for a Shrine card and put it onto the battlefield. If you search your library this way, shuffle.\nIf an ability of another Shrine you control triggers while you control six or more Shrines, that ability triggers an additional time.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "If an ability of another Shrine you control triggers while you control six or more Shrines, that ability triggers an additional time.",
+   "rule": {
+    "type": "extraTrigger",
+    "events": [
+     "*"
+    ],
+    "whose": "you",
+    "srcFilter": {
+     "subtypes": [
+      "Shrine"
+     ],
+     "controller": "you",
+     "other": 1
+    },
+    "condition": {
+     "count": {
+      "of": {
+       "subtypes": [
+        "Shrine"
+       ],
+       "controller": "you"
+      },
+      "min": 6
+     }
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your upkeep, you may search your library and/or graveyard for a Shrine card and put it onto the battlefield. If you search your library this way, shuffle.",
+   "on": {
+    "event": "step",
+    "step": "upkeep",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "library",
+      "graveyard"
+     ],
+     "who": "you",
+     "filter": {
+      "subtypes": [
+       "Shrine"
+      ],
+      "owner": "you"
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": true,
+     "optional": 1
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}
