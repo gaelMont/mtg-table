@@ -1,0 +1,43 @@
+{
+ "name": "Render Inert",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Remove up to five counters from target permanent.\nDraw a card.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "removeCounters",
+    "to": "target",
+    "ctype": "any",
+    "n": 5,
+    "upTo": 1
+   },
+   {
+    "do": "draw",
+    "who": "you",
+    "n": 1
+   }
+  ],
+  "target": {
+   "notTypes": [
+    "Instant",
+    "Sorcery"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Remove up to five counters from target permanent."
+  }
+ ],
+ "cov": "full"
+}
