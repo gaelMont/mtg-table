@@ -1,0 +1,1 @@
+{"name":"Urza's Armor","cost":"{6}","mv":6,"types":["Artifact"],"oracle":"If a source would deal damage to you, prevent 1 of that damage.","abilities":[{"kind":"replacement","text":"If a source would deal damage to you, prevent 1 of that damage.","rep":{"type":"damage","target":{"players":"you"},"mode":"modify","plus":-1,"prevention":1}}],"cov":"full"}
