@@ -1,0 +1,71 @@
+{
+ "name": "Zefram Cochrane, Warp Pioneer",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Pilot"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "You may look at the top card of your library any time.\nOnce during each of your turns, you may cast an artifact spell from the top of your library.\nSpacecraft you control enter with two additional charge counters on them.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Spacecraft you control enter with two additional charge counters on them.",
+   "rule": {
+    "type": "etbExtraCounters",
+    "filter": {
+     "subtypes": [
+      "Spacecraft"
+     ],
+     "controller": "you"
+    },
+    "ctype": "CHARGE",
+    "n": 2
+   }
+  },
+  {
+   "kind": "static",
+   "text": "You may look at the top card of your library any time.",
+   "rule": {
+    "type": "mayLook",
+    "zone": "libraryTop",
+    "who": "you",
+    "own": "you"
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Once during each of your turns, you may cast an artifact spell from the top of your library.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "library",
+    "top": 1,
+    "own": "you",
+    "filter": {
+     "types": [
+      "Artifact"
+     ],
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

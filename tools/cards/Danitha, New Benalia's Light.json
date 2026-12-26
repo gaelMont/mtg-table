@@ -1,0 +1,65 @@
+{
+ "name": "Danitha, New Benalia's Light",
+ "cost": "{1}{G}{W}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Knight"
+ ],
+ "colors": [
+  "W",
+  "G"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Vigilance, trample, lifelink\nOnce during each of your turns, you may cast an Aura or Equipment spell from your graveyard.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "keyword",
+   "name": "Lifelink"
+  },
+  {
+   "kind": "static",
+   "text": "Once during each of your turns, you may cast an Aura or Equipment spell from your graveyard.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "filter": {
+     "any": [
+      {
+       "subtypes": [
+        "Aura"
+       ],
+       "owner": "you"
+      },
+      {
+       "subtypes": [
+        "Equipment"
+       ],
+       "owner": "you"
+      }
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

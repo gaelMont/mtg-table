@@ -1,0 +1,140 @@
+{
+ "name": "Serra Paragon",
+ "cost": "{2}{W}{W}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Angel"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "Flying\nOnce during each of your turns, you may play a land from your graveyard or cast a permanent spell with mana value 3 or less from your graveyard. If you do, it gains \"When this permanent is put into a graveyard from the battlefield, exile it and you gain 2 life.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "static",
+   "text": "Once during each of your turns, you may play a land from your graveyard or cast a permanent spell with mana value 3 or less from your graveyard. If you do, it gains \"When this permanent is put into a graveyard from the battlefield, exile it and you gain 2 life.\"",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "filter": {
+     "any": [
+      {
+       "owner": "you",
+       "mvMax": 3,
+       "notTypes": [
+        "Instant",
+        "Sorcery"
+       ]
+      },
+      {
+       "types": [
+        "Land"
+       ],
+       "owner": "you"
+      }
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Once during each of your turns, you may play a land from your graveyard or cast a permanent spell with mana value 3 or less from your graveyard. If you do, it gains \"When this permanent is put into a graveyard from the battlefield, exile it and you gain 2 life.\"",
+   "on": {
+    "event": "etb",
+    "who": {
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "viaPerm": 1
+   },
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "triggered",
+      "text": "When this permanent is put into a graveyard from the battlefield, exile it and you gain 2 life.",
+      "on": {
+       "event": "dies",
+       "who": "self"
+      },
+      "do": [
+       {
+        "do": "moveEvent",
+        "from": [
+         "graveyard"
+        ],
+        "dest": "exile"
+       },
+       {
+        "do": "gainLife",
+        "who": "you",
+        "n": 2
+       }
+      ]
+     }
+    }
+   ],
+   "duration": "perm",
+   "affects": {
+    "eventObj": 1
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Once during each of your turns, you may play a land from your graveyard or cast a permanent spell with mana value 3 or less from your graveyard. If you do, it gains \"When this permanent is put into a graveyard from the battlefield, exile it and you gain 2 life.\"",
+   "on": {
+    "event": "landPlayed",
+    "who": "you",
+    "viaPerm": 1
+   },
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "triggered",
+      "text": "When this permanent is put into a graveyard from the battlefield, exile it and you gain 2 life.",
+      "on": {
+       "event": "dies",
+       "who": "self"
+      },
+      "do": [
+       {
+        "do": "moveEvent",
+        "from": [
+         "graveyard"
+        ],
+        "dest": "exile"
+       },
+       {
+        "do": "gainLife",
+        "who": "you",
+        "n": 2
+       }
+      ]
+     }
+    }
+   ],
+   "duration": "perm",
+   "affects": {
+    "eventObj": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,37 @@
+{
+ "name": "The Holodeck",
+ "cost": "{7}",
+ "mv": 7,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "Once during each of your turns, you may play a permanent card you own from outside the game or from your graveyard.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Once during each of your turns, you may play a permanent card you own from outside the game or from your graveyard.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": [
+     "sideboard",
+     "graveyard"
+    ],
+    "filter": {
+     "owner": "you",
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

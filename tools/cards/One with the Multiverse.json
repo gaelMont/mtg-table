@@ -1,0 +1,59 @@
+{
+ "name": "One with the Multiverse",
+ "cost": "{6}{U}{U}",
+ "mv": 8,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "You may look at the top card of your library any time.\nYou may play lands and cast spells from the top of your library.\nOnce during each of your turns, you may cast a spell from your hand or the top of your library without paying its mana cost.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "You may look at the top card of your library any time.",
+   "rule": {
+    "type": "mayLook",
+    "zone": "libraryTop",
+    "who": "you",
+    "own": "you"
+   }
+  },
+  {
+   "kind": "static",
+   "text": "You may look at the top card of your library any time. You may play lands and cast spells from the top of your library.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "library",
+    "top": 1,
+    "own": "you",
+    "filter": {}
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Once during each of your turns, you may cast a spell from your hand or the top of your library without paying its mana cost.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": [
+     "hand",
+     "library"
+    ],
+    "filter": {
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "free": 1,
+    "condition": {
+     "yourTurn": 1
+    },
+    "altOnly": 1,
+    "oncePerTurn": 1,
+    "top": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

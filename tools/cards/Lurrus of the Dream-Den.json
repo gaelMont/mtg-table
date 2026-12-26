@@ -1,0 +1,54 @@
+{
+ "name": "Lurrus of the Dream-Den",
+ "cost": "{1}{W/B}{W/B}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Cat",
+  "Nightmare"
+ ],
+ "colors": [
+  "W",
+  "B"
+ ],
+ "p": 3,
+ "t": 2,
+ "oracle": "Companion — Each permanent card in your starting deck has mana value 2 or less. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} any time you could cast a sorcery.)\nLifelink\nDuring each of your turns, you may cast one permanent spell with mana value 2 or less from your graveyard.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Companion Permanent.cmcLE2,Instant,Sorcery"
+  },
+  {
+   "kind": "keyword",
+   "name": "Lifelink"
+  },
+  {
+   "kind": "static",
+   "text": "During each of your turns, you may cast one permanent spell with mana value 2 or less from your graveyard.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": "graveyard",
+    "filter": {
+     "notTypes": [
+      "Instant",
+      "Land",
+      "Sorcery"
+     ],
+     "owner": "you",
+     "mvMax": 2
+    },
+    "condition": {
+     "yourTurn": 1
+    },
+    "oncePerTurn": 1
+   }
+  }
+ ],
+ "cov": "full"
+}
