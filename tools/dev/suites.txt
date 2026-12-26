@@ -1,3 +1,3 @@
-Choix d'un type de créature (Patriarch's Bidding et autres) : saisie libre non validée ; proposer une liste des types de créature (205.3m) au lieu d'un texte libre, pour toutes les cartes « choose a creature type ».
-Origine « depuis un cimetière » (fromGy) ignorée par 7 cartes full : Phyrexian Dragon Engine, Dredging Claw, Canoptek Tomb Sentinel, River Kelpie, Flayer of the Hatebound, Treacherous Pit-Dweller, Triarch Praetorian ; corriger et rechercher les autres par script.
-Groupes d'attaque/blocage (Okk, Orcish Conscripts) : le test d'existence d'un groupe légal ignore les restrictions et coûts des autres créatures (508.1c-d) ; compléter.
+PRIORITAIRE : Hallowed Fountain (full) arrive toujours engagé sans proposer 2 PV ; vérifier les 10 shocklands et toutes les cartes « you may pay N life. If you don't, it enters tapped » par script ; utiliser etbPayUntap.
+Plusieurs Mystic Reflection : le contrôleur du permanent qui arrive choisit l'ordre (616.1), au lieu de « la dernière l'emporte ».
+Obligation d'attaquer (provocation, « attaque à chaque combat ») : n'oblige pas si un coût d'attaque doit être payé (508.1d) ; corriger.
