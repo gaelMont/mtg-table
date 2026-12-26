@@ -77,16 +77,17 @@
       "op": "addAbility",
       "ability": {
        "kind": "activated",
-       "text": "{T} Sac 1 OriginalHost Torch>: ORIGINALHOST deals 2 damage to any target.",
+       "text": "{T}, sacrifier Blazing Torch : Blazing Torch inflige 2 blessures à n'importe quelle cible.",
        "act": {
-        "label": "{T} Sac 1 OriginalHost Torch>: ORIGINALHOST deals 2 damage to any target.",
+        "label": "{T}, sacrifier Blazing Torch : Blazing Torch inflige 2 blessures à n'importe quelle cible.",
         "duration": "eot",
         "parts": [],
         "actions": [
          {
           "do": "damage",
           "n": 2,
-          "to": "target"
+          "to": "target",
+          "from": "granter"
          }
         ],
         "target": {
@@ -100,15 +101,7 @@
         "tap": 1,
         "extra": [
          {
-          "kind": "sac",
-          "n": 1,
-          "filter": {
-           "name": "Blazing Torch",
-           "attachedToF": {
-            "self": 1
-           }
-          },
-          "desc": "Blazing Torch attachée"
+          "kind": "sacGranter"
          }
         ]
        }
@@ -118,8 +111,5 @@
    }
   }
  ],
- "cov": "partial",
- "gaps": [
-  "La source des blessures devrait être Blazing Torch (dernière information connue) et non la créature équipée : pas de sélecteur de source pour un permanent sacrifié en coût."
- ]
+ "cov": "full"
 }

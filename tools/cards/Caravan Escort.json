@@ -1,0 +1,115 @@
+{
+ "name": "Caravan Escort",
+ "cost": "{W}",
+ "mv": 1,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Knight"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Level up {2} ({2}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 1-4\n2/2\nLEVEL 5+\n5/5\nFirst strike",
+ "activations": [
+  {
+   "label": "Niveau supérieur {2} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{2}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {2}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 1-4 2/2",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 2,
+      "t": 2
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 1
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 4
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 5+ 5/5 First strike",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "First strike"
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 5,
+      "t": 5
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 5
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

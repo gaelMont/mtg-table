@@ -47,9 +47,9 @@
       "op": "addAbility",
       "ability": {
        "kind": "activated",
-       "text": "{T} : Put an aim counter on Hankyu.",
+       "text": "{T} : mettez un marqueur visée sur Hankyu.",
        "act": {
-        "label": "{T} : Put an aim counter on Hankyu.",
+        "label": "{T} : mettez un marqueur visée sur Hankyu.",
         "duration": "eot",
         "parts": [],
         "actions": [
@@ -57,13 +57,7 @@
           "do": "counters",
           "kind": "aim",
           "n": 1,
-          "to": "affected",
-          "affects": {
-           "name": "Hankyu",
-           "attachedToF": {
-            "self": 1
-           }
-          }
+          "to": "granter"
          }
         ],
         "tap": 1
@@ -75,15 +69,41 @@
       "op": "addAbility",
       "ability": {
        "kind": "activated",
-       "text": "{T} SubCounter<All/AIM/OriginalHost/Hankyu>: ~ deals damage to any target equal to the number of aim counters removed this way."
+       "text": "{T}, retirer tous les marqueurs visée de Hankyu : cette créature inflige à n'importe quelle cible autant de blessures que de marqueurs retirés.",
+       "act": {
+        "label": "{T}, retirer tous les marqueurs visée de Hankyu : cette créature inflige à n'importe quelle cible autant de blessures que de marqueurs retirés.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": {
+           "costRemoved": 1
+          },
+          "to": "target"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "removeCounterGranter",
+          "ctype": "aim"
+         }
+        ]
+       }
       }
      }
     ]
    }
   }
  ],
- "cov": "partial",
- "gaps": [
-  "Capacité « retirer tous les marqueurs aim de Hankyu : autant de blessures » : coût absent du moteur (retirer tous les marqueurs d'un autre permanent, X = nombre retiré)."
- ]
+ "cov": "full"
 }

@@ -13,7 +13,7 @@ module.exports=async(W,h)=>{
   h.log('mnemonic',labels(b));
   reset();b=await h.add('Grizzly Bears','battlefield','p1');await att('Blazing Torch',b);await h.add('Blazing Torch','battlefield','p1');
   h.log('torch',labels(b));
-  h.log('torche sacrifiable',h.js(`(()=>{const x=actsOf(S.perms.find(p=>p.uid==='${b}'))[0];const pk={player:'p1',srcUid:'${b}',act:x.a,kind:'act',xs:{}};return xCheck(x.a.extra[0],0,pk,R.X).opts.length})()`));
+  h.log('torche sacrifiable',h.js(`(()=>{const x=actsOf(S.perms.find(p=>p.uid==='${b}'))[0];const pk={player:'p1',srcUid:'${b}',act:x.a,kind:'act',xs:{}};return xCheck(x.a.extra[0],0,pk,R.X).ok?1:0})()`));
   for(const [n,l] of [['Way of the Wildspeaker','Jace Beleren']]){reset();const pw=await h.add(l,'battlefield','p1');await h.add(n,'battlefield','p1');h.log('pw',labels(pw));}
   reset();
   for(const [n,lv] of [['Kazandu Tuskcaller',0],['Kazandu Tuskcaller',2],['Kazandu Tuskcaller',6],['Echo Mage',0],['Echo Mage',2],['Echo Mage',4]]){reset();const u=await h.add(n,'battlefield','p1');h.js(`S.perms.find(p=>p.uid==='${u}').counters.level=${lv};0`);h.log(n,lv,'capacités',h.js(`render();actsOf(S.perms.find(p=>p.uid==='${u}')).length`));}

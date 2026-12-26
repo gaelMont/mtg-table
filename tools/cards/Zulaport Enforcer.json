@@ -1,0 +1,129 @@
+{
+ "name": "Zulaport Enforcer",
+ "cost": "{B}",
+ "mv": 1,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Warrior"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Level up {4} ({4}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 1-2\n3/3\nLEVEL 3+\n5/5\nZulaport Enforcer can't be blocked except by black creatures.",
+ "activations": [
+  {
+   "label": "Niveau supérieur {4} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{4}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {4}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 1-2 3/3",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 3,
+      "t": 3
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 1
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LT",
+         "n": 3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 3+ 5/5 Zulaport Enforcer can't be blocked except by black creatures.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "static",
+       "text": "~ can't be blocked except by black creatures.",
+       "rule": {
+        "type": "cantBlockBy",
+        "attacker": {
+         "self": 1
+        },
+        "blocker": {
+         "types": [
+          "Creature"
+         ],
+         "notColors": [
+          "B"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 5,
+      "t": 5
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 3
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

@@ -47,24 +47,31 @@
       "op": "addAbility",
       "ability": {
        "kind": "activated",
-       "text": "{2}{T}: ~ deals 1 damage to target creature. If a colorless creature is dealt damage this way, tap it.",
+       "text": "{2}, {T} : cette créature inflige 1 blessure à la créature ciblée. Si une créature incolore est blessée de cette façon, engagez-la.",
        "act": {
-        "label": "{2}{T}: ~ deals 1 damage to target creature. If a colorless creature is dealt damage this way, tap it.",
+        "label": "{2}, {T} : cette créature inflige 1 blessure à la créature ciblée. Si une créature incolore est blessée de cette façon, engagez-la.",
         "duration": "eot",
         "parts": [],
         "actions": [
          {
           "do": "damage",
           "n": 1,
-          "to": "target"
+          "to": "target",
+          "remDealt": {
+           "colorless": 1
+          }
+         },
+         {
+          "do": "tap",
+          "to": "remembered"
          }
         ],
-        "mana": "{2}",
         "target": {
          "types": [
           "Creature"
          ]
         },
+        "mana": "{2}",
         "tap": 1
        }
       }
@@ -73,8 +80,5 @@
    }
   }
  ],
- "cov": "partial",
- "gaps": [
-  "Engager la créature blessée si elle est incolore : condition « blessée de cette façon » absente du moteur"
- ]
+ "cov": "full"
 }

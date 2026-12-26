@@ -1,0 +1,159 @@
+{
+ "name": "Kabira Vindicator",
+ "cost": "{3}{W}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Knight"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "Level up {2}{W} ({2}{W}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 2-4\n3/6\nOther creatures you control get +1/+1.\nLEVEL 5+\n4/8\nOther creatures you control get +2/+2.",
+ "activations": [
+  {
+   "label": "Niveau supérieur {2}{W} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{2}{W}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {2}{W}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 2-4 3/6 Other creatures you control get +1/+1.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "static",
+       "text": "Other creatures you control get +1/+1.",
+       "effect": {
+        "affects": {
+         "all": 1,
+         "types": [
+          "Creature"
+         ],
+         "controller": "you",
+         "other": 1
+        },
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 1,
+          "t": 1
+         }
+        ]
+       }
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 3,
+      "t": 6
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 2
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 4
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 5+ 4/8 Other creatures you control get +2/+2.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "static",
+       "text": "Other creatures you control get +2/+2.",
+       "effect": {
+        "affects": {
+         "all": 1,
+         "types": [
+          "Creature"
+         ],
+         "controller": "you",
+         "other": 1
+        },
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 2,
+          "t": 2
+         }
+        ]
+       }
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 4,
+      "t": 8
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 5
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

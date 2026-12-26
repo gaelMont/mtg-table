@@ -1,0 +1,134 @@
+{
+ "name": "Hada Spy Patrol",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Rogue"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Level up {2}{U} ({2}{U}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 1-2\n2/2\nHada Spy Patrol can't be blocked.\nLEVEL 3+\n3/3\nShroud (This creature can't be the target of spells or abilities.)\nHada Spy Patrol can't be blocked.",
+ "activations": [
+  {
+   "label": "Niveau supérieur {2}{U} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{2}{U}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {2}{U}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 1-2 2/2 Hada Spy Patrol can't be blocked.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 2,
+      "t": 2
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 1
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 2
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Capacité statique",
+   "rule": {
+    "type": "cantBlockBy",
+    "attacker": {
+     "self": 1
+    },
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 1
+      }
+     }
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 3+ 3/3 Shroud (This creature can't be the target of spells or abilities.),,,Hada Spy Patrol can't be blocked.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Shroud"
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 3,
+      "t": 3
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 3
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

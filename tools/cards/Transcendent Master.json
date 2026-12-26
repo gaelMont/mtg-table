@@ -1,0 +1,132 @@
+{
+ "name": "Transcendent Master",
+ "cost": "{1}{W}{W}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Cleric",
+  "Avatar"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Level up {1} ({1}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 6-11\n6/6\nLifelink\nLEVEL 12+\n9/9\nLifelink, indestructible",
+ "activations": [
+  {
+   "label": "Niveau supérieur {1} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{1}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {1}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 6-11 6/6 Lifelink",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Lifelink"
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 6,
+      "t": 6
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 6
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 11
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 12+ 9/9 Lifelink, indestructible",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Indestructible"
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Lifelink"
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 9,
+      "t": 9
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 12
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

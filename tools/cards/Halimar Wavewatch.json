@@ -1,0 +1,115 @@
+{
+ "name": "Halimar Wavewatch",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Merfolk",
+  "Soldier"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 0,
+ "t": 3,
+ "oracle": "Level up {2} ({2}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 1-4\n0/6\nLEVEL 5+\n6/6\nIslandwalk (This creature can't be blocked as long as defending player controls an Island.)",
+ "activations": [
+  {
+   "label": "Niveau supérieur {2} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{2}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {2}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 1-4 0/6",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 0,
+      "t": 6
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 1
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 4
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 5+ 6/6 Islandwalk",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Islandwalk"
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 6,
+      "t": 6
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 5
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

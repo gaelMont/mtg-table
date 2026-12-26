@@ -61,13 +61,26 @@
      }
     ],
     "condition": {
-     "selfIs": {
-      "counters": {
-       "kind": "level",
-       "op": "LE",
-       "n": 7
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 4
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 7
+        }
+       }
       }
-     }
+     ]
     }
    }
   },

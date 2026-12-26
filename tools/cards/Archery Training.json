@@ -35,7 +35,38 @@
       "op": "addAbility",
       "ability": {
        "kind": "activated",
-       "text": "{T}: ~ deals X damage to target attacking or blocking creature, where X is the number of arrow counters on ORIGINALHOST."
+       "text": "{T} : cette créature inflige X blessures à la créature attaquante ou bloqueuse ciblée, X étant le nombre de marqueurs flèche sur Archery Training.",
+       "act": {
+        "label": "{T} : cette créature inflige X blessures à la créature attaquante ou bloqueuse ciblée, X étant le nombre de marqueurs flèche sur Archery Training.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": {
+           "granterCounters": "arrow"
+          },
+          "to": "target"
+         }
+        ],
+        "target": {
+         "any": [
+          {
+           "types": [
+            "Creature"
+           ],
+           "attacking": 1
+          },
+          {
+           "types": [
+            "Creature"
+           ],
+           "blocking": 1
+          }
+         ]
+        },
+        "tap": 1
+       }
       }
      }
     ]
@@ -60,8 +91,5 @@
    "may": 1
   }
  ],
- "cov": "partial",
- "gaps": [
-  "Capacité accordée non activable : X compte les marqueurs flèche sur l'Aura accordante, et aucune expression ne permet de lire les marqueurs d'un permanent attaché."
- ]
+ "cov": "full"
 }

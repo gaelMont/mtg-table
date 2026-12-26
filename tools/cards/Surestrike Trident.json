@@ -55,15 +55,38 @@
       "op": "addAbility",
       "ability": {
        "kind": "activated",
-       "text": "{T} Unattach<OriginalHost/Surestrike Trident>: ~ deals damage equal to its power to target player or planeswalker."
+       "text": "{T}, détacher Surestrike Trident : cette créature inflige des blessures égales à sa force au joueur ou planeswalker ciblé.",
+       "act": {
+        "label": "{T}, détacher Surestrike Trident : cette créature inflige des blessures égales à sa force au joueur ou planeswalker ciblé.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": {
+           "powerOf": "source"
+          },
+          "to": "target"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Planeswalker"
+         ],
+         "players": 1
+        },
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "unattachGranter"
+         }
+        ]
+       }
       }
      }
     ]
    }
   }
  ],
- "cov": "partial",
- "gaps": [
-  "Capacité accordée non activable : le coût « détacher cet équipement » (701.3d) n'existe pas comme coût d'activation dans le moteur."
- ]
+ "cov": "full"
 }
