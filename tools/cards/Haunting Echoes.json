@@ -1,0 +1,62 @@
+{
+ "name": "Haunting Echoes",
+ "cost": "{3}{B}{B}",
+ "mv": 5,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Exile all cards from target player's graveyard other than basic land cards. For each card exiled this way, search that player's library for all cards with the same name as that card and exile them. Then that player shuffles.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "zoneAll",
+    "from": [
+     "graveyard"
+    ],
+    "who": "targetPlayer",
+    "filter": {
+     "notSupertypes": [
+      "Basic"
+     ]
+    },
+    "dest": "exile",
+    "remember": 1
+   },
+   {
+    "do": "chooseFromZone",
+    "from": [
+     "library"
+    ],
+    "who": "targetPlayer",
+    "filter": {
+     "sameNameAs": "remembered"
+    },
+    "n": {
+     "zoneCountF": [
+      "targetP",
+      "library",
+      {}
+     ]
+    },
+    "dest": "exile",
+    "shuffle": true,
+    "chooser": "you"
+   }
+  ],
+  "target": {
+   "playersOnly": 1
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Exile all cards from target player's graveyard other than basic land cards. For each card exiled this way, search that player's library for all cards with the same name as that card and exile them. Then that player shuffles."
+  }
+ ],
+ "cov": "full"
+}

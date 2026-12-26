@@ -1,0 +1,61 @@
+{
+ "name": "Heartless Act",
+ "cost": "{1}{B}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Choose one —\n• Destroy target creature with no counters on it.\n• Remove up to three counters from target creature.",
+ "spell": {
+  "modes": [
+   {
+    "label": "Destroy target creature with no counters on it.",
+    "duration": "eot",
+    "parts": [],
+    "actions": [
+     {
+      "do": "destroy",
+      "to": "target"
+     }
+    ],
+    "target": {
+     "types": [
+      "Creature"
+     ],
+     "noCounters": 1
+    }
+   },
+   {
+    "label": "Remove up to three counters from target creature.",
+    "duration": "eot",
+    "parts": [],
+    "actions": [
+     {
+      "do": "removeCounters",
+      "to": "target",
+      "ctype": "any",
+      "n": 3,
+      "upTo": 1
+     }
+    ],
+    "target": {
+     "types": [
+      "Creature"
+     ]
+    }
+   }
+  ],
+  "choose": 1,
+  "parts": []
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": ""
+  }
+ ],
+ "cov": "full"
+}

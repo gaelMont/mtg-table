@@ -1,0 +1,102 @@
+{
+ "name": "Heart-Piercer Manticore",
+ "cost": "{2}{R}{R}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Manticore"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 4,
+ "t": 3,
+ "oracle": "When Heart-Piercer Manticore enters, you may sacrifice another creature. When you do, Heart-Piercer Manticore deals damage equal to that creature's power to any target.\nEmbalm {5}{R} ({5}{R}, Exile this card from your graveyard: Create a token that's a copy of it, except it's a white Zombie Manticore with no mana cost. Embalm only as a sorcery.)",
+ "zoneActs": [
+  {
+   "label": "Embaumement : {5}{R}, exiler cette carte de ton cimetière (702.128a)",
+   "mana": "{5}{R}",
+   "extra": [
+    {
+     "kind": "exileSelf"
+    }
+   ],
+   "sorcery": 1,
+   "zone": "graveyard",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "gyTokenCopy",
+     "kind": "embalm"
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Embalm {5}{R}"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Heart-Piercer Manticore enters, you may sacrifice another creature. When you do, Heart-Piercer Manticore deals damage equal to that creature's power to target creature or player.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "sacrifier 1 autre créature(s)",
+     "pc": {
+      "mana": "",
+      "extra": [
+       {
+        "kind": "sac",
+        "n": 1,
+        "filter": {
+         "types": [
+          "Creature"
+         ],
+         "other": 1
+        },
+        "desc": "another creature"
+       }
+      ]
+     },
+     "then": [
+      {
+       "do": "reflexive",
+       "ab": {
+        "kind": "triggered",
+        "text": "When you do, CARDNAME deals damage equal to that creature's power to any target.",
+        "do": [
+         {
+          "do": "damage",
+          "n": {
+           "trigRem": "p"
+          },
+          "to": "target"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        }
+       },
+       "rem": "sac"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
