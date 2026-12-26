@@ -1,0 +1,68 @@
+{
+ "name": "Titan of Eternal Fire",
+ "cost": "{5}{R}",
+ "mv": 6,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Giant"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 5,
+ "t": 6,
+ "oracle": "Each Human creature you control has \"{R}, {T}: This creature deals 1 damage to any target.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Each Human creature you control has \"{R}, {T}: This creature deals 1 damage to any target.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "subtypes": [
+      "Human"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{R}{T}: ~ deals 1 damage to any target.",
+       "act": {
+        "label": "{R}{T}: ~ deals 1 damage to any target.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "mana": "{R}",
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

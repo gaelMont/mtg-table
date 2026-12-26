@@ -1,0 +1,89 @@
+{
+ "name": "Avatar of Burgeoning Echoes",
+ "cost": "{G}{U}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Avatar"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "Landfall — Whenever a land you control enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[-1]: Surveil 1\" and \"[-3]: Draw a card.\")\nPlaneswalkers you control have \"[-10]: Put a +1/+1 counter on target creature for each land you control.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Planeswalkers you control have \"[-10]: Put a +1/+1 counter on target creature for each land you control.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Planeswalker"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "SubCounter 10 LOYALTY: Put a +1/+1 counter on target creature for each land you control.",
+       "act": {
+        "label": "SubCounter 10 LOYALTY: Put a +1/+1 counter on target creature for each land you control.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "counters",
+          "kind": "+1/+1",
+          "n": {
+           "count": {
+            "types": [
+             "Land"
+            ],
+            "controller": "you"
+           }
+          },
+          "to": "target"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "loyalty": -10
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Landfall — Whenever a land you control enters, empower Jace 2. (Put two loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[-1]: Surveil 1\" and \"[-3]: Draw a card.\")",
+   "on": {
+    "event": "etb",
+    "who": {
+     "types": [
+      "Land"
+     ],
+     "controller": "you"
+    }
+   },
+   "do": [
+    {
+     "do": "empower",
+     "n": 2
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

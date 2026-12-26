@@ -1,0 +1,69 @@
+{
+ "name": "Mistform Sliver",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Illusion",
+  "Sliver"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "All Slivers have \"{1}: This permanent becomes the creature type of your choice in addition to its other types until end of turn.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{1}: This permanent becomes the creature type of your choice in addition to its other types until end of turn.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}: This permanent becomes the creature type of your choice in addition to its other types until end of turn.",
+       "act": {
+        "label": "{1}: This permanent becomes the creature type of your choice in addition to its other types until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "4",
+          "op": "addTypes",
+          "types": [],
+          "subtypes": [
+           "ChosenType"
+          ]
+         }
+        ],
+        "actions": [
+         {
+          "do": "chooseParam",
+          "param": "chosenType",
+          "kind": "type",
+          "typeOf": "Creature"
+         }
+        ],
+        "affects": {
+         "self": 1
+        },
+        "mana": "{1}"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

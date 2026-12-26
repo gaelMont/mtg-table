@@ -1,0 +1,83 @@
+{
+ "name": "Way of the Warlord",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "When Way of the Warlord enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[-1]: Surveil 1\" and \"[-3]: Draw a card.\")\nPlaneswalkers you control have \"[-4]: This planeswalker deals 2 damage to up to one target creature or planeswalker and 2 damage to target player.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Planeswalkers you control have \"[-4]: This planeswalker deals 2 damage to up to one target creature or planeswalker and 2 damage to target player.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Planeswalker"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "SubCounter 4 LOYALTY: This planeswalker deals 2 damage to up to one target creature or planeswalker and 2 damage to target player.\"",
+       "act": {
+        "label": "SubCounter 4 LOYALTY: This planeswalker deals 2 damage to up to one target creature or planeswalker and 2 damage to target player.\"",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 2,
+          "to": "target"
+         },
+         {
+          "do": "damage",
+          "n": 2,
+          "to": "target2"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker"
+         ]
+        },
+        "minTargets": 0,
+        "target2": {
+         "playersOnly": 1
+        },
+        "loyalty": -4
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When Way of the Warlord enters, empower Jace 5. (Put five loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with \"[-1]: Surveil 1\" and \"[-3]: Draw a card.\")",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "empower",
+     "n": 5
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

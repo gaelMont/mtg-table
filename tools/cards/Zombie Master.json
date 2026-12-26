@@ -1,0 +1,81 @@
+{
+ "name": "Zombie Master",
+ "cost": "{1}{B}{B}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Zombie"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 2,
+ "t": 3,
+ "oracle": "Other Zombie creatures have swampwalk. (They can't be blocked as long as defending player controls a Swamp.)\nOther Zombies have \"{B}: Regenerate this permanent.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Other Zombie creatures have swampwalk. (They can't be blocked as long as defending player controls a Swamp.)",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "subtypes": [
+      "Zombie"
+     ],
+     "other": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Swampwalk"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Other Zombies have \"{B}: Regenerate this permanent.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Zombie"
+     ],
+     "other": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{B}: Regenerate this permanent.",
+       "act": {
+        "label": "{B}: Regenerate this permanent.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "regenerate",
+          "to": "self"
+         }
+        ],
+        "mana": "{B}"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

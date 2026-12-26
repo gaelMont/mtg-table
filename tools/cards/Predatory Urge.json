@@ -1,0 +1,72 @@
+{
+ "name": "Predatory Urge",
+ "cost": "{3}{G}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has \"{T}: This creature deals damage equal to its power to target creature. That creature deals damage equal to its power to this creature.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{T}: This creature deals damage equal to its power to target creature. That creature deals damage equal to its power to this creature.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: ~ deals damage equal to its power to target creature. That creature deals damage equal to its power to ~.",
+       "act": {
+        "label": "{T}: ~ deals damage equal to its power to target creature. That creature deals damage equal to its power to ~.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": {
+           "powerOf": "self"
+          },
+          "to": "target"
+         },
+         {
+          "do": "eachDamage",
+          "dmg": "parent",
+          "to": "self",
+          "amt": "power"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

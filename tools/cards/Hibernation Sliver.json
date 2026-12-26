@@ -1,0 +1,60 @@
+{
+ "name": "Hibernation Sliver",
+ "cost": "{U}{B}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "U",
+  "B"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "All Slivers have \"Pay 2 life: Return this permanent to its owner's hand.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"Pay 2 life, Return this permanent to its owner's hand.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "payer 2 PV: Return this permanent to its owner's hand.",
+       "act": {
+        "label": "payer 2 PV: Return this permanent to its owner's hand.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "bounce",
+          "to": "self"
+         }
+        ],
+        "extra": [
+         {
+          "kind": "life",
+          "n": 2
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

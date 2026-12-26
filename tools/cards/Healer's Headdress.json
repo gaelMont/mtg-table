@@ -1,0 +1,106 @@
+{
+ "name": "Healer's Headdress",
+ "cost": "{2}",
+ "mv": 2,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature gets +0/+2 and has \"{T}: Prevent the next 1 damage that would be dealt to any target this turn.\"\n{W}{W}: Attach Healer's Headdress to target creature you control.\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+ "activations": [
+  {
+   "label": "Équiper {1} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{1}"
+  },
+  {
+   "label": "{W}{W} : Attach Healer's Headdress to target creature you control.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "mana": "{W}{W}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {1}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature gets +0/+2 and has \"{T}: Prevent the next 1 damage that would be dealt to any target this turn.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Prevent the next 1 damage that would be dealt to any target this turn.",
+       "act": {
+        "label": "{T}: Prevent the next 1 damage that would be dealt to any target this turn.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "shield",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "tap": 1
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 0,
+      "t": 2
+     }
+    ]
+   }
+  },
+  {
+   "kind": "activated",
+   "text": "{W}{W}: Attach Healer's Headdress to target creature you control."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,117 @@
+{
+ "name": "Citizen's Crowbar",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "When Citizen's Crowbar enters, create a 1/1 green and white Citizen creature token, then attach Citizen's Crowbar to it.\nEquipped creature gets +1/+1 and has \"{W}, {T}, Sacrifice Citizen's Crowbar: Destroy target artifact or enchantment.\"\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+ "activations": [
+  {
+   "label": "Équiper {2} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{2}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {2}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature gets +1/+1 and has \"{W}, {T}, Sacrifice Citizen's Crowbar: Destroy target artifact or enchantment.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{W}{T} Sac 1 OriginalHost Crowbar>: Destroy target artifact or enchantment.",
+       "act": {
+        "label": "{W}{T} Sac 1 OriginalHost Crowbar>: Destroy target artifact or enchantment.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "destroy",
+          "to": "target"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Artifact",
+          "Enchantment"
+         ]
+        },
+        "mana": "{W}",
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "sac",
+          "n": 1,
+          "filter": {
+           "name": "Citizen's Crowbar",
+           "attachedHere": 1
+          },
+          "desc": "Citizen's Crowbar"
+         }
+        ]
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When Citizen's Crowbar enters, create a 1/1 green and white Citizen creature token, then attach Citizen's Crowbar to it.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:gw_1_1_citizen",
+     "n": 1,
+     "remember": 1
+    },
+    {
+     "do": "attach",
+     "to": "remembered"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

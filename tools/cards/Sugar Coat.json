@@ -1,0 +1,97 @@
+{
+ "name": "Sugar Coat",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Flash\nEnchant creature or Food\nEnchanted permanent is a colorless Food artifact with \"{2}, {T}, Sacrifice this artifact: You gain 3 life\" and loses all other card types and abilities.",
+ "enchant": {
+  "any": [
+   {
+    "types": [
+     "Creature"
+    ]
+   },
+   {
+    "subtypes": [
+     "Food"
+    ]
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "other",
+   "text": "Enchant creature or Food"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted permanent is a colorless Food artifact with \"{2}, {T}, Sacrifice this artifact: You gain 3 life\" and loses all other card types and abilities.",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "4",
+      "op": "setTypes",
+      "types": [
+       "Artifact"
+      ]
+     },
+     {
+      "layer": "4",
+      "op": "addSubtypes",
+      "subtypes": [
+       "Food"
+      ]
+     },
+     {
+      "layer": "5",
+      "op": "setColors",
+      "colors": []
+     },
+     {
+      "layer": "6",
+      "op": "removeAllAbilities"
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{T}, sacrifier ~: You gain 3 life.",
+       "act": {
+        "label": "{2}{T}, sacrifier ~: You gain 3 life.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "gainLife",
+          "who": "you",
+          "n": 3
+         }
+        ],
+        "mana": "{2}",
+        "tap": 1,
+        "sacSelf": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

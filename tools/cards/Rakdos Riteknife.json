@@ -1,0 +1,125 @@
+{
+ "name": "Rakdos Riteknife",
+ "cost": "{2}",
+ "mv": 2,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature gets +1/+0 for each blood counter on Rakdos Riteknife and has \"{T}, Sacrifice a creature: Put a blood counter on Rakdos Riteknife.\"\n{B}{R}, Sacrifice Rakdos Riteknife: Target player sacrifices a permanent for each blood counter on Rakdos Riteknife.\nEquip {2}",
+ "activations": [
+  {
+   "label": "Équiper {2} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{2}"
+  },
+  {
+   "label": "{B}{R}, sacrifier Rakdos Riteknife : Target player sacrifices a permanent for each blood counter on Rakdos Riteknife.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "sacrifice",
+     "who": "targetPlayer",
+     "n": {
+      "selfCounters": "blood"
+     },
+     "filter": {
+      "notTypes": [
+       "Instant",
+       "Sorcery"
+      ]
+     }
+    }
+   ],
+   "target": {
+    "playersOnly": 1
+   },
+   "mana": "{B}{R}",
+   "sacSelf": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {2}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature gets +1/+0 for each blood counter on Rakdos Riteknife and has \"{T}, Sacrifice a creature: Put a blood counter on Rakdos Riteknife.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}, sacrifier 1 créature(s): Put a blood counter on ORIGINALHOST.",
+       "act": {
+        "label": "{T}, sacrifier 1 créature(s): Put a blood counter on ORIGINALHOST.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "counters",
+          "kind": "blood",
+          "n": 1,
+          "to": "affected",
+          "affects": {
+           "all": 1,
+           "name": "Rakdos Riteknife",
+           "attachedHere": 1
+          }
+         }
+        ],
+        "tap": 1,
+        "extra": [
+         {
+          "kind": "sac",
+          "n": 1,
+          "filter": {
+           "types": [
+            "Creature"
+           ]
+          }
+         }
+        ]
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": {
+       "selfCounters": "blood"
+      },
+      "t": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "activated",
+   "text": "{B}{R}, sacrifier Rakdos Riteknife: Target player sacrifices a permanent for each blood counter on Rakdos Riteknife."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,81 @@
+{
+ "name": "Possessed Centaur",
+ "cost": "{2}{G}{G}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Centaur",
+  "Horror"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "Trample\nThreshold — As long as there are seven or more cards in your graveyard, Possessed Centaur gets +1/+1, is black, and has \"{2}{B}, {T}: Destroy target green creature.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "static",
+   "text": "Threshold — As long as there are seven or more cards in your graveyard, Possessed Centaur gets +1/+1, is black, and has \"{2}{B}, {T}: Destroy target green creature.\"",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "5",
+      "op": "setColors",
+      "colors": [
+       "B"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{B}{T}: Destroy target green creature.",
+       "act": {
+        "label": "{2}{B}{T}: Destroy target green creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "destroy",
+          "to": "target"
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ],
+         "colorsAny": [
+          "G"
+         ]
+        },
+        "mana": "{2}{B}",
+        "tap": 1
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     }
+    ],
+    "condition": {
+     "threshold": 1
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,109 @@
+{
+ "name": "Senator Peacock",
+ "cost": "{3}{U}{U}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Advisor"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 3,
+ "t": 4,
+ "oracle": "Artifacts you control are Clues in addition to their other types and have \"{2}, Sacrifice this artifact: Draw a card.\"\nWhenever you sacrifice a Clue, target creature can't be blocked this turn.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Artifacts you control are Clues in addition to their other types and have \"{2}, Sacrifice this artifact: Draw a card.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Artifact"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "4",
+      "op": "addTypes",
+      "types": [],
+      "subtypes": [
+       "Clue"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}, sacrifier ~: Draw a card.",
+       "act": {
+        "label": "{2}, sacrifier ~: Draw a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "mana": "{2}",
+        "sacSelf": 1
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you sacrifice a Clue, target creature can't be blocked this turn.",
+   "on": {
+    "event": "sacrificed",
+    "who": {
+     "subtypes": [
+      "Clue"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "effect",
+     "name": "Effet",
+     "duration": "eot",
+     "statics": [
+      {
+       "kind": "static",
+       "text": "This creature can't be blocked this turn.",
+       "rule": {
+        "type": "cantBlockBy",
+        "attacker": {
+         "all": 1,
+         "remembered": 1
+        }
+       }
+      }
+     ],
+     "triggers": [],
+     "reps": [],
+     "remember": "targets"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

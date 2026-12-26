@@ -1,0 +1,70 @@
+{
+ "name": "Compulsory Rest",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature can't attack or block.\nEnchanted creature has \"{2}, Sacrifice this creature: You gain 2 life.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature can't attack or block.",
+   "rule": {
+    "type": "cantAttackBlock",
+    "affects": {
+     "attached": 1
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{2}, Sacrifice this creature: You gain 2 life.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}, sacrifier ~: You gain 2 life.",
+       "act": {
+        "label": "{2}, sacrifier ~: You gain 2 life.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "gainLife",
+          "who": "you",
+          "n": 2
+         }
+        ],
+        "mana": "{2}",
+        "sacSelf": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

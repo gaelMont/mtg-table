@@ -1,0 +1,64 @@
+{
+ "name": "Squirrel Nest",
+ "cost": "{1}{G}{G}",
+ "mv": 3,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Enchant land\nEnchanted land has \"{T}: Create a 1/1 green Squirrel creature token.\"",
+ "enchant": {
+  "types": [
+   "Land"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Land"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted land has \"{T}: Create a 1/1 green Squirrel creature token.\"",
+   "effect": {
+    "affects": {
+     "attached": 1,
+     "attF": {
+      "types": [
+       "Land"
+      ]
+     }
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Create a 1/1 green Squirrel creature token.",
+       "act": {
+        "label": "{T}: Create a 1/1 green Squirrel creature token.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "token",
+          "name": "tk:g_1_1_squirrel",
+          "n": 1
+         }
+        ],
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

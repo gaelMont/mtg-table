@@ -1,0 +1,85 @@
+{
+ "name": "Trusty Boomerang",
+ "cost": "{1}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature has \"{1}, {T}: Tap target creature. Return Trusty Boomerang to its owner's hand.\"\nEquip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",
+ "activations": [
+  {
+   "label": "Équiper {1} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{1}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {1}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has \"{1}, {T}: Tap target creature. Return Trusty Boomerang to its owner's hand.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}{T}: Tap target creature. Return ORIGINALHOST to its owner's hand.",
+       "act": {
+        "label": "{1}{T}: Tap target creature. Return ORIGINALHOST to its owner's hand.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "tap",
+          "to": "target"
+         },
+         {
+          "do": "bounce",
+          "to": "affected",
+          "affects": {
+           "all": 1,
+           "name": "Trusty Boomerang",
+           "attachedHere": 1
+          }
+         }
+        ],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "mana": "{1}",
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

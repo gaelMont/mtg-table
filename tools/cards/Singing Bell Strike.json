@@ -1,0 +1,79 @@
+{
+ "name": "Singing Bell Strike",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Enchant creature\nWhen Singing Bell Strike enters, tap enchanted creature.\nEnchanted creature doesn't untap during its controller's untap step.\nEnchanted creature has \"{6}: Untap this creature.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{6}: Untap this creature.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{6}: Untap ~.",
+       "act": {
+        "label": "{6}: Untap ~.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "untap",
+          "to": "self"
+         }
+        ],
+        "mana": "{6}"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When Singing Bell Strike enters, tap enchanted creature.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "tap",
+     "to": "attachedDef"
+    }
+   ]
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature doesn't untap during its controller's untap step.",
+   "rule": {
+    "type": "noUntapAttached"
+   }
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,73 @@
+{
+ "name": "Oblivion Crown",
+ "cost": "{1}{B}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Flash (You may cast this spell any time you could cast an instant.)\nEnchant creature\nEnchanted creature has \"Discard a card: This creature gets +1/+1 until end of turn.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"Discard a card: This creature gets +1/+1 until end of turn.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "défausser 1 carte(s): ~ gets +1/+1 until end of turn.",
+       "act": {
+        "label": "défausser 1 carte(s): ~ gets +1/+1 until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 1,
+          "t": 1
+         }
+        ],
+        "actions": [],
+        "affects": {
+         "self": 1
+        },
+        "extra": [
+         {
+          "kind": "discard",
+          "n": 1,
+          "filter": {}
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

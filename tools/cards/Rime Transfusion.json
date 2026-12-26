@@ -1,0 +1,90 @@
+{
+ "name": "Rime Transfusion",
+ "cost": "{1}{B}",
+ "mv": 2,
+ "super": [
+  "Snow"
+ ],
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature gets +2/+1 and has \"{S}: This creature can't be blocked this turn except by snow creatures.\" ({S} can be paid with one mana from a snow source.)",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature gets +2/+1 and has \"{S}: This creature can't be blocked this turn except by snow creatures.\" ({S} can be paid with one mana from a snow source.)",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{S}: ~ can't be blocked this turn except by snow creatures.",
+       "act": {
+        "label": "{S}: ~ can't be blocked this turn except by snow creatures.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "effect",
+          "name": "Effet",
+          "duration": "eot",
+          "statics": [
+           {
+            "kind": "static",
+            "text": "Cette créature ne peut être bloquée que par des créatures neigeuses.",
+            "rule": {
+             "type": "cantBlockBy",
+             "attacker": {
+              "self": 1
+             },
+             "blocker": {
+              "types": [
+               "Creature"
+              ],
+              "notSupertypes": [
+               "Snow"
+              ]
+             }
+            }
+           }
+          ],
+          "triggers": [],
+          "reps": []
+         }
+        ],
+        "mana": "{S}"
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 2,
+      "t": 1
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

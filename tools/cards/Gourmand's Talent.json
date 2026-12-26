@@ -1,0 +1,143 @@
+{
+ "name": "Gourmand's Talent",
+ "cost": "{G}",
+ "mv": 1,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Class"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "(Gain the next level as a sorcery to add its ability.)\nDuring your turn, artifacts you control are Foods in addition to their other types and have \"{2}, {T}, Sacrifice this artifact: You gain 3 life.\"\n{2}{G}: Level 2\nWhenever you gain life for the first time each turn, create a 3/3 green Raccoon creature token.\n{3}{G}: Level 3\nWhenever you gain life for the first time each turn, put a +1/+1 counter on each creature you control.",
+ "activations": [
+  {
+   "label": "Niveau 2 : {2}{G} (107.16a)",
+   "mana": "{2}{G}",
+   "extra": [],
+   "sorcery": 1,
+   "classLevel": 2,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "classLevel",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "label": "Niveau 3 : {3}{G} (107.16a)",
+   "mana": "{3}{G}",
+   "extra": [],
+   "sorcery": 1,
+   "classLevel": 3,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "classLevel",
+     "n": 3
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Class"
+  },
+  {
+   "kind": "triggered",
+   "text": "[Niveau 2] Whenever you gain life for the first time each turn, create a 3/3 green Raccoon creature token.",
+   "on": {
+    "event": "gainLife",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:g_3_3_raccoon",
+     "n": 1
+    }
+   ],
+   "reqLevel": 2
+  },
+  {
+   "kind": "triggered",
+   "text": "[Niveau 3] Whenever you gain life for the first time each turn, put a +1/+1 counter on each creature you control.",
+   "on": {
+    "event": "gainLife",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "affected"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "reqLevel": 3
+  },
+  {
+   "kind": "static",
+   "text": "During your turn, artifacts you control are Foods in addition to their other types and have \"{2}, {T}, Sacrifice this artifact: You gain 3 life.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Artifact"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "4",
+      "op": "addTypes",
+      "types": [],
+      "subtypes": [
+       "Food"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{T}, sacrifier ~: You gain 3 life.",
+       "act": {
+        "label": "{2}{T}, sacrifier ~: You gain 3 life.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "gainLife",
+          "who": "you",
+          "n": 3
+         }
+        ],
+        "mana": "{2}",
+        "tap": 1,
+        "sacSelf": 1
+       }
+      }
+     }
+    ],
+    "condition": {
+     "yourTurn": 1
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

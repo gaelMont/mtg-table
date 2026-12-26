@@ -1,0 +1,96 @@
+{
+ "name": "Ichormoon Gauntlet",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "types": [
+  "Artifact"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Planeswalkers you control have \"[0]: Proliferate\" and \"[-12]: Take an extra turn after this one.\"\nWhenever you cast a noncreature spell, choose a counter on target permanent. Put an additional counter of that kind on that permanent.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Planeswalkers you control have \"[0]: Proliferate\" and \"[-12]: Take an extra turn after this one.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Planeswalker"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "AddCounter 0 LOYALTY: Proliferate.",
+       "act": {
+        "label": "AddCounter 0 LOYALTY: Proliferate.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "proliferate"
+         }
+        ],
+        "loyalty": 0
+       }
+      }
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "SubCounter 12 LOYALTY: Take an extra turn after this one.",
+       "act": {
+        "label": "SubCounter 12 LOYALTY: Take an extra turn after this one.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "extraTurn",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "loyalty": -12
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you cast a noncreature spell, choose a counter on target permanent. Put an additional counter of that kind on that permanent.",
+   "on": {
+    "event": "cast",
+    "who": "you",
+    "filter": {
+     "notTypes": [
+      "Creature"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "ctrExisting",
+     "to": "target",
+     "n": 1
+    }
+   ],
+   "target": {
+    "notTypes": [
+     "Instant",
+     "Sorcery"
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}
