@@ -1,0 +1,102 @@
+{
+ "name": "Ruthless Technomancer",
+ "cost": "{3}{B}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Wizard"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "When Ruthless Technomancer enters, you may sacrifice another creature you control. If you do, create a number of Treasure tokens equal to that creature's power.\n{2}{B}, Sacrifice X artifacts: Return target creature card with power X or less from your graveyard to the battlefield. X can't be 0.",
+ "activations": [
+  {
+   "label": "{2}{B}, sacrifier X artefact(s) : renvoyer une carte de créature de force X ou moins",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield"
+    }
+   ],
+   "mana": "{2}{B}",
+   "xMin": 1,
+   "extra": [
+    {
+     "kind": "sac",
+     "n": "X",
+     "filter": {
+      "types": [
+       "Artifact"
+      ]
+     }
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "pX": "LE"
+    },
+    "own": "you"
+   }
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Ruthless Technomancer enters, you may sacrifice another creature you control. If you do, create a number of Treasure tokens equal to that creature's power.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "sacrifier 1 autre créature(s)",
+     "pc": {
+      "mana": "",
+      "extra": [
+       {
+        "kind": "sac",
+        "n": 1,
+        "filter": {
+         "types": [
+          "Creature"
+         ],
+         "other": 1
+        },
+        "desc": "another creature you control"
+       }
+      ]
+     },
+     "then": [
+      {
+       "do": "token",
+       "name": "tk:c_a_treasure_sac",
+       "n": {
+        "costVal": "power"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "activated",
+   "text": "{2}{B}, Sacrifice X artifacts: Return target creature card with power X or less from your graveyard to the battlefield. X can't be 0."
+  }
+ ],
+ "cov": "full"
+}

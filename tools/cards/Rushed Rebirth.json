@@ -1,0 +1,60 @@
+{
+ "name": "Rushed Rebirth",
+ "cost": "{B}{G}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "B",
+  "G"
+ ],
+ "oracle": "Choose target creature. When that creature dies this turn, search your library for a creature card with lesser mana value, put it onto the battlefield tapped, then shuffle.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "delayedZone",
+    "ref": "targets",
+    "to": "graveyard",
+    "thisTurn": 1,
+    "then": [
+     {
+      "do": "chooseFromZone",
+      "from": [
+       "library"
+      ],
+      "who": "you",
+      "filter": {
+       "types": [
+        "Creature"
+       ],
+       "mvX": "LT",
+       "xv": {
+        "evStat": "mv"
+       }
+      },
+      "n": 1,
+      "dest": "battlefield",
+      "tapped": 1,
+      "shuffle": true
+     }
+    ],
+    "text": "When that creature dies this turn, search your library for a creature card with lesser mana value, put it onto the battlefield tapped, then shuffle."
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Choose target creature."
+  }
+ ],
+ "cov": "full"
+}
