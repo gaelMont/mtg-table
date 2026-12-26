@@ -1,0 +1,48 @@
+{
+ "name": "Angelic Arbiter",
+ "cost": "{5}{W}{W}",
+ "mv": 7,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Angel"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 5,
+ "t": 6,
+ "oracle": "Flying\nEach opponent who cast a spell this turn can't attack with creatures.\nEach opponent who attacked with a creature this turn can't cast spells.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "static",
+   "text": "Each opponent who cast a spell this turn can't attack with creatures.",
+   "rule": {
+    "type": "cantAttack",
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "controller": "opp"
+    },
+    "ctlCastSpell": 1
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Each opponent who attacked with a creature this turn can't cast spells.",
+   "rule": {
+    "type": "cantBeCast",
+    "caster": "opp",
+    "casterAttacked": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

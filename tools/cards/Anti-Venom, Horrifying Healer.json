@@ -1,0 +1,68 @@
+{
+ "name": "Anti-Venom, Horrifying Healer",
+ "cost": "{W}{W}{W}{W}{W}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Symbiote",
+  "Hero"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "When Anti-Venom enters, if he was cast, return target creature card from your graveyard to the battlefield.\nIf damage would be dealt to Anti-Venom, prevent that damage and put that many +1/+1 counters on him.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Anti-Venom enters, if he was cast, return target creature card from your graveyard to the battlefield.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "castBy": "any",
+     "isSelf": 1
+    }
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield"
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "filter": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "own": "you"
+   }
+  },
+  {
+   "kind": "replacement",
+   "text": "If damage would be dealt to Anti-Venom, prevent that damage and put that many +1/+1 counters on him.",
+   "rep": {
+    "type": "damage",
+    "source": null,
+    "target": {
+     "self": 1
+    },
+    "mode": "prevent",
+    "then": {
+     "putCounter": "+1/+1",
+     "always": 1
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}
