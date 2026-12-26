@@ -1,0 +1,4 @@
+Snow-Covered Island : 4/5 ; bibliothèque -1 ; exil Snow-Covered Island
+Island : 4/5 ; bibliothèque -1 ; exil Snow-Covered Island, Island
+Storm Crow engagé : true
+bibliothèque vide, pile : 0 4/5

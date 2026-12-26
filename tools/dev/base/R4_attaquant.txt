@@ -1,0 +1,6 @@
+choix Adversaire | Jace Beleren (Adversaire) | Adversaire 2 | Invasion of Dominaria (bataille protégée par Adversaire 2)
+Banneret Invasion of Dominaria | engagé true
+Nephilim, choix Adversaire | Adversaire 2 | Ours p3
+Zara, choix Adversaire | Jace Beleren (Adversaire) | Ours Jace Beleren
+jetons Shredder p3 engagé
+Shark, Ours p2

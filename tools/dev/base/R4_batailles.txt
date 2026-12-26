@@ -1,0 +1,9 @@
+Pyrulea main : Forest
+Pyrulea (ni terrain ni recto verso), main : vide
+Ravnica cibles légales Grizzly Bears,Kaalia of the Vast
+Marchesa après blessure : PV 40
+Marchesa sans blessure : PV 39 | main Forest
+blessé au combat depuis son dernier tour : p2 true | p1 false
+Canon : marqueurs Grizzly Bears 1, Runeclaw Bear 1
+Alara lançables Runeclaw Bear,Grizzly Bears
+main Runeclaw Bear | exil vide | bibliothèque 4

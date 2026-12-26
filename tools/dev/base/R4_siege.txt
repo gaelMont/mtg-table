@@ -1,0 +1,4 @@
+choix du protecteur Adversaire | Adversaire 2
+protecteur p3
+processus freeHand | lançable 1
+après la résolution : en exil 1 | bouton/permission false | lancement valide false

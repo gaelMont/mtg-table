@@ -1,0 +1,6 @@
+Island,Island,Island,Mountain | pile 1 | attente 0
+ PV p2 18
+Island,Island,Island,Island | pile 0 | attente 0
+ PV p2 20
+Island,Island,Island,Mountain (créature partie) | pile 1 | attente 0
+ PV p2 18

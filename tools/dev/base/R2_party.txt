@@ -1,0 +1,6 @@
+question : Fugitive Wizard, Zulaport Cutthroat ; proposé 2
+deux Sorciers refusés : (sans objet)
+question : Fugitive Wizard, Fugitive Wizard, Woodland Changeling ; proposé 2
+deux Sorciers refusés : true
+p1 : Fugitive Wizard, Zulaport Cutthroat
+p2 : Fugitive Wizard, Sol Ring, Woodland Changeling

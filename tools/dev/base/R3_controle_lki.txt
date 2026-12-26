@@ -1,0 +1,5 @@
+Grizzly Bears p2 | cible présente false | Starke p2
+Sol Ring p2 | cible présente false | Starke p2
+Darksteel Myr p2 | cible présente true | Starke p2
+Grizzly Bears p1 | cible présente false | Starke p1
+lui-même  | cible présente false | Starke parti

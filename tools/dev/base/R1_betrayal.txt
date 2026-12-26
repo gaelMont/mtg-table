@@ -1,0 +1,2 @@
+choix : Adversaire choisit 1 Creature (choix à la résolution, 608.2c)
+restent Grizzly Bears | cim p2 0 | exil p2 Colossal Dreadmaw,Llanowar Elves,Shock | cim p1 Shock,Strategic Betrayal
