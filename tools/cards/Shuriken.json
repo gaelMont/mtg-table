@@ -1,0 +1,61 @@
+{
+ "name": "Shuriken",
+ "cost": "{1}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature has \"{T}, Unattach Shuriken: Shuriken deals 2 damage to target creature. That creature's controller gains control of Shuriken unless it was unattached from a Ninja.\"\nEquip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",
+ "activations": [
+  {
+   "label": "Équiper {2} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{2}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {2}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature has \"{T}, Unattach Shuriken: Shuriken deals 2 damage to target creature. That creature's controller gains control of Shuriken unless it was unattached from a Ninja.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T} Unattach<OriginalHost/Shuriken>: ORIGINALHOST deals 2 damage to target creature. That creature's controller gains control of ORIGINALHOST unless it was unattached from a Ninja."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "partial",
+ "gaps": [
+  "Capacité accordée non activable : coût « détacher Shuriken » (l'Équipement qui accorde, pas le porteur), Shuriken comme source des blessures et changement de contrôle"
+ ]
+}

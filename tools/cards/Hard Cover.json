@@ -1,0 +1,71 @@
+{
+ "name": "Hard Cover",
+ "cost": "{U}",
+ "mv": 1,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature gets +0/+2 and has \"{T}: Draw a card, then discard a card.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature gets +0/+2 and has \"{T}: Draw a card, then discard a card.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Draw a card, then discard a card.",
+       "act": {
+        "label": "{T}: Draw a card, then discard a card.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "draw",
+          "who": "you",
+          "n": 1
+         },
+         {
+          "do": "discard",
+          "who": "you",
+          "n": 1,
+          "mode": "choose"
+         }
+        ],
+        "tap": 1
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 0,
+      "t": 2
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

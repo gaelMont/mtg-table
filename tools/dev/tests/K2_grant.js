@@ -1,0 +1,30 @@
+// Capacités activées accordées : présentes, activables, coût payé
+module.exports=async(W,h)=>{
+  const aura=(n,u)=>h.jsa(`const c=await dbCard(${JSON.stringify(n)});const p=addPerm(clone(c),'p1');p.attachedTo='${u}';render();return p.uid;`);
+  const bear=await h.add('Grizzly Bears','battlefield','p1');
+  await aura('Hermetic Study',bear);
+  const list=u=>h.js(`actsOf(S.perms.find(p=>p.uid==='${u}')).map(x=>x.a.label).join(' | ')`);
+  h.log('Hermetic',list(bear));
+  const act=(u,k=0,tg=null)=>h.js(`(()=>{const x=actsOf(S.perms.find(p=>p.uid==='${u}'))[${k}];openCheck(null,null,'ability','${u}',x.i);const tg=${JSON.stringify(tg)};if(tg)pick.sel['0']=[tg];render();doStack();resolveTop();render();return 0})()`);
+  act(bear,0,'P:p2');
+  h.log('après',h.js(`(()=>{const p=S.perms.find(p=>p.uid==='${bear}');return 'engagé='+!!p.tapped+' blessures='+S.players.map(q=>q.life).join('/')+' self='+(p.damage||0)})()`));
+  const wiz=await h.add('Fugitive Wizard','battlefield','p1');
+  const wall=await h.add('Wall of Stone','battlefield','p2');
+  await aura("Lavamancer's Skill",bear);
+  h.log('Skill non sorcier',h.js(`actsOf(S.perms.find(p=>p.uid==='${bear}')).filter(x=>/target creature/.test(x.a.label)).length`));
+  await aura("Lavamancer's Skill",wiz);
+  h.log('Skill sorcier',h.js(`actsOf(S.perms.find(p=>p.uid==='${wiz}')).length`));
+  h.js(`S.perms.find(p=>p.uid==='${wiz}').sick=false;0`);act(wiz,1,wall);
+  h.log('Mur : blessures',h.js(`S.perms.find(p=>p.uid==='${wall}').damage||0`));
+  const sl=await h.add('Darkheart Sliver','battlefield','p1');
+  h.log('Darkheart',list(sl));
+  const l0=h.js(`S.players[0].life`);act(sl);
+  h.log('vie',l0,h.js(`S.players[0].life`),'en jeu',h.js(`S.perms.some(p=>p.uid==='${sl}')`));
+  const b2=await h.add('Runeclaw Bear','battlefield','p1');
+  await aura('Fallen Ideal',b2);
+  h.log('Fallen Ideal',list(b2));
+  const nb=()=>h.js(`S.perms.filter(p=>p.card.types.includes('Creature')).length`);const n0=nb();h.js(`(()=>{const x=actsOf(S.perms.find(p=>p.uid==='${b2}'))[0];openCheck(null,null,'ability','${b2}',x.i);pick.xs={0:['${wiz}']};render();doStack();resolveTop();render();return 0})()`);h.log('créatures avant/après',n0,nb());
+  h.log('force',h.js(`(()=>{const o=compute(S).X.objs['${b2}'];return o?o.p+'/'+o.t:'parti'})()`),'créatures',h.js(`S.perms.filter(p=>p.card.types.includes('Creature')).map(p=>p.card.name).join(', ')`));
+  const car=await h.add('Squadron Carrier','battlefield','p1');
+  h.log('Carrier',list(car).includes('Conjure'));
+};

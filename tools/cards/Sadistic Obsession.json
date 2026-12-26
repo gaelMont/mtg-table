@@ -1,0 +1,66 @@
+{
+ "name": "Sadistic Obsession",
+ "cost": "{3}{B}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has \"{B}, {T}: Put a -1/-1 counter on target creature.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{B}, {T}: Put a -1/-1 counter on target creature.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{B}{T}: Put a -1/-1 counter on target creature.",
+       "act": {
+        "label": "{B}{T}: Put a -1/-1 counter on target creature.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "counters",
+          "kind": "-1/-1",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "mana": "{B}",
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

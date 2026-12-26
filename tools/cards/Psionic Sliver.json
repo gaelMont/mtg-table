@@ -1,0 +1,68 @@
+{
+ "name": "Psionic Sliver",
+ "cost": "{4}{U}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "All Sliver creatures have \"{T}: This creature deals 2 damage to any target and 3 damage to itself.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Sliver creatures have \"{T}: This creature deals 2 damage to any target and 3 damage to itself.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: This creature deals 2 damage to any target and 3 damage to itself.",
+       "act": {
+        "label": "{T}: This creature deals 2 damage to any target and 3 damage to itself.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 2,
+          "to": "target"
+         },
+         {
+          "do": "damage",
+          "n": 3,
+          "to": "self"
+         }
+        ],
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

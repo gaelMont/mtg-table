@@ -1,0 +1,124 @@
+{
+ "name": "Ragost, Deft Gastronaut",
+ "cost": "{R}{W}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Lobster",
+  "Citizen"
+ ],
+ "colors": [
+  "W",
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Artifacts you control are Foods in addition to their other types and have \"{2}, {T}, Sacrifice this artifact: You gain 3 life.\"\n{1}, {T}, Sacrifice a Food: Ragost deals 3 damage to each opponent.\nAt the beginning of each end step, if you gained life this turn, untap Ragost.",
+ "activations": [
+  {
+   "label": "{1}{T}, sacrifier 1 Food(s) : Ragost deals 3 damage to each opponent.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "damagePlayer",
+     "who": "opps",
+     "n": 3
+    }
+   ],
+   "mana": "{1}",
+   "tap": 1,
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 1,
+     "filter": {
+      "subtypes": [
+       "Food"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Artifacts you control are Foods in addition to their other types and have \"{2}, {T}, Sacrifice this artifact: You gain 3 life.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Artifact"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "4",
+      "op": "addTypes",
+      "types": [],
+      "subtypes": [
+       "Food"
+      ]
+     },
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{T}, sacrifier ~: You gain 3 life.",
+       "act": {
+        "label": "{2}{T}, sacrifier ~: You gain 3 life.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "gainLife",
+          "who": "you",
+          "n": 3
+         }
+        ],
+        "mana": "{2}",
+        "tap": 1,
+        "sacSelf": 1
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of each end step, if you gained life this turn, untap Ragost.",
+   "if": {
+    "stat": [
+     "lifeGained",
+     "GE",
+     1
+    ]
+   },
+   "on": {
+    "event": "step",
+    "step": "end",
+    "whose": "each"
+   },
+   "do": [
+    {
+     "do": "untap",
+     "to": "self"
+    }
+   ]
+  },
+  {
+   "kind": "activated",
+   "text": "{1}{T}, sacrifier 1 Food(s): Ragost deals 3 damage to each opponent."
+  }
+ ],
+ "cov": "full"
+}

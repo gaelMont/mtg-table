@@ -1,0 +1,78 @@
+{
+ "name": "Lunarch Mantle",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature gets +2/+2 and has \"{1}, Sacrifice a permanent: This creature gains flying until end of turn.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature gets +2/+2 and has \"{1}, Sacrifice a permanent: This creature gains flying until end of turn.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}, sacrifier 1 permanent non-éphémère/rituel(s): ~ gains flying until end of turn.",
+       "act": {
+        "label": "{1}, sacrifier 1 permanent non-éphémère/rituel(s): ~ gains flying until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "6",
+          "op": "addAbility",
+          "ability": {
+           "kind": "keyword",
+           "name": "Flying"
+          }
+         }
+        ],
+        "actions": [],
+        "mana": "{1}",
+        "affects": {
+         "self": 1
+        },
+        "extra": [
+         {
+          "kind": "sac",
+          "n": 1,
+          "filter": {}
+         }
+        ]
+       }
+      }
+     },
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 2,
+      "t": 2
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

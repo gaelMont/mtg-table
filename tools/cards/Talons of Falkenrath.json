@@ -1,0 +1,67 @@
+{
+ "name": "Talons of Falkenrath",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Flash (You may cast this spell any time you could cast an instant.)\nEnchant creature\nEnchanted creature has \"{1}{R}: This creature gets +2/+0 until end of turn.\"",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has \"{1}{R}: This creature gets +2/+0 until end of turn.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}{R}: ~ gets +2/+0 until end of turn.",
+       "act": {
+        "label": "{1}{R}: ~ gets +2/+0 until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": 2,
+          "t": 0
+         }
+        ],
+        "actions": [],
+        "mana": "{1}{R}",
+        "affects": {
+         "self": 1
+        }
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

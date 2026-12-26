@@ -1,0 +1,106 @@
+{
+ "name": "Footfall Crater",
+ "cost": "{R}",
+ "mv": 1,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Enchant land\nEnchanted land has \"{T}: Target creature gains trample and haste until end of turn.\"\nCycling {1} ({1}, Discard this card: Draw a card.)",
+ "enchant": {
+  "types": [
+   "Land"
+  ]
+ },
+ "zoneActs": [
+  {
+   "zone": "hand",
+   "label": "Cyclage {1} : pioche une carte (702.29a)",
+   "mana": "{1}",
+   "extra": [
+    {
+     "kind": "discardSelf"
+    }
+   ],
+   "cycling": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Land"
+  },
+  {
+   "kind": "keyword",
+   "name": "Cycling {1}"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted land has \"{T}: Target creature gains trample and haste until end of turn.\"",
+   "effect": {
+    "affects": {
+     "attached": 1,
+     "attF": {
+      "types": [
+       "Land"
+      ]
+     }
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: Target creature gains trample and haste until end of turn.",
+       "act": {
+        "label": "{T}: Target creature gains trample and haste until end of turn.",
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "6",
+          "op": "addAbility",
+          "ability": {
+           "kind": "keyword",
+           "name": "Trample"
+          }
+         },
+         {
+          "layer": "6",
+          "op": "addAbility",
+          "ability": {
+           "kind": "keyword",
+           "name": "Haste"
+          }
+         }
+        ],
+        "actions": [],
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

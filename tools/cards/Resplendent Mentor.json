@@ -1,0 +1,60 @@
+{
+ "name": "Resplendent Mentor",
+ "cost": "{4}{W}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Kithkin",
+  "Cleric"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "White creatures you control have \"{T}: You gain 1 life.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "White creatures you control have \"{T}: You gain 1 life.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "colors": [
+      "W"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{T}: You gain 1 life.",
+       "act": {
+        "label": "{T}: You gain 1 life.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "gainLife",
+          "who": "you",
+          "n": 1
+         }
+        ],
+        "tap": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

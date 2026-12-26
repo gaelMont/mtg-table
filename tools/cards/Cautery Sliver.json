@@ -1,0 +1,119 @@
+{
+ "name": "Cautery Sliver",
+ "cost": "{R}{W}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sliver"
+ ],
+ "colors": [
+  "W",
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "All Slivers have \"{1}, Sacrifice this permanent: This permanent deals 1 damage to any target.\"\nAll Slivers have \"{1}, Sacrifice this permanent: Prevent the next 1 damage that would be dealt to target player, planeswalker, or Sliver creature this turn.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{1}, Sacrifice this permanent: This permanent deals 1 damage to any target.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}, sacrifier ~: ~ deals 1 damage to any target.",
+       "act": {
+        "label": "{1}, sacrifier ~: ~ deals 1 damage to any target.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "damage",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "mana": "{1}",
+        "target": {
+         "anyTypes": [
+          "Creature",
+          "Planeswalker",
+          "Battle"
+         ],
+         "players": 1
+        },
+        "sacSelf": 1
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "static",
+   "text": "All Slivers have \"{1}, Sacrifice this permanent: Prevent the next 1 damage that would be dealt to target player, planeswalker, or Sliver creature this turn.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "subtypes": [
+      "Sliver"
+     ]
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{1}, sacrifier ~: Prevent the next 1 damage that would be dealt to target player, planeswalker, or Sliver creature this turn.",
+       "act": {
+        "label": "{1}, sacrifier ~: Prevent the next 1 damage that would be dealt to target player, planeswalker, or Sliver creature this turn.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "shield",
+          "n": 1,
+          "to": "target"
+         }
+        ],
+        "mana": "{1}",
+        "target": {
+         "any": [
+          {
+           "types": [
+            "Creature"
+           ],
+           "subtypes": [
+            "Sliver"
+           ]
+          },
+          {
+           "types": [
+            "Planeswalker"
+           ]
+          }
+         ],
+         "players": 1
+        },
+        "sacSelf": 1
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

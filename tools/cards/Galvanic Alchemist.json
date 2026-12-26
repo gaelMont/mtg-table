@@ -1,0 +1,56 @@
+{
+ "name": "Galvanic Alchemist",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Wizard"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 1,
+ "t": 4,
+ "oracle": "Soulbond (You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.)\nAs long as Galvanic Alchemist is paired with another creature, each of those creatures has \"{2}{U}: Untap this creature.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Soulbond"
+  },
+  {
+   "kind": "static",
+   "text": "As long as Galvanic Alchemist is paired with another creature, each of those creatures have \"{2}{U}: Untap this creature.\"",
+   "effect": {
+    "affects": {
+     "pairedPair": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{2}{U}: Untap ~.",
+       "act": {
+        "label": "{2}{U}: Untap ~.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "untap",
+          "to": "self"
+         }
+        ],
+        "mana": "{2}{U}"
+       }
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,73 @@
+{
+ "name": "Villainous Ogre",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Ogre",
+  "Warrior"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 3,
+ "t": 2,
+ "oracle": "Villainous Ogre can't block.\nAs long as you control a Demon, Villainous Ogre has \"{B}: Regenerate Villainous Ogre.\"",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Villainous Ogre can't block.",
+   "rule": {
+    "type": "cantBlock",
+    "affects": {
+     "self": 1
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "As long as you control a Demon, Villainous Ogre has \"{B}: Regenerate Villainous Ogre.\"",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "activated",
+       "text": "{B}: Regenerate ~.",
+       "act": {
+        "label": "{B}: Regenerate ~.",
+        "duration": "eot",
+        "parts": [],
+        "actions": [
+         {
+          "do": "regenerate",
+          "to": "self"
+         }
+        ],
+        "mana": "{B}"
+       }
+      }
+     }
+    ],
+    "condition": {
+     "count": {
+      "of": {
+       "subtypes": [
+        "Demon"
+       ],
+       "controller": "you"
+      },
+      "min": 1
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}
