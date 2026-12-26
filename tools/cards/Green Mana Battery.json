@@ -1,0 +1,47 @@
+{
+ "name": "Green Mana Battery",
+ "cost": "{4}",
+ "mv": 4,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "{2}, {T}: Put a charge counter on Green Mana Battery.\n{T}, Remove any number of charge counters from Green Mana Battery: Add {G}, then add an additional {G} for each charge counter removed this way.",
+ "activations": [
+  {
+   "label": "{2}{T} : Put a charge counter on Green Mana Battery.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "counters",
+     "kind": "charge",
+     "n": 1,
+     "to": "self"
+    }
+   ],
+   "mana": "{2}",
+   "tap": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{2}{T}: Put a charge counter on Green Mana Battery."
+  },
+  {
+   "kind": "mana",
+   "text": "{T}, retirer X marqueur(s) charge: Add {G}, then add an additional {G} for each charge counter removed this way.",
+   "amt": {
+    "sum": [
+     {
+      "xPaid": 1
+     },
+     1
+    ]
+   },
+   "amtUnit": "G",
+   "xCtr": "charge"
+  }
+ ],
+ "cov": "full"
+}

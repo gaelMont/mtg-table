@@ -1,0 +1,94 @@
+{
+ "name": "Grind",
+ "cost": "{1}{B}",
+ "mv": 2,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Put a -1/-1 counter on each of up to two target creatures.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "counters",
+    "kind": "-1/-1",
+    "n": 1,
+    "to": "target"
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ]
+  },
+  "maxTargets": 2,
+  "minTargets": 0
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Put a -1/-1 counter on each of up to two target creatures."
+  }
+ ],
+ "back": {
+  "name": "Dust",
+  "cost": "{3}{W}",
+  "mv": 4,
+  "types": [
+   "Sorcery"
+  ],
+  "colors": [
+   "W"
+  ],
+  "aftermath": 1,
+  "spell": {
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "exile",
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "counters": {
+     "kind": "-1/-1",
+     "op": "GE",
+     "n": 1
+    }
+   },
+   "maxTargets": {
+    "count": {
+     "types": [
+      "Creature"
+     ],
+     "counters": {
+      "kind": "-1/-1",
+      "op": "GE",
+      "n": 1
+     }
+    }
+   },
+   "minTargets": 0
+  },
+  "abilities": [
+   {
+    "kind": "keyword",
+    "name": "Aftermath"
+   },
+   {
+    "kind": "other",
+    "text": "Exile any number of target creatures that have -1/-1 counters on them."
+   }
+  ]
+ },
+ "altMode": "Split",
+ "cov": "full"
+}

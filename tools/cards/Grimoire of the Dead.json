@@ -1,0 +1,88 @@
+{
+ "name": "Grimoire of the Dead",
+ "cost": "{4}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Book"
+ ],
+ "oracle": "{1}, {T}, Discard a card: Put a study counter on Grimoire of the Dead.\n{T}, Remove three study counters from Grimoire of the Dead and sacrifice it: Put all creature cards from all graveyards onto the battlefield under your control. They're black Zombies in addition to their other colors and types.",
+ "activations": [
+  {
+   "label": "{1}{T}, défausser 1 carte(s) : Put a study counter on Grimoire of the Dead.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "counters",
+     "kind": "study",
+     "n": 1,
+     "to": "self"
+    }
+   ],
+   "mana": "{1}",
+   "tap": 1,
+   "extra": [
+    {
+     "kind": "discard",
+     "n": 1,
+     "filter": {}
+    }
+   ]
+  },
+  {
+   "label": "{T}, retirer 3 marqueur(s) study, sacrifier Grimoire of the Dead : Put all creature cards in all graveyards onto the battlefield under yo",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "zoneAll",
+     "from": [
+      "graveyard"
+     ],
+     "who": "all",
+     "filter": {
+      "types": [
+       "Creature"
+      ]
+     },
+     "dest": "battlefield",
+     "gainCtl": 1,
+     "becomes": {
+      "subtypes": [
+       "Zombie"
+      ],
+      "colors": [
+       "B"
+      ]
+     }
+    }
+   ],
+   "extra": [
+    {
+     "kind": "removeCounter",
+     "n": 3,
+     "ctype": "study"
+    }
+   ],
+   "sacSelf": 1,
+   "tap": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{1}{T}, défausser 1 carte(s): Put a study counter on Grimoire of the Dead."
+  },
+  {
+   "kind": "activated",
+   "text": "{T}, retirer 3 marqueur(s) study, sacrifier Grimoire of the Dead: Put all creature cards in all graveyards onto the battlefield under your control. They are black Zombies in addition to their other colors and types."
+  }
+ ],
+ "cov": "full"
+}
