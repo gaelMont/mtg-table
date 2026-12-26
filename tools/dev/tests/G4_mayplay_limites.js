@@ -1,6 +1,6 @@
 // Permissions « une fois par tour » : Lurrus, Muldrotha (un par type), Serra Paragon, Zaffai, Demon, Maestros, Kess
 module.exports=async(W,h)=>{
-  const reset=()=>h.js(`S.perms=[];S.stack=[];S.pending=[];S.effects=[];S.emblems=[];S.loop=null;pick=null;S.active='p1';S.phase='main1';S.landsPlayed=0;S.ts={lifeGained:{},attackers:0,drawn:{},spells:{}};for(const p of S.players)for(const z in p.zones)p.zones[z]=[];0`);
+  const reset=()=>h.js(`/* un joueur qui a pioché à vide a perdu (704.5b, 104.2a) : on le remet en jeu */delete S.result;for(const p of S.players){p.lost=false;p.drewEmpty=false;}S.perms=[];S.stack=[];S.pending=[];S.effects=[];S.emblems=[];S.loop=null;pick=null;S.active='p1';S.phase='main1';S.landsPlayed=0;S.ts={lifeGained:{},attackers:0,drawn:{},spells:{}};for(const p of S.players)for(const z in p.zones)p.zones[z]=[];0`);
   const run=()=>h.js(`let g=0;while((S.pending.length||S.stack.length||pick)&&g++<30){if(pick){const q=pick.qs?.[pick.i];if(!q){pick=null;continue;}const o=(q.opts||q.a||[]).map(x=>x[0]);answer(q.pickN?[o[0]]:o[0]);}else if(S.pending.length)pushPending();else resolveTop();}0`);
   const can=(id,z='graveyard')=>h.js(`(()=>{R.X=compute(S).X;const l=locate('${id}');const r=l&&permission(l.e.card,'${id}','${z}','p1');return r?'oui':'non'})()`);
   const play=(id,mode='cast',pre='')=>h.js(`R.X=compute(S).X;{const l=locate('${id}');openCheck(l.e.card,'p1','${mode}',null,null,'${id}');${pre};render();doStack();}0`);
