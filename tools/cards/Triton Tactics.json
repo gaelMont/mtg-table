@@ -1,0 +1,56 @@
+{
+ "name": "Triton Tactics",
+ "cost": "{U}",
+ "mv": 1,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Up to two target creatures each get +0/+3 until end of turn. Untap those creatures. At this turn's next end of combat, tap each creature that was blocked by one of those creatures this turn and it doesn't untap during its controller's next untap step.",
+ "spell": {
+  "duration": "eot",
+  "parts": [
+   {
+    "layer": "7c",
+    "op": "modPT",
+    "p": 0,
+    "t": 3
+   }
+  ],
+  "actions": [
+   {
+    "do": "untap",
+    "to": "target"
+   },
+   {
+    "do": "delayed",
+    "step": "ecombat",
+    "whose": "each",
+    "then": [
+     {
+      "do": "tapBlockedByRem"
+     }
+    ],
+    "text": "At this turn's next end of combat, tap each creature that was blocked by one of those creatures this turn and it doesn't untap during its controller's next untap step.",
+    "remember": "targets",
+    "thisTurn": true
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ]
+  },
+  "maxTargets": 2,
+  "minTargets": 0
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Up to two target creatures each get +0/+3 until end of turn. Untap those creatures. At this turn's next end of combat, tap each creature that was blocked by one of those creatures this turn and it doesn't untap during its controller's next untap step."
+  }
+ ],
+ "cov": "full"
+}

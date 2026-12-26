@@ -1,0 +1,40 @@
+{
+ "name": "Tsabo's Web",
+ "cost": "{2}",
+ "mv": 2,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "When Tsabo's Web enters, draw a card.\nEach land with an activated ability that isn't a mana ability doesn't untap during its controller's untap step.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Tsabo's Web enters, draw a card.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "kind": "static",
+   "text": "Each land with an activated ability that isn't a mana ability doesn't untap during its controller's untap step.",
+   "rule": {
+    "type": "noUntapF",
+    "filter": {
+     "types": [
+      "Land"
+     ],
+     "nonManaActivated": 1
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}
