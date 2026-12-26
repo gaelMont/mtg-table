@@ -138,20 +138,21 @@ function nextMull(msg){logm(msg);const M=G.mull;M.i++;if(M.i<M.order.length){G.f
  G.focus=S.active;G.prio=S.active;enterStep('untap');G.prio=S.active;}
 
 /* priorité (117) */
-function blocker(){if(pick)return'Réponds d\'abord au choix en cours.';if(S.pending.length)return'Des capacités déclenchées attendent : mets-les sur la pile d\'abord (603.3b).';if(S.loop)return`Termine d'abord ${S.loop.src}.`;if(S.manaChoice)return'Termine le choix de mana en cours.';return'';}
+function blocker(){if(S.result)return'La partie est terminée (104.1).';if(pick)return'Réponds d\'abord au choix en cours.';if(S.pending.length)return'Des capacités déclenchées attendent : mets-les sur la pile d\'abord (603.3b).';if(S.loop)return`Termine d'abord ${S.loop.src}.`;if(S.manaChoice)return'Termine le choix de mana en cours.';return'';}
 function pass(){const b=blocker();if(b){toast=b;render();return;}G.passes++;if(G.passes>=alive().length){allPass();return;}G.prio=nextAlive(G.prio);G.focus=G.prio;G.shown=null;logm(`${pname(G.prio)} reçoit la priorité (117.3d).`);render();}
 function allPass(){const b=blocker();if(b){toast=b;render();return;}G.passes=0;
  if(S.stack.length){resolveTop();G.lastStack=S.stack.length;}
- else{const ph=S.phase,t=S.turn;nextStep(false);if(S.phase===ph&&S.turn===t){render();return;}}
- G.prio=S.active;G.focus=S.active;G.shown=null;render();}
+ else{const ph=S.phase,t=S.turn,again=S.phase==='cleanup'&&S.cuAgain;nextStep(false);if(S.phase===ph&&S.turn===t&&!again){render();return;}}
+ G.prio=P_(S.active)?.out?nextAlive(S.active):S.active;/* 800.4 : le tour d'un joueur parti continue sans lui */G.focus=G.prio;G.shown=null;render();}
 /* élimination (104.3, 800.4a) */
-function eliminations(){if(!G.on||G.view!=='table')return;for(const p of S.players){if(p.out)continue;const why=[];if((p.life??40)<=0)why.push('0 point de vie ou moins (704.5a)');if((p.poison||0)>=10)why.push('10 marqueurs poison (704.5c)');if(p.drewEmpty)why.push('pioche dans une bibliothèque vide (704.5b)');for(const [k,v] of Object.entries(p.cmdDmg||{}))if(v>=21)why.push(`21 blessures de combat de ${k} (903.10a)`);if(p.conceded)why.push('abandon (104.3a)');
-  if(!why.length)continue;if(!p.conceded&&cantLoseP(p.id)){if(p._clNote!==why.join()){p._clNote=why.join();logm(`${p.name} devrait perdre la partie (${why.join(' ; ')}), mais ${cantLoseP(p.id)} l'en empêche (104.3, 614.1).`);}continue;}p.out=true;const own=S.perms.filter(x=>x.owner===p.id).map(x=>x.uid);S.perms=S.perms.filter(x=>x.owner!==p.id);S.stack=S.stack.filter(x=>x.controller!==p.id);
+function eliminations(){if(!G.on||G.view!=='table')return;for(const p of S.players){if(p.out)continue;const why=[];if((p.life??40)<=0&&!lifeZeroOkP(p.id))why.push('0 point de vie ou moins (704.5a)');if((p.poison||0)>=10)why.push('10 marqueurs poison (704.5c)');if(p.drewEmpty)why.push('pioche dans une bibliothèque vide (704.5b)');for(const [k,v] of Object.entries(p.cmdDmg||{}))if(v>=21)why.push(`21 blessures de combat de ${k} (903.10a)`);if(p.conceded)why.push('abandon (104.3a)');
+  if(p.lost&&!why.length)why.push('un effet ou une action basée sur un état (104.3)');
+  if(!why.length)continue;if(!p.lost&&!p.conceded&&cantLoseP(p.id)){if(p._clNote!==why.join()){p._clNote=why.join();logm(`${p.name} devrait perdre la partie (${why.join(' ; ')}), mais ${cantLoseP(p.id)} l'en empêche (104.3, 614.1).`);}continue;}p.out=p.lost=true;S.pending=S.pending.filter(t=>t.controller!==p.id);const own=S.perms.filter(x=>x.owner===p.id).map(x=>x.uid);S.perms=S.perms.filter(x=>x.owner!==p.id);S.stack=S.stack.filter(x=>x.controller!==p.id);
   const ctl=S.perms.filter(x=>R.X.objs[x.uid]?.controller===p.id);for(const x of ctl){S.perms=S.perms.filter(y=>y!==x);Z(x.owner,'exile').push(newCard(x.card));}
   for(const x of S.perms)if(own.includes(x.attachedTo))delete x.attachedTo;
   logm(`${p.name} perd la partie : ${why.join(' ; ')}. Il quitte la partie avec tous les objets qu'il possède ; ce qu'il contrôlait d'autre est exilé (800.4a).`);
   if(G.prio===p.id)G.prio=nextAlive(p.id);if(G.focus===p.id)G.focus=G.prio;}
- if(alive().length===1&&!G.won&&!cantWinP(alive()[0].id)){G.won=alive()[0].id;logm(`${pname(G.won)} gagne la partie (104.2a).`);}}
+ const L=alive();if(!S.result){if(!L.length){S.result='draw';logm('Partie nulle : tous les joueurs restants perdent en même temps (104.4a).');}else if(L.length===1&&!cantWinP(L[0].id)){S.result=L[0].id;logm(`${pname(L[0].id)} gagne la partie (104.2a).`);}}}
 
 /* ---------- Rendu ---------- */
 function root(){let r=$g('#game');if(r)return r;r=document.createElement('div');r.id='game';r.innerHTML=`<div id="g-view"></div><div id="g-sheet"><div class="gs-head"><button class="gbtn sm" data-g="min">Réduire</button><span id="gs-title"></span><button class="gbtn sm" data-g="close">Fermer</button></div><div id="gs-detail"></div><div id="gs-lab"></div></div><div id="g-toast"></div>`;document.body.appendChild(r);
@@ -225,7 +226,7 @@ function tableHTML(){const F=G.focus||S.active;const pl=P_(F)||S.players[0];cons
  return`<div class="g-table">
  <header class="g-top"><button class="gbtn sm" data-g="menu">☰</button><div class="g-ph"><b>Tour ${S.turn} · ${esc(PH[S.phase]||S.phase)}</b><small>${esc(pname(ap))} joue · priorité : ${esc(pname(G.prio))}${G.passes?` (${G.passes} passe${G.passes>1?'s':''})`:''}</small></div><button class="gbtn sm" data-g="log">Journal</button></header>
  <div class="g-seats">${seats}</div>
- ${G.won?`<div class="g-win">${esc(pname(G.won))} gagne la partie.</div>`:''}
+ ${S.result?`<div class="g-win">${S.result==='draw'?'Partie nulle':esc(pname(S.result))+' gagne la partie'}.</div>`:''}
  ${st.length?`<button class="g-stack" data-g="stack"><b>Pile (${st.length})</b>${st.slice(0,3).map((x,i)=>`<span class="${i?'':'top'}">${esc(x.name||x.srcName||x.label||'objet')} <small>${esc(pname(x.controller))}</small></span>`).join('')}</button>`:''}
  ${S.pending.length||pick?`<button class="g-alert" data-g="open">${pick?'Un choix t\'attend':'Capacités déclenchées à mettre sur la pile'} : ouvrir</button>`:''}
  <div class="g-scroll">${others}
@@ -234,7 +235,7 @@ function tableHTML(){const F=G.focus||S.active;const pl=P_(F)||S.players[0];cons
  <div class="g-row2 cre">${tilesOf(g.cre)||'<span class="g-note">Aucune créature</span>'}</div>
  <div class="g-row2 land">${tilesOf(g.land,true)||'<span class="g-note">Aucun terrain</span>'}</div></div></div>
  <div class="g-hand">${cmdZ.map(e=>`<button class="g-h cmd" data-g="card" data-c="${e.id}">${cardFace(e.card,null,'','normal')}<span class="g-tag">commandement</span></button>`).join('')}${Z(pl.id,'exile').filter(e=>e.prepOf).map(e=>`<button class="g-h cmd" data-g="card" data-c="${e.id}">${cardFace(e.card,null,'','normal')}<span class="g-tag">sort préparé</span></button>`).join('')}${hidden?`<button class="gbtn" data-g="show">Afficher la main (${H.length})</button>`:H.map(e=>`<button class="g-h" data-g="card" data-c="${e.id}">${cardFace(e.card,null,'','normal')}</button>`).join('')}</div>
- <footer class="g-foot"><button class="gbtn" data-g="pass" ${G.won?'disabled':''}>Passer${alive().length>1?` → ${esc(pname(nxt))}`:''}</button><button class="gbtn pri" data-g="allpass" ${G.won?'disabled':''}>${big}</button></footer>
+ <footer class="g-foot"><button class="gbtn" data-g="pass" ${S.result?'disabled':''}>Passer${alive().length>1?` → ${esc(pname(nxt))}`:''}</button><button class="gbtn pri" data-g="allpass" ${S.result?'disabled':''}>${big}</button></footer>
  ${canAct?'':`<p class="g-hint">Tu regardes ${esc(pl.name)} : c'est ${esc(pname(G.prio))} qui a la priorité.</p>`}</div>`;}
 
 function detailHTML(){const d=G.detail;

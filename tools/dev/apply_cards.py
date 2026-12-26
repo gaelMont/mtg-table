@@ -20,6 +20,8 @@ for p,i in ((DB+'/cards_index.json',None),(DB+'/search.json','rows')):
     d=json.load(open(p,encoding='utf-8'));rows=d[i] if i else d
     for r in rows:
         if r[0] in over: r[3]=CODE[over[r[0]]['cov']]
+        if not i and r[0] in over and not r[1]:  # ligne d'index sans coût ni ligne de type : reprise de la carte corrigée
+            c=over[r[0]];r[1]=c.get('cost','');r[2]=' '.join(c.get('super',[])+c.get('types',[]))+(' - '+' '.join(c['sub']) if c.get('sub') else '')
     json.dump(d,open(p,'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 # « investigate » (701.16a) : la base ne garde que « crée un jeton Indice » ; on marque l'action qui investigue
 # (liste tirée des scripts Forge : DB$/SP$/AB$ Investigate ; une carte corrigée peut aussi écrire "investigate":true).
