@@ -1,0 +1,94 @@
+{
+ "name": "Cult of Skaro",
+ "cost": "{1}{U}{B}{R}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Artifact",
+  "Creature"
+ ],
+ "sub": [
+  "Dalek"
+ ],
+ "colors": [
+  "U",
+  "B",
+  "R"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Whenever Cult of Skaro attacks, choose one at random —\n• Thay — Put a +1/+1 counter on each artifact creature you control.\n• Caan — Draw two cards.\n• Sec — Create a 3/3 black Dalek artifact creature token with menace.\n• Jast — Each opponent loses 4 life.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever Cult of Skaro attacks, ABILITY",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "modes": [
+    {
+     "label": "Thay — Put a +1/+1 counter on each artifact creature you control.",
+     "duration": "eot",
+     "parts": [],
+     "actions": [
+      {
+       "do": "counters",
+       "kind": "+1/+1",
+       "n": 1,
+       "to": "affected"
+      }
+     ],
+     "affects": {
+      "all": 1,
+      "types": [
+       "Creature",
+       "Artifact"
+      ],
+      "controller": "you"
+     }
+    },
+    {
+     "label": "Caan — Draw two cards.",
+     "duration": "eot",
+     "parts": [],
+     "actions": [
+      {
+       "do": "draw",
+       "who": "you",
+       "n": 2
+      }
+     ]
+    },
+    {
+     "label": "Sec — Create a 3/3 black Dalek artifact creature token with menace.",
+     "duration": "eot",
+     "parts": [],
+     "actions": [
+      {
+       "do": "token",
+       "name": "tk:b_3_3_a_dalek_menace",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "label": "Jast — Each opponent loses 4 life.",
+     "duration": "eot",
+     "parts": [],
+     "actions": [
+      {
+       "do": "loseLife",
+       "who": "opps",
+       "n": 4
+      }
+     ]
+    }
+   ],
+   "randomModes": 1
+  }
+ ],
+ "cov": "full"
+}
