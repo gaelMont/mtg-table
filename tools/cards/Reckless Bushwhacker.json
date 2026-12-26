@@ -1,0 +1,74 @@
+{
+ "name": "Reckless Bushwhacker",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Goblin",
+  "Warrior",
+  "Ally"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 2,
+ "t": 1,
+ "oracle": "Surge {1}{R} (You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)\nHaste\nWhen Reckless Bushwhacker enters, if its surge cost was paid, other creatures you control get +1/+0 and gain haste until end of turn.",
+ "ways": [
+  {
+   "k": "surge",
+   "label": "Déferlement (702.117a) : {1}{R}",
+   "mana": "{1}{R}",
+   "extra": []
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Surge {1}{R}"
+  },
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Reckless Bushwhacker enters, if its surge cost was paid, other creatures you control get +1/+0 and gain haste until end of turn.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "if": {
+    "castWay": "surge"
+   },
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": 1,
+     "t": 0
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Haste"
+     }
+    }
+   ],
+   "duration": "eot",
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "controller": "you",
+    "other": 1
+   }
+  }
+ ],
+ "cov": "full"
+}

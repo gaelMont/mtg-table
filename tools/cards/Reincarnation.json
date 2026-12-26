@@ -1,0 +1,56 @@
+{
+ "name": "Reincarnation",
+ "cost": "{1}{G}{G}",
+ "mv": 3,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Choose target creature. When that creature dies this turn, return a creature card from its owner's graveyard to the battlefield under the control of that creature's owner.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "delayedZone",
+    "ref": "targets",
+    "to": "graveyard",
+    "thisTurn": 1,
+    "text": "Quand cette créature meurt ce tour-ci, renvoie une carte de créature du cimetière de son propriétaire sur le champ de bataille sous le contrôle de ce propriétaire.",
+    "then": [
+     {
+      "do": "chooseFromZone",
+      "from": [
+       "graveyard"
+      ],
+      "who": "evOwner",
+      "chooser": "you",
+      "filter": {
+       "types": [
+        "Creature"
+       ]
+      },
+      "n": 1,
+      "ask": 1,
+      "exact": 1,
+      "dest": "battlefield"
+     }
+    ]
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Choose target creature. When that creature dies this turn, return a creature card from its owner's graveyard to the battlefield under the control of that creature's owner."
+  }
+ ],
+ "cov": "full"
+}
