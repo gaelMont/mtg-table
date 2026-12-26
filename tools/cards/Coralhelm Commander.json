@@ -1,0 +1,157 @@
+{
+ "name": "Coralhelm Commander",
+ "cost": "{U}{U}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Merfolk",
+  "Soldier"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Level up {1} ({1}: Put a level counter on this. Level up only as a sorcery.)\nLEVEL 2-3\n3/3\nFlying\nLEVEL 4+\n4/4\nFlying\nOther Merfolk creatures you control get +1/+1.",
+ "activations": [
+  {
+   "label": "Niveau supérieur {1} : un marqueur niveau, comme un rituel (702.87a)",
+   "mana": "{1}",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "addCounters",
+     "to": "self",
+     "ctype": "level",
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Level up {1}"
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 2-3 3/3 Flying",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Flying"
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 3,
+      "t": 3
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "GE",
+         "n": 2
+        }
+       }
+      },
+      {
+       "selfIs": {
+        "counters": {
+         "kind": "level",
+         "op": "LE",
+         "n": 3
+        }
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 4+ 4/4 Flying",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Flying"
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 4,
+      "t": 4
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 4
+      }
+     }
+    }
+   }
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 4+ Other Merfolk creatures you control get +1/+1.",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "subtypes": [
+      "Merfolk"
+     ],
+     "controller": "you",
+     "other": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 4
+      }
+     }
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}

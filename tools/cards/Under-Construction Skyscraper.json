@@ -69,16 +69,40 @@
    }
   },
   {
-   "kind": "other",
-   "text": "LEVEL 8+ {T}: Add {W}, {B}, {G}, or {C}. Scry 1."
-  },
-  {
    "kind": "mana",
    "text": "{T}: Add {C}."
+  },
+  {
+   "kind": "static",
+   "text": "LEVEL 8+ {T}: Add {W}, {B}, {G}, or {C}. Scry 1.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "mana",
+       "text": "{T}: Add {W}, {B}, {G}, or {C}."
+      }
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "counters": {
+       "kind": "level",
+       "op": "GE",
+       "n": 8
+      }
+     }
+    }
+   }
   }
  ],
+ "cov": "partial",
  "gaps": [
-  "capacité de mana : effet Scry"
- ],
- "cov": "partial"
+  "Regard 1 de la capacité de mana de niveau 8+ : à faire à la main"
+ ]
 }
