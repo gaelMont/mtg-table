@@ -1,3 +1,5 @@
-Libellé des déclencheurs « you may draw a card. If you do, discard » (Moon-Circuit Hacker…) : la question affiche « payer piocher 1 carte ? », reformuler pour tous les coûts-action non payants.
-Mistbind Clique (et capacités « target player ») : la cible par défaut est le premier joueur légal (soi-même) ; vérifier que l'interface demande la cible, et qu'aucune cible joueur n'est pré-choisie.
-Mirror Box : gérer les permanents à plusieurs noms (Spy Kit) ; Mirror March : copie d'une créature partie avant résolution (LKI) à tester.
+Filtres « créature nommée X » : utiliser allNames (Spy Kit, noms multiples) partout.
+Marshland Bloodcaster (payer en PV = coût alternatif) : ne doit pas se cumuler avec un autre coût alternatif (118.9a), notamment depuis l'exil avec une permission à coût ; vérifier et tester.
+Plusieurs permissions de lancer depuis le cimetière (Mavinda + Kess…) : le joueur doit choisir laquelle utiliser (601.2b), au lieu que Mavinda passe en premier ; tester.
+Lost Legacy (full) : le nom choisi doit être non-artefact et non-terrain ; vérifier le filtre et tester.
+Meeting of the Five : sur la pile, une aventure/présage n'a que les couleurs de la face lancée (715.3) ; corriger le test de couleurs du mana restreint.
