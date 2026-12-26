@@ -1,0 +1,113 @@
+{
+ "name": "Sundering Eruption",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Destroy target land. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle. Creatures without flying can't block this turn.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "destroy",
+    "to": "target"
+   },
+   {
+    "do": "chooseFromZone",
+    "from": [
+     "library"
+    ],
+    "who": "targetController",
+    "filter": {
+     "types": [
+      "Land"
+     ],
+     "supertypes": [
+      "Basic"
+     ]
+    },
+    "n": 1,
+    "dest": "battlefield",
+    "shuffle": true,
+    "tapped": 1,
+    "optional": 1
+   },
+   {
+    "do": "effect",
+    "name": "Effet",
+    "duration": "eot",
+    "statics": [
+     {
+      "kind": "static",
+      "text": "Creatures without flying can't block this turn.",
+      "effect": {
+       "affects": {
+        "all": 1,
+        "types": [
+         "Creature"
+        ],
+        "withoutKw": [
+         "Flying"
+        ]
+       },
+       "parts": [
+        {
+         "layer": "6",
+         "op": "addAbility",
+         "ability": {
+          "kind": "static",
+          "text": "Cette créature can't block.",
+          "rule": {
+           "type": "cantBlock",
+           "affects": {
+            "self": 1
+           }
+          }
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "triggers": [],
+    "reps": []
+   }
+  ],
+  "target": {
+   "types": [
+    "Land"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Destroy target land. Its controller may search their library for a basic land card, put it onto the battlefield tapped, then shuffle. Creatures without flying can't block this turn."
+  }
+ ],
+ "back": {
+  "name": "Volcanic Fissure",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {R}."
+   },
+   {
+    "kind": "other",
+    "text": "As Volcanic Fissure enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "cov": "full"
+}

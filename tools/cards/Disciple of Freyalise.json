@@ -1,0 +1,86 @@
+{
+ "name": "Disciple of Freyalise",
+ "cost": "{3}{G}{G}{G}",
+ "mv": 6,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elf",
+  "Druid"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 3,
+ "t": 3,
+ "oracle": "When Disciple of Freyalise enters, you may sacrifice another creature. If you do, you gain X life and draw X cards, where X is that creature's power.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Disciple of Freyalise enters, you may sacrifice another creature. If you do, you gain X life and draw X cards, where X is that creature's power.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "sacrifier 1 autre créature(s)",
+     "pc": {
+      "mana": "",
+      "extra": [
+       {
+        "kind": "sac",
+        "n": 1,
+        "filter": {
+         "types": [
+          "Creature"
+         ],
+         "other": 1
+        },
+        "desc": "another creature"
+       }
+      ]
+     },
+     "then": [
+      {
+       "do": "gainLife",
+       "who": "you",
+       "n": {
+        "costVal": "power"
+       }
+      },
+      {
+       "do": "draw",
+       "who": "you",
+       "n": {
+        "costVal": "power"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "back": {
+  "name": "Garden of Freyalise",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {G}."
+   },
+   {
+    "kind": "other",
+    "text": "As Garden of Freyalise enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "cov": "full"
+}

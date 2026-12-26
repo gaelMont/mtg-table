@@ -1,0 +1,20 @@
+{
+ "name": "Sacred Foundry",
+ "mv": 0,
+ "types": [
+  "Land"
+ ],
+ "sub": [
+  "Mountain",
+  "Plains"
+ ],
+ "oracle": "({T}: Add {R} or {W}.)\nAs Sacred Foundry enters, you may pay 2 life. If you don't, it enters tapped.",
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "As Sacred Foundry enters, you may pay 2 life. If you don't, it enters tapped."
+  }
+ ],
+ "cov": "full",
+ "etbPayUntap": 2
+}

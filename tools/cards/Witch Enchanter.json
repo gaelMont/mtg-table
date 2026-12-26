@@ -1,0 +1,70 @@
+{
+ "name": "Witch Enchanter",
+ "cost": "{3}{W}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Warlock"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "When Witch Enchanter enters, destroy target artifact or enchantment an opponent controls.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Witch Enchanter enters, destroy target artifact or enchantment an opponent controls.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "destroy",
+     "to": "target"
+    }
+   ],
+   "target": {
+    "any": [
+     {
+      "types": [
+       "Artifact"
+      ],
+      "controller": "opp"
+     },
+     {
+      "types": [
+       "Enchantment"
+      ],
+      "controller": "opp"
+     }
+    ]
+   }
+  }
+ ],
+ "back": {
+  "name": "Witch-Blessed Meadow",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {W}."
+   },
+   {
+    "kind": "other",
+    "text": "As Witch-Blessed Meadow enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "cov": "full"
+}

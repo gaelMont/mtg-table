@@ -1,0 +1,70 @@
+{
+ "name": "Sink into Stupor",
+ "cost": "{1}{U}{U}",
+ "mv": 3,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Return target spell or nonland permanent an opponent controls to its owner's hand.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "counterTarget",
+    "dest": "hand",
+    "notCounter": 1
+   },
+   {
+    "do": "bounce",
+    "to": "target"
+   }
+  ],
+  "target": {
+   "notTypes": [
+    "Instant",
+    "Land",
+    "Sorcery"
+   ],
+   "controller": "opp",
+   "stackOr": {
+    "stack": 1,
+    "kinds": [
+     "spell"
+    ],
+    "filter": {
+     "controller": "opp"
+    }
+   }
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Return target spell or nonland permanent an opponent controls to its owner's hand."
+  }
+ ],
+ "back": {
+  "name": "Soporific Springs",
+  "mv": 0,
+  "types": [
+   "Land"
+  ],
+  "abilities": [
+   {
+    "kind": "mana",
+    "text": "{T}: Add {U}."
+   },
+   {
+    "kind": "other",
+    "text": "As Soporific Springs enters, you may pay 3 life. If you don't, it enters tapped."
+   }
+  ],
+  "etbPayUntap": 3
+ },
+ "altMode": "Modal",
+ "cov": "full"
+}

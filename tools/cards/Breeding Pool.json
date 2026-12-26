@@ -1,0 +1,20 @@
+{
+ "name": "Breeding Pool",
+ "mv": 0,
+ "types": [
+  "Land"
+ ],
+ "sub": [
+  "Forest",
+  "Island"
+ ],
+ "oracle": "({T}: Add {G} or {U}.)\nAs Breeding Pool enters, you may pay 2 life. If you don't, it enters tapped.",
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "As Breeding Pool enters, you may pay 2 life. If you don't, it enters tapped."
+  }
+ ],
+ "cov": "full",
+ "etbPayUntap": 2
+}
