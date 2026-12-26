@@ -497,6 +497,7 @@ function ev(e,X,ctx){if(e==null)return null;if(typeof e!=='object')return e;if(A
  if('sum' in e)return e.sum.reduce((a,x)=>a+(+ev(x,X,ctx)||0),0);
  if('devotion' in e)return devotion(X,ctx.controller,e.devotion==='chosen'?[ctx.params?.chosenColor||S._resolving?.params?.chosenColor].filter(Boolean):e.devotion);
  if('neg' in e)return -ev(e.neg,X,ctx);
+ if('greatestCreatureType' in e){/* « le plus grand nombre de créatures que vous contrôlez ayant un type de créature en commun » : un changeling compte pour chaque type (702.73a, 205.3m) */const n_={};let all_=0;for(const o of Object.values(X.objs)){if(o.controller!==ctx.controller||!o.types.includes('Creature'))continue;if(o.sub.includes('*ALL')||(o.kws||[]).includes('Changeling')||(o.abilities||[]).some(x=>x.kind==='keyword'&&x.name==='Changeling')){all_++;continue;}for(const t of new Set(o.sub))if(kindOf(t)==='Creature')n_[t]=(n_[t]||0)+1;}return Math.max(0,...Object.values(n_))+all_;}
  if('devoured' in e){/* 702.82b : créatures dévorées correspondant au filtre, avec leurs caractéristiques au moment du sacrifice */const L_=ctx.params?.devouredL||S.perms.find(p=>p.uid===ctx.src)?.params?.devouredL||[];return L_.filter(o=>match(o,e.devoured||{},X,ctx)).length;}
  if('tgtPoison' in e)return ctx.tgtP?(P_(ctx.tgtP)?.poison||0):0;
  if('xPaid' in e)return +(ctx.params?.X||0);
