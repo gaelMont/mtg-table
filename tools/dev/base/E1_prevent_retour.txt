@@ -1,0 +1,6 @@
+avant p1 20 p2 20 geant 0 ours 0 jace 3
+creature p1 20 p2 20 geant 2 ours 0 jace 3
+ephemere sur jace p1 20 p2 17 geant 2 ours 0 jace 3
+sur ours p1 20 p2 17 geant 2 ours 1 jace 3
+ma source p1 19 p2 17 geant 2 ours 1 jace 3
+tour suivant p1 18 p2 17 geant 2 ours 1 jace 3

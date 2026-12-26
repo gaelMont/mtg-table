@@ -1,0 +1,7 @@
+bibli avant Island/Shock/Divination/Forest
+différées 1
+pile Divination / Codie, Vociferous Codex (différé) : déclenchement
+exil Shock:p1:true
+bibli Divination/Forest/Island différées 0
+gratuit ce tour 1 true
+gratuit au tour suivant 0 false

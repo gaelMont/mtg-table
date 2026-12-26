@@ -1,0 +1,9 @@
+rebond contré : graveyard
+rebond résolu : exile
+rachat contré : graveyard
+rachat résolu : hand
+aventure contrée : graveyard
+Elvish Visionary : face cachée 1 ; déclencheurs 0 ; choix false ; engagée false
+Clone : face cachée 1 ; déclencheurs 0 ; choix false ; engagée false
+Diregraf Ghoul : face cachée 1 ; déclencheurs 0 ; choix false ; engagée false
+Dollhouse : Grizzly Bears 1/1 Bear Construct

@@ -1,0 +1,5 @@
+declenchements 1 cartes 2
+choix Grizzly Bears,Lightning Bolt
+exil Lightning Bolt | permission 1
+lancable Conspiracy Theorist (jusqu'à la fin du tour)
+main vide 0

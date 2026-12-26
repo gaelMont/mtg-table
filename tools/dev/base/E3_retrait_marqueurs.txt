@@ -1,0 +1,5 @@
+départ 4 | PV p2 40
+déclenchements 1
+deux attaquants 2 | PV p2 38
+blessures au-delà de la loyauté 0 | PV p2 36
+coût -7 PV p2 29

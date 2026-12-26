@@ -1,0 +1,4 @@
+rappel Coffin Queen,Grizzly Bears | exil  | diff 1
+degagee Coffin Queen | exil Grizzly Bears | diff 0
+volee Coffin Queen | exil Grizzly Bears | diff 0
+partie  | exil Grizzly Bears | diff 0

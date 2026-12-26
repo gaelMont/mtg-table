@@ -1,0 +1,5 @@
+exil p2 Ornithopter true
+Myr Enforcer {5}
+Grizzly Bears {G}
+Sol Ring null
+Divination {2}{U}
