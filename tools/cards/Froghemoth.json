@@ -1,0 +1,78 @@
+{
+ "name": "Froghemoth",
+ "cost": "{3}{G}{G}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Frog",
+  "Horror"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Trample, haste\nWhenever Froghemoth deals combat damage to a player, exile up to that many target cards from their graveyard. Put a +1/+1 counter on Froghemoth for each creature card exiled this way. You gain 1 life for each noncreature card exiled this way.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Froghemoth deals combat damage to a player, exile up to that many target cards from their graveyard. Put a +1/+1 counter on Froghemoth for each creature card exiled this way. You gain 1 life for each noncreature card exiled this way.",
+   "on": {
+    "event": "damage",
+    "who": "self",
+    "to": "player",
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "exile"
+    },
+    {
+     "do": "counters",
+     "to": "self",
+     "kind": "+1/+1",
+     "n": {
+      "movedF": {
+       "types": [
+        "Creature"
+       ]
+      }
+     }
+    },
+    {
+     "do": "gainLife",
+     "who": "you",
+     "n": {
+      "movedF": {
+       "notTypes": [
+        "Creature"
+       ]
+      }
+     }
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "ownEv": "evPlayer"
+   },
+   "maxTargets": {
+    "evAmount": 1
+   },
+   "minTargets": 0
+  }
+ ],
+ "cov": "full"
+}

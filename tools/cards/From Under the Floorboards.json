@@ -1,0 +1,65 @@
+{
+ "name": "From Under the Floorboards",
+ "cost": "{3}{B}{B}",
+ "mv": 5,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Madness {X}{B}{B} (If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)\nCreate three tapped 2/2 black Zombie creature tokens and you gain 3 life. If this spell's madness cost was paid, instead create X of those tokens and you gain X life.",
+ "ways": [
+  {
+   "k": "madness",
+   "label": "Folie, depuis l'exil (702.35a) : {X}{B}{B}",
+   "mana": "{X}{B}{B}",
+   "extra": [],
+   "zone": "exile"
+  }
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "token",
+    "name": "tk:b_2_2_zombie",
+    "n": {
+     "wayVal": [
+      "madness",
+      {
+       "xPaid": 1
+      },
+      3
+     ]
+    },
+    "tapped": 1
+   },
+   {
+    "do": "gainLife",
+    "who": "you",
+    "n": {
+     "wayVal": [
+      "madness",
+      {
+       "xPaid": 1
+      },
+      3
+     ]
+    }
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Madness {X}{B}{B}"
+  },
+  {
+   "kind": "other",
+   "text": "Create three tapped 2/2 black Zombie creature tokens and you gain 3 life. If From Under the Floorboards's madness cost was paid, instead create X of those tokens and you gain X life."
+  }
+ ],
+ "cov": "full"
+}

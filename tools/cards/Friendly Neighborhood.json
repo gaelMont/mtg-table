@@ -40,7 +40,43 @@
       "op": "addAbility",
       "ability": {
        "kind": "activated",
-       "text": "{1}{T}: Target creature gets +1/+1 until end of turn for each creature you control. Activate only as a sorcery."
+       "text": "{1}, {T}: Target creature gets +1/+1 until end of turn for each creature you control. Activate only as a sorcery.",
+       "act": {
+        "label": "{1}, {T} : la créature ciblée gagne +1/+1 pour chaque créature que tu contrôles (rituel)",
+        "mana": "{1}",
+        "tap": 1,
+        "sorcery": 1,
+        "target": {
+         "types": [
+          "Creature"
+         ]
+        },
+        "duration": "eot",
+        "parts": [
+         {
+          "layer": "7c",
+          "op": "modPT",
+          "p": {
+           "count": {
+            "types": [
+             "Creature"
+            ],
+            "controller": "you"
+           }
+          },
+          "t": {
+           "count": {
+            "types": [
+             "Creature"
+            ],
+            "controller": "you"
+           }
+          },
+          "fix": 1
+         }
+        ],
+        "actions": []
+       }
       }
      }
     ]
@@ -62,8 +98,5 @@
    ]
   }
  ],
- "cov": "partial",
- "gaps": [
-  "limite d'usage non reproductible avec certitude : ['abilities', 1, 'effect', 'parts', 0, 'ability']: capacité activée accordée avec limite"
- ]
+ "cov": "full"
 }
