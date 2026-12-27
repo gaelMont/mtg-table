@@ -1,5 +1,5 @@
-Filtres « créature nommée X » : utiliser allNames (Spy Kit, noms multiples) partout.
-Marshland Bloodcaster (payer en PV = coût alternatif) : ne doit pas se cumuler avec un autre coût alternatif (118.9a), notamment depuis l'exil avec une permission à coût ; vérifier et tester.
-Plusieurs permissions de lancer depuis le cimetière (Mavinda + Kess…) : le joueur doit choisir laquelle utiliser (601.2b), au lieu que Mavinda passe en premier ; tester.
-Lost Legacy (full) : le nom choisi doit être non-artefact et non-terrain ; vérifier le filtre et tester.
-Meeting of the Five : sur la pile, une aventure/présage n'a que les couleurs de la face lancée (715.3) ; corriger le test de couleurs du mana restreint.
+Leaf-Crowned Elder : la révélation doit être facultative (« you may reveal ») ; tester avec un terrain révélé (il ne peut pas être « joué » gratuitement s'il n'y a plus de pose ?, vérifier les rulings).
+Détention (701.35) : implémentée comme capacité ajoutée, donc retirée à tort par « perd toutes les capacités » ; en faire un effet sur le permanent (pas une capacité), tester.
+Seasons Past (full) : ignore « valeurs de mana différentes » ; réutiliser le filtre de Long Rest (AD2) et tester ; chercher par script les autres cartes « different mana values ».
+Luxior : planeswalker devenu créature puis plus créature en combat → retiré du combat (506.4) ; vérifier et tester.
+Choix d'un nom de carte (201.3) : vérifier quels noms de faces (verso de carte transformable, face modale) peuvent être choisis ; appliquer à Lost Legacy et aux autres « choose a card name ».
