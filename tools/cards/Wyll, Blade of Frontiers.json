@@ -1,0 +1,51 @@
+{
+ "name": "Wyll, Blade of Frontiers",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Warlock"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "If you would roll one or more dice, instead roll that many dice plus one and ignore the lowest roll.\nWhenever you roll one or more dice, put a +1/+1 counter on Wyll, Blade of Frontiers.\nChoose a Background (You can have a Background as a second commander.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Choose a Background"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever you roll one or more dice, put a +1/+1 counter on Wyll, Blade of Frontiers.",
+   "on": {
+    "event": "rolledDieOnce",
+    "who": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "self"
+    }
+   ]
+  },
+  {
+   "kind": "replacement",
+   "text": "If you would roll one or more dice, instead roll that many dice plus one and ignore the lowest roll.",
+   "rep": {
+    "type": "dieExtra"
+   }
+  }
+ ],
+ "cov": "full"
+}

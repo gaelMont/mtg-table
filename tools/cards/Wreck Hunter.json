@@ -1,0 +1,55 @@
+{
+ "name": "Wreck Hunter",
+ "cost": "{B}{B}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Artificer"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Flash\nWhen Wreck Hunter enters, choose target player. You create a tapped Powerstone token for each nonland card in that player's graveyard that was put there from the battlefield this turn. (It's an artifact with \"{T}: Add {C}. This mana can't be spent to cast a nonartifact spell.\")",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Wreck Hunter enters, choose target player. You create a tapped Powerstone token for each nonland card in that player's graveyard that was put there from the battlefield this turn. (It's an artifact with \"{T}: Add {C}. This mana can't be spent to cast a nonartifact spell.\")",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:c_a_powerstone",
+     "n": {
+      "zoneCount": [
+       "tgtP",
+       "graveyard",
+       {
+        "notTypes": [
+         "Land"
+        ],
+        "fromBFThisTurn": 1
+       }
+      ]
+     },
+     "tapped": true
+    }
+   ],
+   "target": {
+    "playersOnly": 1
+   }
+  }
+ ],
+ "cov": "full"
+}
