@@ -1,12 +1,12 @@
  ? Borderland Explorer : déclenchement : Toi choisit jusqu'à 1 carte(s) que Toi défausse (facultatif) (701 [Shock]
  ? Borderland Explorer : déclenchement : Adversaire choisit jusqu'à 1 carte(s) que Adversaire défausse (facultatif) (701 [Shock]
- ? Adversaire : choisis jusqu'à 1 carte(s) Land (bibliothèque) pour Borderland Explorer : déclenchement [Forest]
+ ? Adversaire : choisis jusqu'à 1 carte(s) Land (bibliothèque) pour Borderland Explorer : déclenchement [Forest, Ne pas chercher (pas de mélange)]
  défaussent p2 p1 : main Shock ; cimetière -
  défaussent p2 p2 : main Forest ; cimetière Shock
  ? Borderland Explorer : déclenchement : Toi choisit jusqu'à 1 carte(s) que Toi défausse (facultatif) (701 [Shock]
  ? Borderland Explorer : déclenchement : Adversaire choisit jusqu'à 1 carte(s) que Adversaire défausse (facultatif) (701 [Shock]
- ? Toi : choisis jusqu'à 1 carte(s) Land (bibliothèque) pour Borderland Explorer : déclenchement [Forest]
- ? Adversaire : choisis jusqu'à 1 carte(s) Land (bibliothèque) pour Borderland Explorer : déclenchement [Forest]
+ ? Toi : choisis jusqu'à 1 carte(s) Land (bibliothèque) pour Borderland Explorer : déclenchement [Forest, Ne pas chercher (pas de mélange)]
+ ? Adversaire : choisis jusqu'à 1 carte(s) Land (bibliothèque) pour Borderland Explorer : déclenchement [Forest, Ne pas chercher (pas de mélange)]
  défaussent p1+p2 p1 : main Forest ; cimetière Shock
  défaussent p1+p2 p2 : main Forest ; cimetière Shock
  ? Borderland Explorer : déclenchement : Toi choisit jusqu'à 1 carte(s) que Toi défausse (facultatif) (701 [Shock]

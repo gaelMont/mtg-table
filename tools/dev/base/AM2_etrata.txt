@@ -1,0 +1,4 @@
+1re [[1],["Etrata, the Silencer"],false]
+2e [[1,1],["Etrata, the Silencer","Etrata, the Silencer"],false]
+sans marqueur ajoutée [[1,1,0],["Etrata, the Silencer","Etrata, the Silencer"],false]
+3e [[1,1,0,1],["Etrata, the Silencer","Etrata, the Silencer","Etrata, the Silencer"],true]

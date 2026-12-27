@@ -1,0 +1,3 @@
+refus des deux 0 mélange(s), terrains 0 : Adversaire ne cherche pas : sa bibliothèque n'est pas mélangée (701.23). Toi ne cherche pas : sa bibliothèque n'est pas mélangée (701.23).
+option proposée ["__nosearch"]
+rien trouvé 2 mélange(s), terrains 0 : Adversaire ne trouve rien, puis mélange sa bibliothèque (701.24a). Toi ne trouve rien, puis mélange sa bibliothèque (701.24a).

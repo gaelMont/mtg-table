@@ -1,0 +1,1 @@
+poison=2 energy=2 experience=2 rad=2 ticket=2

@@ -1,0 +1,7 @@
+Grizzly Bears choix : Watchwolf
+ exil Watchwolf lancement counterPlay gratuit=false
+ permission free=false
+Memnite choix : Grizzly Bears
+ exil Grizzly Bears lancement counterPlay gratuit=false
+ permission free=false
+pile Watchwolf exil 0 terrains engagés 2

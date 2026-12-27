@@ -1,0 +1,7 @@
+options Pacifism/Glorious Anthem
+hôtes Grizzly Bears (Toi)/Runeclaw Bear (Adversaire)
+copie Aura Pacifism | 1 déclenchée(s) | Runeclaw Bear
+retour facultatif Oui/Non
+options retour Pacifism/Glorious Anthem
+retour Glorious Anthem | 1 déclenchée(s) | -
+doublon carte 1 / exil 0

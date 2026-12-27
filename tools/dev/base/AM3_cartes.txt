@@ -1,0 +1,6 @@
+Filter choix 0 : Grizzly Bears
+Filter choix 1 : Glorious Anthem, Grizzly Bears
+Eruth main/exil/biblio 0/0/36 -> 0/4/32
+cartes jouables par permission 2,2
+biblio vide : défaite ? false
+attaque : enchanté par mon aura 1 ; par la sienne 0

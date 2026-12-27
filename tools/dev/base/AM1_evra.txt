@@ -1,0 +1,6 @@
+20   -> 4 PV, 20/4
+ marqueur -> 4 PV, 21/5
+ second échange -> 21 PV, 5/5
+1   -> 4 PV, 1/4
+20 Emperion  -> 20 PV, 4/4
+20  partie -> 20 PV, partie

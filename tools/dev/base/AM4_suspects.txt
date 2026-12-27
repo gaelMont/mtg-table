@@ -1,0 +1,6 @@
+scourge graveyard:1 hand:0
+barrens Land 2
+barrens Land/Creature 4
+ao Toi regarde 3 carte(s) et prend Grizzly Bears, Grizzly Bears.
+druid engagé false
+jusqu'à un 0/1 0/1

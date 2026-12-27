@@ -1,0 +1,5 @@
+permission dessus true
+sort de la main interdit true
+terrain de la main true
+refus affiché true
+suspension false
