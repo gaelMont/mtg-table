@@ -1,19 +1,4 @@
 # éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
-4	Everquill Phoenix	from a graveyard
-4	Firemind Vessel	different
-4	Intrepid Adversary	you may
-4	Lutri, the Spellchaser	different
-4	Plumb the Forbidden	you may
-4	Quicksilver Amulet	you may
-4	Read the Runes	unless
-4	Retreat to Coralhelm	you may
-4	Scaretiller	you may
-4	Scholar of New Horizons	you may
-4	Stensia Uprising	you may
-4	Sword of the Paruns	you may
-4	Tainted Adversary	you may
-4	Triassic Egg	you may
-4	Twitch	you may
 4	Whirlwind Denial	unless
 4	Yavimaya Dryad	you may
 3	Ad Nauseam	you may
