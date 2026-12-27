@@ -86,6 +86,9 @@ WHITE=[
  (r'^Recover PayLife<','déclencheur « Récupération » traduit dans la fiche (702.59a)'),
 ]
 # Liste blanche (lot u1) : mots-clés sans effet propre dans le moteur, l'effet étant déjà réalisé autrement dans la fiche.
+# Vérifiés par tests BI4_ : X minimum du flashback contrôlé à l'annonce ; entretien cumulatif à pile ou face payé par payCostNow.
+WHITE+=[(r'^Flashback XMin\d+$','X minimum du flashback contrôlé à l\'annonce (107.1b), test BI4_motscles'),
+ (r'^Cumulative upkeep FlipCoin<\d+>$','kwTrigs + payCostNow FlipCoin (702.24a), test BI4_motscles')]
 KW_OK={'Devoid':'couleurs déjà vides dans la fiche (702.114a)','Teamwork':'coût optionnel « teamwork » dans optCosts + choix des deux modes (702.194a)',
  'For Mirrodin':"déclencheur d'arrivée avec jeton Rebelle attaché dans la fiche (702.163a)",'Beam me up':'voie de lancement « beamup » dans ways (702.196a)',
  'Ingest':'déclencheur de dégâts de combat exileTopDamaged dans la fiche (702.115a)'}
@@ -170,7 +173,7 @@ for cat in CATS:
 # ---- Clés de filtres inconnues de match() (y compris imbriquées : count, any, filter d'actions) ----
 # « clés de filtres » ci-dessus accepte tout identifiant du moteur (ex. « sub ») : ici, seules les clés lues par match comptent.
 _i=eng.index('function match(o,f,X,ctx)');_j=re.compile(r'\n(?:async )?function ').search(eng,_i+10).start()
-MK=set(re.findall(r'\bf\??\.([A-Za-z_]\w*)',eng[_i:_j]))|{'attached','greatestPower'}  # ces deux-là sont lues hors de match
+MK=set(re.findall(r'\bf\??\.([A-Za-z_]\w*)',eng[_i:_j]))|{'attached','greatestPower','leastPower'}  # celles-là sont lues hors de match
 FK={'filter','srcFilter','attFilter','tgtFilter','objFilter','zoneFilter','toFilter','attachedToF','srcF','attachF','attF'}
 def fkeys(o,inf,name,bad):
     if isinstance(o,dict):
