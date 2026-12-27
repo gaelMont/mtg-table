@@ -3,7 +3,8 @@
 # les autres JSON de www/db (tokens, aliases, dungeons, stickers) sont fusionnés clé par clé ; le reste par fusion git puis au caractère.
 cd "$(dirname "$0")/../.."
 for b in "$@"; do
-  git merge --no-edit -q $b >/dev/null 2>&1
+  if ! git merge --no-edit -q $b >/dev/null 2>&1 && ! git rev-parse -q --verify MERGE_HEAD >/dev/null; then
+    echo "FUSION REFUSÉE par git : $b (arbre modifié ou branche inconnue)"; exit 1; fi
   for f in $(git diff --name-only --diff-filter=U); do
     case $f in
       www/db/cards_?.json|www/db/cards_index.json|www/db/search.json|www/db/faces.json) git checkout -q --ours -- $f;;

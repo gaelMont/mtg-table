@@ -1,0 +1,54 @@
+{
+ "name": "Thicket Elemental",
+ "cost": "{3}{G}{G}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elemental"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Kicker {1}{G} (You may pay an additional {1}{G} as you cast this spell.)\nWhen Thicket Elemental enters, if it was kicked, you may reveal cards from the top of your library until you reveal a creature card. If you do, put that card onto the battlefield and shuffle all other cards revealed this way into your library.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Kicker {1}{G}"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Thicket Elemental enters, if it was kicked, you may reveal cards from the top of your library until you reveal a creature card. If you do, put that card onto the battlefield and shuffle all other cards revealed this way into your library.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "kicked": 1,
+     "isSelf": 1
+    }
+   },
+   "do": [
+    {
+     "do": "digUntil",
+     "who": "you",
+     "filter": {
+      "types": [
+       "Creature"
+      ]
+     },
+     "n": 1,
+     "found": "battlefield",
+     "revealed": "library",
+     "bottomRandom": false,
+     "shuffle": true,
+     "tapped": false,
+     "remember": false
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}

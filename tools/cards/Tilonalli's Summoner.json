@@ -1,0 +1,70 @@
+{
+ "name": "Tilonalli's Summoner",
+ "cost": "{1}{R}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Shaman"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Ascend (If you control ten or more permanents, you get the city's blessing for the rest of the game.)\nWhenever Tilonalli's Summoner attacks, you may pay {X}{R}. If you do, create X 1/1 red Elemental creature tokens that are tapped and attacking. At the beginning of the next end step, exile those tokens unless you have the city's blessing.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Ascend"
+  },
+  {
+   "kind": "static",
+   "text": "Ascension : si tu contrôles dix permanents ou plus, tu obtiens la bénédiction de la cité pour le reste de la partie (702.131a).",
+   "rule": {
+    "type": "ascend"
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Tilonalli's Summoner attacks, you may pay {X}{R}. If you do, create X 1/1 red Elemental creature tokens that are tapped and attacking. At the beginning of the next end step, exile those tokens unless you have the city's blessing.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "payToDo",
+     "cost": "{X}{R}",
+     "pc": {
+      "mana": "{X}{R}",
+      "extra": []
+     },
+     "then": [
+      {
+       "do": "token",
+       "name": "tk:r_1_1_elemental",
+       "n": {
+        "xPaid": 1
+       },
+       "tapped": 1,
+       "attacking": "choose",
+       "atEot": "exile",
+       "atEotIf": {
+        "not": {
+         "blessing": 1
+        }
+       }
+      }
+     ],
+     "xv": {
+      "xPaid": 1
+     }
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
