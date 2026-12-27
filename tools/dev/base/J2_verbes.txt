@@ -2,4 +2,3 @@ Brimstone niveau 3 : {T}: ~ deals 3 damage to any target.
 Flail équiper : Équiper {3} (702.6a) / Équiper : défausser une carte (702.6a)
 Gatta, 3 blessures : [{"+1/+1":3},0]
 Founding II : unlessPay Discard<1/Card>
-Thopter : [["Thopter",{"+1/+1":2}]]

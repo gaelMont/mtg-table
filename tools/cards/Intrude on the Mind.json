@@ -27,21 +27,21 @@
     "chosen": "hand",
     "unchosen": "graveyard",
     "separator": "you",
-    "chooser": "opp"
+    "chooser": "opp",
+    "remNum": 1
    },
    {
     "do": "token",
     "name": "tk:c_0_0_a_thopter_flying",
     "n": 1,
-    "remember": 1
-   },
-   {
-    "do": "counters",
-    "kind": "+1/+1",
-    "n": {
-     "pileGy": 1
-    },
-    "to": "remembered"
+    "ctrs": [
+     [
+      "+1/+1",
+      {
+       "remNum": true
+      }
+     ]
+    ]
    }
   ]
  },

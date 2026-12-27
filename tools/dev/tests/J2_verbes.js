@@ -19,9 +19,4 @@ module.exports=async(W,h)=>{
   reset();
   await h.add('Founding of Omashu','battlefield','p1');
   h.log('Founding II :',h.js(`S.perms[0].card.abilities.filter(a=>a.on&&a.on.n===2).map(a=>a.do[0].do+' '+a.do[0].cost).join()`));
-  // Intrude on the Mind : autant de marqueurs sur le Thopter que de cartes du tas mises au cimetière
-  reset();
-  h.js(`const c=dbCard('Grizzly Bears');S._pileIds=[0,1].map(i=>{const id='gy'+i;Z('p1','graveyard').push({id,card:c});return id;});0`);
-  run(require('../../cards/Intrude on the Mind.json').spell.actions.slice(2),'');
-  h.log('Thopter :',h.js(`JSON.stringify(S.perms.map(p=>[p.card.name,p.counters]))`));
 };

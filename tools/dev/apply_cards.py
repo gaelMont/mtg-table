@@ -9,6 +9,7 @@ over={}
 for f in sorted(glob.glob(R+'/tools/cards/*.json')):
     c=json.load(open(f,encoding='utf-8'));assert c.get('name') and c.get('cov') in CODE,f
     if c['cov']=='full': c.pop('gaps',None)
+    assert c['name'] not in over,'doublon dans tools/cards : '+c['name']
     over[c['name']]=c
 by=collections.defaultdict(dict)
 for n,c in over.items():
