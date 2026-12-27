@@ -1,0 +1,14 @@
+niv1 ward ours 0 pw 0 ; +1/+1 0
+niv2 ward ours 1 pw 1 ; +1/+1 1
+niv3 ward ours 1 pw 1 ; +1/+1 3
+énergie 4 ; poison adv 2 ; poison subi 1 ; loyauté 5
+trap 0 false
+trap 1 créature deux fois false
+trap + éphémère false
+trap 2 créatures (dont une partie) true
+choix p1
+doit bloquer : Hill Giant doit bloquer si possible (Invasion Plans, 509.1c)
+menace, un seul bloqueur : aucune
+Hill Giant : main 4 ; pile 0
+Forest : main 0 ; pile 0
+vide : main 0 ; pile 0

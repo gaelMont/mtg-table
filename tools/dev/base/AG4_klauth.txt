@@ -1,0 +1,5 @@
+réserve « sorts » : résolution false capacité false sort true
+réserve intacte : {R}×2 (pour lancer un sort)
+paiement auto Ziggurat : résolution false capacité false sort de créature true
+paiement manuel Ziggurat : résolution false capacité false sort de créature true
+questions : 37 réserve : {U}×37 (pour lancer un sort)

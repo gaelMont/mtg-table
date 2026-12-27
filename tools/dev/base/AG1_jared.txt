@@ -1,0 +1,5 @@
+pile Jared Carthalion, True Heir : déclenchement ["P:p2"]
+monarque p2 interdit p1 true false
+pas monarque : dégâts 2
+monarque : dégâts 0 marqueurs 2
+simultané : dégâts 0 marqueurs 4

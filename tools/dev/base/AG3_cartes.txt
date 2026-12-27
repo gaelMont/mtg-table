@@ -1,0 +1,16 @@
+4 elfes false Grizzly Bears true
+4 forêts true
+3 forêts + Mirari's Wake (pas un terrain) false Grizzly Bears true
+réserve sans origine false
+réserve de forêts true
+loup-garou humain transformé true
+face non humaine : reste transformée true
+adversaire : revient true
+force Immerwolf 3
+doom à l'arrivée 1
+sort VM 2 : 0
+sort VM 1 : 1
+PV p2 40 39 doom 2 0 -
+coût ["revealHand"]
+pile Induce Despair 6
+Bears p2 morte Dreadmaw en main true

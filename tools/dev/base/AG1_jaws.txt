@@ -1,0 +1,3 @@
+X=0 : cibles max 0
+cibles max 3
+vies 39 38

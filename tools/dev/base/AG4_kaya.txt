@@ -1,0 +1,9 @@
+Kaya puis ours, en même temps : Kaya, Spirits' Justice [1]
+Kaya déjà partie : aucun
+jeton sous Rest in Peace : Kaya, Spirits' Justice [1]
+-2 pile : 1 [[1,1]]
+-2 exil : p1:Grizzly Bears p2:Hill Giant | déclencheur Kaya, Spirits' Justice [1]
++2 choix : Air Elemental/Forest | Air Elemental/Forest/Hill Giant
++2 exil : Air Elemental | déclencheur Kaya, Spirits' Justice [1]
+Corpse Churn propose : Air Elemental/Serra Angel
+main : Serra Angel

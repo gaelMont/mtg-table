@@ -1,0 +1,1 @@
+Spirit {"Vigilance":1} ; Spirit {"Trample":1}

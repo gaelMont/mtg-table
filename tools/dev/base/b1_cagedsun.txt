@@ -1,4 +1,4 @@
-ma Forêt (vert choisi) Gx2
+ma Forêt (vert choisi) Gx1,Gx1
 ma Montagne Rx1
 Forêt adverse Gx1
 mon Ours vert 3/3
