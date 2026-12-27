@@ -1,2 +1,3 @@
 Liste des suspects (185 restants) : rendement faible (BG4 : 0/25) ; ne relire qu'à faible priorité, par paquets de 30.
-Copie d'un permanent camouflé (cloak) : doit copier les caractéristiques face cachée, garde {2} comprise (708.? / 701.58) ; tester ; mue/déguisement d'une carte camouflée.
+Urza Assembles the Titans (I) : « you may reveal » proposé seulement pour un planeswalker ; vérifier l'oracle exact et corriger ; Urgent Necropsy : même créature-artefact ciblée deux fois.
+Tester Portent of Calamity, Moonlight Bargain, Mana-Charged Dragon (total payé).
