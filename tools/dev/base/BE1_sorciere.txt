@@ -1,0 +1,2 @@
+capacités de mana 0 activées 1
+réserve p1 {"B|":4} contrôleur p2

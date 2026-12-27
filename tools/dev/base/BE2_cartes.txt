@@ -1,0 +1,8 @@
+avant p1:Grizzly Bears, p1:Runeclaw Bear, p1:Serra Angel, p2:Elvish Mystic, p2:Grizzly Bears, p2:Llanowar Elves, p3:Grizzly Bears, p3:Serra Angel, p3:Woodland Changeling
+winnowing reste : p1:Grizzly Bears, p1:Runeclaw Bear, p2:Elvish Mystic, p2:Llanowar Elves, p3:Serra Angel, p3:Woodland Changeling
+planétar en déclaration : déclenchements 1
+attaque maintenant p3
+sans changer p2
+en blocage : déclenchements 0
+archaïques 1 : ours +1/+1 = 2
+archaïques 2 : ours +1/+1 = 4

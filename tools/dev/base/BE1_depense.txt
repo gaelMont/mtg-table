@@ -1,0 +1,12 @@
+G G G true U false
+U U G R R G false U true
+GU GU G true U false
+GU GU GU GU R G true U true
+GW GU GU GU G true U true
+rien G false U false
+Forest,Forest,Island,Island,Island | pile exil, pioche
+  Sol Ring false main nette 1 choix restant false Wistfulness en jeu true
+Island,Island,Island,Island,Island | pile pioche
+  Sol Ring true main nette 1 choix restant false Wistfulness en jeu true
+Forest,Forest (évocation) | pile sacrifice, exil
+  Sol Ring false main nette 0 choix restant false Wistfulness en jeu false

@@ -1,0 +1,5 @@
+entretien 1 (rien) : 5
+après avoir été bloqué : 6
+entretien suivant sans combat : 5
+après avoir bloqué : 6
+encore sans combat : 5

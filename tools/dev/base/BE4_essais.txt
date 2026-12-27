@@ -1,0 +1,9 @@
+Ritual : arrêt avant tout sacrifice refusé true false
+  adversaire sacrifie : PV perdus 0 | permanents Hill Giant
+  adversaire défausse : PV perdus 0 | main p2 -
+  arrêt proposé ensuite true
+  refus : PV perdus 2 | processus fini
+Guidelight cherche : Sol Ring / Ne pas chercher (pas de mélange) | mélanges 1 | permanents Guidelight Pathmaker,Sol Ring | pile 0
+Guidelight refuse : Sol Ring / Ne pas chercher (pas de mélange) | mélanges 0 | permanents Guidelight Pathmaker | pile 0
+Flitwing y : Flitwing, Lyev Detective : créer des jetons de remplacement au lieu des jetons Treasure ? (choix de Toi, 614.1a) | avant Flitwing, Lyev Detective | après Clue,Clue
+Flitwing n : Flitwing, Lyev Detective : créer des jetons de remplacement au lieu des jetons Treasure ? (choix de Toi, 614.1a) | avant Flitwing, Lyev Detective | après Treasure,Treasure

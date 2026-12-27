@@ -1,0 +1,3 @@
+biblio : Lightning Bolt,Plains,Colossal Dreadmaw
+champ : Colossal Dreadmaw (p2)
+cimetière p2 : Grizzly Bears | biblio p2 : Lightning Bolt,Plains

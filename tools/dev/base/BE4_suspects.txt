@@ -1,0 +1,9 @@
+Chest 20 y : z,mr | terrain Sol Ring | main -
+Chest 20 n : z,mr | terrain - | main Sol Ring
+Ashcoat 3 cartes : z,pd | main - | biblio 3
+Ashcoat 4 cartes : z,pd | main Typhoid Rats | biblio 0
+Captain tap,untap,none
+Beau 2/2
+Confront sans attaquant false  0
+Confront attaqué true  0 | Blade true attack 1 | Unsummoning true attack 1
+Deathpact Cleric,Deathpact Angel | cimetière -

@@ -1,0 +1,3 @@
+sans délire : p2 Infinity p1 7
+délire (créature, terrain, éphémère, artefact) : p2 3 p1 7 p3 3
+Reliquary Tower plus récente : p2 Infinity
