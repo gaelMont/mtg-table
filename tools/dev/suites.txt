@@ -1,5 +1,6 @@
-Stormcage Containment Facility, Running Is Useless : restent partielles (Planechase/Archenemy absents du moteur) ; à vérifier : sont-elles vraiment liées à ces modes ? Sinon automatiser.
-Mana restreint (« spend only to cast spells », Klauth…) : ne doit pas payer de coûts demandés pendant une résolution ni des capacités ; vérifier le paiement auto et manuel, tester.
-Klauth : répartition des couleurs au-delà de 30 manas (surplus forcé en {W}) ; laisser choisir sans limite.
-Cartes « mill puis choisis » : appliquer le choix à la résolution (option late, AF1) à toutes les cartes concernées, par script.
-Kaya, Spirits' Justice : déclenchement « regard en arrière » si Kaya est exilée en même temps (603.10a) ; jeton exilé par redirection (Rest in Peace) doit compter ; tester -2 et +2.
+Invasion Plans / Odric, Master Tactician (contrôle des blocages) : départager par horodatage si plusieurs effets ; tester taxe de blocage et maximum de bloqueurs avec « doit bloquer » (509.1c).
+Myr Superion + convocation (Chief Engineer) : le moteur interdit la convocation ; la restriction ne porte que sur le mana dépensé et convoquer n'en produit pas (702.51a) ; chercher une confirmation (WebSearch) puis autoriser si confirmé.
+Immerwolf : le bouton manuel « Transformer » doit respecter « ne peut pas se transformer » ; Imperiosaur : mana ajouté à la main en réserve, origine à demander.
+Klauth : une question par mana est pénible avec beaucoup d'attaquants ; remplacer par une seule question de répartition (W/U/B/R/G avec compteurs, total = X).
+Corpse Churn : le « you may » du retour manque (retour automatique s'il n'y a qu'une créature) ; relire les 121 cartes passées en option late pour les « may » manquants (script).
+Monarque : le vol de couronne par blessures de combat est une capacité déclenchée (pile, réponses possibles), pas un transfert immédiat ; corriger et tester avec Jared Carthalion.
