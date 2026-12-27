@@ -1,0 +1,84 @@
+{
+ "name": "Sanar, Innovative First-Year",
+ "cost": "{2}{U/R}{U/R}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Goblin",
+  "Sorcerer"
+ ],
+ "colors": [
+  "U",
+  "R"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "Vivid — At the beginning of your first main phase, reveal cards from the top of your library until you reveal X nonland cards, where X is the number of colors among permanents you control. For each of those colors, you may exile a card of that color from among the revealed cards. Then shuffle. You may cast the exiled cards this turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Vivid — At the beginning of your first main phase, reveal cards from the top of your library until you reveal X nonland cards, where X is the number of colors among permanents you control. For each of those colors, you may exile a card of that color from among the revealed cards. Then shuffle. You may cast the exiled cards this turn.",
+   "on": {
+    "event": "step",
+    "step": "main1",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "digUntil",
+     "who": "you",
+     "filter": {
+      "notTypes": [
+       "Land"
+      ]
+     },
+     "n": {
+      "colorsAmong": {
+       "controller": "you",
+       "notTypes": [
+        "Instant",
+        "Sorcery"
+       ]
+      }
+     },
+     "found": "library",
+     "revealed": "library",
+     "bottomRandom": false,
+     "shuffle": false,
+     "tapped": false,
+     "remember": true,
+     "rememberRev": 1
+    },
+    {
+     "do": "revealedByColor"
+    },
+    {
+     "do": "effect",
+     "name": "Sanar",
+     "duration": "eot",
+     "statics": [
+      {
+       "kind": "static",
+       "text": "You may cast the exiled cards this turn.",
+       "rule": {
+        "type": "mayPlay",
+        "zone": "exile",
+        "remembered": 1,
+        "filter": {}
+       }
+      }
+     ],
+     "triggers": [],
+     "reps": [],
+     "remember": "moved"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

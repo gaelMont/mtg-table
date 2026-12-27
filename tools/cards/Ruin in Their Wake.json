@@ -1,0 +1,83 @@
+{
+ "name": "Ruin in Their Wake",
+ "cost": "{1}{G}",
+ "mv": 2,
+ "types": [
+  "Sorcery"
+ ],
+ "oracle": "Devoid (This card has no color.)\nSearch your library for a basic land card and reveal it. You may put that card onto the battlefield tapped if you control a land named Wastes. Otherwise, put that card into your hand. Then shuffle.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "chooseFromZone",
+    "from": [
+     "library"
+    ],
+    "who": "you",
+    "filter": {
+     "types": [
+      "Land"
+     ],
+     "supertypes": [
+      "Basic"
+     ]
+    },
+    "n": 1,
+    "dest": "library",
+    "shuffle": false,
+    "pos": "top",
+    "remember": 1
+   },
+   {
+    "do": "if",
+    "cond": {
+     "count": {
+      "of": {
+       "types": [
+        "Land"
+       ],
+       "name": "Wastes",
+       "controller": "you"
+      },
+      "min": 1
+     }
+    },
+    "then": [
+     {
+      "do": "returnMoved",
+      "from": [
+       "library"
+      ],
+      "dest": "battlefield",
+      "tapped": 1,
+      "may": 1
+     }
+    ]
+   },
+   {
+    "do": "returnMoved",
+    "from": [
+     "library"
+    ],
+    "dest": "hand"
+   },
+   {
+    "do": "shuffle",
+    "who": "you"
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Devoid"
+  },
+  {
+   "kind": "other",
+   "text": "Search your library for a basic land card and reveal it. You may put that card onto the battlefield tapped if you control a land named Wastes. Otherwise, put that card into your hand. Then shuffle."
+  }
+ ],
+ "cov": "full"
+}

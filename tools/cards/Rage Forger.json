@@ -1,0 +1,81 @@
+{
+ "name": "Rage Forger",
+ "cost": "{2}{R}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elemental",
+  "Shaman"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "When Rage Forger enters, put a +1/+1 counter on each other Shaman creature you control.\nWhenever a creature you control with a +1/+1 counter on it attacks, you may have that creature deal 1 damage to target player or planeswalker.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Rage Forger enters, put a +1/+1 counter each other Shaman creature you control.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": 1,
+     "to": "affected"
+    }
+   ],
+   "affects": {
+    "all": 1,
+    "types": [
+     "Creature"
+    ],
+    "subtypes": [
+     "Shaman"
+    ],
+    "other": 1,
+    "controller": "you"
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature you control with a +1/+1 counter on it attacks, you may have that creature deal 1 damage to target player or planeswalker.",
+   "on": {
+    "event": "attacks",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "you",
+     "counters": {
+      "kind": "+1/+1",
+      "op": "GE",
+      "n": 1
+     }
+    }
+   },
+   "do": [
+    {
+     "do": "damage",
+     "n": 1,
+     "to": "target",
+     "from": "eventObj"
+    }
+   ],
+   "target": {
+    "types": [
+     "Planeswalker"
+    ],
+    "players": 1
+   },
+   "may": true
+  }
+ ],
+ "cov": "full"
+}

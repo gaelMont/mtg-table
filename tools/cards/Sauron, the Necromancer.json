@@ -55,7 +55,10 @@
      },
      "atEot": "exile",
      "tapped": 1,
-     "attacking": "choose"
+     "attacking": "choose",
+     "atEotIf": {
+      "notRingBearer": 1
+     }
     }
    ],
    "target": {
