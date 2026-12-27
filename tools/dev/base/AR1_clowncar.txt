@@ -1,0 +1,4 @@
+X=4 (1,2,3,6) jetons=2 marqueurs=2 pile=0 attente=0
+X=3 (5,5,5) jetons=3 marqueurs=0 pile=0 attente=0
+X=2 (4,2) jetons=0 marqueurs=2 pile=0 attente=0
+X=0 jetons=0 marqueurs=0 pile=0 attente=0

@@ -1,0 +1,3 @@
+oui force=0 main p2=1
+non force=2 main p2=2
+créature partie force=- main p2=2

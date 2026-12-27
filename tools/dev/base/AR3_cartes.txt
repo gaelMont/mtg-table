@@ -1,0 +1,7 @@
+cho-manno blessures 0 en jeu 1
+filtre true
+pile p1:adverse / p1:adverse
+jeu p1:Island, p1:Short Sword, p2:Elvish Mystic
+exil Sol Ring,Forest / Grizzly Bears ; biblio 2 / 2
+sans cible : permanents inchangés true ; pile 0
+lancement : emplacements Artifact:0 Creature:0 Enchantment:0 Planeswalker:0 Land:0 -:0

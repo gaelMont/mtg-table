@@ -1,0 +1,7 @@
+adversaire, autre cible Coalition Honor Guard : tu dois cibler au moins un Porte-drapeau (601.2c) [affiché]
+adversaire, cible un joueur Coalition Honor Guard : tu dois cibler au moins un Porte-drapeau (601.2c) [affiché]
+adversaire, cible la Garde permis
+contrôleur de la Garde permis
+Garde impossible à cibler (créature engagée exigée) permis
+autre Porte-drapeau (le sien) suffit permis
+capacité activée Coalition Honor Guard : tu dois cibler au moins un Porte-drapeau (601.2c) / permis
