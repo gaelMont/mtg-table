@@ -1,0 +1,13 @@
+actions main vers champ de bataille : true ; encore forcées : aucune
+Lure of Prey refuse : question true min 0 ; main 1 ; champ 0
+Lure of Prey accepte : question true min 0 ; main 0 ; champ 1
+Gaea's Touch refuse : question true min 0 ; main 1 ; champ 0
+Gaea's Touch accepte : question true min 0 ; main 0 ; champ 1
+Goblin Wizard refuse : question true min 0 ; main 1 ; champ 0
+Goblin Wizard accepte : question true min 0 ; main 0 ; champ 1
+Lt. Arex, Ever-Adapting refuse : question true min 0 ; main 1 ; champ 0
+Lt. Arex, Ever-Adapting accepte : question true min 0 ; main 0 ; champ 1
+Stoneforge Mystic refuse : question true min 0 ; main 1 ; champ 0
+Stoneforge Mystic accepte : question true min 0 ; main 0 ; champ 1
+Burgeoning refuse : question true min 0 ; main 1 ; champ 0
+Burgeoning accepte : question true min 0 ; main 0 ; champ 1
