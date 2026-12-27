@@ -1,4 +1,5 @@
-Même défaut que le -2 d'Ellywick (gain de PV conditionnel jamais déclenché, AN2) possible sur Dihada Binder of Wills, Dragonhawk Fate's Tempest, Xenagos the Reveler ; vérifier et tester.
-Enduring Renewal : la pioche remplacée compte deux fois comme « devrait piocher » (fausse les effets de première pioche) ; une seule tentative de pioche, tester avec Hullbreacher/Bowmasters.
-Firemind Vessel / Interplanar Beacon (deux couleurs différentes) : réintégrer au paiement automatique en respectant la contrainte.
+Défausses forcées interactives qui contournent discardMove : Dodecapod/Obstinate Baloth/Wilt-Leaf Liege doivent arriver sur le champ de bataille dans tous les cas ; unifier, tester. Vérifier aussi les rulings de Dovin Baan, Dodecapod, Doctor Doom (AO1 sans web).
+Rulings à revérifier par le web (AO3 sans web) : Desolation Angel, Depopulate, Deep-Sea Kraken.
+Arni Brokenbrow : le « you may » à la résolution n'est pas proposé ; corriger.
+Recherche imbriquée dans un coût facultatif (unlessPay) sans "ask":1 ne trouve rien : corriger dans le moteur (générique) et auditer les cartes concernées par script.
 Relire tools/dev/suspects_oracle.txt (suite) par paquets de 15.
