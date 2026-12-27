@@ -1,0 +1,9 @@
+Rally : 4/2 0  | 4/2 0  | 3/3 T 0 
+Surge : 4/2 0 Haste | 4/2 0 Haste | 3/3 T 0 
+Incite : 4/2 0 Haste | 4/2 0 Haste | 3/3 T 0 CARDNAME can't block.
+Siren : 5/3 0 Haste | 5/3 0 Haste | 3/3 T 0 CARDNAME can't block.
+Beam : 5/3 2 Haste | 5/3 2 Haste | 3/3 T 0 CARDNAME can't block.
+Brightflame : 5/3 2 Haste | 5/3 2 Haste | 3/3 T 1 CARDNAME can't block.
+Bathe : 5/3 2 Haste | 5/3 2 Haste | 3/3 T 1 CARDNAME can't block.Protection from white
+Embermage : 1,1
+Leave No Trace : restent Rhystic Study

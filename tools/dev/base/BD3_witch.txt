@@ -1,0 +1,7 @@
+orb Curse of Death's Hold, Witchbane Orb | défense Hexproof
+choix demandé
+roi Colossal Dreadmaw:p2, Grizzly Bears:p1, Grizzly Bears:p2, Witch-king, Bringer of Ruin:p1
+menu non mention true
+cible ["P:p3"]
+contrôle p3
+talismanique ["P:p2"]

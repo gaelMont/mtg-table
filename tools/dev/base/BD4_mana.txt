@@ -1,0 +1,8 @@
+sans artefact : payable false
+pile 1 restent 0
+couleurs demandées WUBRG
+réserve p2 {"R":6}
+couleur U sources U
+après paiement automatique G
+après activation W G
+{G} différés 0 {U} différés 1 {1} différés 0

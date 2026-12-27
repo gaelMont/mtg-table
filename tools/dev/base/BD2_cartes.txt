@@ -1,0 +1,10 @@
+Rockets arrivent engagées (614.1c) : true
+X max proposé : 3
+réserve : ["C:1","R:1","U:1"] ; sacrifié : true ; déclenchements : 1
+sans marais neigeux : false
+1 marais neigeux à moi : autorisé : true ; mis sur la pile : 1 ; PV : 39/39
+déjà activée une fois : autorisé : false
+2e marais neigeux : autorisé : true ; mis sur la pile : 1 ; puis : false
+tour suivant : autorisé : true
+2 ours : Witherbloom en main : {4}{B}{G} ; Divination : {2}{U}
+Witherbloom en jeu : Divination : {U} ; Murder : {B}{B} ; Ours (créature) : {1}{G}

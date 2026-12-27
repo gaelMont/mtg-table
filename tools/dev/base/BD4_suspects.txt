@@ -1,0 +1,9 @@
+Pizza : PV 40,40 -> 43,37 main p1 Forest marqueurs 3
+Gilraen yes : tout de suite sans marqueur différés 0
+Gilraen no : tout de suite exilée différés 1
+  à la fin : vigilance,lifelink
+Grip : true cimetière 0 ; vide true
+Gremlin upTo 1
+Flitwing y : Clue,Clue
+Flitwing n : Treasure,Treasure
+Licid parts,attach,licidEnd | Overload facultatif 1

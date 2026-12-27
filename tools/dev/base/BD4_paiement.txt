@@ -1,0 +1,4 @@
+Wood Elemental : true Forest,Mountain,Mountain,Mountain
+question : 1 Forêt(s) dégagée(s) proposée(s)
+il faut les deux Forêts : true Forest,Forest,Mountain,Mountain
+créature à engager pour le coût, exclue : Forest / {G}{G} false
