@@ -8,5 +8,4 @@ après résolution 1100
 1er dégagement p2 (ours, géant, marais, guivre p3) 1101 arrivé après 1
 2e dégagement p2 0000
 combat : question 1
-2e 1
 vie 31/40/40 blessures 0 0 question 0
