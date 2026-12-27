@@ -1,0 +1,57 @@
+Llanowar Greenwidow  : {5}{G} 
+A-Llanowar Greenwidow  : {3}{G} 
+Radha's Firebrand  : {3}{R} 
+A-Radha's Firebrand  : {3}{R} 
+Jodah's Codex  : {3} 
+Plate Armor  : {2} 
+A-Plate Armor  : {2} 
+Sewer Crocodile 5 valeurs : {U} 
+Sewer Crocodile cimetière vide : {3}{U} 
+A-Sewer Crocodile 5 valeurs : {U} 
+A-Sewer Crocodile cimetière vide : {3}{U} 
+Astute Terraformer  : {4} 
+Survey Mechan  : {8} 
+Suus Mahna Practitioner  : {2}{U} 
+Warp Speed  : {5}{U}{U} 
+Balamb Garden, SeeD Academy  : {4}{G}{U} 
+Baru, Wurmspeaker  : {G} 
+Battlefield Butcher  : {3} 
+Belt of Giant Strength  : {7} 
+Deepwood Denizen  : {3}{G} 
+Diary of Dreams  : {3} 
+Exploding Barrel  : {6} 
+Quest for the Necropolis  : {2}{B} 
+Vindictive Flamestoker  : {4}{R} 
+Dragonfire Blade  : {2} 
+Esquire of the King légende : {2}{W} 
+Esquire of the King sans : {4}{W} 
+Etherium Pteramander  : {5}{B} 
+Tamiyo's Logbook  : {4}{U} 
+Flying Drone oiseau arrivé : {0} 
+Flying Drone lui seul : {1}{U} 
+Grim Giganotosaurus  : {8}{B}{G} 
+Hylda's Crown of Winter mon tour : {0} 
+Hylda's Crown of Winter tour adverse : {1} 
+Kami of Jealous Thirst 3 pioches : {0} 
+Kami of Jealous Thirst sans : {4}{B} 
+Mirror of Galadriel  : {4} 
+Mobilized District  : {3} 
+Pteramander  : {5}{U} 
+Qiqirn Merchant  : {6} 
+Raft Security Officer force 2 : {1} 
+Raft Security Officer force 6 : {2} 
+Razorlash Transmogrant  : {B}{B} 
+Sanctum of Tranquil Light  : {4}{W} 
+Seafloor Stalker Voleur (elle-même) : {3}{U} 
+Starport Security  : {1}{W} 
+Thaumaton Torpedo Spacecraft a attaqué : {3} 
+attaque réelle : Spacecraft retenu true
+The Lonely Mountain  : {3}{R} 
+Towashi Guide-Bot  : {3} 
+Voldaren Estate  : {4} 
+Warrior's Blades  : {1} 
+Waterbending Scroll  : {4} 
+Wayta, Trainer Prodigy deux à moi : {G} 
+Wayta, Trainer Prodigy une adverse : {2}{G} 
+Whtz, the Bibliophile 200 cartes : {0} 
+Whtz, the Bibliophile deck court : {3} 

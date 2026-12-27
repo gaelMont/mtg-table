@@ -1,0 +1,5 @@
+Demonic Tutor | nom au journal false | note privée true | main 1 dessus false
+Vampiric Tutor | nom au journal false | note privée true | main 0 dessus true
+Mystical Tutor | nom au journal true | note privée false | main 0 dessus true
+Sylvan Scrying | nom au journal true | note privée false | main 1 dessus false
+Diabolic Tutor | nom au journal false | note privée true | main 1 dessus false

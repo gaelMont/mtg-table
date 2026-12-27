@@ -50,6 +50,8 @@ module.exports=async(W,h)=>{
   await go('Seafloor Stalker','{3}{U}',null,{tag:'Voleur (elle-même)'});
   await go('Starport Security','{1}{W}',async()=>{set(await bf('Grizzly Bears'),`p.counters={'+1/+1':1}`);return {'0':[await bf('Hill Giant','p2')]};});
   await go('Thaumaton Torpedo','{3}',async()=>{h.js(`S.ts.atkSubs={p1:{Spacecraft:1}};0`);return {'0':[await bf('Grizzly Bears','p2')]};},{tag:'Spacecraft a attaqué'});
+  // vraie attaque : le sous-type de l'attaquant est retenu pour le tour
+  await reset();{const a=await bf('Grizzly Bears');h.js(`S.turn=3;S.perms[0].card.sub=['Spacecraft'];S.perms[0].ctlSince={p1:0};S.perms[0].enteredTurn=0;S.phase='bcombat';render();atkSel={'${a}':'p2'};exSel={};declareAttackers();render();0`);h.log('attaque réelle : Spacecraft retenu',h.js(`String(!!S.ts.atkSubs?.p1?.Spacecraft)`));}
   await go('The Lonely Mountain','{3}{R}',async()=>{await bf('Short Sword');});
   await go('Towashi Guide-Bot','{3}',async()=>{set(await bf('Grizzly Bears'),`p.counters={'+1/+1':1}`);});
   await go('Voldaren Estate','{4}',async()=>{await bf('Vampire Nighthawk');});
