@@ -1,0 +1,9 @@
+A normal
+ lion false main 0 cimetière Diamond Lion,Shock | question  | 
+ réserve {R}×3 (de créature)
+B mal d'invocation
+ lion true main 1 cimetière  | question  | 
+ réserve 
+C pendant un lancement
+ lion true main 1 cimetière  | question  | 
+ réserve 

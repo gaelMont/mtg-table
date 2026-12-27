@@ -1,0 +1,3 @@
+Hullbreacher : tentatives 1 | main 0 | Trésors 1 | déclenchements 0
+Orcish Bowmasters : tentatives 1 | main 1 | Trésors 0 | déclenchements 1
+créature révélée : tentatives 1 | main 1 | Trésors 0 | déclenchements 0

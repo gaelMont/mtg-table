@@ -1,0 +1,10 @@
+seul {W}{U} : ok Firemind Vessel 2
+seul {2} : ok Firemind Vessel 2
+seul {U}{U} : non ({U})
+seul {1}{R} : ok Firemind Vessel 2
+seul {W/U}{W} : ok Firemind Vessel 2
+avec Island {U}{U} : ok Firemind Vessel+Island 2 | {U}{U}{U} : non ({U})
+doublé {U}{U} : ok Firemind Vessel 2
+doublé {U}{U}{R}{R} : ok Firemind Vessel 4
+doublé {U}{U}{U} : non ({U})
+doublé {W}{U}{B} : non ({W})

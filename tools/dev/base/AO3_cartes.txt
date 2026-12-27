@@ -1,0 +1,9 @@
+ange kick false reste : p1:Desolation Angel, p2:Island
+ange kick true reste : p1:Desolation Angel
+dépeuplement mains 0/1/0 reste : p3:Forest
+kraken, mon sort : marqueurs 2 déclenchements 0
+sort adverse : marqueurs 2 déclenchements 1
+résolu : marqueurs 1 déclenchements 0
+deux sorts, deux déclenchements, marqueurs 1 déclenchements 2
+résolu : marqueurs 0 déclenchements 0 prête true
+à 0, plus suspendue : déclenchements 0

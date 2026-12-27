@@ -1,0 +1,8 @@
+setup
+cast
+1
+  question : Dispersal : Adversaire choisit 1 non Land de plus haute valeur de mana qu'il contrôle (renvoyé en main, 608.2c) [Air Elemental,Serra Angel]
+permanents p1:Sol Ring,p2:Air Elemental,p2:Forest,p2:Grizzly Bears,p2:Hill Giant,p2:Sol Ring,p4:Forest
+p1 main  | cimetière 
+p2 main  | cimetière Serra Angel
+p4 main  | cimetière Shock

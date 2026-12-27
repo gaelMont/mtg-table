@@ -1,0 +1,8 @@
+Dovin +1 | F/E -2/1 capacités bloquées true
+tour adverse | F/E -2/1 capacités bloquées true
+emblème | Dovin Baan,Emblème Dovin Baan | dégagés chez p2 2 engagés 2
+Dodecapod, défausse par p2 | en jeu avec 4
+Dodecapod, défausse par p1 | cimetière true
+Doom, deux terrains en une défausse | vie adverse 38 | moi 40
+Doom au combat, Mountain | vie adverse 38 | marqueurs 0 | menace true
+Doom au combat, Grizzly Bears | vie adverse 40 | marqueurs 1 | menace true

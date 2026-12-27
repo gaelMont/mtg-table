@@ -1,0 +1,5 @@
+cibles légales p1:Grizzly Bears,p2:Grizzly Bears,p2:Grizzly Bears,p2:Hill Giant
+A exil : p1:Detention Sphere,p2:Detention Sphere,p2:Hill Giant | exil Grizzly Bears,Grizzly Bears,Grizzly Bears
+A retour : p1:Grizzly Bears,p2:Detention Sphere,p2:Grizzly Bears,p2:Grizzly Bears,p2:Hill Giant | exil 
+cibles légales p1:Grizzly Bears,p2:Grizzly Bears,p2:Grizzly Bears,p2:Hill Giant
+B partie avant : p2:Detention Sphere,p2:Hill Giant | exil Grizzly Bears,Grizzly Bears,Grizzly Bears

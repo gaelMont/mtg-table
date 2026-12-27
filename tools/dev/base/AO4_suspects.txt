@@ -1,0 +1,15 @@
+  question z 2
+Dryad chez p2 : Forest
+Deep Wood sans attaque : refusé
+Deep Wood attaqué : permis
+Brass tc |refusé
+  question pp 2
+Bretagard III : 3 Trésors
+  question z 2
+Deadly Brew refus : main 0 | cimetière Deadly Brew,Grizzly Bears,Hill Giant
+  question may 2
+Infestation refusée : cimetière 0
+Ad Nauseam arrêt immédiat refusé : true
+  question u 2
+  question z 1
+Approach : champ Mountain,Mountain,Mountain,Shivan Dragon | exil 5 | cimetière 0
