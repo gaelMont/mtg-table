@@ -1,0 +1,123 @@
+{
+ "name": "Fortune, Loyal Steed",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Beast",
+  "Mount"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "When Fortune, Loyal Steed enters, scry 2.\nWhenever Fortune attacks while saddled, at end of combat, exile it and up to one creature that saddled it this turn, then return those cards to the battlefield under their owner's control.\nSaddle 1",
+ "activations": [
+  {
+   "label": "Selle 1 : engager des créatures non sellées de force totale 1 ou plus (702.171a)",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "affects": {
+    "self": 1
+   },
+   "actions": [
+    {
+     "do": "saddle"
+    }
+   ],
+   "extra": [
+    {
+     "kind": "crew",
+     "n": 1,
+     "saddle": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Saddle {1}"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Fortune, Loyal Steed enters, scry 2.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "scry",
+     "who": "you",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Fortune attacks while saddled, at end of combat, exile it and up to one creature that saddled it this turn, then return those cards to the battlefield under their owner's control.",
+   "on": {
+    "event": "attacks",
+    "who": {
+     "saddled": 1,
+     "isSelf": 1
+    }
+   },
+   "do": [
+    {
+     "do": "delayed",
+     "step": "ecombat",
+     "whose": "each",
+     "remember": "self",
+     "srcRef": 1,
+     "text": "À la fin du combat, exile Fortune et jusqu'à une créature qui l'a sellée ce tour-ci, puis renvoie ces cartes sur le champ de bataille sous le contrôle de leur propriétaire.",
+     "then": [
+      {
+       "do": "choosePerm",
+       "who": "you",
+       "anyCtl": 1,
+       "filter": {
+        "types": [
+         "Creature"
+        ],
+        "saddledSource": 1
+       },
+       "n": 1,
+       "min": 0,
+       "dest": "pick"
+      },
+      {
+       "do": "exile",
+       "to": "affected",
+       "affects": {
+        "all": 1,
+        "any": [
+         {
+          "remembered": 1
+         },
+         {
+          "pickedSel": 1
+         }
+        ]
+       },
+       "remember": 1
+      },
+      {
+       "do": "returnMoved",
+       "dest": "battlefield"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
