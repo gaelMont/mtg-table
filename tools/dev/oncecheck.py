@@ -78,6 +78,7 @@ def run(fix=False,out=print):
                         if k in n and a.get(k)!=n[k]: edits.append((pth,k,n[k]))
                     for k in('yourTurn','sorcery'):
                         if k in n and not a.get(k): amb.append(f"{i}: mana {k}")
+                elif i is None and a.get("act") and all(a["act"].get(k)==v for k,v in n.items()): pass
                 elif i is None: amb.append(f"{pth}: capacité activée accordée avec limite")
                 else:
                     pool=[('activations',q,x) for q,x in enumerate(acts)]+[('zoneActs',q,x) for q,x in enumerate(c.get('zoneActs',[]))]
