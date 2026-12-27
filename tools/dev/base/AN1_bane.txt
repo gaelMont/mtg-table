@@ -1,0 +1,9 @@
+A pas de sacrifice
+  question : Enchanter's Bane : déclenchement : sacrifier Propaganda ? Choix de son contrôleur, Adversaire (701.21a)
+ PV 40/37 perms Enchanter's Bane,Propaganda
+B sacrifice
+  question : Enchanter's Bane : déclenchement : sacrifier Propaganda ? Choix de son contrôleur, Adversaire (701.21a)
+ PV 40/40 perms Enchanter's Bane
+C seul enchantement : lui-même
+  question : Enchanter's Bane : déclenchement : sacrifier Enchanter's Bane ? Choix de son contrôleur, Toi (701.21a)
+ PV 38/40 perms Enchanter's Bane

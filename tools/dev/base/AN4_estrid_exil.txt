@@ -1,0 +1,5 @@
+options Pacifism/Glorious Anthem
+hôtes Grizzly Bears (Toi)/Runeclaw Bear (Adversaire)
+copie Aura Pacifism | 1 déclenchée(s) | Runeclaw Bear
+retour facultatif Oui/Non
+champ 0 exil Estrid's Invocation cimetière Pacifism

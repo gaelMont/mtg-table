@@ -1,0 +1,5 @@
+question : dro:0 Thought Reflection (2 pioches à la place d'une) / Underrealm Lich / Eruth, Tormented Prophet
+Eruth d'abord : hand:0 exile:2 graveyard:0 library:10
+doublement, puis : drr:1 
+étape de pioche : 3 choix
+après choix Eruth : hand:0 exile:2 graveyard:0 library:10

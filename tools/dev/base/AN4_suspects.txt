@@ -1,0 +1,12 @@
+Vessel R+R : dégagé true
+Vessel R+U : engagé
+Stensia no : demandé Stensia reste
+Stensia yes : demandé Stensia sacrifiée
+Sword : ours engagé
+Soulbright résolution 1 : pas de mana
+Soulbright résolution 2 : pas de mana
+Soulbright résolution 3 : huit manas ajoutés
+Breach : arrivée, célérité true
+après l'étape de fin : 0 permanent(s), cimetière Through the Breach, Grizzly Bears
+Baba sacXv : [["sac","X",0]]
+Baba résolution : adversaire -3, toi +3, main 3

@@ -1,0 +1,4 @@
+mort : exil Grizzly Bears hit=1 | main 0 | trésors 0
+choix : Grizzly Bears (1) / Ne rien retirer
+retrait : exil Grizzly Bears hit=0 | main 1 | trésors 2
+sans marqueur : exil Grizzly Bears hit=0 | main 1 | trésors 2 aucune question

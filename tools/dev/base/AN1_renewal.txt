@@ -1,0 +1,5 @@
+A créature révélée : hand= graveyard=Grizzly Bears library=Plains+Island
+B deux non-créatures : hand=Plains+Island graveyard=Grizzly Bears library=
+C deux Renewal, pas de boucle : hand=Plains+Island+Swamp graveyard=Grizzly Bears library=
+D mort puis retour : hand=Plains+Island+Swamp+Grizzly Bears+Grizzly Bears graveyard= library=
+E bibliothèque vide : true

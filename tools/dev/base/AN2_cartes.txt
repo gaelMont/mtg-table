@@ -1,0 +1,13 @@
+Cathar -> Elite Vanguard {"P1P1":2}
+Cathar -> Grizzly Bears {"P1P1":1}
+emblème, 0 donjon : 2/2 Haste,Trample
+même donjon deux fois : 4/4 Haste,Trample
+deux noms : 6/6 Haste,Trample | adverse 2/2 
+-2 Isamaru, Hound of Konda : main Isamaru, Hound of Konda PV 23
+-2 Grizzly Bears : main Grizzly Bears PV 20
+I : exil Hill Giant | reste Llanowar Elves
+II : coûts adverses Bolt {2}{R} Ours {1}{G}
+III : Grizzly Bears {"P1P1":1} | choix posé true | saga false
+I : exil Hill Giant | reste Llanowar Elves
+II : coûts adverses Bolt {2}{R} Ours {1}{G}
+III : Jace Beleren {"loyalty":4} | choix posé true | saga false

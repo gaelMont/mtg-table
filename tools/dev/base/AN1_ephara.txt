@@ -1,0 +1,5 @@
+A seule Ephara au tour précédent : 0
+B pendant le même tour : 0
+C tour suivant, deux créatures parties : 1
+D deux tours plus tard : 0
+E créature adverse et non-créature : 0
