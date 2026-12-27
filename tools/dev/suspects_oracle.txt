@@ -1,19 +1,5 @@
 # éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
-3	Dream Eater	you may
-3	Explosive Singularity	you may
-3	Fatestitcher	you may
-3	Feast of Blood	only if
-3	Glittering Wish	you may
-3	Gorex, the Tombshell	you may
-3	Gravestorm	you may
-3	Heroes' Podium	you may
-3	Hidden Strings	you may
-3	Hurkyl, Master Wizard	you may
-3	Incandescent Soulstoke	you may
-3	Increasing Vengeance	from a graveyard
 3	Interplanar Beacon	different
-3	Invoke Calamity	up to
-3	Isolated Watchtower	you may
 3	Kairi, the Swirling Sky	total mana value
 3	Kodama of the East Tree	you may
 3	Kona, Rescue Beastie	you may
