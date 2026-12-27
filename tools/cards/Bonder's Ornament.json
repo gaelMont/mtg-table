@@ -1,0 +1,40 @@
+{
+ "name": "Bonder's Ornament",
+ "cost": "{3}",
+ "mv": 3,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "{T}: Add one mana of any color.\n{4}, {T}: Each player who controls a permanent named Bonder's Ornament draws a card.",
+ "activations": [
+  {
+   "label": "{4}{T} : Each player who controls a permanent named Bonder's Ornament draws a c",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "draw",
+     "who": {
+      "controls": {
+       "name": "Bonder's Ornament"
+      }
+     },
+     "n": 1
+    }
+   ],
+   "mana": "{4}",
+   "tap": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "mana",
+   "text": "{T}: Add one mana of any color."
+  },
+  {
+   "kind": "activated",
+   "text": "{4}{T}: Each player who controls a permanent named Bonder's Ornament draws a card."
+  }
+ ],
+ "cov": "full"
+}
