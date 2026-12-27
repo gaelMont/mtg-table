@@ -1,0 +1,45 @@
+{
+ "name": "Bontu's Last Reckoning",
+ "cost": "{1}{B}{B}",
+ "mv": 3,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Destroy all creatures. Lands you control don't untap during your next untap step.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "destroy",
+    "to": "affected"
+   },
+   {
+    "do": "noUntapStep",
+    "who": "you",
+    "filter": {
+     "types": [
+      "Land"
+     ]
+    },
+    "label": "ses terrains"
+   }
+  ],
+  "affects": {
+   "all": 1,
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Destroy all creatures."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,48 @@
+{
+ "name": "Boneyard Parley",
+ "cost": "{5}{B}{B}",
+ "mv": 7,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Exile up to five target creature cards from graveyards. An opponent separates those cards into two piles. Put all cards from the pile of your choice onto the battlefield under your control and the rest into their owners' graveyards.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "moveCard",
+    "dest": "exile"
+   },
+   {
+    "do": "twoPiles",
+    "from": "moved",
+    "chosen": "battlefield",
+    "unchosen": "graveyard",
+    "gainCtl": true
+   }
+  ],
+  "target": {
+   "zone": [
+    "graveyard"
+   ],
+   "filter": {
+    "types": [
+     "Creature"
+    ]
+   }
+  },
+  "maxTargets": 5,
+  "minTargets": 0
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Exile up to five target creature cards from graveyards. An opponent separates those cards into two piles. Put all cards from the pile of your choice onto the battlefield under your control and the rest into their owners' graveyards."
+  }
+ ],
+ "cov": "full"
+}
