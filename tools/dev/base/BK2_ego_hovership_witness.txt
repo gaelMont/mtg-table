@@ -1,0 +1,13 @@
+ego : exil 4, cimetière 0, main 2, bibliothèque 2
+ego : exil 1, cimetière 1, main 2, bibliothèque 4
+vaisseau : exil p2 Grizzly Bears | pile 0
+départ : face cachée (p2) | cimetière p2 1 bibliothèque 1
+carte sortie de l'exil : rien | bibliothèque 3
+parti avant l'arrivée : rien | exil 1 bibliothèque 3
+témoin : oui oui
+terrain joué, l'autre : non
+effets durables 0
+avant la fin oui
+étape de fin : non
+étape de fin adverse : oui
+ma suivante : non

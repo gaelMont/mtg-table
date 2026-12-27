@@ -1,0 +1,11 @@
+Fury : blessures au défenseur (4 cartes à la résolution) 4
+Fury sur planeswalker : joueur 4 loyauté 3
+Fury morte : main p1 Forest,Unquenchable Fury
+Moonrise : night 3/2 piétinement
+blessures de combat : main p1 Forest
+combat mortel des deux | adverse absent | exil p2 Runeclaw Bear | cim p2 - | cim p1 Unnatural Aggression,Runeclaw Bear | exil p1 -
+adverse survit | adverse 3/3 | exil p2 - | cim p2 - | cim p1 Unnatural Aggression,Runeclaw Bear | exil p1 -
+mort plus tard : exil p2 Hill Giant cim p2 -
+ma créature illégale | adverse 3/3 | exil p2 - | cim p2 - | cim p1 Runeclaw Bear,Unnatural Aggression | exil p1 -
+mort plus tard : exil p2 Hill Giant
+cible adverse illégale : exil p2 - | cim p2 Hill Giant,Runeclaw Bear

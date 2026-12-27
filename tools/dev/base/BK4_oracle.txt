@@ -1,0 +1,12 @@
+Sift Peer+Reach yes : The Unspeakable
+Sift Peer+Peer yes : -
+Sift Peer+Reach no : -
+Arguel nom plafonné restant false
+Worker Mine Worker+Tower Worker marqueurs 2
+Worker Mine Worker+Mine Worker marqueurs 0
+Rip engagé : autre 0
+Rip engagé : Rip 1
+Velocity Grizzly Bears,Hill Giant célérité true | champ Grizzly Bears (4 blessures) | cim p1 Hill Giant
+Irencrag 1
+Steamcore cim Lightning Bolt | main Forest,Forest
+Thicket Grizzly Bears

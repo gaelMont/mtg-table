@@ -1,0 +1,14 @@
+Urza I Forest yes : Toi choisit les cartes à mettre en dessous de la bibliothèqu / déclenchement : révéler la carte du dessus de ta bibliothèqu | main  | dessus Forest
+Urza I Forest no : Toi choisit les cartes à mettre en dessous de la bibliothèqu / déclenchement : révéler la carte du dessus de ta bibliothèqu | main  | dessus Forest
+Urza I Ajani, Mentor of Heroes yes : Toi choisit les cartes à mettre en dessous de la bibliothèqu / déclenchement : révéler la carte du dessus de ta bibliothèqu | main Ajani, Mentor of Heroes | dessus 
+Urza I Ajani, Mentor of Heroes no : Toi choisit les cartes à mettre en dessous de la bibliothèqu / déclenchement : révéler la carte du dessus de ta bibliothèqu | main  | dessus Ajani, Mentor of Heroes
+Necropsy preuves 4 ok true
+Necropsy champ 0 cim p2 Solemn Simulacrum exil 1
+Portent deux créatures false
+Portent exil 3 : fini | main Raging Goblin,Sol Ring,Forest | cim Lightning Bolt,Grizzly Bears
+Portent deux créatures false
+Portent exil 4 : cast lançables Raging Goblin,Sol Ring,Lightning Bolt | main - | cim Grizzly Bears
+Portent fin main Raging Goblin,Sol Ring,Forest,Lightning Bolt | exil -
+Moonlight 40 PV : 36 | main Island,Raging Goblin | cim Sol Ring,Forest,Lightning Bolt
+Moonlight 3 PV : 3 (refusé) | main - | cim -
+Dragon 10/5 engagés 5

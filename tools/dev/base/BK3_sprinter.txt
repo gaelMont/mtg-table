@@ -1,0 +1,6 @@
+aucune mort false
+Zombie mort false
+changelin mort (aussi Zombie) false
+Ours mort true
+arrivé 3/3
+Jetons Zombie 2

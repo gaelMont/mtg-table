@@ -1,0 +1,11 @@
+en attente 1
+terrain false | carte adverse false | Ours true
+choix Grizzly Bears 1
+choix Colossal Dreadmaw 1
+choix Sol Ring 2
+choix Divination 3
+lançables ["Divination","Grizzly Bears","Sol Ring"]
+après Ours ["Divination","Sol Ring"]
+après Divination ["Sol Ring"]
+champ Grizzly Bears (jeton), Uldaros Theorix
+exil Divination, Grizzly Bears, Sol Ring | main 0
