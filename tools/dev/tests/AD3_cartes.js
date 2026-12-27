@@ -1,6 +1,6 @@
 // Leonin Lightscribe (copie, 707.10), Lena (force LKI), Leaf-Crowned Elder (jeu gratuit), Lavinia (détention de masse)
 module.exports=async(W,h)=>{
-  const pt=()=>h.js(`(()=>{const X=compute(S).X;return S.perms.map(p=>{const o=X.objs[p.uid];return o.name.split(',')[0]+' '+o.p+'/'+o.t+(o.abilities.some(a=>a.name==='Indestructible')?' indes':'')+(o.abilities.some(a=>a.rule&&a.rule.act)?' detenu':'')}).join(' ; ')})()`);
+  const pt=()=>h.js(`(()=>{const X=compute(S).X;return S.perms.map(p=>{const o=X.objs[p.uid];return o.name.split(',')[0]+' '+o.p+'/'+o.t+(o.abilities.some(a=>a.name==='Indestructible')?' indes':'')+(rulesOf(X,['cantAttackBlock']).some(r=>r.r.act&&inRule(r.r.affects,r.src,p.uid,X))?' detenu':'')}).join(' ; ')})()`);
   const run=()=>h.js(`let n=0;while((S.pending.length||S.stack.length)&&n++<20){if(S.pending.length){pushPending();}if(!S.stack.length)break;resolveTop({});if(pick){pick=null;break;}}0`);
   const reset=()=>h.js(`S.perms=[];S.effects=[];S.stack=[];S.pending=[];S.loop=null;0`);
   h.js('S.perms=[];S.effects=[];S.stack=[];S.pending=[];0');
