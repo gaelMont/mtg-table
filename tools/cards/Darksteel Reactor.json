@@ -1,0 +1,58 @@
+{
+ "name": "Darksteel Reactor",
+ "cost": "{4}",
+ "mv": 4,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "Indestructible (Effects that say \"destroy\" don't destroy this artifact.)\nAt the beginning of your upkeep, you may put a charge counter on Darksteel Reactor.\nWhen Darksteel Reactor has twenty or more charge counters on it, you win the game.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Indestructible"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Darksteel Reactor has twenty or more charge counters on it, you win the game.",
+   "on": {
+    "event": "state",
+    "cond": {
+     "cmp": [
+      {
+       "counters": "charge",
+       "of": "self"
+      },
+      "GE",
+      20
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "winLose",
+     "win": true,
+     "who": "you"
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your upkeep, you may put a charge counter on Darksteel Reactor.",
+   "on": {
+    "event": "step",
+    "step": "upkeep",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "charge",
+     "n": 1,
+     "to": "self"
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}

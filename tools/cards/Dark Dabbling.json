@@ -1,0 +1,82 @@
+{
+ "name": "Dark Dabbling",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Regenerate target creature. Draw a card. (The next time the creature would be destroyed this turn, instead tap it, remove it from combat, and heal all damage on it.)\nSpell mastery — If there are two or more instant and/or sorcery cards in your graveyard, also regenerate each other creature you control.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "regenerate",
+    "to": "target"
+   },
+   {
+    "do": "draw",
+    "who": "you",
+    "n": 1
+   },
+   {
+    "do": "if",
+    "cond": {
+     "cmp": [
+      {
+       "zoneCountF": [
+        "you",
+        "gy",
+        {
+         "any": [
+          {
+           "types": [
+            "Instant"
+           ]
+          },
+          {
+           "types": [
+            "Sorcery"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "GE",
+      2
+     ]
+    },
+    "then": [
+     {
+      "do": "regenerate",
+      "to": "affected",
+      "affects": {
+       "all": 1,
+       "types": [
+        "Creature"
+       ],
+       "controller": "you",
+       "notTarget": 1
+      }
+     }
+    ]
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Regenerate target creature. Draw a card. (The next time the creature would be destroyed this turn, instead tap it, remove it from combat, and heal all damage on it.)\nSpell mastery — If there are two or more instant and/or sorcery cards in your graveyard, also regenerate each other creature you control."
+  }
+ ],
+ "cov": "full"
+}
