@@ -1,0 +1,98 @@
+{
+ "name": "Andúril, Flame of the West",
+ "cost": "{3}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature gets +3/+1.\nWhenever equipped creature attacks, create two tapped 1/1 white Spirit creature tokens with flying. If that creature is legendary, instead create two of those tokens that are tapped and attacking.\nEquip {2}",
+ "activations": [
+  {
+   "label": "Équiper {2} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{2}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {2}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature gets +3/+1.",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 3,
+      "t": 1
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever equipped creature attacks, create two tapped 1/1 white Spirit creature tokens with flying. If that creature is legendary, instead create two of those tokens that are tapped and attacking.",
+   "on": {
+    "event": "attacks",
+    "who": {
+     "attachedToSrc": 1
+    }
+   },
+   "do": [
+    {
+     "do": "if",
+     "cond": {
+      "evIs": {
+       "supertypes": [
+        "Legendary"
+       ]
+      }
+     },
+     "then": [
+      {
+       "do": "token",
+       "name": "tk:w_1_1_spirit_flying",
+       "n": 2,
+       "tapped": true,
+       "attacking": true
+      }
+     ],
+     "else": [
+      {
+       "do": "token",
+       "name": "tk:w_1_1_spirit_flying",
+       "n": 2,
+       "tapped": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

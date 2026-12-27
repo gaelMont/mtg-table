@@ -1,0 +1,61 @@
+{
+ "name": "Amareth, the Lustrous",
+ "cost": "{3}{G}{U}{W}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Dragon"
+ ],
+ "colors": [
+  "W",
+  "U",
+  "G"
+ ],
+ "p": 6,
+ "t": 6,
+ "oracle": "Flying\nWhenever another permanent you control enters, look at the top card of your library. If it shares a card type with that permanent, you may reveal that card and put it into your hand.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever another permanent you control enters, look at the top card of your library. If it shares a card type with that permanent, you may reveal that card and put it into your hand.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "controller": "you",
+     "other": 1,
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "peek",
+     "who": "you",
+     "n": 1,
+     "reveal": true,
+     "remember": true,
+     "optional": true,
+     "revealValid": {
+      "sharesTypeWithEvObj": 1
+     }
+    },
+    {
+     "do": "moveRem",
+     "dest": "hand"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
