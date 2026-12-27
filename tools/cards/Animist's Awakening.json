@@ -1,0 +1,78 @@
+{
+ "name": "Animist's Awakening",
+ "cost": "{X}{G}",
+ "mv": 1,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Reveal the top X cards of your library. Put all land cards from among them onto the battlefield tapped and the rest on the bottom of your library in a random order.\nSpell mastery — If there are two or more instant and/or sorcery cards in your graveyard, untap those lands.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "dig",
+    "who": "you",
+    "n": {
+     "xPaid": 1
+    },
+    "take": 99,
+    "dest": "battlefield",
+    "rest": "bottom",
+    "randomRest": 1,
+    "tapped": 1,
+    "filter": {
+     "types": [
+      "Land"
+     ]
+    },
+    "remember": 1
+   },
+   {
+    "do": "if",
+    "cond": {
+     "cmp": [
+      {
+       "zoneCountF": [
+        "you",
+        "graveyard",
+        {
+         "any": [
+          {
+           "types": [
+            "Instant"
+           ]
+          },
+          {
+           "types": [
+            "Sorcery"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "GE",
+      2
+     ]
+    },
+    "then": [
+     {
+      "do": "untap",
+      "to": "remembered"
+     }
+    ]
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Reveal the top X cards of your library. Put all land cards from among them onto the battlefield tapped and the rest on the bottom of your library in a random order. Spell mastery — If there are two or more instant and/or sorcery cards in your graveyard, untap those lands."
+  }
+ ],
+ "cov": "full"
+}

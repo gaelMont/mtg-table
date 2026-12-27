@@ -1,0 +1,72 @@
+{
+ "name": "Dark Petition",
+ "cost": "{3}{B}{B}",
+ "mv": 5,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Search your library for a card, put that card into your hand, then shuffle.\nSpell mastery — If there are two or more instant and/or sorcery cards in your graveyard, add {B}{B}{B}.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "chooseFromZone",
+    "from": [
+     "library"
+    ],
+    "who": "you",
+    "filter": {},
+    "n": 1,
+    "dest": "hand",
+    "shuffle": true
+   },
+   {
+    "do": "if",
+    "cond": {
+     "cmp": [
+      {
+       "zoneCountF": [
+        "you",
+        "graveyard",
+        {
+         "any": [
+          {
+           "types": [
+            "Instant"
+           ]
+          },
+          {
+           "types": [
+            "Sorcery"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "GE",
+      2
+     ]
+    },
+    "then": [
+     {
+      "do": "addMana",
+      "fixed": "B",
+      "n": 3
+     }
+    ]
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Search your library for a card, put that card into your hand, then shuffle. Spell mastery — If there are two or more instant and/or sorcery cards in your graveyard, add {B}{B}{B}."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,82 @@
+{
+ "name": "Gideon's Phalanx",
+ "cost": "{5}{W}{W}",
+ "mv": 7,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Create four 2/2 white Knight creature tokens with vigilance.\nSpell mastery — If there are two or more instant and/or sorcery cards in your graveyard, creatures you control gain indestructible until end of turn.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "token",
+    "name": "tk:w_2_2_knight_vigilance",
+    "n": 4
+   },
+   {
+    "do": "if",
+    "cond": {
+     "cmp": [
+      {
+       "zoneCountF": [
+        "you",
+        "graveyard",
+        {
+         "any": [
+          {
+           "types": [
+            "Instant"
+           ]
+          },
+          {
+           "types": [
+            "Sorcery"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "GE",
+      2
+     ]
+    },
+    "then": [
+     {
+      "do": "parts",
+      "parts": [
+       {
+        "layer": "6",
+        "op": "addAbility",
+        "ability": {
+         "kind": "keyword",
+         "name": "Indestructible"
+        }
+       }
+      ],
+      "duration": "eot",
+      "affects": {
+       "all": 1,
+       "types": [
+        "Creature"
+       ],
+       "controller": "you"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Create four 2/2 white Knight creature tokens with vigilance. Spell mastery — If there are two or more instant and/or sorcery cards in your graveyard, creatures you control gain indestructible until end of turn."
+  }
+ ],
+ "cov": "full"
+}

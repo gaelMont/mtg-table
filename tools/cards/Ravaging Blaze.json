@@ -1,0 +1,75 @@
+{
+ "name": "Ravaging Blaze",
+ "cost": "{X}{R}{R}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Ravaging Blaze deals X damage to target creature.\nSpell mastery — If there are two or more instant and/or sorcery cards in your graveyard, Ravaging Blaze also deals X damage to that creature's controller.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "damage",
+    "n": {
+     "xPaid": 1
+    },
+    "to": "target"
+   },
+   {
+    "do": "if",
+    "cond": {
+     "cmp": [
+      {
+       "zoneCountF": [
+        "you",
+        "graveyard",
+        {
+         "any": [
+          {
+           "types": [
+            "Instant"
+           ]
+          },
+          {
+           "types": [
+            "Sorcery"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "GE",
+      2
+     ]
+    },
+    "then": [
+     {
+      "do": "damagePlayer",
+      "who": "targetController",
+      "n": {
+       "xPaid": 1
+      }
+     }
+    ]
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Ravaging Blaze deals X damage to target creature."
+  }
+ ],
+ "cov": "full"
+}
