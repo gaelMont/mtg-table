@@ -1,0 +1,3 @@
+question : Hokori, Dust Drinker : déclenchement : Adversaire choisit 1 Land, engagée qu'il contrôle (choisi, 608.2c) | Forest/Island
+Hokori engagé, Forest engagé, Island dégagé, Swamp engagé
+un seul terrain engagé, sans question : Hokori engagé, Forest engagé, Island dégagé, Swamp dégagé

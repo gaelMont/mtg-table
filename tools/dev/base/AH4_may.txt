@@ -1,0 +1,7 @@
+Corpse Churn : facultatif
+Liliana, the Last Hope : facultatif
+Kaya, Spirits' Justice : facultatif
+Technomancer : facultatif
+Summon Undead : obligatoire
+question 0
+main 0 cimetière 5

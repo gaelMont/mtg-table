@@ -1,0 +1,4 @@
+cimetière: Craw Wurm,Shock | exil: Grizzly Bears,Llanowar Elves
+permission: Grizzly Bears:gratuit (une fois) ; Llanowar Elves:gratuit (une fois)
+après usage (une fois) : Grizzly Bears: ; Llanowar Elves:
+Idole partie | cimetière: Craw Wurm,Shock,Idol of Endurance,Grizzly Bears,Llanowar Elves | exil: vide

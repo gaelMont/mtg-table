@@ -1,0 +1,3 @@
+aucun sort non-créature : questions= ""
+questions : éphémère[Opt] artefact[Sol Ring]
+main: Opt,Sol Ring | dessus bibli: Shock | total 4

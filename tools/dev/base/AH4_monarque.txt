@@ -1,0 +1,4 @@
+avant résolution p2 pile Monarque : déclenchement (p2)
+après p1
+interdit ce tour : monarque p2
+capacité contrecarrée : monarque p2

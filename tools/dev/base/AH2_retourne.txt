@@ -1,0 +1,3 @@
+arrive : cachée {}
+action spéciale : visible {"+1/+1":5}
+par un effet : visible {"+1/+1":5}

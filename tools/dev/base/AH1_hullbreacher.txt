@@ -1,0 +1,9 @@
+p1 pioche (contrôleur) : main p1 1 p2 0 | Trésors p1 0
+p2 pioche 2 hors étape : main p1 1 p2 0 | Trésors p1 2
+étape de pioche p2, 1re : main p1 1 p2 1 | Trésors p1 2
+étape de pioche p2, 2e : main p1 1 p2 1 | Trésors p1 3
+deux Hullbreacher, un seul Trésor : main p1 1 p2 1 | Trésors p1 4
+avec Thought Reflection, sans fenêtre (Hullbreacher d'abord) : main p1 1 p2 1 | Trésors p1 5
+bibliothèque vide : perdu ? false main p1 1 p2 1 | Trésors p1 6
+choix 0 : questions 1 main p1 1 p2 1 | Trésors p1 7
+choix autre : questions 1 main p1 1 p2 1 | Trésors p1 9

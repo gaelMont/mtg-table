@@ -1,0 +1,7 @@
+Plans seul p1
+effet plus récent p2
+Plans plus récents p1
+doit bloquer, aucun bloc : problèmes 2
+maximum 1 bloqueur, un bloc : problèmes 0
+exigence ciblée sans taxe 1
+avec taxe de blocage (Archange qui attaque) 0

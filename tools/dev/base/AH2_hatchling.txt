@@ -1,0 +1,4 @@
+dévore 1 : 3/3 vol=true piétinement=true
+  sans marqueurs : 2/2 vol=true piétinement=true
+dévore 0 : 2/2 vol=false piétinement=false
+  sans marqueurs : 2/2 vol=false piétinement=false

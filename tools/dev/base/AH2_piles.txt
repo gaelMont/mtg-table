@@ -1,0 +1,9 @@
+  question adverse : Hostile Negotiations : Adversaire choisit une pile. Pile 1 (face visible) : Swamp, Mountain, Plains. Pile 2 (face cachée) : 3 carte(s).
+biblio avant : Swamp, Mountain, Plains, Island, Forest, Raging Goblin, Grizzly Bears
+retournée 1, choisie 1 | main : Swamp, Mountain, Plains | cimetière : Island, Forest, Raging Goblin, Hostile Negotiations | exil :  | PV 37 | biblio 1
+  question adverse : Hostile Negotiations : Adversaire choisit une pile. Pile 2 (face visible) : Island, Forest, Raging Goblin. Pile 1 (face cachée) : 3 carte(s).
+biblio avant : Swamp, Mountain, Plains, Island, Forest, Raging Goblin, Grizzly Bears
+retournée 2, choisie 1 | main : Swamp, Mountain, Plains | cimetière : Island, Forest, Raging Goblin, Hostile Negotiations | exil :  | PV 37 | biblio 1
+  question adverse : Hostile Negotiations : Adversaire choisit une pile. Pile 1 (face visible) : Raging Goblin, Grizzly Bears. Pile 2 (face cachée) : 0 carte(s).
+biblio avant : Raging Goblin, Grizzly Bears
+retournée 1, choisie 2 | main :  | cimetière : Raging Goblin, Grizzly Bears, Hostile Negotiations | exil :  | PV 37 | biblio 0

@@ -1,3 +1,4 @@
 Effets « sauf la première pioche de chaque tour » (Hullbreacher, Orcish Bowmasters, Notion Thief…) : la première pioche remplacée compte quand même comme première (121.2/614.11) ; vérifier la règle exacte par WebSearch et aligner ; ordre Hullbreacher vs autres remplacements (616.1).
 Ruthless Technomancer (valeur de mana totale ≤ 6) et Winter (quatre types de cartes) : contraintes de choix non contrôlées alors que full ; corriger, tester.
 Initiative : le vol par blessures de combat doit passer par la pile (capacité déclenchée, 725.2) comme le monarque.
+answer() : une répartition de mana incomplète envoyée par script est complétée avec la dernière couleur ; la refuser (comme l'interface).

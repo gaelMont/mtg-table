@@ -1,0 +1,3 @@
+questions 1 Répartis 7 manas entre les couleurs (106.4).
+bouton bloqué true
+réserve {R}×1 (pour lancer un sort), {U}×1 (pour lancer un sort), {G}×5 (pour lancer un sort) question restante false

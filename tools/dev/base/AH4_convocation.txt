@@ -1,0 +1,2 @@
+réserve seule false convocation de deux créatures true
+convocation proposée true

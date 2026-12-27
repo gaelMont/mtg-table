@@ -1,0 +1,3 @@
+choix : Hunted Nightmare : déclenchement : Adversaire choisit 1 Creature qu'il contrôle (choisi, 608.2c) Grizzly Bears,Llanowar Elves
+marqueur : Adversaire:Llanowar Elves true
+sans créature : aucune question | marqueurs : aucun

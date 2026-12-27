@@ -1,0 +1,4 @@
+avec Immerwolf, face non humaine : reste transformé true
+face humaine : se transforme true
+question Quelle source a produit ce {G} ? (106.6)
+réserve basique G||b

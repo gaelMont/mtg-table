@@ -1,0 +1,13 @@
+courser Hellkite Courser,Grizzly Bears hâte true
+fin : bataille Hellkite Courser | commandement Grizzly Bears | cimetière 
+courser Hellkite Courser,Grizzly Bears hâte true
+fin : bataille Hellkite Courser | commandement  | cimetière Grizzly Bears
+conteur yes p1  | p2 Swamp
+conteur no p1  | p2 
+happily gagne adversaire éliminé true
+happily PV insuffisants adversaire éliminé false
+happily cinq types seulement adversaire éliminé false
+hans Grizzly Bears  | bataille Hans Eriksson (engagé),Grizzly Bears (engagé) | main  | cimetière  | attaquants p2,p2 | blessures 2,1
+hans Divination  | bataille Hans Eriksson (engagé) | main Divination | cimetière  | attaquants p2 | blessures 0
+hans Colossal Dreadmaw  | bataille Colossal Dreadmaw (engagé) | main  | cimetière Hans Eriksson | attaquants p2 | blessures 1
+hans Grizzly Bears part | bataille Grizzly Bears (engagé) | main  | cimetière Hans Eriksson | attaquants p2 | blessures 0
