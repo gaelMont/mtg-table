@@ -1,0 +1,4 @@
+Final Parting  : 2 carte(s) (n'importe quel permanent) | la bibliothèque et les met dans la bibliothèque [min 2]
+Final Parting {"optional":1} : jusqu'à 2 carte(s) (n'importe quel permanent) | la bibliothèque et les met dans la bibliothèque [min 0]
+Burning-Rune Demon  : exactement 2 carte(s), ou aucune, (carte non nommée « Burning-Rune Demon ») | la bibliothèque et les met dans la bibliothèque. Dans une zone cachée, on peut ne rien trouver (701.23b). Seules les cartes connues de la bibliothèque sont listées [min 0] (peut ne rien trouver)
+  une seule carte : il faut choisir 2 carte(s) ou aucune (118.3)

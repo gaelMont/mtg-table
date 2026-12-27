@@ -1,0 +1,9 @@
+protection : Adversaire : Test devrait infliger des blessures à White Kni
+  prévention : - 40/40 0 blessure(s), bouclier 0
+  redirection : Toi : Test devrait infliger des blessures à White Knight. Vo
+  oui 37/40 0 blessure(s), bouclier 0
+bouclier 2 : Adversaire : Test devrait infliger des blessures à Craw Wurm
+  puis Toi : Test devrait infliger des blessures à Craw Wurm. Vous 
+  oui 34/40 0 blessure(s), bouclier 0
+combat : Toi : blessures de combat simultanées. Choisissez celles que [4 choix, min 0]
+  après - 34/40 Guivre 2 blessure(s), bouclier 0 | Géant 0 blessure(s), bouclier 0 | Ours 3 blessure(s), bouclier 0

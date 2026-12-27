@@ -1,0 +1,11 @@
+Glint Weaver : déclenchement
+  Grizzly:2 Hill:1 Glint:0 question -
+Forger, une cible : - Grizzly:3 Wurmskin:0
+Elven Rite 1/1 : Grizzly:1 Hill:1
+Blessings 1/2/1, Géant parti : Grizzly:1 Craw:1
+Swarm : Craw:2 Hill:1 différées 2
+  au nettoyage : Craw:0 Hill:0
+Invoke Justice : répartir 4 marqueur(s) +1/+1
+  Grizzly:3 Hill:0 Craw:1
+Crashing Wave : répartir 3 marqueur(s) stun
+  Grizzly:1 Hill:2

@@ -1,11 +1,17 @@
 question Burning-Rune Demon : déclenchement : « When Burning-Rune Demon enters, you may search your library for exactly two cards not named Burning-Rune Demon that have different names. If you do, reveal those cards. An opponent chooses one of them. Put the chosen card into your hand and the other into your graveyard, then shuffle. ». Utiliser cet effet facultatif ? -> Oui
-question Toi choisit 2 carte(s) -> Grizzly Bears + Forest
+question Toi choisit exactement 2 carte(s), ou aucune, -> Grizzly Bears + Forest
 question Adversaire : choisis 1 carte(s) parmi Grizzly Bears, Forest -> Forest
 main Forest
 cimetière Grizzly Bears
 bibliothèque 2
 question Burning-Rune Demon : déclenchement : « When Burning-Rune Demon enters, you may search your library for exactly two cards not named Burning-Rune Demon that have different names. If you do, reveal those cards. An opponent chooses one of them. Put the chosen card into your hand and the other into your graveyard, then shuffle. ». Utiliser cet effet facultatif ? -> Oui
-question Toi choisit 2 carte(s) -> Forest
+question Toi choisit exactement 2 carte(s), ou aucune, -> Forest
+question Toi choisit exactement 2 carte(s), ou aucune, -> Forest
+question Toi choisit exactement 2 carte(s), ou aucune, -> Forest
+question Toi choisit exactement 2 carte(s), ou aucune, -> Forest
+question Toi choisit exactement 2 carte(s), ou aucune, -> Forest
+question Toi choisit exactement 2 carte(s), ou aucune, -> Forest
+question Toi choisit exactement 2 carte(s), ou aucune, -> Forest
 main -
 cimetière -
 bibliothèque 3

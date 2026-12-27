@@ -1,0 +1,12 @@
+A : prendre
+choix : Forest
+champ : Averna, the Chaos Bloom, Forest (engagé)
+exil : Lightning Bolt ; bibliothèque : 1
+B : refuser
+choix : Forest
+champ : Averna, the Chaos Bloom
+exil : Lightning Bolt ; bibliothèque : 2
+C : rien à lancer
+choix : Forest
+champ : Averna, the Chaos Bloom, Forest (engagé)
+exil : - ; bibliothèque : 1

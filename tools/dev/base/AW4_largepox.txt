@@ -1,0 +1,4 @@
+  Toi choisit un permanent à sacrifier (Artifact) : Ornithopter, Sol Ring
+  Toi choisit un permanent à sacrifier (Creature) : Grizzly Bears, Hill Giant
+p1 reste Sol Ring+Hill Giant
+p2 reste -

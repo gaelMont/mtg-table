@@ -1,0 +1,3 @@
+Grizzly Bears  PV +1 marqueurs {}
+Giant Spider  PV +1 marqueurs {"+1/+1":1}
+Giant Spider (partie avant résolution) PV +1 marqueurs null

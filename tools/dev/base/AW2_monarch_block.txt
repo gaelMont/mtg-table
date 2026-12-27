@@ -1,0 +1,3 @@
+sans monarque : peut bloquer
+p1 monarque : peut bloquer
+p2 monarque : Azure Fleet Admiral : « Azure Fleet Admiral can't be blocked by creatures the monarch controls » (509.1b)

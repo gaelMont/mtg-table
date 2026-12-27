@@ -1,3 +1,4 @@
 Cartes retenues comptées en double hors zoneAll quand l'identifiant change à l'arrivée sur le champ de bataille (AW3) : vérifier et corriger.
 Capacités déclenchées « distribute » : répartition annoncée à la mise sur la pile (603.3d), pas à la résolution ; doubleurs de blessures vs redirection (616.1).
 Relire tools/dev/suspects_oracle.txt (suite, à partir de Poultrygeist) par paquets de 15.
+Fusion : merge.sh garde « ours » pour www/db : toute modification directe d'une branche dans www/db (tokens.json…) est perdue ; faire régénérer depuis une source ou fusionner www/db/tokens.json à part.

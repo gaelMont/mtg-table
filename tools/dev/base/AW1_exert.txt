@@ -1,0 +1,2 @@
+épuisé : true
+déclencheurs : Battlefield Scavenger

@@ -1,0 +1,10 @@
+March : {"sumMvMax":8}
+Elder seul : min 0 / 1
+  refus : bf Mistbreath Elder
+Nexus : min 0 / 1
+  refus : bf Nexus of Becoming | main Grizzly Bears+Hill Giant+Island
+Patron : min 0 / 2
+  un seul : bf Patron of the Moon+Island
+One with Nature may 1
+Phantom Carriage may 1
+Obscura Interceptor cibles 0 à 1

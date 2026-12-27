@@ -1,0 +1,2 @@
+blessée engagée true non ciblée engagée false PV p2 39 PV p1 40
+p2 éphémère interdit p2 créature permis p1 éphémère permis

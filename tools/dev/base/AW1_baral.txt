@@ -1,0 +1,11 @@
+Lightning Bolt true
+Cancel false
+Divination false
+Grizzly Bears false
+Forest false
+déclenchées : 1
+boucle de lancement : false
+Baral and Kari Zev, First Mate Ragavan Monkey/Pirate
+célérité : true
+boucle de lancement : true Lightning Bolt
+jetons : 1
