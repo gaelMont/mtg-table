@@ -1,0 +1,3 @@
+camouflée : 2/2 couleurs=0 Ward {2} coût={1}{G} main 0
+marqueurs incolores : 3/3 couleurs=0 Ward {2} coût={1}{G} ; Vannifar {}
+retournée : 3/3 couleurs=1  coût=aucun

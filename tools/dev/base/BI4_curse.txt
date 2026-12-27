@@ -1,0 +1,3 @@
+boutons : 1 | Toi : sacrifier un permanent pour ignorer l'effet
+choix ouvert : Llanowar Elves,Ornithopter
+sacrifié : Ornithopter ; bouton restant : false

@@ -1,0 +1,5 @@
+déclenchements 1
+jetons The Hollow Sentinel 3/3 Artifact Creature
+jetons après 2e fois 1
+pile 1 {"t":[["Target artifact creature you control gains flying and lifelink until end of turn.",["o10"]]]}
+mots-clés Flying,Lifelink

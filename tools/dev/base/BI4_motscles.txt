@@ -1,0 +1,4 @@
+X = 0 : Illégal : X ne peut pas être inférieur à 1 avec le flashback (107.1b)
+X = 2 : Illégal : coût additionnel
+déclencheur : Entretien cumulatif FlipCoin<1> : un marqueur d'âge, puis pa
+marqueurs âge : 1 ; pièce lancée : true ; en jeu : true

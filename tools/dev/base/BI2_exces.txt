@@ -1,0 +1,6 @@
+Memnite pioches 1 PV p2 40
+Grizzly Bears pioches 0 PV p2 40
+Craw Wurm pioches 0 PV p2 40
+joueur pioches 0 PV p2 38
+mal d'invocation true false
+mal d'invocation false true

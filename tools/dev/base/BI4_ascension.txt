@@ -1,0 +1,8 @@
+béni false Demise : 1/1 1/1
+Pride : 4/4 3/3
+Secrets, cartes en main : 2
+Expel : main adverse 1 dessus de bibliothèque rien
+béni true Demise : 3/3 1/1
+Pride : 5/5 3/3
+Secrets, cartes en main : 3
+Expel : main adverse 0 dessus de bibliothèque Hill Giant

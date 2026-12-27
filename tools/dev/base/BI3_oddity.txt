@@ -1,0 +1,3 @@
+1er retrait : rien
+dernier : Veiling Oddity (exil) ; Veiling Oddity (dernier marqueur temps)
+bloqueur refusé : présente true arrivée après true

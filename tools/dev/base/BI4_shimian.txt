@@ -1,0 +1,2 @@
+Eradicate : exil 2 main 2 bibliothèque 2 cimetière 0
+Shimian questions : min 0 choix 1 | min 0 choix 1 ; exil : 1 ; main : 1 ; bibliothèque : 1

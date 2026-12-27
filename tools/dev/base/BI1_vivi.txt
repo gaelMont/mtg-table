@@ -1,0 +1,4 @@
+force 0 : {} 
+force 3 : {"U||c":1,"R||c":2} 
+deuxième fois : {} Vivi Ornitier : cette capacité de mana ne s'active que une fois par tour (602.5b).
+tour adverse : {} Vivi Ornitier : la condition de cette capacité de mana n'est pas remplie (602.5b).

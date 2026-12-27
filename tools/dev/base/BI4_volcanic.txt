@@ -1,0 +1,4 @@
+adversaires 1 ; boutons pour désigner : true
+adversaire retenu : true,true
+emplacements proposés : 0:0 0b:0 1:0 1b:0 | seconde cible copiée = Strip Mine : true ; original inchangé : true
+4 questions ; 4e cible copiée = Grizzly Bears : true ; autres gardées : true

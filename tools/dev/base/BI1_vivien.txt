@@ -1,0 +1,6 @@
+mots-clés Vigilance,Trample,Melee différé 1
+phases bcombat>attack>ecombat>main2 pioche 1 différé restant 0
+après résolution pile 0 attente 1 bf Colossal Dreadmaw+Grizzly Bears
+source présente blessures 2 Vivien's Invocation se résout. Toi regarde 1 carte(s) et prend Grizzly Bears. Capacité réflexive déclenchée : « Quand une créature est mise sur le champ de bataille ainsi, elle inflige un nombre de bl
+après résolution pile 0 attente 1 bf Colossal Dreadmaw+Grizzly Bears
+source partie blessures 2 Vivien's Invocation se résout. Toi regarde 1 carte(s) et prend Grizzly Bears. Capacité réflexive déclenchée : « Quand une créature est mise sur le champ de bataille ainsi, elle inflige un nombre de bl
