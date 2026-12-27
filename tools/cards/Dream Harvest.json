@@ -1,0 +1,65 @@
+{
+ "name": "Dream Harvest",
+ "cost": "{5}{U/B}{U/B}",
+ "mv": 7,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "U",
+  "B"
+ ],
+ "oracle": "Each opponent exiles cards from the top of their library until they have exiled cards with total mana value 5 or greater this way. Until end of turn, you may cast cards exiled this way without paying their mana costs.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "digUntil",
+    "who": "opps",
+    "filter": {},
+    "n": 1,
+    "found": "exile",
+    "revealed": "exile",
+    "bottomRandom": false,
+    "shuffle": false,
+    "tapped": false,
+    "remember": false,
+    "rememberRev": 1,
+    "mvTotal": 5
+   },
+   {
+    "do": "effect",
+    "name": "Effet",
+    "duration": "eot",
+    "statics": [
+     {
+      "kind": "static",
+      "text": "Until end of turn, you may cast cards exiled this way without paying their mana costs.",
+      "rule": {
+       "type": "mayPlay",
+       "zone": "exile",
+       "remembered": 1,
+       "filter": {
+        "notTypes": [
+         "Land"
+        ]
+       },
+       "free": 1
+      }
+     }
+    ],
+    "triggers": [],
+    "reps": [],
+    "remember": "moved"
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Each opponent exiles cards from the top of their library until they have exiled cards with total mana value 5 or greater this way. Until end of turn, you may cast cards exiled this way without paying their mana costs."
+  }
+ ],
+ "cov": "full"
+}

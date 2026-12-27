@@ -1,0 +1,64 @@
+{
+ "name": "Genesis Storm",
+ "cost": "{4}{G}{G}",
+ "mv": 6,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "When you cast this spell, copy it for each time you've cast your commander from the command zone this game.\nReveal cards from the top of your library until you reveal a nonland permanent card. You may put that card onto the battlefield. Then put all cards revealed this way that weren't put onto the battlefield on the bottom of your library in a random order.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "digUntil",
+    "who": "you",
+    "filter": {
+     "notTypes": [
+      "Instant",
+      "Land",
+      "Sorcery"
+     ]
+    },
+    "n": 1,
+    "found": "battlefield",
+    "revealed": "library",
+    "bottomRandom": true,
+    "shuffle": false,
+    "tapped": false,
+    "remember": false,
+    "mayFound": 1
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When you cast this spell, copy it for each time you've cast your commander from the command zone this game.",
+   "on": {
+    "event": "cast",
+    "who": "any",
+    "filter": {
+     "self": 1
+    }
+   },
+   "do": [
+    {
+     "do": "copySpell",
+     "to": "eventSpell",
+     "n": {
+      "cmdCasts": "you"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "other",
+   "text": "Reveal cards from the top of your library until you reveal a nonland permanent card. You may put that card onto the battlefield. Then put all cards revealed this way that weren't put onto the battlefield on the bottom of your library in a random order."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,52 @@
+{
+ "name": "Graceful Antelope",
+ "cost": "{2}{W}{W}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Antelope"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 1,
+ "t": 4,
+ "oracle": "Plainswalk (This creature can't be blocked as long as defending player controls a Plains.)\nWhenever Graceful Antelope deals combat damage to a player, you may have target land become a Plains until Graceful Antelope leaves the battlefield.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Plainswalk"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Graceful Antelope deals combat damage to a player, you may have target land become a Plains until Graceful Antelope leaves the battlefield.",
+   "on": {
+    "event": "damage",
+    "who": "self",
+    "to": "player",
+    "combat": 1
+   },
+   "parts": [
+    {
+     "layer": "4",
+     "op": "addTypes",
+     "types": [],
+     "subtypes": [
+      "Plains"
+     ],
+     "removeLandTypes": 1
+    }
+   ],
+   "target": {
+    "types": [
+     "Land"
+    ]
+   },
+   "duration": "srcLeaves",
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}

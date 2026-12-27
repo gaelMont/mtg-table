@@ -1,1 +1,77 @@
-{"name": "Emergency Powers", "cost": "{5}{W}{U}", "mv": 7, "types": ["Instant"], "colors": ["W", "U"], "oracle": "Each player shuffles their hand and graveyard into their library, then draws seven cards. Exile Emergency Powers.\nAddendum — If you cast this spell during your main phase, you may put a permanent card with mana value 7 or less from your hand onto the battlefield.", "spell": {"duration": "eot", "parts": [], "actions": [{"do": "zoneAll", "from": ["hand", "graveyard"], "who": "all", "filter": {}, "dest": "library", "pos": "top", "shuffle": 1}, {"do": "draw", "who": "all", "n": 7}, {"do": "if", "cond": {"selfIs": {"castBy": "any"}}, "then": [{"do": "chooseFromZone", "from": ["hand"], "who": "you", "filter": {"mvMax": 7, "controller": "you", "notTypes": ["Instant", "Sorcery"]}, "n": 1, "dest": "battlefield", "shuffle": false, "optional": 1}]}, {"do": "exileSpellSelf", "dest": "exile"}]}, "abilities": [{"kind": "other", "text": "Each player shuffles their hand and graveyard into their library, then draws seven cards. Exile Emergency Powers."}], "cov": "full"}
+{
+ "name": "Emergency Powers",
+ "cost": "{5}{W}{U}",
+ "mv": 7,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W",
+  "U"
+ ],
+ "oracle": "Each player shuffles their hand and graveyard into their library, then draws seven cards. Exile Emergency Powers.\nAddendum — If you cast this spell during your main phase, you may put a permanent card with mana value 7 or less from your hand onto the battlefield.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "zoneAll",
+    "from": [
+     "hand",
+     "graveyard"
+    ],
+    "who": "all",
+    "filter": {},
+    "dest": "library",
+    "pos": "top",
+    "shuffle": 1
+   },
+   {
+    "do": "draw",
+    "who": "all",
+    "n": 7
+   },
+   {
+    "do": "if",
+    "cond": {
+     "atCast": 1
+    },
+    "then": [
+     {
+      "do": "chooseFromZone",
+      "from": [
+       "hand"
+      ],
+      "who": "you",
+      "filter": {
+       "mvMax": 7,
+       "controller": "you",
+       "notTypes": [
+        "Instant",
+        "Sorcery"
+       ]
+      },
+      "n": 1,
+      "dest": "battlefield",
+      "shuffle": false,
+      "optional": 1
+     }
+    ]
+   },
+   {
+    "do": "exileSpellSelf",
+    "dest": "exile"
+   }
+  ],
+  "atCast": {
+   "mainPhaseCast": 1
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Each player shuffles their hand and graveyard into their library, then draws seven cards. Exile Emergency Powers."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,103 @@
+{
+ "name": "Ebony Fly",
+ "cost": "{2}",
+ "mv": 2,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "Ebony Fly enters tapped.\n{T}: Add {C}.\n{4}: Roll a d6. Until end of turn, you may have Ebony Fly become an X/X Insect artifact creature with flying, where X is the result.\nWhenever Ebony Fly attacks, another target attacking creature gains flying until end of turn.",
+ "activations": [
+  {
+   "label": "{4} : Roll a d6.",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "4",
+     "op": "addTypes",
+     "types": [
+      "Artifact",
+      "Creature"
+     ],
+     "subtypes": [
+      "Insect"
+     ],
+     "replaceCreatureTypes": 1
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Flying"
+     }
+    },
+    {
+     "layer": "7b",
+     "op": "setPT",
+     "p": {
+      "param": "roll"
+     },
+     "t": {
+      "param": "roll"
+     }
+    }
+   ],
+   "actions": [
+    {
+     "do": "rollDice",
+     "sides": 6,
+     "n": 1,
+     "ignoreLower": 0,
+     "diff": false
+    }
+   ],
+   "affects": {
+    "self": 1
+   },
+   "mana": "{4}",
+   "mayParts": 1
+  }
+ ],
+ "etbTapped": 1,
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever Ebony Fly attacks, another target attacking creature gains flying until end of turn.",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Flying"
+     }
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "other": 1,
+    "attacking": 1
+   },
+   "duration": "eot"
+  },
+  {
+   "kind": "mana",
+   "text": "{T}: Add {C}."
+  },
+  {
+   "kind": "activated",
+   "text": "{4}: Roll a d6."
+  },
+  {
+   "kind": "other",
+   "text": "Ebony Fly enters tapped."
+  }
+ ],
+ "cov": "full"
+}
