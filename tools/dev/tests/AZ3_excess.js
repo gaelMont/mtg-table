@@ -20,5 +20,5 @@ module.exports=async(W,h)=>{
   const elf=await h.add('Llanowar Elves','battlefield','p2');
   const z=await h.add('Lightning Strike','hand','p1');
   h.js(`S.pending=[];S.stack=[];openCheck(Z('p1','hand').find(e=>e.id==='${z}').card,'p1','cast',null,null,'${z}');pick.sel={'0':['${elf}']};render();doStack();resolveTop();0`);
-  h.log('Lightning Strike sur 1/1',h.js(`S.pending.length`),h.js(`S.perms.some(p=>p.uid==='${elf}')?'vivant':'mort'`));
+  h.log('Lightning Strike sur 1/1',h.js(`S.pending.map(t=>t.srcName).join(',')`),'blessures',h.js(`S.perms.find(p=>p.uid==='${elf}')?.damage??'mort'`));
 };
