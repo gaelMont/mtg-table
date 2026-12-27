@@ -1,5 +1,5 @@
-Sword-Point Diplomacy (« unless any opponent pays 3 life ») : chaque adversaire, dans l'ordre APNAP, doit pouvoir payer ; ne pas désigner d'office celui qui a le plus de PV.
-Arboria : « qui a mis le permanent sur le champ de bataille » (pas forcément son contrôleur) ; Archelos + terrain à PV : ne plus proposer le paiement si l'arrivée est dégagée.
-Angel of Suffering : ordre avec les effets qui augmentent les blessures (616.1) à demander.
-Sorcerous Spyglass : réutiliser etbChoose lookName (AY3).
-Relire tools/dev/suspects_oracle.txt (suite, à partir de Tymaret Calls the Dead) par paquets de 15.
+Flame Spill (full) : l'excédent de blessures doit aller au contrôleur de la créature (120.10) ; corriger, tester avec Aegar. Excédent hors combat multi-sources (Master of the Wild Hunt) : calculer par lot.
+Alaundo the Seer : le lancement gratuit (dernier marqueur temps) doit se faire pendant la résolution, pas rester disponible via le bouton d'exil.
+Fuite d'information : peek (Amareth et autres « regarde le dessus ») écrit le nom de la carte dans le journal visible par tous ; ne l'afficher qu'au joueur qui regarde (ou masquer), auditer les autres actions de regard.
+Tester en jeu Volcanic Spite, Wicked Guardian, Winternight Stories, Aberrant Mind Sorcerer, « Lifetime » Pass Holder (corrigés AZ4 sur JSON seulement).
+Relire tools/dev/suspects_oracle.txt (suite, à partir d'Anurid Scavenger) par paquets de 15.
