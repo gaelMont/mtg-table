@@ -1,4 +1,4 @@
-Remplacement commandant vers bibliothèque/main (903.9a-b) proposé APRÈS le déplacement (et le mélange, Campfire) : le proposer au moment du déplacement, avant le mélange ; tester.
-Lancements gratuits filtrés par valeur de mana (cascade, castRem…) : prendre en compte faces et moitiés (cartes scindées, aventures, modales) comme freeHand (AT3) ; tester la fusion.
-Exils « jusqu'à son départ » corrigés en AT4 : tester les 7 non testés (Brain Maggot…) ; Aura mise en jeu hors résolution : choix d'hôte.
-Relire tools/dev/suspects_oracle.txt (suite, à partir de Dream Harvest) par paquets de 15.
+Otawara, Eiganjo, Takenuma, Sokenzan (cycle NEO, comme Boseiju) : canalisation « costs {1} less … for each legendary creature you control » manquante ; ajouter selfCost (AU1), tester.
+Intrude on the Mind : laisser choisir l'adversaire qui sépare les piles (au lieu du premier) ; réutiliser twoPiles from:moved (AU2).
+Modes « pas encore choisis » (AU4) : suivre sur une capacité copiée ; 903.9b lors d'un déplacement manuel.
+Relire tools/dev/suspects_oracle.txt (suite, après Grime Gorger) par paquets de 15 ; tester Flash of Insight, Forgotten Lore, Gaea's Touch, Goblin Wizard, Grime Gorger.
