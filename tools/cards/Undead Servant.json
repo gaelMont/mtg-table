@@ -1,0 +1,43 @@
+{
+ "name": "Undead Servant",
+ "cost": "{3}{B}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Zombie"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 3,
+ "t": 2,
+ "oracle": "When Undead Servant enters, create a 2/2 black Zombie creature token for each card named Undead Servant in your graveyard.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Undead Servant enters, create a 2/2 black Zombie creature token for each card named Undead Servant in your graveyard.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:b_2_2_zombie",
+     "n": {
+      "zoneCountF": [
+       "you",
+       "graveyard",
+       {
+        "name": "Undead Servant"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
