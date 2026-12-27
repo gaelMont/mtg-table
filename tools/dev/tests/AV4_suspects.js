@@ -1,0 +1,36 @@
+// Suspects Grime Gorger à Lively Dirge : facultatifs, « jusqu'à », valeur de mana totale, Largepox ; puis cinq cartes déjà corrigées.
+module.exports=async(W,h)=>{
+  const reset=()=>h.js(`pick=null;toast='';S.perms=[];S.stack=[];S.pending=[];S.effects=[];S.loop=null;S.mpool={};S.active='p1';S.phase='main1';for(const p of S.players){p.life=40;p.poison=0;for(const z of Object.keys(p.zones))p.zones[z]=[];}render();0`);
+  const names=(z,p='p1')=>h.js(`Z('${p}','${z}').map(e=>e.card.name).join('+')||'-'`);
+  const bf=(p='p1')=>h.js(`S.perms.filter(x=>x.controller==='${p}').map(x=>x.card.name).join('+')||'-'`);
+  const spell=async(n,extra='',tg='[]',mode=null)=>h.jsa(`const c=clone(await dbCard(${JSON.stringify(n)}));const sp=c.spell;const us=${mode===null?'[{...unitOf(sp,\'\'),targets:'+tg+'}]':'['+mode+'].map(i=>({...unitOf(sp.modes[i],\'\'),targets:[]}))'};S.stack.push({uid:'sx',kind:'spell',name:c.name,text:c.oracle,card:c,controller:'p1',owner:'p1',perm:null,src:{controller:'p1',colors:c.colors||[],types:c.types},units:us,params:{}${extra}});topRun(()=>resolveTop({}));`);
+  const ab=async(u,path,tg='[]')=>h.js(`const p=S.perms.find(x=>x.uid==='${u}');const d=p.card.${path};const u_=d.actions?d:{actions:d.do};S.stack.push({uid:'sa',kind:'ability',name:p.card.name,text:'',card:p.card,controller:'p1',src:{controller:'p1',colors:[],types:p.card.types},srcUid:'${u}',units:[{...unitOf(u_,''),targets:${tg}}],params:{}});topRun(()=>resolveTop({}));0`);
+  // répond : 'all' prend le maximum, 'none' rien (ou « non »)
+  const drive=(mode,log)=>{let n=0;const seen=[];while(n++<30&&h.js(`!!(pick&&pick.qs)`)){const q=JSON.parse(h.js(`JSON.stringify(pick.qs[pick.i])`));let v;if(q.opts&&q.pickN){const ids=q.opts.map(o=>o[0]).filter(x=>x!=='__nosearch');v=ids.slice(0,mode==='none'?(q.pickMin??q.pickN):q.pickN);seen.push((q.pickMin??q.pickN)+'/'+q.pickN);h.js(`answer(${JSON.stringify(v)})`);}else{const a=q.a||q.opts;v=a[mode==='none'?a.length-1:0][0];h.js(`answer(${JSON.stringify(v)})`);}}if(log)h.log(' questions (min/max)',seen.join(' '));};
+  for(const m of ['all','none']){reset();for(const n of ['Grizzly Bears','Hill Giant','Sol Ring','Island'])await h.add(n,'graveyard','p1');await h.add('Forest','hand','p1');
+    await spell('Ill-Gotten Gains');drive(m,1);h.log('Ill-Gotten',m,': main',names('hand'),'| cim',names('graveyard'));}
+  for(const m of ['all','none']){reset();for(const n of ['Grizzly Bears','Serra Angel','Llanowar Elves'])await h.add(n,'graveyard','p1');
+    await spell('Lively Dirge','','[]','1');if(m==='all'){const q=JSON.parse(h.js(`JSON.stringify(pick.qs[pick.i])`));h.js(`answer(${JSON.stringify([q.opts[0][0],q.opts[2][0]])})`);}else drive(m,1);h.log('Lively Dirge',m,': bf',bf(),'| cim',names('graveyard'));}
+  reset();for(const n of ['Grizzly Bears','Serra Angel'])await h.add(n,'graveyard','p1');await spell('Lively Dirge','','[]','1');
+  h.log('Dirge refus >4 :',h.js(`const q=pick.qs[pick.i];String(pickErr(q,q.opts.map(o=>o[0])))`));drive('none');
+  for(const m of ['all','none']){reset();const g=await h.add('Kellan Joins Up','battlefield','p1');await h.add('Grizzly Bears','hand','p1');await h.add('Forest','hand','p1');
+    await ab(g,'abilities[0]');drive(m,1);h.log('Kellan',m,': main',names('hand'),'| exil',names('exile'));
+    reset();const l=await h.add('Lasyd Prowler','battlefield','p1');await h.add('Forest','battlefield','p1');await h.add('Island','library','p1');await ab(l,'abilities[0]');drive(m);h.log('Lasyd',m,': cim',names('graveyard'));
+    reset();const x=await h.add('Hexhaven Invigorator','battlefield','p1');await h.add('Forest','library','p1');await h.add('Island','library','p1');
+    h.js(`const p=S.perms[0];const d={actions:p.card.abilities[1].do};S.stack.push({uid:'sa',kind:'ability',name:p.card.name,text:'',card:p.card,controller:'p1',src:{controller:'p1',colors:[],types:[]},srcUid:p.uid,ev:{amount:2,n:2},units:[{...unitOf(d,''),targets:[]}],params:{}});topRun(()=>resolveTop({}));0`);drive(m,1);h.log('Hexhaven',m,': bf',bf());}
+  reset();for(const p of ['p1','p2']){const g=await h.add('Grizzly Bears','battlefield',p);await h.add('Bitterblossom','battlefield',p);await h.add('Sol Ring','battlefield',p);for(const n of ['Forest','Swamp','Island'])await h.add(n,'battlefield',p);await h.add('Hill Giant','hand',p);await h.add('Mountain','library',p);await h.add('Plains','library',p);}
+  h.js(`for(const p of S.perms)if(p.card.name==='Island')p.counters['+1/+1']=2;render();0`);
+  await spell('Largepox');drive('all');
+  for(const p of ['p1','p2'])h.log('Largepox',p,': vie',h.js(`P_('${p}').life`),'poison',h.js(`P_('${p}').poison`),'| bf',bf(p),'| exil',h.js(`Z('${p}','exile').length`),'| cim',h.js(`Z('${p}','graveyard').length`),'| biblio',h.js(`Z('${p}','library').length`),'| marqueurs',h.js(`S.perms.filter(x=>x.controller==='${p}').reduce((t,x)=>t+(x.counters['+1/+1']||0),0)`));
+  // Flash of Insight : X cartes regardées, une en main
+  reset();for(const n of ['Forest','Sol Ring','Island','Hill Giant'].reverse())await h.add(n,'library','p1');
+  await h.jsa(`const c=clone(await dbCard('Flash of Insight'));S.stack.push({uid:'sx',kind:'spell',name:c.name,text:c.oracle,card:c,controller:'p1',owner:'p1',perm:null,src:{controller:'p1',colors:['U'],types:c.types},units:[{...unitOf(c.spell,''),targets:[]}],params:{X:3}});topRun(()=>resolveTop({}));`);drive('all');h.log('Flash of Insight : main',names('hand'),'| biblio',h.js(`Z('p1','library').length`));
+  for(const m of ['all','none']){reset();for(const n of ['Grizzly Bears','Hill Giant'])await h.add(n,'graveyard','p1');await h.add('Forest','battlefield','p1');
+    await spell('Forgotten Lore','',`['P:p2']`);drive(m);h.log('Forgotten Lore',m,': main',names('hand'),'| cim',names('graveyard'),'| Forêt engagée',h.js(`S.perms.some(p=>p.tapped)?'oui':'non'`));}
+  for(const m of ['all','none']){reset();const g=await h.add("Gaea's Touch",'battlefield','p1');await h.add('Forest','hand','p1');await h.add('Island','hand','p1');await ab(g,'activations[0]');drive(m,1);h.log("Gaea's Touch",m,': bf',bf(),'| main',names('hand'));
+    reset();const w=await h.add('Goblin Wizard','battlefield','p1');await h.add('Raging Goblin','hand','p1');await ab(w,'activations[0]');drive(m,1);h.log('Goblin Wizard',m,': bf',bf(),'| main',names('hand'));}
+  reset();const gg=await h.add('Grime Gorger','battlefield','p1');for(const n of ['Grizzly Bears','Hill Giant','Sol Ring','Forest'])await h.add(n,'graveyard','p2');
+  h.js(`const p=S.perms[0];S.stack.push({uid:'sa',kind:'ability',name:p.card.name,text:'',card:p.card,controller:'p1',src:{controller:'p1',colors:[],types:[]},srcUid:p.uid,ev:{defender:'p2',player:'p1',toPlayer:'p2'},units:[{...unitOf({actions:p.card.abilities[1].do},''),targets:[]}],params:{}});topRun(()=>resolveTop({}));0`);drive('all');
+  const click=s=>h.js(`render();const b=document.querySelector('${s}');if(b)b.click();!!b`);h.log('Grime boucle',h.js(`S.loop?.kind||'aucune'`));for(const id of h.js(`(S.loop?.cards||[]).filter(e=>e.card.name!=='Hill Giant').map(e=>e.id).join()`).split(',').filter(Boolean))click(`[data-act=loopput][data-id="${id}"]`)||click(`[data-act=loopput][data-d="${id}"]`);click('[data-act=loopgo]');
+  h.log('Grime Gorger : exil p2',names('exile','p2'),'| marqueurs',h.js(`S.perms[0].counters['+1/+1']||0`));
+};
