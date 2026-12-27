@@ -2,3 +2,4 @@ Remplacements de pioche multiples (Eruth + multiplicateur de pioche + drawLook) 
 Relire tools/dev/suspects_oracle.txt (suite) par paquets de 15 ; tester Soulbright, Through the Breach, Baba Lysaga corrigés en AM4.
 Aura copiée (Estrid's Invocation) revenant d'exil sans hôte légal : reste en exil (303.4g, 614.12) au lieu d'aller au cimetière ; corriger.
 Mari, the Killing Quill (full) : exiler avec un marqueur « hit » (Etrata compte ces cartes) ; vérifier retrait du marqueur et autres marqueurs sur cartes exilées.
+Même défaut que le -2 d'Ellywick (gain de PV conditionnel jamais déclenché, AN2) possible sur Dihada Binder of Wills, Dragonhawk Fate's Tempest, Xenagos the Reveler ; vérifier et tester.

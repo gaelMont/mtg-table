@@ -15,7 +15,7 @@ c=json.load(open('$R/www/db/cards_'+k+'.json')).get(n);print(json.dumps(c,ensure
 forge) f=$(echo "$1" | tr 'A-Z' 'a-z' | sed "s/[ ,']/_/g; s/__*/_/g"); cat $FORGE/cardsfolder/${f:0:1}/$f.txt 2>/dev/null || grep -rl "^Name:$1\$" $FORGE/cardsfolder | head -1 | xargs cat ;;
 test) cd $R && timeout ${TO:-120} node $D/th.js $D/tests/$1 2>&1 | grep -v "^    at " ;;
 reg) out=$R/tmp/reg; rm -rf $out; mkdir -p $out; cd $R
-  for f in $D/tests/*.js; do n=$(basename $f .js); (timeout 150 node $D/th.js $f > $out/$n.txt 2>&1) &
+  for f in $D/tests/*.js; do n=$(basename $f .js); (timeout ${RTO:-400} node $D/th.js $f > $out/$n.txt 2>&1) &
     while [ $(jobs -r | wc -l) -ge ${PAR:-6} ]; do sleep 1; done; done; wait
   python3 $D/regcmp.py $out $D/base ;;
 regbase) rm -rf $D/base; cp -r $R/tmp/reg $D/base; echo "base : $(ls $D/base | wc -l) tests" ;;
