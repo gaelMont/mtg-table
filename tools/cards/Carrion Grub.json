@@ -1,0 +1,61 @@
+{
+ "name": "Carrion Grub",
+ "cost": "{3}{B}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Insect"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 0,
+ "t": 5,
+ "oracle": "Carrion Grub gets +X/+0, where X is the greatest power among creature cards in your graveyard.\nWhen Carrion Grub enters, mill four cards. (Put the top four cards of your library into your graveyard.)",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Carrion Grub gets +X/+0, where X is the greatest power among creature cards in your graveyard.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": {
+       "greatestGy": [
+        "p",
+        {
+         "types": [
+          "Creature"
+         ]
+        }
+       ]
+      },
+      "t": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When Carrion Grub enters, mill four cards.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "mill",
+     "who": "you",
+     "n": 4
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
