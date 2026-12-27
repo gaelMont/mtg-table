@@ -1,29 +1,4 @@
 # éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
-2	Fire Prophecy	you may
-2	Flash of Insight	from a graveyard
-2	Forgotten Lore	you may
-2	From Father to Son	from a graveyard
-2	Gaea's Touch	you may
-2	Gandalf the Grey	you may
-2	Genesis Storm	you may
-2	Goblin Wizard	you may
-2	Graceful Antelope	you may
-2	Grime Gorger	up to
-2	Guild Summit	you may
-2	Harsh Justice	only if
-2	Heavy Fog	only if
-2	Hexhaven Invigorator	you may
-2	Ill-Gotten Gains	up to
-2	Insidious Fungus	you may
-2	Insidious Will	you may
-2	Invert Polarity	you may
-2	Jaddi Lifestrider	you may
-2	Jhoira, Ageless Innovator	you may
-2	Just Fate	only if
-2	Kellan Joins Up	you may
-2	Largepox	from a graveyard
-2	Lasyd Prowler	you may
-2	Lively Dirge	total mana value
 2	Mage's Attendant	unless
 2	Mana-Charged Dragon	you may
 2	March from the Tomb	total mana value
