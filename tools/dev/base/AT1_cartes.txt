@@ -1,0 +1,11 @@
+Campfire main Grizzly Bears,Hill Giant | bibli Forest,Savannah Lions | cim - | cmd -
+ question : Call of the Ring : déclenchement : payer 2 PV ?
+1re main 1 PV 38
+ question : Call of the Ring : déclenchement : payer 2 PV ?
+2e (même porteur) main 2 PV 36
+sans créature main 0 PV 40
+ question : Calamity, Galloping Inferno : déclenchement : Toi choisit 1 Creature (choix à la résolutio
+ question : Calamity, Galloping Inferno : déclenchement : Toi choisit 1 Creature (choix à la résolutio
+proposés : Grizzly Bears, Hill Giant
+jetons : Grizzly Bears engagé attaque, Grizzly Bears engagé attaque
+après étape de fin : -

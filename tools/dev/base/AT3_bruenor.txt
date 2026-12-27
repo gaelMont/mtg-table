@@ -1,0 +1,6 @@
+avant ours 2/2, Bruenor 5/3
+1re {0} attaché
+2e coût {1}
+2e {1} attaché
+après ours 8/4, Bruenor 5/3
+tour adverse, coût {0}

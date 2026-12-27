@@ -5,7 +5,7 @@ Shed Weakness no : marqueurs -1/-1 1
 Satsuki : modes min/max 0 1
 Orcus X=3 : cibles ["Grizzly Bears","Llanowar Elves"]
 Tocasia : plafond 10 ; refus au-delà true
-Puppet Strings, Serum Powder : true partial
+Puppet Strings, Serum Powder : true full
 March : Sol Ring Artifact Creature 1/1 ; Thran Dynamo Artifact Creature 4/4
 Mox Diamond : Mox Diamond cimetière 1
 Okk seul : illégale | avec un 2/2 : illégale | avec un 6/6 : légale

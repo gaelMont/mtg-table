@@ -1,0 +1,2 @@
+X=0 champ true exil 0 cimetière 0 indestructible true
+X=3 champ false exil 1 cimetière 0 indestructible false

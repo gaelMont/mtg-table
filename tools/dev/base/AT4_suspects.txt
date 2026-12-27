@@ -1,0 +1,14 @@
+Deep-Cavern Bat  hand Forest,Opt | exile Shock | bf p2 
+  après départ hand Forest,Opt,Shock | exile  | bf p2 
+Deep-Cavern Bat (rien pris) hand Forest,Opt,Shock | exile  | bf p2 
+  après départ hand Forest,Opt,Shock | exile  | bf p2 
+Kitesail Freebooter  hand Forest,Opt | exile Shock | bf p2 
+  après départ hand Forest,Opt,Shock | exile  | bf p2 
+Lockdown hand  | exile Grizzly Bears | bf p2 
+  après départ hand  | exile  | bf p2 Grizzly Bears
+Disciple exige un exil exileGy
+Doors oui Grizzly Bears | trample/hexproof ynext | bf Doors of Durin,Llanowar Elves,Grizzly Bears | dessus Island | bib 2
+Doors non Grizzly Bears | trample/hexproof  | bf Doors of Durin,Llanowar Elves | dessus Grizzly Bears | bib 3
+Doors oui Forest | trample/hexproof  | bf Doors of Durin,Llanowar Elves | dessus Forest | bib 3
+Infiltrator oui | bf 0 | main p1 1
+Infiltrator non | bf 1 | main p1 0

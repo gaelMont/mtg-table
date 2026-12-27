@@ -1,0 +1,8 @@
+1 marqueur : Lightning Bolt
+2e fois : pas de lancement
+marqueurs 2
+2 marqueurs, carte à aventure : Bonecrusher Giant
+face créature : refusé
+aventure : Stomp coût {0}
+quitte le champ avec 3 marqueurs (LKI) : Divination
+regard X=2 : pile 1, charge 1

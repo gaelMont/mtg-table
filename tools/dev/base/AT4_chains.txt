@@ -1,0 +1,6 @@
+hors action : chd | p1 main Shock,Swamp cim Grizzly Bears | p2 main  cim 
+dragage après : chf,dred | p1 main Golgari Grave-Troll,Grizzly Bears,Shock cim Forest,Island,Mountain,Plains,Swamp,Swamp | p2 main  cim 
+dragage refusé : chf,dred,chd | p1 main Shock,Swamp cim Golgari Grave-Troll,Grizzly Bears | p2 main  cim 
+Thief d'abord : chf | p1 main Grizzly Bears,Shock cim  | p2 main  cim Forest
+Chains d'abord : chf,chd | p1 main Shock cim Grizzly Bears | p2 main Forest cim 
+doubleur d'abord : chf,chd,chd | p1 main Mountain,Swamp cim Grizzly Bears,Shock | p2 main  cim 

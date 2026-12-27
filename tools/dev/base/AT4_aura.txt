@@ -1,0 +1,4 @@
+library 2 hôtes | questions z,au | attachée à Memnite
+hand 1 hôtes | questions - | attachée à Memnite
+graveyard 0 hôtes | questions - | pas en jeu, reste graveyard
+graveyard 2 hôtes | questions au | attachée à Memnite
