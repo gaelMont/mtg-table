@@ -1,0 +1,46 @@
+{
+ "name": "Allure of the Unknown",
+ "cost": "{3}{B}{R}",
+ "mv": 5,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B",
+  "R"
+ ],
+ "oracle": "Reveal the top six cards of your library. An opponent exiles a nonland card from among them, then you put the rest into your hand. That opponent may cast the exiled card without paying its mana cost.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "dig",
+    "who": "you",
+    "n": 6,
+    "take": 1,
+    "dest": "exile",
+    "rest": "hand",
+    "filter": {
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "remember": 1,
+    "fresh": 1,
+    "oppChooses": 1
+   },
+   {
+    "do": "castRem",
+    "by": "chooser"
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Reveal the top six cards of your library. An opponent exiles a nonland card from among them, then you put the rest into your hand. That opponent may cast the exiled card without paying its mana cost."
+  }
+ ],
+ "cov": "full"
+}
