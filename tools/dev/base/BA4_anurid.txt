@@ -1,0 +1,4 @@
+question {"key":"u:0.0","q":"Anurid Scavenger : déclenchement : Toi paie-t-il PutCardToLibFromGrave<1/-1/Card> ?","a":[["paid","Oui, payé"],["notpaid","Non"]]}
+cimetière avant 1 champ 1 dessous Opt
+question {"key":"u:0.0","q":"Anurid Scavenger : déclenchement : Toi paie-t-il PutCardToLibFromGrave<1/-1/Card> ?","a":[["paid","Oui, payé"],["notpaid","Non"]]}
+cimetière avant 0 champ 0 dessous Island
