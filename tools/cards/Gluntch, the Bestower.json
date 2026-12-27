@@ -1,0 +1,85 @@
+{
+ "name": "Gluntch, the Bestower",
+ "cost": "{1}{G}{W}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Jellyfish"
+ ],
+ "colors": [
+  "W",
+  "G"
+ ],
+ "p": 0,
+ "t": 5,
+ "oracle": "Flying\nAt the beginning of your end step, choose a player. They put two +1/+1 counters on a creature they control. Choose a second player to draw a card. Then choose a third player to create two Treasure tokens.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of your end step, choose a player. They put two +1/+1 counters on a creature they control. Choose a second player to draw a card. Then choose a third player to create two Treasure tokens.",
+   "on": {
+    "event": "step",
+    "step": "end",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "pickPlayer",
+     "label": "qui reçoit deux marqueurs +1/+1",
+     "then": [
+      {
+       "do": "pickObj",
+       "by": "chosenPlayer",
+       "filter": {
+        "types": [
+         "Creature"
+        ]
+       },
+       "n": 1
+      },
+      {
+       "do": "counters",
+       "kind": "+1/+1",
+       "n": 2,
+       "to": "chosen",
+       "by": "chosenPlayer"
+      }
+     ]
+    },
+    {
+     "do": "pickPlayer",
+     "label": "qui pioche une carte",
+     "then": [
+      {
+       "do": "draw",
+       "who": "chosenPlayer",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "do": "pickPlayer",
+     "label": "qui crée deux jetons Trésor",
+     "then": [
+      {
+       "do": "token",
+       "name": "tk:c_a_treasure_sac",
+       "n": 2,
+       "who": "chosenPlayer"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

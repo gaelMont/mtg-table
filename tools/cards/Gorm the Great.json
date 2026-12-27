@@ -1,0 +1,48 @@
+{
+ "name": "Gorm the Great",
+ "cost": "{3}{G}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Giant",
+  "Warrior"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 2,
+ "t": 7,
+ "oracle": "Partner with Virtus the Veiled (When this creature enters, target player may put Virtus into their hand from their library, then shuffle.)\nVigilance\nGorm the Great must be blocked if able, and Gorm must be blocked by two or more creatures if able.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Partner with Virtus the Veiled"
+  },
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "static",
+   "text": "Gorm the Great must be blocked if able.",
+   "rule": {
+    "type": "flag",
+    "flag": "mustBeBlocked"
+   }
+  },
+  {
+   "kind": "static",
+   "text": "Gorm the Great must be blocked by two or more creatures if able.",
+   "rule": {
+    "type": "flag",
+    "flag": "mustBeBlockedTwo"
+   }
+  }
+ ],
+ "cov": "full"
+}
