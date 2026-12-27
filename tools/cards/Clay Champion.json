@@ -1,0 +1,55 @@
+{
+ "name": "Clay Champion",
+ "cost": "{X}{4}",
+ "mv": 4,
+ "types": [
+  "Artifact",
+  "Creature"
+ ],
+ "sub": [
+  "Construct"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Clay Champion enters with three +1/+1 counters on it for each {G}{G} spent to cast it.\nWhen Clay Champion enters, choose up to two other target creatures you control. For each {W}{W} spent to cast Clay Champion, put a +1/+1 counter on each of them.",
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Clay Champion enters with three +1/+1 counters on it for each {G}{G} spent to cast it."
+  },
+  {
+   "kind": "triggered",
+   "text": "When Clay Champion enters, choose up to two other target creatures you control. For each {W}{W} spent to cast Clay Champion, put a +1/+1 counter on each of them.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "+1/+1",
+     "n": {
+      "spentPairs": "W"
+     },
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you",
+    "other": 1
+   },
+   "maxTargets": 2,
+   "minTargets": 0
+  }
+ ],
+ "cov": "full",
+ "etbCounters": {
+  "+1/+1": {
+   "spentPairs": "G",
+   "times": 3
+  }
+ }
+}
