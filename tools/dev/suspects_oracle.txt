@@ -1,19 +1,4 @@
 # éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
-3	Orcus, Prince of Undeath	total mana value
-3	Plargg and Nassari	up to
-3	Puppet Strings	you may
-3	Reckless Crew	you may
-3	Redirect	you may
-3	Rekindling Phoenix	from a graveyard
-3	Retriever Phoenix	you may
-3	Satsuki, the Living Lore	up to
-3	Serum Powder	you may
-3	Shed Weakness	you may
-3	Summon Undead	you may
-3	Svella, Ice Shaper	you may
-3	Tainted Pact	you may, unless
-3	Thran Temporal Gateway	you may
-3	Tocasia, Dig Site Mentor	total mana value
 3	Treasure Chest	you may
 3	Unpredictable Cyclone	you may
 3	Vessel of Nascency	you may

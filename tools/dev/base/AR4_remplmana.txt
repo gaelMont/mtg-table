@@ -1,0 +1,19 @@
+Damping Sphere / Forest -> {G}×1
+Damping Sphere / Ancient Tomb -> {C}×1
+Damping Sphere / Azorius Chancery -> {C}×1
+Damping Sphere+Mana Reflection / Forest -> {C}×1
+  choix : {C}{C} : Damping Sphere puis Mana Reflection | {C} : Mana Reflection puis Damping Sphere ; engagé : false
+Damping Sphere+Mana Reflection / Azorius Chancery -> {C}×2
+  choix : {C}{C} : Damping Sphere puis Mana Reflection | {C} : Mana Reflection puis Damping Sphere ; engagé : false
+Damping Sphere+Mana Reflection / Azorius Chancery -> {C}×1
+  choix : {B}{B} : Contamination puis Mana Reflection | {B} : Mana Reflection puis Contamination ; engagé : false
+Contamination+Mana Reflection / Forest -> {B}×2
+  choix : {B}{B} : Contamination puis Mana Reflection | {B} : Mana Reflection puis Contamination ; engagé : false
+Contamination+Mana Reflection / Forest -> {B}×1
+Contamination+Damping Sphere / Azorius Chancery -> {B}×1
+  choix : {B}{B} : Damping Sphere puis Contamination puis Mana Reflection | {B} : Mana Reflection puis Contamination | {C} : Contamination puis Mana Reflection puis Damping Sphere ; engagé : false
+Contamination+Damping Sphere+Mana Reflection / Azorius Chancery -> {B}×2
+paiement auto Damping Sphere Ancient Tomb : {2} false {3} false
+paiement auto Damping Sphere+Mana Reflection Azorius Chancery : {2} true {3} false
+paiement auto Damping Sphere+Mana Reflection Forest : {2} false {3} false
+paiement auto Contamination+Mana Reflection Forest : {2} true {3} false
