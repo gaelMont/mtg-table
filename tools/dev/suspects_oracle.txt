@@ -1,0 +1,395 @@
+# éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
+16	Channel	you may
+15	Twiddle	you may
+8	Time Vault	you may
+6	Burning Wish	you may
+6	Crawling Sensation	you may
+6	Cunning Wish	you may
+6	False Orders	you may
+6	Summer Bloom	up to
+6	Wild Ricochet	you may
+5	Demolition Field	you may
+5	Goblin Lackey	you may
+5	Lim-Dûl's Vault	you may
+5	Living Wish	you may
+5	Lord of the Forsaken	from a graveyard
+5	Puppeteer	you may
+5	Scourge of Nel Toth	from a graveyard
+5	Soulbright Flamekin	you may
+5	Through the Breach	you may
+5	Urge to Feed	you may
+4	Ao, the Dawn Sky	total mana value
+4	Baba Lysaga, Night Witch	up to
+4	Bruna, Light of Alabaster	from a graveyard, you may
+4	Conspiracy Theorist	from a graveyard
+4	Crawling Barrens	you may
+4	Dazzling Sphinx	you may
+4	Delina, Wild Mage	you may
+4	Descendants' Path	you may
+4	Dreamshackle Geist	up to
+4	Elder Druid	you may
+4	Ertai Resurrected	up to
+4	Everquill Phoenix	from a graveyard
+4	Firemind Vessel	different
+4	Intrepid Adversary	you may
+4	Lutri, the Spellchaser	different
+4	Plumb the Forbidden	you may
+4	Quicksilver Amulet	you may
+4	Read the Runes	unless
+4	Retreat to Coralhelm	you may
+4	Scaretiller	you may
+4	Scholar of New Horizons	you may
+4	Stensia Uprising	you may
+4	Sword of the Paruns	you may
+4	Tainted Adversary	you may
+4	Triassic Egg	you may
+4	Twitch	you may
+4	Whirlwind Denial	unless
+4	Yavimaya Dryad	you may
+3	Ad Nauseam	you may
+3	Ancient Brass Dragon	total mana value
+3	Arni Brokenbrow	you may
+3	Atraxa, Grand Unifier	you may
+3	Battle for Bretagard	different
+3	Carrion Rats	from a graveyard
+3	Crawling Infestation	you may
+3	Dance with Calamity	total mana value, you may
+3	Dargo, the Shipwrecker	you may
+3	Deadly Brew	you may
+3	Deep Wood	only if
+3	Devious Cover-Up	you may
+3	Dragon's Approach	from a graveyard
+3	Dream Eater	you may
+3	Explosive Singularity	you may
+3	Fatestitcher	you may
+3	Feast of Blood	only if
+3	Glittering Wish	you may
+3	Gorex, the Tombshell	you may
+3	Gravestorm	you may
+3	Heroes' Podium	you may
+3	Hidden Strings	you may
+3	Hurkyl, Master Wizard	you may
+3	Incandescent Soulstoke	you may
+3	Increasing Vengeance	from a graveyard
+3	Interplanar Beacon	different
+3	Invoke Calamity	up to
+3	Isolated Watchtower	you may
+3	Kairi, the Swirling Sky	total mana value
+3	Kodama of the East Tree	you may
+3	Kona, Rescue Beastie	you may
+3	March of Burgeoning Life	you may
+3	March of Otherworldly Light	you may
+3	March of Wretched Sorrow	you may
+3	Minion of the Mighty	you may
+3	Mox Diamond	you may
+3	Mythos of Brokkos	up to
+3	Nahiri's Wrath	total mana value
+3	Nessian Wilds Ravager	you may
+3	Norwood Priestess	you may
+3	Octopus Umbra	you may
+3	Okk	unless
+3	Orcish Conscripts	unless
+3	Orcus, Prince of Undeath	total mana value
+3	Plargg and Nassari	up to
+3	Puppet Strings	you may
+3	Reckless Crew	you may
+3	Redirect	you may
+3	Rekindling Phoenix	from a graveyard
+3	Retriever Phoenix	you may
+3	Satsuki, the Living Lore	up to
+3	Serum Powder	you may
+3	Shed Weakness	you may
+3	Summon Undead	you may
+3	Svella, Ice Shaper	you may
+3	Tainted Pact	you may, unless
+3	Thran Temporal Gateway	you may
+3	Tocasia, Dig Site Mentor	total mana value
+3	Treasure Chest	you may
+3	Unpredictable Cyclone	you may
+3	Vessel of Nascency	you may
+3	Warren Instigator	you may
+3	Wrench Mind	unless
+2	Agent of Acquisitions	you may
+2	Ashcoat of the Shadow Swarm	up to
+2	Assassin's Blade	only if
+2	Belbe's Portal	you may
+2	Bonny Pall, Clearcutter	you may
+2	Briarbridge Patrol	you may
+2	Captain of the Mists	you may
+2	Circle of the Land Druid	you may
+2	Coax from the Blind Eternities	you may
+2	Cogwork Librarian	you may
+2	Command of Unsummoning	only if
+2	Component Collector	you may
+2	Confront the Assault	only if
+2	Crooked Scales	unless
+2	Deathpact Angel	from a graveyard
+2	Decree of Savagery	you may
+2	Deep-Cavern Bat	you may
+2	Devouring Greed	you may
+2	Devouring Rage	you may
+2	Didgeridoo	you may
+2	Dimensional Infiltrator	you may
+2	Disciple of the Ring	from a graveyard
+2	Doors of Durin	you may
+2	Dragon Arch	you may
+2	Dramatic Entrance	you may
+2	Dream Harvest	total mana value
+2	Ebony Fly	you may
+2	Eightfold Maze	only if
+2	Emergency Powers	you may
+2	Fall of Gil-galad	up to
+2	Fire Prophecy	you may
+2	Flash of Insight	from a graveyard
+2	Forgotten Lore	you may
+2	From Father to Son	from a graveyard
+2	Gaea's Touch	you may
+2	Gandalf the Grey	you may
+2	Genesis Storm	you may
+2	Goblin Wizard	you may
+2	Graceful Antelope	you may
+2	Grime Gorger	up to
+2	Guild Summit	you may
+2	Harsh Justice	only if
+2	Heavy Fog	only if
+2	Hexhaven Invigorator	you may
+2	Ill-Gotten Gains	up to
+2	Insidious Fungus	you may
+2	Insidious Will	you may
+2	Invert Polarity	you may
+2	Jaddi Lifestrider	you may
+2	Jhoira, Ageless Innovator	you may
+2	Just Fate	only if
+2	Kellan Joins Up	you may
+2	Largepox	from a graveyard
+2	Lasyd Prowler	you may
+2	Lively Dirge	total mana value
+2	Mage's Attendant	unless
+2	Mana-Charged Dragon	you may
+2	March from the Tomb	total mana value
+2	Minas Tirith Garrison	you may
+2	Mind into Matter	you may
+2	Mindwrack Liege	you may
+2	Mistbreath Elder	you may
+2	Moonlight Bargain	unless
+2	Nexus of Becoming	you may
+2	Obscura Interceptor	up to
+2	One with Nature	you may
+2	Oviya, Automech Artisan	you may
+2	Patron of the Moon	up to
+2	Phantom Carriage	you may
+2	Portent of Calamity	you may
+2	Poultrygeist	you may
+2	Preeminent Captain	you may
+2	Raffine's Guidance	from a graveyard
+2	Rage Forger	you may
+2	Rally the Troops	only if
+2	Rip, Spawn Hunter	different
+2	Ruin in Their Wake	you may
+2	Sanar, Innovative First-Year	you may
+2	Sauron, the Necromancer	unless
+2	Sawblade Slinger	up to
+2	Shard of Broken Glass	you may
+2	Shrouded Lore	you may
+2	Sift Through Sands	you may
+2	Sin, Spira's Punishment	from a graveyard
+2	Sledge-Class Seedship	you may
+2	Smell Fear	up to
+2	Smelting Vat	total mana value
+2	Songbirds' Blessing	you may
+2	Steamcore Scholar	unless
+2	Stonybrook Angler	you may
+2	Sword-Point Diplomacy	unless
+2	Terminal Velocity	you may
+2	The Irencrag	you may
+2	Thicket Elemental	you may
+2	Thirst for Discovery	unless
+2	Thirst for Meaning	unless
+2	Tilonalli's Summoner	unless
+2	Timmy, Power Gamer	you may
+2	Toils of Night and Day	you may
+2	Twinning Staff	you may
+2	Tymaret Calls the Dead	from a graveyard
+2	Volcanic Spite	you may
+2	Warrior's Stand	only if
+2	Web of Inertia	from a graveyard
+2	Wicked Guardian	you may
+2	Willow Priestess	you may
+2	Winternight Stories	unless
+2	Wyll's Reversal	you may
+1	"Lifetime" Pass Holder	you may
+1	Aberrant Mind Sorcerer	you may
+1	Admiral Brass, Unsinkable	you may
+1	Altar of the Lost	from a graveyard
+1	Amok Time	up to
+1	Ancestral Communion	you may
+1	Animus of Predation	you may
+1	Anurid Scavenger	from a graveyard
+1	Arm-Mounted Anchor	unless
+1	Arms Race	you may
+1	Arvad of the Weatherlight	you may
+1	Assimilate the Wounded	up to
+1	Bag of Devouring	up to
+1	Biblioplex Tomekeeper	up to
+1	Bloodhall Ooze	you may
+1	Bombur, Gentle Dreamer	unless
+1	Broodcaller Scourge	you may
+1	Call of the Death-Dweller	total mana value
+1	Caller of the Untamed	you may
+1	Cankerous Thirst	you may
+1	Caravan Vigil	you may
+1	Carrion Wurm	from a graveyard
+1	Cathartic Parting	you may
+1	Champion's Victory	only if
+1	Chaos Shrine's Black Crystal	you may
+1	Clarion Ultimatum	you may
+1	Clear the Stage	you may
+1	Cogwork Spy	you may
+1	Corrupting Licid	you may
+1	Cosmic Rebirth	you may
+1	Daggerfang Duo	you may
+1	Danse Macabre	up to
+1	Daxiver, Izzet Electromancer	you may
+1	Dead Reckoning	you may
+1	Deal Broker	you may
+1	Death Wish	you may
+1	Deathcap Marionette	you may
+1	Dee Kay, Finder of the Lost	you may
+1	Defiant Stand	only if
+1	Desert Cenote	up to
+1	Disciple of Perdition	you may
+1	Dominating Licid	you may
+1	Double Negative	up to
+1	Doubling Chant	you may
+1	Dread Tiller	you may
+1	Dune Mover	you may
+1	Earthlore	only if
+1	Eden, Seat of the Sanctum	you may
+1	Endless Horizons	you may
+1	Enraging Licid	you may
+1	Etched Slith	you may
+1	Even the Odds	only if
+1	Everything Pizza	up to
+1	Experimental Overload	you may
+1	Flanking Licid	you may
+1	Flitwing, Lyev Detective	you may
+1	Forbidden Ritual	you may, unless
+1	Gallifrey Stands	you may
+1	Ghostly Touch	you may
+1	Gilraen, Dúnedain Protector	you may
+1	Gliding Licid	you may
+1	Goblin Flectomancer	you may
+1	Golden Wish	you may
+1	Gremlin Mine	up to
+1	Grip of Amnesia	from a graveyard
+1	Guidelight Pathmaker	you may
+1	Guild Globe	different
+1	Gurzigost	from a graveyard
+1	H.E.R.B.I.E. Scout Unit	you may
+1	Hadran, Naya Sunseeder	you may
+1	Heated Argument	from a graveyard
+1	Hei Bai, Forest Guardian	you may
+1	Heirloom Epic	you may
+1	High Marshal Arguel	you may
+1	Hyperion Blacksmith	you may
+1	Illusionary Informant	you may
+1	In the Pale Moonlight	you may
+1	Intimidation Campaign	you may
+1	Janjeet Sentry	you may
+1	Jolt	you may
+1	Journey to the Lost City	you may
+1	Kindle the Carnage	you may
+1	Krovikan Plague	only if
+1	Ledev Champion	you may
+1	Leeching Licid	you may
+1	Leovold's Operative	you may
+1	Lessons from Life	you may
+1	Lore Seeker	you may
+1	Lt. Arex, Ever-Adapting	you may, up to
+1	Magar of the Magic Strings	you may
+1	Manhole Missile	you may
+1	Medicine Runner	you may
+1	Metathran Aerostat	you may
+1	Michelangelo's Technique	total mana value
+1	Mighty Emergence	you may
+1	Mind Over Matter	you may
+1	Mineshaft Spider	you may
+1	Myr Kinsmith	you may
+1	Mystic Meditation	unless
+1	Niblis of the Breath	you may
+1	North Wind Avatar	you may
+1	Nurturing Licid	you may
+1	Origin of the Avengers	you may
+1	Orphans of the Wheat	you may
+1	Ozox, the Clattering King	from a graveyard
+1	Pair o' Dice Lost	total mana value
+1	Paladin Elizabeth Taggerdy	you may
+1	Patch Up	total mana value
+1	Port Inspector	you may
+1	Practical Research	unless
+1	Primal Surge	you may
+1	Psychic Puppetry	you may
+1	Put Away	you may
+1	Quenchable Fire	unless
+1	Quickening Licid	you may
+1	Rainveil Rejuvenator	you may
+1	Rampaging Yao Guai	total mana value
+1	Remove	only if
+1	Repel Intruders	up to
+1	Return of the Mole Man	you may
+1	Revealing Wind	you may
+1	Rimewind Taskmage	you may
+1	Rise of the Witch-king	you may
+1	Rotting Giant	from a graveyard
+1	S.S. Botany Bay	you may
+1	SOLDIER Military Program	you may
+1	Salt Vampire	you may
+1	Scorching Winds	only if
+1	Scout for Survivors	total mana value
+1	Sephiroth, Fallen Hero	you may
+1	Shadow Puppeteers	you may
+1	Shadowfax, Lord of Horses	you may
+1	Shoe Tree	up to
+1	Sideswipe	you may
+1	Siege Striker	you may
+1	Song of Inspiration	total mana value
+1	Song of Stupefaction	you may
+1	Sphinx's Approach	from a graveyard
+1	Spiritual Focus	you may
+1	Steel Exemplar	unless
+1	Stinging Licid	you may
+1	Suppression Field	unless
+1	Talus Paladin	you may
+1	Taste of Paradise	you may
+1	Teardrop Kami	you may
+1	Thassa's Ire	you may
+1	The Super Hero Civil War	total mana value
+1	The Triumph of Anax	up to
+1	The War in Heaven	total mana value
+1	The Wrath of Khan	you may
+1	Thirst for Identity	unless
+1	Transcendent Archaic	you may
+1	Transmogrifying Licid	you may
+1	Treacherous Urge	you may
+1	Treacherous Vampire	from a graveyard
+1	Treetop Defense	only if
+1	Trickster Mage	you may
+1	U.S.S. Farragut, Bold Explorer	you may
+1	Uncle's Musings	up to
+1	Urza's Tome	from a graveyard
+1	Valko Indorian, Researcher	you may
+1	Vedalken Anatomist	you may
+1	Veteran's Voice	only if
+1	Volatile Chimera	you may
+1	Whispergear Sneak	you may
+0	A-Akki Ronin	you may
+0	A-Baba Lysaga, Night Witch	up to
+0	A-Circle of the Land Druid	you may
+0	A-Dreamshackle Geist	up to
+0	A-Hullbreaker Horror	up to
+0	A-Kona, Rescue Beastie	you may
+0	A-Phantom Carriage	you may
+0	Elite Interceptor	you may
+0	Research	up to
+0	Twice Upon a Time	only if
+0	Yavimaya Bloomsage	you may
