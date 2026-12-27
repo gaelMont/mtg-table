@@ -1,0 +1,11 @@
+Anchor cimetière Siren Stormtamer main 3
+Anchor équipement, main 1 null
+Anchor équipement, main 3 {2}
+Vigil morbide yes champ Grizzly Bears,Island main 
+Vigil morbide no champ Grizzly Bears main Island
+Bombur histoire false reste engagé true
+Bombur histoire true reste engagé false
+Cankerous -, Hill Giant 6/6
+Death-Dweller ours+géant refusé
+Assimilate deux cartes du même joueur refusé
+Tomekeeper true,false

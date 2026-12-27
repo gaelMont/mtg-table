@@ -1,0 +1,5 @@
+Flame Spill [PV p2, pioches, ours présent] [38,0,true]
+Lightning Bolt [PV p2, pioches, ours présent] [40,1,true]
+Ram Through Colossal Dreadmaw [36,0,true]
+Ram Through Craw Wurm [40,0,true]
+Wild Hunt, excédents émis : [3,1] [6,0,3]

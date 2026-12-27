@@ -1,0 +1,6 @@
+pendant : processus true capacité sur la pile 1
+lancé pile Llanowar Elves (dernier marqueur temps) : déclenchement,Llanowar Elves | processus true | exil 
+fin du processus, pile Llanowar Elves
+champ Llanowar Elves (célérité)
+pendant : processus true capacité sur la pile 1
+refusé pile  | processus false | exil Llanowar Elves

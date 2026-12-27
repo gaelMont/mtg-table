@@ -12,7 +12,7 @@ module.exports=async(W,h)=>{
   const ex=()=>h.js(`Z('p1','exile').map(e=>e.card.name+':'+e.time+(e.freeCast?' lançable':'')).join(', ')`);
   h.log('main',h.js(`Z('p1','hand').map(e=>e.card.name).join(',')`));h.log('exil',ex());
   h.log('en attente',h.js(`S.pending.map(t=>t.srcName).join(',')`));
-  h.js(`const t=S.pending.shift();runActions(t.ab.do,{controller:'p1',params:{},remembered:[]},compute(S).X,[],{},'t');0`);
+  h.js(`const t=S.pending.shift();runActions(t.ab.do,{controller:'p1',params:{},remembered:[]},compute(S).X,[],{},'t');render();0`);
   h.log('exil',ex());
   const id=h.js(`Z('p1','exile').find(e=>e.card.name==='Llanowar Elves').id`);
   h.js(`openCheck(Z('p1','exile').find(e=>e.id==='${id}').card,'p1','cast',null,null,'${id}');doStack();resolveTop();render();0`);
