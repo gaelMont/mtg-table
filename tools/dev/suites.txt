@@ -1,6 +1,3 @@
-Invasion Plans / Odric, Master Tactician (contrôle des blocages) : départager par horodatage si plusieurs effets ; tester taxe de blocage et maximum de bloqueurs avec « doit bloquer » (509.1c).
-Myr Superion + convocation (Chief Engineer) : le moteur interdit la convocation ; la restriction ne porte que sur le mana dépensé et convoquer n'en produit pas (702.51a) ; chercher une confirmation (WebSearch) puis autoriser si confirmé.
-Immerwolf : le bouton manuel « Transformer » doit respecter « ne peut pas se transformer » ; Imperiosaur : mana ajouté à la main en réserve, origine à demander.
-Klauth : une question par mana est pénible avec beaucoup d'attaquants ; remplacer par une seule question de répartition (W/U/B/R/G avec compteurs, total = X).
-Corpse Churn : le « you may » du retour manque (retour automatique s'il n'y a qu'une créature) ; relire les 121 cartes passées en option late pour les « may » manquants (script).
-Monarque : le vol de couronne par blessures de combat est une capacité déclenchée (pile, réponses possibles), pas un transfert immédiat ; corriger et tester avec Jared Carthalion.
+Effets « sauf la première pioche de chaque tour » (Hullbreacher, Orcish Bowmasters, Notion Thief…) : la première pioche remplacée compte quand même comme première (121.2/614.11) ; vérifier la règle exacte par WebSearch et aligner ; ordre Hullbreacher vs autres remplacements (616.1).
+Ruthless Technomancer (valeur de mana totale ≤ 6) et Winter (quatre types de cartes) : contraintes de choix non contrôlées alors que full ; corriger, tester.
+Initiative : le vol par blessures de combat doit passer par la pile (capacité déclenchée, 725.2) comme le monarque.
