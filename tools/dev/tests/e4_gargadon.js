@@ -14,7 +14,7 @@ module.exports=async(W,h)=>{
   await h.add('Forest','battlefield','p1');
   const land2=h.js(`S.perms.find(p=>p.card.name==='Forest').uid`);
   h.js(`const l=locate('${id}');openCheck(l.e.card,'p1','zact',null,0,'${id}');pick.xs={0:['${land2}']};render();doStack();resolveTop();0`);
-  h.log('C dernier marqueur : temps',h.js(`locate('${id}').e.time`),'| lancable gratuitement',h.js(`!!locate('${id}').e.suspendReady`));
+  h.log('C dernier marqueur : temps',h.js(`locate('${id}').e.time`),'| déclenchement de lancement',h.js(`String(S.pending.concat(S.stack).some(t=>(t.ab?.do||[]).some(a=>a.do==='lastTimeCast'&&a.susp)))`));h.js(`S.pending=[];S.stack=[];0`);
   h.js(`const e=locate('${id}').e;e.suspended=false;delete e.suspendReady;e.time=2;0`);
   await h.add('Forest','battlefield','p1');
   h.log('D carte exilée non suspendue :',open());
