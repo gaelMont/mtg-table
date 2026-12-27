@@ -1,3 +1,3 @@
-Rishadan (« sacrifie sauf s'il paie », Rishadan Footpad…) : choix APNAP puis effet simultané, comme les sacrifices (AK4).
-Temple of the Dragon Queen (partielle) : utiliser etbReveal.orControl (AK2).
-Relire tools/dev/suspects_oracle.txt (394 suspects, heuristique) par paquets de 15, par popularité.
+Proliférer sur un joueur : inclure tous les types de marqueurs du joueur (radiation, ticket, expérience, énergie, poison…), 701.34a.
+Recherche « may search … then shuffle » refusée : pas de mélange (Demolition Field et toutes les recherches facultatives) ; vérifier ruling et corriger l'action générique.
+Relire tools/dev/suspects_oracle.txt (suite, à partir de Scourge of Nel Toth) par paquets de 15.
