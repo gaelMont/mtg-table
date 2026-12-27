@@ -1,0 +1,11 @@
+Mastodon sans grosse créature 3/2 
+Mastodon, grosse créature adverse 3/2 
+Mastodon, ma grosse créature 4/3 
+Patron : déclencheurs chez moi 0 , posés par l'adversaire 0 , sur deux adverses 2
+Garruk -2, adversaire avec 0 : 2 loyauté, 1 bête(s)
+Garruk -2, adversaire avec 1 : 2 loyauté, 1 bête(s)
+Garruk -2, adversaire avec 2 : 3 loyauté, 1 bête(s)
+Garruk -2, adversaire avec 3 : 3 loyauté, 1 bête(s)
+Servant : en jeu false , réserve {C}×2 ((mana de Generator Servant, avec un déclencheur à la dépense)) (de créature)
+Signal Pest, célérité true,true , réserve vide
+Emblème : Dreadmaw en jeu true

@@ -1,0 +1,5 @@
+face cachée 2 ; 2/2 ctl p1 prop p2 | 2/2 ctl p1 prop p2
+cartes Grizzly Bears, Serra Angel
+cimetière p2 Forest ; p1 Ghastly Conscription, Grizzly Bears ; exil 0
+retournables {1}{G} {3}{W}{W}
+après mort : cimetière p2 Forest, Grizzly Bears, Serra Angel

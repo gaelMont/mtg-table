@@ -1,0 +1,4 @@
+ choix Grizzly Bears,Hill Giant,Savannah Lions,Craw Wurm
+marqueurs puis destruction p1:Grizzly Bears 4/4 lien de vie, p2:Hill Giant 3/3, p2:Craw Wurm 6/4 | main 
+ choix Llanowar Elves,Runeclaw Bear,Air Elemental
+retour et sacrifice p1:Grizzly Bears 2/2, p2:Hill Giant 3/3, p2:Savannah Lions 2/1 | main Llanowar Elves,Runeclaw Bear

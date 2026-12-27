@@ -1,0 +1,4 @@
+4/2 First strike
+pile 1
+loop {"s":"cast","m":3,"z":"hand"}
+lançables Lightning Bolt,Divination gratuit true

@@ -1,0 +1,6 @@
++1 sur p2 (2 créatures) : loyauté 7 ; Planeswalker ; -
+0 : loyauté 7 ; Planeswalker Creature ; 7/7
+marqueurs ajoutés ensuite : loyauté 10 ; Planeswalker Creature ; 7/7
+5 blessures (prévenues) : loyauté 10 ; marquées 0
+sans prévention, 3 blessures : loyauté 7 ; marquées 3
+-15 : loyauté 1 ; Planeswalker ; - ; restent Gideon, Champion of Justice

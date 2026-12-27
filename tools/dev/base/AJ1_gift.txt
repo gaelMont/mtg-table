@@ -1,0 +1,6 @@
+normal après la mort BF p2:Grizzly Bears | cim. Gift of Immortality/ | différées 1
+normal après la fin BF p2:Grizzly Bears,p1:Gift of Immortality | cim. / | différées 0
+jeton après la mort BF  | cim. Gift of Immortality/ | différées 0
+jeton après la fin BF  | cim. Gift of Immortality/ | différées 0
+nouvel objet après la mort BF p2:Grizzly Bears | cim. Gift of Immortality/ | différées 1
+nouvel objet après la fin BF p2:Grizzly Bears | cim. Gift of Immortality/ | différées 0
