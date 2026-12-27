@@ -1,0 +1,8 @@
+sans Wyll : 3
+un Wyll, 1 dé : 19
+un Wyll, 2 dés : 19,11
+adversaire : 3
+zéro dé : 0
+résultat : 19 déclenchées : 1
+d20 direct, déclenchées : 1
+deux Wyll : 19,11

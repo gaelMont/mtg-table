@@ -1,0 +1,5 @@
+Bala Ged Recovery  [[["Bala Ged Sanctuary",true]],1] 
+Sea Gate Restoration  [[["Sea Gate, Reborn",false]],1] Sea Gate, Reborn arrive : payer 3 points de vie ? Sinon il arrive engagé
+Tranquil Cove  [[["Tranquil Cove",true]],1] 
+Forest Blind Obedience [[["Forest",false]],1] 
+Forest Kismet [[["Forest",true]],1] 

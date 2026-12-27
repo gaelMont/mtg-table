@@ -1,0 +1,9 @@
+Thriving Isle R [["UR"]]
+Cenote offert ["W","G"]
+Cenote [["C"],["WG"]]
+Chant Grizzly Bears,Grizzly Bears,Grizzly Bears,Grizzly Bears,Hill Giant,Hill Giant | bib Grizzly Bears,Serra Angel
+Eden true champ  | main Sol Ring | cimetière Eden, Seat of the Sanctum,Opt,Opt
+Eden false champ Eden, Seat of the Sanctum | main  | cimetière Opt,Opt,Sol Ring
+Double Negative pile 0 | cimetière p2 Opt,Opt
+Slith true marqueurs {"+1/+1":1} poison 1
+Slith false marqueurs {"+1/+1":1} poison 2

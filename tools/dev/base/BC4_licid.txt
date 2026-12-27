@@ -1,0 +1,4 @@
+avant [1,1]
+aura [0,0]
+réactivation refusée true
+après {B} [1,1]

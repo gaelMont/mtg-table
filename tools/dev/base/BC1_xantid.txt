@@ -1,0 +1,4 @@
+avant résolution : p2 permis
+après : p2 interdit ; p1 permis
+Xantid parti : p2 interdit
+tour suivant : p2 permis

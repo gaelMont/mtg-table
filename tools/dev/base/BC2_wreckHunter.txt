@@ -1,0 +1,4 @@
+cimetière p2 5
+pile 1 question aucune ["keyword","triggered"]
+unités [["P:p2"]]
+résolution réelle : 2 / question aucune

@@ -1,0 +1,5 @@
+champ  | main p1 Pacifism | main p2 Grizzly Bears | cim p1 Unholy Strength,Word of Undoing | cim p2 Pacifism
+dégagés Forest,Forest,Forest,Forest,Wood Elemental | choix ["Forest","Forest","Forest","Forest"]
+elemental 4/4 champ Forest,Wood Elemental
+pick check "" pile 0
+phenix 4/4

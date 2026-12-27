@@ -1,0 +1,3 @@
+étape end ; revenue comme nouvel objet true
+étape suivante end ; redéclenchée et revenue true
+puis cleanup ; étapes de fin ce tour 2

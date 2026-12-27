@@ -1,0 +1,4 @@
+coût : cimetière Grizzly Bears | dessus Serra Angel jetons 1
+dragage : cimetière 5 main Stinkweed Imp jetons 1
+question [["paid","Oui, payé"],["notpaid","Non"]]
+à moins de : cimetière 2 jetons 1 Deep Spawn true

@@ -1,0 +1,9 @@
+Wormfang Drake est sacrifié : aucun autre permanent exilé.
+champ  / exil  / cim Wormfang Drake
+Grizzly Bears est exilé.
+champ Wormfang Drake / exil Grizzly Bears / cim Wormfang Drake
+Grizzly Bears, exilé avec la source, revient sur le champ de bataille sous le contrôle de son propriétaire (607.2a, 610.3c).
+champ Grizzly Bears / exil  / cim Wormfang Drake,Wormfang Drake
+Aucune carte exilée à renvoyer.
+Grizzly Bears est exilé.
+champ  / exil Grizzly Bears / cim Wormfang Drake
