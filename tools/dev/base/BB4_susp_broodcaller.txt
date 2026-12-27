@@ -1,0 +1,7 @@
+lancée : déclenchement 1 bouton différé false
+ processus de lancement Suspension gratuit true
+ sur le champ de bataille Errant Ephemeron célérité true
+refusée : déclenchement 1 bouton différé false
+ processus de lancement Suspension gratuit true
+ reste en exil 1 marqueurs 0
+Broodcaller (5 Dragon + 2 ours) : valeur 5
