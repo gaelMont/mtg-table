@@ -1,0 +1,9 @@
+choix p2 1
+non monarque paie PV 40,40 mains 0,1
+choix p2 2
+refus partiel true
+monarque paie PV 40,40 mains 0,0
+choix p2 1
+non monarque refuse PV 40,37 mains 0,2
+choix p2 2
+monarque refuse PV 40,34 mains 0,2

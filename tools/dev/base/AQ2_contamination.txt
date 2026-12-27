@@ -1,0 +1,7 @@
+Plains -> {B}×1
+Shivan Reef -> {B}×1
+Azorius Chancery -> {B}×1
+Sol Ring -> {C}×2
+avec Mana Reflection -> {B}×2
+paiement auto {B}{B} : true ; {W} : false ; {3} : false
+Fellwar Stone -> {B}×1

@@ -1,0 +1,16 @@
+Gideon's Phalanx 0 | 4 jetons, indestructibles 0  
+Dark Petition 0 | mana noir {} z 
+Calculated Dismissal 0 | pile 0, bibliothèque 4 u,y Opt
+Send to Sleep 0 | engagée true, reste engagée false  
+Ravaging Blaze 0 | blessures 3, vie p2 20  
+Animist's Awakening 0 | terrains 2, engagés 2  
+Kytheon's Tactics 0 | 4/3 vigilance false  
+Unholy Hunger 0 | détruite true, vie p1 20  Grizzly Bears
+Gideon's Phalanx 2 | 4 jetons, indestructibles 4  
+Dark Petition 2 | mana noir {"B|":3} z 
+Calculated Dismissal 2 | pile 0, bibliothèque 4 u,y,y Opt
+Send to Sleep 2 | engagée true, reste engagée true  
+Ravaging Blaze 2 | blessures 3, vie p2 17  
+Animist's Awakening 2 | terrains 2, engagés 2  
+Kytheon's Tactics 2 | 4/3 vigilance true  
+Unholy Hunger 2 | détruite true, vie p1 22  Grizzly Bears

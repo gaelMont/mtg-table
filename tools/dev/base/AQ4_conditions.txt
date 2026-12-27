@@ -1,0 +1,16 @@
+Blizzard non -> oui
+Even the Odds non -> oui
+Grim Wanderer non -> oui
+Lure of Prey non -> oui
+Illusory Angel non -> oui
+Talara's Battalion non -> oui
+Twice Upon a Time non -> oui
+Tidal Influence oui -> non
+Confront non -> oui | Command of Unsummoning oui
+Command sans attaque non
+Flash Foliage tour à toi oui | adverse oui | dégagement non
+Savage Beating tour à toi oui | adverse non | dégagement non
+Seedtime tour à toi oui | adverse non | dégagement non
+Necrologia tour à toi oui | adverse non | dégagement non
+Reset tour à toi non | adverse oui | dégagement non
+Festival tour à toi non | adverse oui | dégagement non

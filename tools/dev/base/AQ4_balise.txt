@@ -1,0 +1,3 @@
+WW engagée false réserve {"C|":1}
+WU engagée true réserve {"W|planeswalker":1,"U|planeswalker":1}
+paie un planeswalker true | un éphémère false

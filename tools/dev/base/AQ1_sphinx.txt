@@ -1,0 +1,5 @@
+nom vide refusé true
+choix p1
+choix p2
+p1 main Forest bibliothèque Island
+p2 main  bibliothèque Island,Forest

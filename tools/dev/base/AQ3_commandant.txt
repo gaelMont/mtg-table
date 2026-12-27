@@ -1,0 +1,9 @@
+sans lancer 2/2
+3 lancers 5/5
+Insight X=1 : p2 pioche 3
+Sol Ring est détruit (701.8a).
+par soi 0
+Hill Giant est détruit (701.8a).
+créature 0
+Mind Stone est détruit (701.8a).
+artefact par adversaire 1

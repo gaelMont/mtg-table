@@ -1,0 +1,7 @@
+défausse | questions u,d | main Shock
+sacrifice | questions u,s | reste Grizzly Bears,Essai
+regard | questions u,y | biblio Forest,Swamp,Island
+surveillance | questions u,y | biblio Forest cimetière Swamp,Island
+paramètre puis choix | questions u,cp,c | -
+permanent | questions u,cp2 | main Llanowar Elves
+fouille | questions u,g | main Island
