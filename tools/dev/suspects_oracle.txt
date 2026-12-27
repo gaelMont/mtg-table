@@ -1,19 +1,4 @@
 # éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
-16	Channel	you may
-15	Twiddle	you may
-8	Time Vault	you may
-6	Burning Wish	you may
-6	Crawling Sensation	you may
-6	Cunning Wish	you may
-6	False Orders	you may
-6	Summer Bloom	up to
-6	Wild Ricochet	you may
-5	Demolition Field	you may
-5	Goblin Lackey	you may
-5	Lim-Dûl's Vault	you may
-5	Living Wish	you may
-5	Lord of the Forsaken	from a graveyard
-5	Puppeteer	you may
 5	Scourge of Nel Toth	from a graveyard
 5	Soulbright Flamekin	you may
 5	Through the Breach	you may
