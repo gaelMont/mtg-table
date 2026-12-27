@@ -1,0 +1,81 @@
+{
+ "name": "Uldaros Theorix",
+ "cost": "{3}{U}{B}{B}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elder",
+  "Sphinx"
+ ],
+ "colors": [
+  "U",
+  "B"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "Flying\nWhen Uldaros Theorix enters, if you cast him, exile up to one target nonland card of each card type from your graveyard. Copy those cards. You may cast any number of spells with total mana value 6 or less from among the copies without paying their mana costs. (Permanent spells cast this way become tokens.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Uldaros Theorix enters, if you cast him, exile up to one target nonland card of each card type from your graveyard. Copy those cards. You may cast any number of spells with total mana value 6 or less from among the copies without paying their mana costs. (Permanent spells cast this way become tokens.)",
+   "on": {
+    "event": "etb",
+    "who": {
+     "castBy": "you",
+     "isSelf": 1
+    }
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "exile"
+    },
+    {
+     "do": "loop",
+     "kind": "freeHand",
+     "filter": {},
+     "n": 99,
+     "mvTotal": 6,
+     "zone": "exile",
+     "copy": 1,
+     "fromMoved": 1
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "own": "you",
+    "filter": {
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "tc": {
+     "slots": [
+      "Artifact",
+      "Battle",
+      "Creature",
+      "Enchantment",
+      "Instant",
+      "Kindred",
+      "Planeswalker",
+      "Sorcery"
+     ]
+    }
+   },
+   "maxTargets": 8,
+   "minTargets": 0
+  }
+ ],
+ "cov": "full"
+}

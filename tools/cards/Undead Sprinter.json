@@ -1,0 +1,61 @@
+{
+ "name": "Undead Sprinter",
+ "cost": "{B}{R}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Zombie"
+ ],
+ "colors": [
+  "B",
+  "R"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Trample, haste\nYou may cast Undead Sprinter from your graveyard if a non-Zombie creature died this turn. If you do, Undead Sprinter enters with a +1/+1 counter on it.",
+ "selfPlay": [
+  {
+   "type": "mayPlay",
+   "zone": "graveyard",
+   "self": 1,
+   "filter": {},
+   "condition": {
+    "cmp": [
+     {
+      "diedTurn": {
+       "types": [
+        "Creature"
+       ],
+       "notSubtypes": [
+        "Zombie"
+       ]
+      }
+     },
+     "GE",
+     1
+    ]
+   },
+   "etbCounters": {
+    "n": 1,
+    "ctype": "p1p1"
+   }
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Trample"
+  },
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "other",
+   "text": "You may cast Undead Sprinter from your graveyard if a non-Zombie creature died this turn. If you do, Undead Sprinter enters with a +1/+1 counter on it."
+  }
+ ],
+ "cov": "full"
+}
