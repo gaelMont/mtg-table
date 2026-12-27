@@ -1,0 +1,6 @@
+Shimian : p1>p2 exil p2 1
+Sunforger : p1>p1 à lancer 1
+Toi ne peut pas chercher dans sa bibliothèque (Stranglehold, 701.23). / Toi méla
+Sunforger sous Stranglehold : aucun false
+Shimian sous Stranglehold : aucun exil p2 1 biblio 1
+Jace -8 : p1>p1,p1>p2

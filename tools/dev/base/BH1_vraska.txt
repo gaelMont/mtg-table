@@ -1,0 +1,3 @@
+ours : true {"Deathtouch":1} ; Isamaru : true {"Deathtouch":1} ; adverse : false {}
+non légendaire, pile : 0
+légendaire, main : 1

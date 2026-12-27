@@ -1,0 +1,4 @@
+choix de Toi terrains déjà là 0
+choix de Adversaire terrains déjà là 0
+terrains présents à chaque arrivée : 2,2
+champ Forest p1 (T),Island p2 (T) biblios 0

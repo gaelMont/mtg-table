@@ -1,0 +1,7 @@
+enchanté attaque:non blocage:non activation:non
+permanent adverse refusé : true
+choix proposés : Llanowar Elves,Ornithopter
+Ornithopter au cimetière : Ornithopter
+après sacrifice attaque:oui blocage:oui activation:oui
+tour suivant attaque:non blocage:non activation:non
+créature sacrifiée, aura au cimetière : Volrath's Curse

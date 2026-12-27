@@ -1,0 +1,4 @@
+3 permanents, 3 créatures adverses : restent 2 ; bénédiction : false ; pile : 0 ; taille du choix : 1
+10 permanents, 3 créatures adverses : restent 1 ; bénédiction : true ; pile : 0 ; taille du choix : 2
+10 permanents, 1 créatures adverses : restent 0 ; bénédiction : true ; pile : 0 ; taille du choix : aucun
+10 permanents, 0 créatures adverses : restent 0 ; bénédiction : true ; pile : 0 ; taille du choix : aucun

@@ -1,0 +1,3 @@
+cimetières p2 : 0 ; exil p2 : 3
+jetons : Rat 3/3 p1 | Rat 3/3 p1
+Wrath : exil p2 2 ; comptées 2 ; restent 0

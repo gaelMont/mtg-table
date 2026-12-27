@@ -1,0 +1,14 @@
+drake Grizzly Bears paid 0 -> Grizzly Bears:p1, Volatile Stormdrake:p2 | énergie 2
+drake Grizzly Bears notpaid 0 -> Volatile Stormdrake:p2 | énergie 4
+drake Colossal Dreadmaw paid 0 -> Volatile Stormdrake:p2 | énergie 4
+drake Colossal Dreadmaw paid 2 -> Colossal Dreadmaw:p1, Volatile Stormdrake:p2 | énergie 0
+sans cible -> Volatile Stormdrake:p1 | énergie 0
+ciblage adverse: capacité false ; sort true ; ta capacité true
+vizir cimetière Anointer Priest main 0
+embaumement -> main Island ; jeton Anointer Priest
+report attaque -> exil Grizzly Bears ; différées 1
+  fin -> p2 exil 0
+report bloque -> exil Grizzly Bears ; différées 1
+  fin -> p2 exil 0
+report rien -> exil - ; différées 0
+  fin -> p2 exil 0
