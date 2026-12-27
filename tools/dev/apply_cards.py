@@ -42,4 +42,7 @@ for f in sorted(glob.glob(DB+'/cards_?.json')):
     for n,c in d.items():
         if n in INV: ch=mark(c) or ch
     if ch: json.dump(d,open(f,'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+# noms des autres faces (201.4b à 201.4f) : nom de la face -> nom de la carte, pour valider un nom choisi sans charger la base
+faces={c['back']['name']:n for f in sorted(glob.glob(DB+'/cards_?.json')) for n,c in json.load(open(f,encoding='utf-8')).items() if (c.get('back') or {}).get('name')}
+json.dump(faces,open(DB+'/faces.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'),sort_keys=True)
 print(len(over),'carte(s) appliquée(s)')
