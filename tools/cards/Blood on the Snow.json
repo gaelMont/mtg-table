@@ -1,0 +1,120 @@
+{
+ "name": "Blood on the Snow",
+ "cost": "{4}{B}{B}",
+ "mv": 6,
+ "super": [
+  "Snow"
+ ],
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Choose one —\n• Destroy all creatures.\n• Destroy all planeswalkers.\nThen return a creature or planeswalker card with mana value X or less from your graveyard to the battlefield, where X is the amount of {S} spent to cast this spell. ({S} is mana from a snow source.)",
+ "spell": {
+  "modes": [
+   {
+    "label": "Destroy all creatures.",
+    "duration": "eot",
+    "parts": [],
+    "actions": [
+     {
+      "do": "destroy",
+      "to": "affected"
+     },
+     {
+      "do": "chooseFromZone",
+      "from": [
+       "graveyard"
+      ],
+      "who": "you",
+      "filter": {
+       "any": [
+        {
+         "types": [
+          "Creature"
+         ]
+        },
+        {
+         "types": [
+          "Planeswalker"
+         ]
+        }
+       ],
+       "owner": "you",
+       "mvMax": {
+        "castSnow": 1
+       }
+      },
+      "n": 1,
+      "dest": "battlefield",
+      "shuffle": false,
+      "late": 1
+     }
+    ],
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ]
+    }
+   },
+   {
+    "label": "Destroy all planeswalkers.",
+    "duration": "eot",
+    "parts": [],
+    "actions": [
+     {
+      "do": "destroy",
+      "to": "affected"
+     },
+     {
+      "do": "chooseFromZone",
+      "from": [
+       "graveyard"
+      ],
+      "who": "you",
+      "filter": {
+       "any": [
+        {
+         "types": [
+          "Creature"
+         ]
+        },
+        {
+         "types": [
+          "Planeswalker"
+         ]
+        }
+       ],
+       "owner": "you",
+       "mvMax": {
+        "castSnow": 1
+       }
+      },
+      "n": 1,
+      "dest": "battlefield",
+      "shuffle": false,
+      "late": 1
+     }
+    ],
+    "affects": {
+     "all": 1,
+     "types": [
+      "Planeswalker"
+     ]
+    }
+   }
+  ],
+  "choose": 1,
+  "parts": []
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Choose one —\n• Destroy all creatures.\n• Destroy all planeswalkers.\nThen return a creature or planeswalker card with mana value X or less from your graveyard to the battlefield, where X is the amount of {S} spent to cast this spell. ({S} is mana from a snow source.)"
+  }
+ ],
+ "cov": "full"
+}

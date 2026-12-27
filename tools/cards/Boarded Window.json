@@ -1,0 +1,60 @@
+{
+ "name": "Boarded Window",
+ "cost": "{3}",
+ "mv": 3,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "Creatures attacking you get -1/-0.\nAt the beginning of each end step, if you were dealt 4 or more damage this turn, exile Boarded Window.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "Creatures attacking you get -1/-0.",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "attackingYouOnly": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": -1,
+      "t": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of each end step, if you were dealt 4 or more damage this turn, exile Boarded Window.",
+   "on": {
+    "event": "step",
+    "step": "end",
+    "whose": "each"
+   },
+   "if": {
+    "cmp": [
+     {
+      "dmgToYouTurn": 1
+     },
+     "GE",
+     4
+    ]
+   },
+   "do": [
+    {
+     "do": "moveSelf",
+     "from": [
+      "battlefield"
+     ],
+     "dest": "exile"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
