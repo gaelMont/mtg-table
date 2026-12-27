@@ -1,0 +1,10 @@
+retrait accepté : marqueurs 1, menace true | main Forest,Hill Giant | exil 
+  pile 1
+  question : Biting-Palm Ninja : déclenchement : retirer un marqueur Menace ? | Oui, Non
+  réflexive sur la pile 1
+  après : marqueurs 0, menace false | main Forest | exil Hill Giant
+retrait refusé : marqueurs 1, menace true | main Forest,Hill Giant | exil 
+  pile 1
+  question : Biting-Palm Ninja : déclenchement : retirer un marqueur Menace ? | Oui, Non
+  réflexive sur la pile 0
+  après : marqueurs 1, menace true | main Forest,Hill Giant | exil 

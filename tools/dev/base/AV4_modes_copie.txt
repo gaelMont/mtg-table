@@ -1,0 +1,4 @@
+nom : Gandalf the Grey
+copie suivie : [1] | original intact : []
+question : Grizzly Bears irait dans la main (propriétaire : Toi) : le mettre dans la zone de commandement à la place (903.9b) ?
+main 0 | commandement Grizzly Bears

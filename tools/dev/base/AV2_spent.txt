@@ -1,0 +1,8 @@
+2,2,1,2,2
+Blessing of Frost,Bleed Dry,Bladecoil Serpent
+question Blessing of Frost : répartir 3 marqueur(s) +1/+1 : combien sur Hill Giant (n°1/2) ? Reste 3
+marqueurs 2,1 main 1
+champ 1 exil  cimetière 0
+UBR pioche 1 main adverse 2 6/4 true,true pile 0 
+UUU pioche 1 main adverse 3 5/4 false,false pile 0 
+paiement BBRRUU

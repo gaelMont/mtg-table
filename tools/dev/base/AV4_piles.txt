@@ -1,0 +1,3 @@
+2 joueurs : tp1 tp2 | main 2 | cimetière 4 | Thopter 3/3
+ adversaires proposés Adversaire/Joueur 3
+3 joueurs : tp1 tpo tp2 | main 2 | cimetière 4 | Thopter 3/3

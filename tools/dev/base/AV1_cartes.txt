@@ -1,0 +1,12 @@
+question 1 vie 40/40/40
+2e question 1
+vie 34/40/40 blessures 3 0
+Pariah : question 1
+vie 33/40/40 blessures ours 0 question 0
+tour suivant : question 0 blessures 4
+après résolution 1100
+1er dégagement p2 (ours, géant, marais, guivre p3) 1101 arrivé après 1
+2e dégagement p2 0000
+combat : question 1
+2e 1
+vie 31/40/40 blessures 0 0 question 0

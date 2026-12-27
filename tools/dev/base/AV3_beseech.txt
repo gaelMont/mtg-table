@@ -1,0 +1,10 @@
+Grizzly Bears (marchandé) : lancement proposé true | face cachée true
+  pile Grizzly Bears | main vide | exil vide
+Grizzly Bears (marchandé) : lancement proposé true | face cachée true
+  pile vide | main Grizzly Bears | exil vide
+Grizzly Bears (non marchandé) : lancement proposé false | face cachée false
+  pile vide | main Grizzly Bears | exil vide
+Hill Giant (marchandé) : lancement proposé true | face cachée true
+  pile vide | main Hill Giant | exil vide
+Shivan Dragon (marchandé) : lancement proposé false | face cachée false
+  pile vide | main Shivan Dragon | exil vide

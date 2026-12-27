@@ -1,0 +1,33 @@
+ questions (min/max) 0/3
+Ill-Gotten all : main Grizzly Bears+Hill Giant+Sol Ring | cim Island+Forest
+ questions (min/max) 0/3
+Ill-Gotten none : main - | cim Grizzly Bears+Hill Giant+Sol Ring+Island+Forest
+Lively Dirge all : bf Grizzly Bears+Llanowar Elves | cim Serra Angel+Lively Dirge
+ questions (min/max) 0/2
+Lively Dirge none : bf - | cim Grizzly Bears+Serra Angel+Llanowar Elves+Lively Dirge
+Dirge refus >4 : valeur de mana totale 7, maximum 4
+ questions (min/max) 0/1
+Kellan all : main Forest | exil Grizzly Bears
+Lasyd all : cim Island
+ questions (min/max) 0/2
+Hexhaven all : bf Hexhaven Invigorator+Island+Forest
+ questions (min/max) 0/1
+Kellan none : main Grizzly Bears+Forest | exil -
+Lasyd none : cim -
+ questions (min/max) 0/2
+Hexhaven none : bf Hexhaven Invigorator
+Largepox p1 : vie 39 poison 1 | bf Swamp+Island | exil 1 | cim 6 | biblio 1 | marqueurs 1
+Largepox p2 : vie 39 poison 1 | bf Swamp+Island | exil 1 | cim 5 | biblio 1 | marqueurs 1
+Flash of Insight : main Forest | biblio 3
+Forgotten Lore all : main Hill Giant | cim Grizzly Bears+Forgotten Lore | Forêt engagée oui
+Forgotten Lore none : main Hill Giant | cim Grizzly Bears+Forgotten Lore | Forêt engagée non
+ questions (min/max) 0/1
+Gaea's Touch all : bf Gaea's Touch+Forest | main Island
+ questions (min/max) 0/1
+Goblin Wizard all : bf Goblin Wizard+Raging Goblin | main -
+ questions (min/max) 0/1
+Gaea's Touch none : bf Gaea's Touch | main Forest+Island
+ questions (min/max) 0/1
+Goblin Wizard none : bf Goblin Wizard | main Raging Goblin
+Grime boucle grime
+Grime Gorger : exil p2 Grizzly Bears+Sol Ring+Forest | marqueurs 3

@@ -1,0 +1,3 @@
+lancé, {S} 2 : engagé true, bloqué au dégagement true
+lancé, {S} 0 : engagé true, bloqué au dégagement false
+arrivé sans être lancé : engagé true, bloqué au dégagement false
