@@ -1,0 +1,6 @@
+zurgo 1 actif p1 phase principale, sacrifiable oui,oui
+après étape de fin, jetons 2
+zurgo 0 actif p1 phase principale, sacrifiable oui,oui
+après étape de fin, jetons 0
+zurgo 1 actif p2 phase principale, sacrifiable oui,oui
+après étape de fin, jetons 0

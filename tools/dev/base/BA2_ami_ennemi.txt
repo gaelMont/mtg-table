@@ -1,0 +1,6 @@
+Zndrsplt's Judgment : Toi, ami ou ennemi ? (608.2d) [Toi : ami/Toi : ennemi]
+Zndrsplt's Judgment : Adversaire, ami ou ennemi ? (608.2d) [Adversaire : ennemi/Adversaire : ami]
+Zndrsplt's Judgment : Toi choisit une créature à copier (707.2) [Grizzly Bears/Elvish Mystic]
+Zndrsplt's Judgment : Adversaire choisit 1 Creature qu'il contrôle (renvoyé en main, 608.2c) [Hill Giant/Ornithopter]
+Amis : Toi ; ennemis : Adversaire. | Création d'un jeton copie de Grizzly Bears : il prend ses valeurs copiables (707.2). | Adversaire renvoie en main Hill Giant.
+p1:Grizzly Bears, p1:Elvish Mystic, p1:Sol Ring, p2:Ornithopter, p1:Grizzly Bears(jeton)

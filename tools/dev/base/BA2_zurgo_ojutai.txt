@@ -1,0 +1,6 @@
+joueur par Dragon 1
+joueur par ours 0
+hors combat 0
+bataille 1
+créature 0
+choix Shivan Dragon | sur le champ de bataille 1

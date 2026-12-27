@@ -1,0 +1,14 @@
+  ? Academy Loremaster : déclenchement : Adversaire, piocher une carte supplémentaire ? Vos sorts coûteront alors {2} de plus ce tour-ci.
+y main p2 : 1 surcoût p2 : 2 p1 : 0
+  ? Academy Loremaster : déclenchement : Adversaire, piocher une carte supplémentaire ? Vos sorts coûteront alors {2} de plus ce tour-ci.
+n main p2 : 0 surcoût p2 : 0 p1 : 0
+exilé : Nicol Bolas, the Ravager
+Éowyn : Protection from blue, Protection from black, Protection from red
+légende alliée : Protection from blue, Protection from black, Protection from red
+ours : aucune
+pendant le tour de p1 : Devil/p1
+tour de p2 : Devil/p1
+deux pioches, tour de p1 : Devil/p1,Devil/p1
+p2+p2 déclenchements : 1 mains : 0 0 cimetières : 1 1
+pw+p2 déclenchements : 0 mains : 0 0 cimetières : 0 0
+p2+pw déclenchements : 1 mains : 0 0 cimetières : 1 1

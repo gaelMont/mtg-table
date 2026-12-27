@@ -1,0 +1,8 @@
+Hypothesis even Llanowar Elves | reste : rien | mains : Grizzly Bears / Llanowar Elves, Ornithopter
+Hypothesis odd Llanowar Elves | reste : p1:Grizzly Bears, p2:Llanowar Elves +1, p2:Ornithopter | mains : rien / rien
+Hypothesis even sans marqueur | reste : p2:Llanowar Elves | mains : Grizzly Bears / Ornithopter
+Zimone and Dina, terrains 6 | biblio restante : 3 | terrains : 7 | main : Plains | vies 40/40
+Zimone and Dina, terrains 7 | biblio restante : 2 | terrains : 9 | main : Opt | vies 42/38
+Zidane arrivé : p1:Grizzly Bears, p1:Zidane, Tantalus Thief | mots-clés : Lifelink,Haste
+Après nettoyage (phase cleanup) : p2:Grizzly Bears, p1:Zidane, Tantalus Thief, p1:Treasure
+Tout volé, Zidane compris : p2:Zidane, Tantalus Thief, p2:Grizzly Bears, p2:Ornithopter, p1:Treasure, p1:Treasure, p1:Treasure
