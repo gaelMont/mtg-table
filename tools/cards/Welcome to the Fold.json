@@ -1,0 +1,74 @@
+{
+ "name": "Welcome to the Fold",
+ "cost": "{2}{U}{U}",
+ "mv": 4,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Madness {X}{U}{U} (If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)\nGain control of target creature if its toughness is 2 or less. If this spell's madness cost was paid, instead gain control of that creature if its toughness is X or less.",
+ "ways": [
+  {
+   "k": "madness",
+   "label": "Folie, depuis l'exil (702.35a) : {X}{U}{U}",
+   "mana": "{X}{U}{U}",
+   "extra": [],
+   "zone": "exile"
+  }
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "if",
+    "cond": {
+     "targetIs": {
+      "tX": "LE",
+      "xv": {
+       "wayVal": [
+        "madness",
+        {
+         "xPaid": 1
+        },
+        2
+       ]
+      }
+     }
+    },
+    "then": [
+     {
+      "do": "parts",
+      "parts": [
+       {
+        "layer": "2",
+        "op": "setController",
+        "who": "caster"
+       }
+      ],
+      "to": "target",
+      "duration": "perm"
+     }
+    ]
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Madness {X}{U}{U}"
+  },
+  {
+   "kind": "other",
+   "text": "Gain control of target creature if its toughness is 2 or less. If Welcome to the Fold's madness cost was paid, instead gain control of that creature if its toughness is X or less."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,116 @@
+{
+ "name": "Will the Wise",
+ "cost": "{W}{B}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human"
+ ],
+ "colors": [
+  "W",
+  "B"
+ ],
+ "p": 1,
+ "t": 2,
+ "oracle": "When Will the Wise enters or leaves the battlefield, each opponent may investigate. Each opponent who doesn't loses 1 life. You investigate X times, where X is one plus the number of opponents who investigated this way.\nPartner—Friends forever (You can have two commanders if both have this ability.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Partner Friends forever"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Will the Wise enters or leaves the battlefield, each opponent may investigate. Each opponent who doesn't loses 1 life. You investigate X times, where X is one plus the number of opponents who investigated this way.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "eachMay",
+     "who": "opps",
+     "q": "investiguer",
+     "then": [
+      {
+       "do": "token",
+       "name": "tk:c_a_clue_draw",
+       "n": 1,
+       "who": "iterPlayer",
+       "investigate": true
+      }
+     ],
+     "else": [
+      {
+       "do": "loseLife",
+       "who": "iterPlayer",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "do": "token",
+     "name": "tk:c_a_clue_draw",
+     "n": {
+      "sum": [
+       1,
+       {
+        "mayCount": 1
+       }
+      ]
+     },
+     "investigate": true
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "When Will the Wise enters or leaves the battlefield, each opponent may investigate. Each opponent who doesn't loses 1 life. You investigate X times, where X is one plus the number of opponents who investigated this way.",
+   "on": {
+    "event": "leaves",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "eachMay",
+     "who": "opps",
+     "q": "investiguer",
+     "then": [
+      {
+       "do": "token",
+       "name": "tk:c_a_clue_draw",
+       "n": 1,
+       "who": "iterPlayer",
+       "investigate": true
+      }
+     ],
+     "else": [
+      {
+       "do": "loseLife",
+       "who": "iterPlayer",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "do": "token",
+     "name": "tk:c_a_clue_draw",
+     "n": {
+      "sum": [
+       1,
+       {
+        "mayCount": 1
+       }
+      ]
+     },
+     "investigate": true
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
