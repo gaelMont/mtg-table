@@ -1,0 +1,16 @@
+Spite true hand=(1) graveyard=Volcanic Spite(1) library=Shock(6) géant mort ou 3 blessures dessous Shock
+Spite false hand=Shock(1) graveyard=Volcanic Spite(1) library=(6) géant mort ou 3 blessures dessous Island
+Guardian true hand=(1) graveyard=(0) library=(5) blessures géant 2
+Guardian false hand=(0) graveyard=(0) library=(6) blessures géant 0
+Winternight créature hand=Opt(4) graveyard=Grizzly Bears+Winternight Stories(2) library=(3)
+Winternight deux cartes hand=(3) graveyard=Shock+Opt+Winternight Stories(3) library=(3)
+question posée : true
+Sorcerer d20 5 true restant 0 hand=(0) graveyard=(0) library=Shock(7) dessus Shock
+question posée : true
+Sorcerer d20 5 false restant 0 hand=(0) graveyard=Shock(1) library=(6) dessus Island
+question posée : false
+Sorcerer d20 15 true restant 1 hand=Shock(1) graveyard=(0) library=(6) dessus Island
+engagé true
+mort : champ Ferris Wheel | cimetière "Lifetime" Pass Holder
+jet 5 champ Ferris Wheel
+jet 6 champ Ferris Wheel,"Lifetime" Pass Holder (engagé)
