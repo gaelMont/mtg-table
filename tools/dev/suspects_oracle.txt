@@ -1,19 +1,4 @@
 # éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
-5	Scourge of Nel Toth	from a graveyard
-5	Soulbright Flamekin	you may
-5	Through the Breach	you may
-5	Urge to Feed	you may
-4	Ao, the Dawn Sky	total mana value
-4	Baba Lysaga, Night Witch	up to
-4	Bruna, Light of Alabaster	from a graveyard, you may
-4	Conspiracy Theorist	from a graveyard
-4	Crawling Barrens	you may
-4	Dazzling Sphinx	you may
-4	Delina, Wild Mage	you may
-4	Descendants' Path	you may
-4	Dreamshackle Geist	up to
-4	Elder Druid	you may
-4	Ertai Resurrected	up to
 4	Everquill Phoenix	from a graveyard
 4	Firemind Vessel	different
 4	Intrepid Adversary	you may
