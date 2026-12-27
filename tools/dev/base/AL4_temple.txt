@@ -1,0 +1,12 @@
+ question : arrive : choisis une couleur (614.12)
+ question : arrive : révéler une carte ? Sinon il arrive engagé (
+Dragon révélé : dégagé R
+ question : arrive : choisis une couleur (614.12)
+ question : arrive : révéler une carte ? Sinon il arrive engagé (
+Dragon en main, refus : engagé R
+ question : arrive : choisis une couleur (614.12)
+sans Dragon : engagé R
+ question : arrive : choisis une couleur (614.12)
+Dragon contrôlé : dégagé R
+ question : arrive : choisis une couleur (614.12)
+Dragon adverse : engagé R

@@ -1,0 +1,7 @@
+Lackey min 0 Goblin Piker
+ pile 1 0 bf Goblin Lackey
+ refus : main Goblin Piker
+1er terrain : déclenchements 1
+2e terrain : 0
+arrivée après le 1er : 0
+mana : main false cimetière true

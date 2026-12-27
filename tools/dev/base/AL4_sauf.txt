@@ -1,0 +1,12 @@
+ question Adversaire paie-t-il {2} ? | sur le champ 10
+ question Troisième paie-t-il {2} ? | sur le champ 10
+ question Adversaire choisit 1 permanent(s) à sacrifier (701.21a) | sur le champ 10
+ question Troisième choisit 1 permanent(s) à sacrifier (701.21a) | sur le champ 10
+personne ne paie : p1:Blood Artist, p2:Craw Wurm, p3:Savannah Lions, p2:Island, p2:Island, p3:Island, p3:Island, p1:Rishadan Footpad
+ question Adversaire paie-t-il {2} ? | sur le champ 10
+ question Troisième paie-t-il {2} ? | sur le champ 10
+ question Troisième choisit 1 permanent(s) à sacrifier (701.21a) | sur le champ 10
+p2 paie : p1:Blood Artist, p2:Hill Giant, p2:Craw Wurm, p3:Savannah Lions, p2:Island (engagé), p2:Island (engagé), p3:Island, p3:Island, p1:Rishadan Footpad
+ question Adversaire paie-t-il {2} ? | sur le champ 10
+ question Troisième paie-t-il {2} ? | sur le champ 10
+les deux paient : p1:Blood Artist, p2:Hill Giant, p2:Craw Wurm, p3:Air Elemental, p3:Savannah Lions, p2:Island (engagé), p2:Island (engagé), p3:Island (engagé), p3:Island (engagé), p1:Rishadan Footpad

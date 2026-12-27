@@ -1,0 +1,6 @@
+p1 attaque p2+p3 : mains 1/0/0
+p1 attaque p2 : mains 0/0/0
+p2 attaque p3+p3 : mains 0/1/0
+p2 attaque p3+p1 : mains 0/0/0
+p2 attaque W+p3 : mains 0/1/0
+p2 attaque p3 : mains 0/0/0

@@ -1,0 +1,9 @@
+X=3 à lancer : Lightning Bolt,Divination
+  pile Divination | Lightning Bolt
+  PV p2 37 | PV p1 40 | main p1 2 | exil Divination,Lightning Bolt | cimetière Finale of Promise
+X=10 à lancer : Lightning Bolt,Divination
+  question : Lightning Bolt (copie) 1/2 : nouvelle cible ? (707.10c)
+  question : Lightning Bolt (copie) 2/2 : nouvelle cible ? (707.10c)
+  pile Divination | Lightning Bolt | Divination (copie) | Divination (copie) | Lightning Bolt (copie) | Lightning Bolt (copie)
+  PV p2 34 | PV p1 37 | main p1 6 | exil Divination,Lightning Bolt | cimetière Finale of Promise
+min 0/0 | X=1 éclair oui divination non | X=3 divination oui | adverse non

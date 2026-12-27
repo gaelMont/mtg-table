@@ -1,0 +1,13 @@
+adversaire : 0,0,0,0,0 cim=0 créatures=0 | moi poison 2
+équiper niveau 1 : "{1}"
+équiper niveau 2 : ""
+déclenchements : 2
+exigences : 2
+sans blocage : Wall of Stone doit bloquer Hill Giant ou Grizzly Bears si possible (509.1c)
+bloque A : ok
+bloque B : ok
+combat suivant : ok
+Wall of Stone : en attente 1
+ sur le champ true | PV p1 20 p2 18
+Child of Night : en attente 1
+ sur le champ false | PV p1 24 p2 16
