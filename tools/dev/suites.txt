@@ -1,5 +1,4 @@
-Leaf-Crowned Elder : la révélation doit être facultative (« you may reveal ») ; tester avec un terrain révélé (il ne peut pas être « joué » gratuitement s'il n'y a plus de pose ?, vérifier les rulings).
-Détention (701.35) : implémentée comme capacité ajoutée, donc retirée à tort par « perd toutes les capacités » ; en faire un effet sur le permanent (pas une capacité), tester.
-Seasons Past (full) : ignore « valeurs de mana différentes » ; réutiliser le filtre de Long Rest (AD2) et tester ; chercher par script les autres cartes « different mana values ».
-Luxior : planeswalker devenu créature puis plus créature en combat → retiré du combat (506.4) ; vérifier et tester.
-Choix d'un nom de carte (201.3) : vérifier quels noms de faces (verso de carte transformable, face modale) peuvent être choisis ; appliquer à Lost Legacy et aux autres « choose a card name ».
+PRIORITAIRE : terrains « If you control two or more other lands, ~ enters tapped » (Den of the Bugbear, Cave of the Frost Dragon, Hall of Storm Giants, Hive of the Eye Tyrant…) arrivent toujours engagés ; reprendre le remplacement conditionnel de Lair of the Hydra et vérifier par script TOUTES les cartes « enters tapped unless/if » (fastlands, checklands, slowlands…).
+Kraven's Last Hunt (« Mill five cards. When you do ») : réflexive déclenchée dès 1 carte meulée (Forge exige 5) ; trouver un ruling analogue (603.12, meule partielle) et aligner toutes les réflexives « mill N. When you do ».
+Stormcage Containment Facility (détention) et Running Is Useless (valeurs de mana différentes) : passer en full avec les mécanismes d'AE4.
+Choix d'un nom de verso (201.4) : contrôlé seulement si la carte est chargée ; utiliser l'index des noms (cards_index/search) pour valider tous les noms.
