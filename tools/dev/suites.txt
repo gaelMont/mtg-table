@@ -1,4 +1,4 @@
-Flash of Insight : la question dit « jusqu'à 1 » alors que la prise est obligatoire ; corriger le libellé (et les autres « put one into your hand » obligatoires).
 Liste des suspects (185 restants) : rendement faible (BG4 : 0/25) ; ne relire qu'à faible priorité, par paquets de 30.
-Événement « searched » (recherche dans une bibliothèque) émis à un seul endroit du moteur : vérifier toutes les recherches (Wan Shi Tong, Archive Trap…).
-Wave of Vitriol : les terrains des joueurs doivent arriver simultanément (101.4), pas joueur par joueur.
+Volcanic Offering : faire désigner l'adversaire qui choisit la 2e cible ; copie : nouvelles cibles seulement pour tes choix (707.10c) ; tester le bouton de sacrifice de Volrath's Curse.
+Golden Demise et autres sorts à ascension (manuels) : utiliser l'action ascend (BH1). Audit : filtre leastPower signalé inconnu (Witch-king) — déclarer le filtre dans audit.py ou corriger.
+Shimian Specter (et effets « search … for all cards with that name ») : pouvoir laisser des copies en zone cachée (701.23b).
