@@ -1,0 +1,41 @@
+{
+ "name": "Yurlok of Scorch Thrash",
+ "cost": "{1}{B}{R}{G}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Lizard",
+  "Shaman"
+ ],
+ "colors": [
+  "B",
+  "R",
+  "G"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Vigilance\nA player losing unspent mana causes that player to lose that much life.\n{1}, {T}: Each player adds {B}{R}{G}.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "static",
+   "text": "A player losing unspent mana causes that player to lose that much life.",
+   "rule": {
+    "type": "manaBurn"
+   }
+  },
+  {
+   "kind": "mana",
+   "text": "{1}{T}: Each player adds {B}{R}{G}."
+  }
+ ],
+ "cov": "full"
+}
