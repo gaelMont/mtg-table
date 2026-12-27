@@ -1,0 +1,45 @@
+{
+ "name": "Defiant Stand",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Cast this spell only during the declare attackers step and only if you've been attacked this step.\nTarget creature gets +1/+3 until end of turn. Untap that creature.",
+ "castPhases": [
+  "attack"
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [
+   {
+    "layer": "7c",
+    "op": "modPT",
+    "p": 1,
+    "t": 3
+   }
+  ],
+  "actions": [
+   {
+    "do": "untap",
+    "to": "target"
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Cast this spell only during the declare attackers step and only if you've been attacked this step. Target creature gets +1/+3 until end of turn. Untap that creature."
+  }
+ ],
+ "cov": "full",
+ "castIfAttacked": 1
+}

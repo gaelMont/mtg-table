@@ -1,0 +1,42 @@
+{
+ "name": "Assassin's Blade",
+ "cost": "{1}{B}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Cast this spell only during the declare attackers step and only if you've been attacked this step.\nDestroy target nonblack attacking creature.",
+ "castPhases": [
+  "attack"
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "destroy",
+    "to": "target"
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ],
+   "notColors": [
+    "B"
+   ],
+   "attacking": 1
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Cast Assassin's Blade only during the declare attackers step and only if you've been attacked this step. Destroy target nonblack attacking creature."
+  }
+ ],
+ "cov": "full",
+ "castIfAttacked": 1
+}

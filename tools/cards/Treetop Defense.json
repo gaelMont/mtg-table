@@ -1,0 +1,43 @@
+{
+ "name": "Treetop Defense",
+ "cost": "{1}{G}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Cast this spell only during the declare attackers step and only if you've been attacked this step.\nCreatures you control gain reach until end of turn. (They can block creatures with flying.)",
+ "castPhases": [
+  "attack"
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [
+   {
+    "layer": "6",
+    "op": "addAbility",
+    "ability": {
+     "kind": "keyword",
+     "name": "Reach"
+    }
+   }
+  ],
+  "affects": {
+   "all": 1,
+   "types": [
+    "Creature"
+   ],
+   "controller": "you"
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Cast this spell only during the declare attackers step and only if you've been attacked this step. Creatures you control gain reach until end of turn."
+  }
+ ],
+ "cov": "full",
+ "castIfAttacked": 1
+}

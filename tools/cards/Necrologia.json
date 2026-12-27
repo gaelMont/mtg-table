@@ -1,0 +1,45 @@
+{
+ "name": "Necrologia",
+ "cost": "{3}{B}{B}",
+ "mv": 5,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Cast this spell only during your end step.\nAs an additional cost to cast this spell, pay X life.\nDraw X cards.",
+ "castPhases": [
+  "end"
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "draw",
+    "who": "you",
+    "n": {
+     "xPaid": 1
+    }
+   }
+  ],
+  "extra": [
+   {
+    "kind": "life",
+    "n": "X"
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Draw X cards."
+  }
+ ],
+ "cov": "full",
+ "castCond": {
+  "yourTurn": 1
+ },
+ "castCondTxt": "ne se lance que si : seulement pendant ton étape de fin"
+}

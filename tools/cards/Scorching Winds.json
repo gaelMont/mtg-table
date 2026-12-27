@@ -1,0 +1,39 @@
+{
+ "name": "Scorching Winds",
+ "cost": "{R}",
+ "mv": 1,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Cast this spell only during the declare attackers step and only if you've been attacked this step.\nScorching Winds deals 1 damage to each attacking creature.",
+ "castPhases": [
+  "attack"
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "damageAll",
+    "n": 1,
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "attacking": 1
+    }
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Scorching Winds deals 1 damage to each attacking creature."
+  }
+ ],
+ "cov": "full",
+ "castIfAttacked": 1
+}

@@ -1,0 +1,52 @@
+{
+ "name": "Blizzard",
+ "cost": "{G}{G}",
+ "mv": 2,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Cast this spell only if you control a snow land.\nCumulative upkeep {2} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)\nCreatures with flying don't untap during their controllers' untap steps.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Cumulative upkeep {2}"
+  },
+  {
+   "kind": "static",
+   "text": "Creatures with flying don't untap during their controllers' untap steps.",
+   "rule": {
+    "type": "noUntapF",
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "withKw": [
+      "Flying"
+     ]
+    }
+   }
+  }
+ ],
+ "cov": "full",
+ "castCond": {
+  "cmp": [
+   {
+    "count": {
+     "types": [
+      "Land"
+     ],
+     "supertypes": [
+      "Snow"
+     ],
+     "controller": "you"
+    }
+   },
+   "GE",
+   1
+  ]
+ },
+ "castCondTxt": "ne se lance que si : tu dois contrôler un terrain neigeux"
+}

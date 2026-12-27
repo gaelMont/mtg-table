@@ -1,0 +1,39 @@
+{
+ "name": "Champion's Victory",
+ "cost": "{U}",
+ "mv": 1,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Cast this spell only during the declare attackers step and only if you've been attacked this step.\nReturn target attacking creature to its owner's hand.",
+ "castPhases": [
+  "attack"
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "bounce",
+    "to": "target"
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ],
+   "attacking": 1
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Cast Champion's Victory only during the declare attackers step and only if you've been attacked this step. Return target attacking creature to its owner's hand."
+  }
+ ],
+ "cov": "full",
+ "castIfAttacked": 1
+}
