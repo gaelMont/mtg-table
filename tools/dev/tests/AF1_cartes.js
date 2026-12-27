@@ -1,7 +1,7 @@
 // Lot AF1 : régénération permanente (614.8), mana réservé aux sorts gardé jusqu'à la fin du tour, permissions sur des cartes mémorisées.
 module.exports=async(W,h)=>{
   const reset=()=>h.js(`S.perms=[];S.stack=[];S.pending=[];S.effects=[];S.emblems=[];S.delayed=[];S.ts={};S.mpool={};S.combat=null;for(const p of S.players){for(const z of Object.keys(p.zones))p.zones[z]=[];p.life=40;}pick=null;toast='';S.active='p1';S.phase='main1';0`);
-  const Q=[];const auto=async()=>{for(let g=0;g<40&&h.js(`!!pick&&pick.mode==='choice'`);g++){const q=h.js(`pick.qs[pick.i]`);Q.push(q);h.js(`answer(${JSON.stringify(q.pickN?q.opts.slice(0,q.pickN).map(o=>o[0]):[q.a[g%q.a.length][0]])})`);}};
+  const Q=[];const auto=async()=>{for(let g=0;g<40&&h.js(`!!pick&&pick.mode==='choice'`);g++){const q=h.js(`pick.qs[pick.i]`);Q.push(q);h.js(`answer(${JSON.stringify(q.split?Array.from({length:q.total},(_,i)=>q.split[i%q.split.length]):q.pickN?q.opts.slice(0,q.pickN).map(o=>o[0]):[q.a[g%q.a.length][0]])})`);}};
   // chevalier
   reset();const k=await h.add('Knight of the Holy Nimbus');
   h.log(h.js(`destroyPerm('${k}',compute(S).X)`),h.js(`destroyPerm('${k}',compute(S).X)`));

@@ -2,7 +2,7 @@
 module.exports=async(W,h)=>{
   const reset=()=>h.js(`S.perms=[];S.stack=[];S.pending=[];S.loop=null;pick=null;S.active='p1';S.phase='main1';S.ts={spells:{},cast:[]};S.pool={};S.mpool={};S.turn=(S.turn||1)+1;0`);
   const L=(d)=>h.js(`S.perms.find(p=>p.uid==='${d}').counters.loyalty`);
-  const answers=()=>{for(let k=0;k<40&&h.js(`!!pick`);k++){const q=h.js(`pick.qs?pick.qs[pick.i]:null`);if(!q)break;const v=q.opts?[(q.opts.find(o=>/Grizzly/.test(o[1]))||q.opts[0])[0]]:q.a[0][0];h.js(`answer(${JSON.stringify(v)})`);}};
+  const answers=()=>{for(let k=0;k<40&&h.js(`!!pick`);k++){const q=h.js(`pick.qs?pick.qs[pick.i]:null`);if(!q)break;const v=q.split?Array.from({length:q.total},()=>q.split[0]):q.opts?[(q.opts.find(o=>/Grizzly/.test(o[1]))||q.opts[0])[0]]:q.a[0][0];h.js(`answer(${JSON.stringify(v)})`);}};
   const act=(d,i,tg)=>{
     if(!h.js(`(()=>{openCheck(null,null,'ability','${d}',${i});if(!pick||(!pick.valid&&!${!!tg})){pick=null;return false}pick.sel=${JSON.stringify(tg?{'0':[tg]}:{})};render();doStack();return true})()`))return false;
     answers();h.js(`S.stack.length&&resolveTop();0`);answers();h.js(`pick=null;0`);return true;};

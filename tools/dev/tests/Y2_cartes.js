@@ -1,7 +1,7 @@
 // Polukranos (prévention totale, évasion, combat), Plasm Capture (mana différé), Plargg and Nassari, Phyrexian Unlife
 module.exports=async(W,h)=>{
   const reset=()=>h.js(`S.perms=[];S.stack=[];S.pending=[];S.effects=[];S.emblems=[];S.delayed=[];S.loop=null;pick=null;for(const p of S.players){for(const z of Object.keys(p.zones))p.zones[z]=[];p.life=40;p.poison=0;p.lost=false;}S.over=null;S.winner=null;S.active='p1';S.phase='main1';shuffleLib=function(){};0`);
-  const ans=(v)=>h.js(`let n=0;while(pick&&n++<9){const q=pick.qs[pick.i];const O=q.opts||q.a||[];answer(q.pickN?O.slice(0,q.pickN).map(o=>o[0]):[${v?`(${v})[pick.i]??`:''}(O[0]&&O[0][0])]);}0`);
+  const ans=(v)=>h.js(`let n=0;while(pick&&n++<9){const q=pick.qs[pick.i];const O=q.opts||q.a||[];answer(q.split?(${v||'null'}||Array.from({length:q.total},()=>q.split[0])):q.pickN?O.slice(0,q.pickN).map(o=>o[0]):[${v?`(${v})[pick.i]??`:''}(O[0]&&O[0][0])]);}0`);
   const dmg=(src,tgt,n,c)=>h.js(`const X=compute(S).X;const m=dealDmg({uid:'${src}',name:'src',controller:'p2',colors:[],types:['Creature'],kws:[]},'${tgt}',${n},${c},X);render();m`);
   // Polukranos
   reset();let pk=await h.add('Polukranos, Unchained','battlefield','p1');

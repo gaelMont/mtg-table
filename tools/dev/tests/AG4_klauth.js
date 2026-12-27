@@ -14,6 +14,6 @@ module.exports=async(W,h)=>{
   h.log('paiement manuel Ziggurat : résolution',h.js(res),'capacité',can(ab),'sort de créature',can(cast));
   reset();const kl=await h.add('Klauth, Unrivaled Ancient');
   h.js(`S.perms[0].card.p=37;const C=ensureCombat();C.attackers['${kl}']='P:p2';S.phase='attack';emit({type:'attacks',uid:'${kl}',player:'p2',defender:'P:p2'},compute(S).X);pushPending();resolveTop();0`);
-  let n=0;while(n<60&&h.js(`!!pick&&pick.mode==='choice'`)){h.js(`answer(['U'])`);n++;}
+  let n=0;while(n<60&&h.js(`!!pick&&pick.mode==='choice'`)){h.js(`answer(pick.qs[pick.i].split?Array(pick.qs[pick.i].total).fill('U'):['U'])`);n++;}
   h.log('questions :',n,'réserve :',h.js(`poolText('p1')`));
 };
