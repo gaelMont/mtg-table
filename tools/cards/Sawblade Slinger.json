@@ -1,0 +1,71 @@
+{
+ "name": "Sawblade Slinger",
+ "cost": "{3}{G}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Archer"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 4,
+ "t": 3,
+ "oracle": "When Sawblade Slinger enters, choose up to one —\n• Destroy target artifact an opponent controls.\n• Sawblade Slinger fights target Zombie an opponent controls.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Sawblade Slinger enters, ABILITY",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "modes": [
+    {
+     "label": "Destroy target artifact an opponent controls.",
+     "duration": "eot",
+     "parts": [],
+     "actions": [
+      {
+       "do": "destroy",
+       "to": "target"
+      }
+     ],
+     "target": {
+      "types": [
+       "Artifact"
+      ],
+      "controller": "opp"
+     }
+    },
+    {
+     "label": "Sawblade Slinger fights target Zombie an opponent controls.",
+     "duration": "eot",
+     "parts": [],
+     "actions": [
+      {
+       "do": "fight",
+       "a": "self",
+       "b": "target"
+      }
+     ],
+     "target": {
+      "subtypes": [
+       "Zombie"
+      ],
+      "controller": "opp"
+     }
+    }
+   ],
+   "chooseDyn": {
+    "min": 0,
+    "max": 1
+   },
+   "choose": 1
+  }
+ ],
+ "cov": "full"
+}

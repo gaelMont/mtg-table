@@ -1,0 +1,72 @@
+{
+ "name": "Poultrygeist",
+ "cost": "{2}{B}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Bird",
+  "Spirit"
+ ],
+ "colors": [
+  "B"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "Flying\nWhenever a creature dies, you may roll a six-sided die. If you roll a 1, sacrifice Poultrygeist. Otherwise, put a +1/+1 counter on Poultrygeist.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature dies, you may roll a six-sided die. If you roll a 1, sacrifice Poultrygeist. Otherwise, put a +1/+1 counter on Poultrygeist.",
+   "on": {
+    "event": "dies",
+    "who": {
+     "types": [
+      "Creature"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "rollDice",
+     "sides": 6,
+     "n": 1,
+     "ignoreLower": 0,
+     "diff": false,
+     "results": [
+      {
+       "lo": 1,
+       "hi": 1,
+       "then": [
+        {
+         "do": "sacrificeSelf"
+        }
+       ],
+       "label": ""
+      },
+      {
+       "lo": -99,
+       "hi": 999,
+       "then": [
+        {
+         "do": "counters",
+         "kind": "+1/+1",
+         "n": 1,
+         "to": "self"
+        }
+       ],
+       "label": ""
+      }
+     ]
+    }
+   ],
+   "may": true
+  }
+ ],
+ "cov": "full"
+}

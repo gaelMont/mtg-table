@@ -1,0 +1,57 @@
+{
+ "name": "Raffine's Guidance",
+ "cost": "{W}",
+ "mv": 1,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature gets +1/+1.\nYou may cast Raffine's Guidance from your graveyard by paying {2}{W} rather than paying its mana cost.",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "ways": [
+  {
+   "k": "alt",
+   "label": "You may cast Raffine's Guidance from your graveyard by paying {2}{W} rather than paying its mana cost.",
+   "mana": "{2}{W}",
+   "extra": [],
+   "zone": "graveyard"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature gets +1/+1.",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": 1,
+      "t": 1
+     }
+    ]
+   }
+  },
+  {
+   "kind": "other",
+   "text": "You may cast Raffine's Guidance from your graveyard by paying {2}{W} rather than paying its mana cost."
+  }
+ ],
+ "cov": "full"
+}

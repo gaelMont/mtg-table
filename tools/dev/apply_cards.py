@@ -2,7 +2,7 @@
 Chaque fichier contient le JSON complet de la carte (même format que www/db/cards_X.json).
 « cov » doit valoir full, partial ou manual ; une carte full n'a plus de « gaps ».
 Usage : python3 tools/dev/apply_cards.py   (idempotent)"""
-import json,glob,os,collections
+import json,glob,os,collections,re
 R=os.path.dirname(os.path.abspath(__file__))+'/../..';DB=R+'/www/db'
 CODE={'full':2,'manual':1,'partial':0}
 over={}
@@ -42,6 +42,21 @@ for f in sorted(glob.glob(DB+'/cards_?.json')):
     d=json.load(open(f,encoding='utf-8'));ch=False
     for n,c in d.items():
         if n in INV: ch=mark(c) or ch
+    if ch: json.dump(d,open(f,'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+# « mana of any type » (609.4b) : la permission paie aussi {C}, contrairement à « any color » ; marquée d'après le texte Oracle.
+def anyType(o):
+    ch=False
+    if isinstance(o,dict):
+        if o.get('anyMana') and o['anyMana']!='type': o['anyMana']='type';ch=True
+        for v in o.values(): ch=anyType(v) or ch
+    elif isinstance(o,list):
+        for v in o: ch=anyType(v) or ch
+    return ch
+for f in sorted(glob.glob(DB+'/cards_?.json')):
+    d=json.load(open(f,encoding='utf-8'));ch=False
+    for n,c in d.items():
+        t=c.get('oracle','')+' '+(c.get('back') or {}).get('oracle','')
+        if re.search(r'(?i)mana of any type can be spent|as though it were mana of any type',t): ch=anyType(c) or ch
     if ch: json.dump(d,open(f,'w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 # noms des autres faces (201.4b à 201.4f) : nom de la face -> nom de la carte, pour valider un nom choisi sans charger la base
 faces={c['back']['name']:n for f in sorted(glob.glob(DB+'/cards_?.json')) for n,c in json.load(open(f,encoding='utf-8')).items() if (c.get('back') or {}).get('name')}

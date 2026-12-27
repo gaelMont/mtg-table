@@ -1,0 +1,71 @@
+{
+ "name": "Rip, Spawn Hunter",
+ "cost": "{2}{G}{W}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Survivor"
+ ],
+ "colors": [
+  "W",
+  "G"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Survival — At the beginning of your second main phase, if Rip, Spawn Hunter is tapped, reveal the top X cards of your library, where X is its power. Put any number of creature and/or Vehicle cards with different powers from among them into your hand. Put the rest on the bottom of your library in a random order.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Survival — At the beginning of your second main phase, if Rip, Spawn Hunter is tapped, reveal the top X cards of your library, where X is its power. Put any number of creature and/or Vehicle cards with different powers from among them into your hand. Put the rest on the bottom of your library in a random order.",
+   "if": {
+    "count": {
+     "of": {
+      "tapped": 1
+     },
+     "min": 1
+    }
+   },
+   "on": {
+    "event": "step",
+    "step": "main2",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "dig",
+     "who": "you",
+     "n": {
+      "powerOf": "self"
+     },
+     "take": 99,
+     "dest": "hand",
+     "rest": "bottom",
+     "upTo": 1,
+     "randomRest": 1,
+     "filter": {
+      "any": [
+       {
+        "types": [
+         "Creature"
+        ]
+       },
+       {
+        "subtypes": [
+         "Vehicle"
+        ]
+       }
+      ]
+     },
+     "diffPower": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
