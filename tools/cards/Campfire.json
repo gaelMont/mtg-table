@@ -1,0 +1,72 @@
+{
+ "name": "Campfire",
+ "cost": "{1}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "{1}, {T}: You gain 2 life.\n{2}, {T}, Exile Campfire: Put all commanders you own from the command zone and from your graveyard into your hand. Then shuffle your graveyard into your library.",
+ "activations": [
+  {
+   "label": "{1}{T} : You gain 2 life.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "gainLife",
+     "who": "you",
+     "n": 2
+    }
+   ],
+   "mana": "{1}",
+   "tap": 1
+  },
+  {
+   "label": "{2}{T}, exiler cette carte : Put all commanders you own from the command zone and from your graveya",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "zoneAll",
+     "from": [
+      "command",
+      "graveyard"
+     ],
+     "who": "you",
+     "filter": {
+      "commander": 1
+     },
+     "dest": "hand"
+    },
+    {
+     "do": "zoneAll",
+     "from": [
+      "graveyard"
+     ],
+     "who": "you",
+     "dest": "library",
+     "pos": "top",
+     "shuffle": 1
+    }
+   ],
+   "mana": "{2}",
+   "extra": [
+    {
+     "kind": "exileSelf"
+    }
+   ],
+   "tap": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{1}{T}: You gain 2 life."
+  },
+  {
+   "kind": "activated",
+   "text": "{2}{T}, exiler cette carte: Put all commanders you own from the command zone and from your graveyard into your hand. Then shuffle your graveyard into your library."
+  }
+ ],
+ "cov": "full"
+}
