@@ -505,7 +505,8 @@ if('evPlayerShortfall' in e){/* « perd autant de points de vie que la différen
  if('third' in e){const v=+ev(e.third,X,ctx)||0;return e.up?Math.ceil(v/3):Math.floor(v/3);}/* « un tiers » arrondi (Pox) */
  if('lifeOf' in e){const w=e.lifeOf;const pid=w==='iter'?S._resolving?._iter:w==='targetP'?(ctx.tgtP||String((ctx.tgts||[]).find(x=>String(x).startsWith('P:'))||'').slice(2)||null):ctx.controller;const pl=pid!=null&&S.players.find(q=>q.id===pid);return Math.max(0,pl?pl.life:0);}/* points de vie du joueur désigné (119) */
  if('sum' in e)return e.sum.reduce((a,x)=>a+(+ev(x,X,ctx)||0),0);
- if('cmdCasts' in e)return Object.values(P_(ctx.controller)?.cmdCasts||{}).reduce((x,y)=>x+y,0);
+ if('cmdCasts' in e){/* lancers d'un commandant depuis la zone de commandement (903.8), tous commandants additionnés ; 'tgt' : ceux du joueur ciblé */return Object.values(P_(e.cmdCasts==='tgt'?ctx.tgtP:ctx.controller)?.cmdCasts||{}).reduce((x,y)=>x+y,0);}
+ if('ncDesByOpp' in e)return +(S.ts?.ncDes?.[ctx.controller]||0);/* permanentes non-créature détruites ce tour-ci par un sort ou une capacité adverse (701.8a) */
  if('devotion' in e)return devotion(X,ctx.controller,e.devotion==='chosen'?[ctx.params?.chosenColor||S._resolving?.params?.chosenColor].filter(Boolean):e.devotion);
  if('neg' in e)return -ev(e.neg,X,ctx);
  if('greatestCreatureType' in e){/* « le plus grand nombre de créatures que vous contrôlez ayant un type de créature en commun » : un changeling compte pour chaque type (702.73a, 205.3m) */const n_={};let all_=0;for(const o of Object.values(X.objs)){if(o.controller!==ctx.controller||!o.types.includes('Creature')||S.perms.find(p=>p.uid===o.uid)?.phasedOut)continue;if(o.sub.includes('*ALL')||(o.kws||[]).includes('Changeling')||(o.abilities||[]).some(x=>x.kind==='keyword'&&x.name==='Changeling')){all_++;continue;}for(const t of new Set(o.sub))if(kindOf(t)==='Creature')n_[t]=(n_[t]||0)+1;}return Math.max(0,...Object.values(n_))+all_;}
@@ -1753,7 +1754,7 @@ function destroyPerm(u,X,noRegen){const p=S.perms.find(x=>x.uid===u),o=X.objs[u]
  if((p.counters?.shield||0)>0){p.counters.shield--;ctrLost(p,'shield',1);return`${o.name} devrait être détruit : à la place, un marqueur bouclier est retiré (122.1c).`;}
  {const um=S.perms.filter(a=>a.attachedTo===u&&X.objs[a.uid]&&hasKw(X.objs[a.uid],'Umbra armor'));if(um.length){const a=um[0];p.damage=0;delete p.dt;const an=X.objs[a.uid].name;removePerm(a.uid,'gy',X);return`${o.name} devrait être détruit : à la place, ses blessures sont retirées et ${an} est détruite (armure d'ombre, 702.89a).`;}}
  if((p.regen>0||hasSelfRegen(u,X))&&!noRegen&&!rulesOf(X,['cantRegen']).some(({r,src,remembered:rm})=>inRule(r.affects,src,u,X,rm)))return regenerate(p,o);
- removePerm(u,'gy',X);if(EFFD>0&&CURSO&&!S.perms.some(x=>x.uid===u))emit({type:'destroyed',uid:u,by:CURSO.controller},X);return`${o.name} est détruit (701.8a).`;}
+ removePerm(u,'gy',X);if(EFFD>0&&CURSO&&CURSO.controller!==o.controller&&!o.types.includes('Creature')&&!S.perms.some(x=>x.uid===u)){const nd_=((S.ts??={}).ncDes??={});nd_[o.controller]=(nd_[o.controller]||0)+1;}if(EFFD>0&&CURSO&&!S.perms.some(x=>x.uid===u))emit({type:'destroyed',uid:u,by:CURSO.controller},X);return`${o.name} est détruit (701.8a).`;}
 let dmgBatch=null;
 /* Phyrexian Unlife : « tant que vous avez 0 PV ou moins, les blessures vous sont infligées comme si leur source avait l'infection » (120.3b). Des blessures de combat simultanées se jugent sur le total d'avant l'étape (510.2) */
 function dmgAsInfect(pid,combat,X){let life=P_(pid).life??40;if(combat&&dmgBatch){const L=(dmgBatch.__life??={});life=(L[pid]??=life);}if(life>0)return false;try{return rulesOf(X,['dmgAsInfect']).some(({src})=>src.controller===pid);}catch(e){return false;}}
