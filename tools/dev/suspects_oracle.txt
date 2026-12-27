@@ -1,24 +1,4 @@
 # éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
-2	Rip, Spawn Hunter	different
-2	Ruin in Their Wake	you may
-2	Sanar, Innovative First-Year	you may
-2	Sauron, the Necromancer	unless
-2	Sawblade Slinger	up to
-2	Shard of Broken Glass	you may
-2	Shrouded Lore	you may
-2	Sift Through Sands	you may
-2	Sin, Spira's Punishment	from a graveyard
-2	Sledge-Class Seedship	you may
-2	Smell Fear	up to
-2	Smelting Vat	total mana value
-2	Songbirds' Blessing	you may
-2	Steamcore Scholar	unless
-2	Stonybrook Angler	you may
-2	Sword-Point Diplomacy	unless
-2	Terminal Velocity	you may
-2	The Irencrag	you may
-2	Thicket Elemental	you may
-2	Thirst for Discovery	unless
 2	Thirst for Meaning	unless
 2	Tilonalli's Summoner	unless
 2	Timmy, Power Gamer	you may
