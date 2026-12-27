@@ -1,0 +1,61 @@
+{
+ "name": "Kona, Rescue Beastie",
+ "cost": "{3}{G}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Beast",
+  "Survivor"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 4,
+ "t": 3,
+ "oracle": "Survival — At the beginning of your second main phase, if Kona, Rescue Beastie is tapped, you may put a permanent card from your hand onto the battlefield.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Survival — At the beginning of your second main phase, if Kona, Rescue Beastie is tapped, you may put a permanent card from your hand onto the battlefield.",
+   "if": {
+    "count": {
+     "of": {
+      "tapped": 1
+     },
+     "min": 1
+    }
+   },
+   "on": {
+    "event": "step",
+    "step": "main2",
+    "whose": "you"
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "hand"
+     ],
+     "who": "you",
+     "filter": {
+      "owner": "you",
+      "notTypes": [
+       "Instant",
+       "Sorcery"
+      ]
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": false,
+     "optional": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

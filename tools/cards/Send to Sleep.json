@@ -1,0 +1,81 @@
+{
+ "name": "Send to Sleep",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Tap up to two target creatures.\nSpell mastery — If there are two or more instant and/or sorcery cards in your graveyard, those creatures don't untap during their controllers' next untap steps.",
+ "spell": {
+  "duration": "perm",
+  "parts": [],
+  "actions": [
+   {
+    "do": "tap",
+    "to": "target"
+   },
+   {
+    "do": "if",
+    "cond": {
+     "cmp": [
+      {
+       "zoneCountF": [
+        "you",
+        "graveyard",
+        {
+         "any": [
+          {
+           "types": [
+            "Instant"
+           ]
+          },
+          {
+           "types": [
+            "Sorcery"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "GE",
+      2
+     ]
+    },
+    "then": [
+     {
+      "do": "parts",
+      "parts": [
+       {
+        "layer": "6",
+        "op": "addAbility",
+        "ability": {
+         "kind": "keyword",
+         "name": "HIDDEN This card doesn't untap during your next untap step."
+        }
+       }
+      ],
+      "duration": "perm"
+     }
+    ]
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ]
+  },
+  "maxTargets": 2,
+  "minTargets": 0
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Tap up to two target creatures.Spell mastery — If there are two or more instant and/or sorcery cards in your graveyard, those creatures don't untap during their controllers' next untap steps."
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,45 @@
+{
+ "name": "Confront the Assault",
+ "cost": "{4}{W}",
+ "mv": 5,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Cast this spell only if a creature is attacking you.\nCreate three 1/1 white Spirit creature tokens with flying.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "token",
+    "name": "tk:w_1_1_spirit_flying",
+    "n": 3
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Cast this spell only if a creature is attacking you. Create three 1/1 white Spirit creature tokens with flying."
+  }
+ ],
+ "cov": "full",
+ "castCond": {
+  "cmp": [
+   {
+    "count": {
+     "types": [
+      "Creature"
+     ],
+     "attackingYouOnly": 1
+    }
+   },
+   "GE",
+   1
+  ]
+ },
+ "castCondTxt": "ne se lance que si : une créature doit t'attaquer"
+}

@@ -1,0 +1,72 @@
+{
+ "name": "Kodama of the East Tree",
+ "cost": "{4}{G}{G}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Spirit"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 6,
+ "t": 6,
+ "oracle": "Reach\nWhenever another permanent you control enters, if it wasn't put onto the battlefield with this ability, you may put a permanent card with equal or lesser mana value from your hand onto the battlefield.\nPartner (You can have two commanders if both have partner.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Reach"
+  },
+  {
+   "kind": "keyword",
+   "name": "Partner"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever another permanent you control enters, if it wasn't put onto the battlefield with this ability, you may put a permanent card with equal or lesser mana value from your hand onto the battlefield.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "controller": "you",
+     "other": 1,
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ],
+     "notPutBySrc": 1
+    }
+   },
+   "do": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "hand"
+     ],
+     "who": "you",
+     "filter": {
+      "controller": "you",
+      "mvX": "LE",
+      "notTypes": [
+       "Instant",
+       "Sorcery"
+      ],
+      "xv": {
+       "evMv": 1
+      }
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": false,
+     "optional": 1,
+     "markPutBy": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

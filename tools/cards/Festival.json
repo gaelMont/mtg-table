@@ -1,0 +1,51 @@
+{
+ "name": "Festival",
+ "cost": "{W}",
+ "mv": 1,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Cast this spell only during an opponent's upkeep.\nCreatures can't attack this turn.",
+ "castPhases": [
+  "upkeep"
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "effect",
+    "name": "Effet",
+    "duration": "eot",
+    "statics": [
+     {
+      "kind": "static",
+      "text": "Creatures can't attack this turn.",
+      "rule": {
+       "type": "cantAttack",
+       "affects": {
+        "all": 1,
+        "types": [
+         "Creature"
+        ]
+       }
+      }
+     }
+    ],
+    "triggers": [],
+    "reps": []
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Creatures can't attack this turn."
+  }
+ ],
+ "cov": "full",
+ "castOppTurn": 1
+}

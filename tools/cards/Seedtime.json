@@ -1,0 +1,53 @@
+{
+ "name": "Seedtime",
+ "cost": "{1}{G}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Cast this spell only during your turn.\nTake an extra turn after this one if an opponent cast a blue spell this turn.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "if",
+    "cond": {
+     "cmp": [
+      {
+       "castTurn": {
+        "colors": [
+         "U"
+        ],
+        "controller": "opp"
+       }
+      },
+      "GE",
+      1
+     ]
+    },
+    "then": [
+     {
+      "do": "extraTurn",
+      "who": "you",
+      "n": 1
+     }
+    ]
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Cast this spell only during your turn. Take an extra turn after this one if an opponent cast a blue spell this turn."
+  }
+ ],
+ "cov": "full",
+ "castCond": {
+  "yourTurn": 1
+ },
+ "castCondTxt": "ne se lance que si : seulement pendant ton tour"
+}

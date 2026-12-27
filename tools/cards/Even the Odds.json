@@ -1,0 +1,39 @@
+{
+ "name": "Even the Odds",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Cast this spell only if you control fewer creatures than each opponent.\nCreate three 1/1 white Soldier creature tokens.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "token",
+    "name": "tk:w_1_1_soldier",
+    "n": 3
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Cast this spell only if you control fewer creatures than each opponent. Create three 1/1 white Soldier creature tokens."
+  }
+ ],
+ "cov": "full",
+ "castCond": {
+  "eachOppMore": {
+   "types": [
+    "Creature"
+   ],
+   "controller": "you"
+  }
+ },
+ "castCondTxt": "ne se lance que si : tu dois contrôler moins de créatures que chaque adversaire"
+}

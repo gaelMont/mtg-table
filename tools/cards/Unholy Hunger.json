@@ -1,0 +1,70 @@
+{
+ "name": "Unholy Hunger",
+ "cost": "{3}{B}{B}",
+ "mv": 5,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Destroy target creature.\nSpell mastery — If there are two or more instant and/or sorcery cards in your graveyard, you gain 2 life.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "destroy",
+    "to": "target"
+   },
+   {
+    "do": "if",
+    "cond": {
+     "cmp": [
+      {
+       "zoneCountF": [
+        "you",
+        "graveyard",
+        {
+         "any": [
+          {
+           "types": [
+            "Instant"
+           ]
+          },
+          {
+           "types": [
+            "Sorcery"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "GE",
+      2
+     ]
+    },
+    "then": [
+     {
+      "do": "gainLife",
+      "who": "you",
+      "n": 2
+     }
+    ]
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Destroy target creature. Spell mastery — If there are two or more instant and/or sorcery cards in your graveyard, you gain 2 life."
+  }
+ ],
+ "cov": "full"
+}

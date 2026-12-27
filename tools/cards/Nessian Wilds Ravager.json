@@ -1,0 +1,58 @@
+{
+ "name": "Nessian Wilds Ravager",
+ "cost": "{4}{G}{G}",
+ "mv": 6,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Hydra"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 6,
+ "t": 6,
+ "oracle": "Tribute 6 (As this creature enters, an opponent of your choice may put six +1/+1 counters on it.)\nWhen Nessian Wilds Ravager enters, if tribute wasn't paid, you may have Nessian Wilds Ravager fight another target creature. (Each deals damage equal to its power to the other.)",
+ "etbChoose": {
+  "tribute": 6
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Tribute {6}"
+  },
+  {
+   "kind": "other",
+   "text": "Tribut 6 (702.104a) : en arrivant, un adversaire choisi peut mettre 6 marqueur(s) +1/+1 dessus."
+  },
+  {
+   "kind": "triggered",
+   "text": "Quand cette créature arrive, si le tribut n'a pas été payé : When Nessian Wilds Ravager enters, if tribute wasn't paid, you may have Nessian Wilds Ravager fight another target creature.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "fight",
+     "a": "self",
+     "b": "target"
+    }
+   ],
+   "if": {
+    "not": {
+     "tributePaid": 1
+    }
+   },
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "other": 1
+   },
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}

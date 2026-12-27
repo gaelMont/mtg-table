@@ -1,0 +1,92 @@
+{
+ "name": "Savage Beating",
+ "cost": "{3}{R}{R}",
+ "mv": 5,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Cast this spell only during your turn and only during combat.\nChoose one —\n• Creatures you control gain double strike until end of turn.\n• Untap all creatures you control. After this phase, there is an additional combat phase.\nEntwine {1}{R} (Choose both if you pay the entwine cost.)",
+ "optCosts": [
+  {
+   "k": "entwine",
+   "label": "Enlacement (702.42a) : {1}{R}",
+   "mana": "{1}{R}",
+   "extra": []
+  }
+ ],
+ "spell": {
+  "modes": [
+   {
+    "label": "Creatures you control gain double strike until end of turn.",
+    "duration": "eot",
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Double strike"
+      }
+     }
+    ],
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    }
+   },
+   {
+    "label": "Untap all creatures you control. After this phase, there is an additional combat phase.",
+    "duration": "eot",
+    "parts": [],
+    "actions": [
+     {
+      "do": "untap",
+      "to": "affected"
+     },
+     {
+      "do": "addPhase",
+      "phase": "combat",
+      "after": "ecombat"
+     }
+    ],
+    "affects": {
+     "all": 1,
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    }
+   }
+  ],
+  "choose": 1,
+  "parts": []
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Entwine {1}{R}"
+  },
+  {
+   "kind": "other",
+   "text": ""
+  }
+ ],
+ "cov": "full",
+ "castCond": {
+  "yourTurn": 1
+ },
+ "castCondTxt": "ne se lance que si : seulement pendant ton tour",
+ "castPhases": [
+  "bcombat",
+  "attack",
+  "block",
+  "damage",
+  "ecombat"
+ ]
+}

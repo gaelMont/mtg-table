@@ -1,0 +1,91 @@
+{
+ "name": "Kytheon's Tactics",
+ "cost": "{1}{W}{W}",
+ "mv": 3,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Creatures you control get +2/+1 until end of turn.\nSpell mastery — If there are two or more instant and/or sorcery cards in your graveyard, those creatures also gain vigilance until end of turn. (Attacking doesn't cause them to tap.)",
+ "spell": {
+  "duration": "eot",
+  "parts": [
+   {
+    "layer": "7c",
+    "op": "modPT",
+    "p": 2,
+    "t": 1
+   }
+  ],
+  "actions": [
+   {
+    "do": "if",
+    "cond": {
+     "cmp": [
+      {
+       "zoneCountF": [
+        "you",
+        "graveyard",
+        {
+         "any": [
+          {
+           "types": [
+            "Instant"
+           ]
+          },
+          {
+           "types": [
+            "Sorcery"
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      "GE",
+      2
+     ]
+    },
+    "then": [
+     {
+      "do": "parts",
+      "parts": [
+       {
+        "layer": "6",
+        "op": "addAbility",
+        "ability": {
+         "kind": "keyword",
+         "name": "Vigilance"
+        }
+       }
+      ],
+      "duration": "eot",
+      "affects": {
+       "all": 1,
+       "types": [
+        "Creature"
+       ],
+       "controller": "you"
+      }
+     }
+    ]
+   }
+  ],
+  "affects": {
+   "all": 1,
+   "types": [
+    "Creature"
+   ],
+   "controller": "you"
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Creatures you control get +2/+1 until end of turn. Spell mastery — If there are two or more instant and/or sorcery cards in your graveyard, those creatures also gain vigilance until end of turn."
+  }
+ ],
+ "cov": "full"
+}

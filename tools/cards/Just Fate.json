@@ -1,0 +1,39 @@
+{
+ "name": "Just Fate",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Cast this spell only during the declare attackers step and only if you've been attacked this step.\nDestroy target attacking creature.",
+ "castPhases": [
+  "attack"
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "destroy",
+    "to": "target"
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ],
+   "attacking": 1
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Cast this spell only during the declare attackers step and only if you've been attacked this step. Destroy target attacking creature."
+  }
+ ],
+ "cov": "full",
+ "castIfAttacked": 1
+}

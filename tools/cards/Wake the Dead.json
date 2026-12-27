@@ -1,0 +1,58 @@
+{
+ "name": "Wake the Dead",
+ "cost": "{X}{B}{B}",
+ "mv": 2,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Cast this spell only during combat on an opponent's turn.\nReturn X target creature cards from your graveyard to the battlefield. Sacrifice those creatures at the beginning of the next end step.",
+ "castPhases": [
+  "bcombat",
+  "attack",
+  "block",
+  "damage",
+  "ecombat"
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "moveCard",
+    "dest": "battlefield",
+    "gainCtl": 1
+   },
+   {
+    "do": "atEotFate",
+    "fate": "sac",
+    "to": "moved"
+   }
+  ],
+  "target": {
+   "zone": [
+    "graveyard"
+   ],
+   "filter": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "own": "you"
+  },
+  "maxTargets": {
+   "xPaid": 1
+  },
+  "minTargets": 0
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Return X target creature cards from your graveyard to the battlefield. Sacrifice those creatures at the beginning of the next end step."
+  }
+ ],
+ "cov": "full",
+ "castOppTurn": 1
+}

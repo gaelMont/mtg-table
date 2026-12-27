@@ -1,0 +1,91 @@
+{
+ "name": "Twice Upon a Time",
+ "cost": "{4}{U}{U}",
+ "mv": 6,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Cast this spell only if you control two or more Doctors.\nTake an extra turn after this one. Exile Twice Upon a Time.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "extraTurn",
+    "who": "you",
+    "n": 1
+   },
+   {
+    "do": "exileSpellSelf",
+    "dest": "exile"
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Cast this spell only if you control two or more Doctors.,,,,,,Take an extra turn after this one."
+  }
+ ],
+ "back": {
+  "name": "Unlikely Meeting",
+  "cost": "{2}{U}",
+  "mv": 3,
+  "types": [
+   "Sorcery"
+  ],
+  "sub": [
+   "Adventure"
+  ],
+  "colors": [
+   "U"
+  ],
+  "spell": {
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "library"
+     ],
+     "who": "you",
+     "filter": {
+      "subtypes": [
+       "Doctor"
+      ]
+     },
+     "n": 1,
+     "dest": "hand",
+     "shuffle": true
+    }
+   ]
+  },
+  "abilities": [
+   {
+    "kind": "other",
+    "text": "Search your library for a Doctor card, reveal it, put it into your hand, then shuffle."
+   }
+  ]
+ },
+ "altMode": "Adventure",
+ "cov": "full",
+ "castCond": {
+  "cmp": [
+   {
+    "count": {
+     "subtypes": [
+      "Doctor"
+     ],
+     "controller": "you"
+    }
+   },
+   "GE",
+   2
+  ]
+ },
+ "castCondTxt": "ne se lance que si : tu dois contrôler au moins deux Docteurs"
+}

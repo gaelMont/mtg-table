@@ -1,0 +1,64 @@
+{
+ "name": "Harsh Justice",
+ "cost": "{2}{W}",
+ "mv": 3,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Cast this spell only during the declare attackers step and only if you've been attacked this step.\nThis turn, whenever an attacking creature deals combat damage to you, it deals that much damage to its controller.",
+ "castPhases": [
+  "attack"
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "effect",
+    "name": "Effet",
+    "duration": "eot",
+    "statics": [],
+    "triggers": [
+     {
+      "kind": "triggered",
+      "text": "This turn, whenever an attacking creature deals combat damage to you, it deals that much damage to its controller.",
+      "on": {
+       "event": "damage",
+       "who": {
+        "types": [
+         "Creature"
+        ],
+        "attacking": 1
+       },
+       "to": "player",
+       "toYou": 1,
+       "combat": 1
+      },
+      "do": [
+       {
+        "do": "damagePlayer",
+        "who": "evSourceCtl",
+        "n": {
+         "evAmount": 1
+        },
+        "from": "eventObj"
+       }
+      ]
+     }
+    ],
+    "reps": []
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Cast this spell only during the declare attackers step and only if you've been attacked this step. This turn, whenever an attacking creature deals combat damage to you, it deals that much damage to its controller."
+  }
+ ],
+ "cov": "full",
+ "castIfAttacked": 1
+}
