@@ -1,1 +1,3 @@
-Sacrifices « chaque adversaire sacrifie » (Gix's Command et action générique) : choix dans l'ordre APNAP puis sacrifice simultané (101.4) ; vérifier et corriger l'action générique.
+Rishadan (« sacrifie sauf s'il paie », Rishadan Footpad…) : choix APNAP puis effet simultané, comme les sacrifices (AK4).
+Temple of the Dragon Queen (partielle) : utiliser etbReveal.orControl (AK2).
+Relire tools/dev/suspects_oracle.txt (394 suspects, heuristique) par paquets de 15, par popularité.
