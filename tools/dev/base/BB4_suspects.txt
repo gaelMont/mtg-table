@@ -1,0 +1,12 @@
+Licid aura : Enchantment | attaché true | capacités proposées 0 | peur true
+Licid après {B} : Creature | attaché false | capacités proposées 1 | peur false | réserve 0
+Daggerfang yes : cimetière 2
+Daggerfang no : cimetière 0
+Cosmic Rebirth true : champ Grizzly Bears/p1 | main 
+Cosmic Rebirth false : champ  | main Grizzly Bears
+Dead Reckoning true : dessus Hill Giant | blessures 3
+Dead Reckoning false : dessus  | blessures 0
+Death Wish : main Sol Ring | PV 20
+Danse, dé lance 1 d20 : 2 + 6 = 8 : champ Colossal Dreadmaw/p1 | cimetières Danse Macabre / Grizzly Bears
+Danse, dé lance 1 d20 : 20 + 6 = 26 : champ Colossal Dreadmaw/p1,Grizzly Bears/p1 | cimetières Danse Macabre / 
+Clarion : champ Forest/p1,Grizzly Bears/p1,Grizzly Bears/p1,Grizzly Bears/p1,Grizzly Bears/p1,Hill Giant/p1,Sol Ring/p1,Sol Ring/p1 | bibliothèque Grizzly Bears,Opt

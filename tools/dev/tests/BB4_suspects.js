@@ -1,0 +1,20 @@
+// Suspects d'oracle : Licids (fin de l'effet), « tu peux meuler », Black Crystal, Cosmic Rebirth, Dead Reckoning, Death Wish, Danse Macabre, Clarion Ultimatum.
+module.exports=async(W,h)=>{
+  const reset=()=>h.js(`S.perms=[];S.stack=[];S.pending=[];S.effects=[];S.loop=null;S.ts={lifeGained:{},attackedBy:{}};pick=null;S.mpool={};S.active='p1';S.phase='main1';for(const p of ['p1','p2']){for(const z of ['hand','library','graveyard','exile','sideboard'])Z(p,z).length=0;P_(p).life=40}0`);
+  const bf=(n,p='p1')=>h.add(n,'battlefield',p);
+  const names=(z,p='p1')=>h.js(`Z('${p}','${z}').map(e=>e.card.name).sort().join(',')`);
+  const perms=()=>h.js(`S.perms.map(p=>p.card.name+'/'+p.controller+(p.counters?.finality?' finalité':'')).sort().join(',')`);
+  // lance le sort ; yes : réponse aux « tu peux » ; les choix de cartes prennent tout ce qui est permis
+  const cast=(n,tg,yes=true,extra='')=>h.jsa(`const c=clone(await dbCard(${JSON.stringify(n)}));const T=${tg};S.stack.push({uid:'s1',kind:'spell',name:c.name,text:c.oracle,card:c,controller:'p1',owner:'p1',perm:null,src:{controller:'p1',colors:c.colors||[],types:c.types,sub:[],name:c.name,isSpell:true,kws:[]},units:[{...unitOf(c.spell,''),targets:[],...T}],params:{},forced:false});resolveTop();let g=0;while(pick&&g++<9){const q=pick.qs[pick.i];const o=q.opts||[];const binaire=!o.length||q.key.startsWith('my:');answer(binaire?${JSON.stringify(yes?'yes':'no')}:o.slice(0,q.pickN||1).map(x=>x[0]));}return g`);
+  await reset();const lic=await bf('Corrupting Licid');const bear=await bf('Grizzly Bears','p2');h.js(`S.perms[0].enteredTurn=0;S.mpool={p1:{'B|':2}};render();openCheck(null,null,'ability','${lic}',0);pick.sel={'0':['${bear}']};render();doStack();resolveTop();render();0`);
+  const etat=()=>h.js(`(()=>{const p=S.perms.find(x=>x.uid==='${lic}'),o=compute(S).X.objs['${lic}'];return o.types.join(' ')+' | attaché '+!!p.attachedTo+' | capacités proposées '+actsOf(p).length+' | peur '+compute(S).X.objs['${bear}'].abilities.some(a=>a.name==='Fear')})()`);
+  h.log('Licid aura :',etat());h.js(`openCheck(S.perms.find(x=>x.uid==='${lic}').card,'p1','special','${lic}',-4,null);render();doStack();render();0`);
+  h.log('Licid après {B} :',etat(),'| réserve',h.js(`Object.values(S.mpool.p1||{}).reduce((a,b)=>a+b,0)`));
+  for(const y of ['yes','no']){await reset();for(let i=0;i<3;i++)await h.add('Opt','library','p1');const d=await bf('Daggerfang Duo');h.js(`emit({type:'etb',uid:'${d}',player:'p1'},compute(S).X);pushPending();resolveTop();let g=0;while(pick&&g++<4)answer('${y}');0`);h.log('Daggerfang',y,': cimetière',h.js(`Z('p1','graveyard').length`));}
+  for(const y of [true,false]){await reset();await h.add('Grizzly Bears','graveyard','p1');await cast('Cosmic Rebirth',`{targets:['Z:'+Z('p1','graveyard')[0].id]}`,y);h.log('Cosmic Rebirth',y,': champ',perms(),'| main',names('hand'));}
+  for(const y of [true,false]){await reset();await h.add('Hill Giant','graveyard','p1');const t=await bf('Colossal Dreadmaw','p2');await cast('Dead Reckoning',`{targets:['Z:'+Z('p1','graveyard')[0].id],targets2:['${t}']}`,y);h.log('Dead Reckoning',y,': dessus',names('library'),'| blessures',h.js(`S.perms[0].damage||0`));}
+  await reset();await h.add('Sol Ring','sideboard','p1');await cast('Death Wish',`{}`);h.log('Death Wish : main',names('hand'),'| PV',h.js(`P_('p1').life`));
+  for(const alea of [0.05,0.99]){await reset();await bf('Colossal Dreadmaw');await bf('Grizzly Bears','p2');h.js(`window.__r=Math.random;Math.random=()=>${alea};0`);await cast('Danse Macabre',`{}`);h.js(`Math.random=window.__r;0`);h.log('Danse, dé',h.js(`S.log.join(' ').match(/lance 1 d20 : [0-9]+( \\+ [0-9]+ = [0-9]+)?/g)?.pop()`),': champ',perms(),'| cimetières',names('graveyard'),'/',names('graveyard','p2'));}
+  await reset();for(const n of ['Grizzly Bears','Grizzly Bears','Sol Ring','Hill Giant','Forest'])await bf(n);for(const n of ['Grizzly Bears','Grizzly Bears','Grizzly Bears','Sol Ring','Opt'])await h.add(n,'library','p1');
+  await cast('Clarion Ultimatum',`{}`);h.log('Clarion : champ',perms(),'| bibliothèque',names('library'));
+};
