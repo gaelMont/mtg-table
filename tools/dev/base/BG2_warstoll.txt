@@ -1,0 +1,5 @@
+aucun attaquant : 0
+un seul des deux : 1
+les deux : 0
+autre engagé : 0
+tour du contrôleur : 0

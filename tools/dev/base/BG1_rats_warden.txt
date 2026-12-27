@@ -1,0 +1,8 @@
+sans blessures : reste mort
+blessures non-combat : reste mort
+blessures de combat : revient
+seconde mort (nouvel objet, 400.7) : reste mort
+pile 1 engagés Warden of the Inner Sky,Sol Ring,Grizzly Bears
+marqueurs {"+1/+1":1}
+vol,vigilance avant false,false
+avec 3 marqueurs true,true

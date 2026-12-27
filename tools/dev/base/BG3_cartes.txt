@@ -1,0 +1,14 @@
+d20 1 : exil Lightning Bolt ; biblio 2 ; lançables 1 onceCast=true n=1
+  après lancements : restants 0 ; lancés 1
+d20 10 : exil Lightning Bolt ; biblio 2 ; lançables 1 onceCast=false n=2
+  après lancements : restants 0 ; lancés 1
+d20 20 : exil Lightning Bolt ; biblio 2 ; lançables 1 onceCast=false n=3
+  après lancements : restants 0 ; lancés 1
+après résolution, pile : 1 ; fenêtre : counterPlay
+pile : Wand of Wonder p1 | Lightning Bolt p1 ; fenêtre : counterPlay
+fin de résolution, pile : Lightning Bolt ; fenêtre : fermée
+recherche p2 : marqueurs {"+1/+1":1} ; main p1 1
+recherche p1 : marqueurs {"+1/+1":1} ; main p1 1
+p2 fouille chez p1 : déclenchements 0
+cibles : bloquée true ; non bloquée false
+champ : Llanowar Elves

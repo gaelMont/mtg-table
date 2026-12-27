@@ -1,0 +1,6 @@
+? Toi : choisis jusqu'à 2 carte(s) Land (bibliothèque) pour Wave of Vitr | choix 5 max 2 min 0
+? Adversaire : choisis jusqu'à 2 carte(s) Land (bibliothèque) pour Wave  | choix 5 max 2 min 0
+champ p1 Mountain,Forest (T),Forest (T)
+champ p2 Grizzly Bears,Island (T),Island (T)
+biblios 2 2
+Wave of Vitriol se résout. Sont sacrifiés : Sol Ring, Command Tower, Reliquary Tower, Command Tower, Reliquary Tower, Glorious Anthem (701.21a). Toi met Forest, Forest sur le champ de bataille (engagé), puis mélange sa bibliothèque (701.24a). Adversaire met Island, Island sur le champ de bataille (engagé), puis mélange sa bibliothèque (701.24a). Le sort va au cimetière (608.2n).

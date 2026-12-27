@@ -1,0 +1,7 @@
+égalité (0 créature) : permis
+p2 a plus de créatures : interdit
+p1 (contrôleur) : permis
+artefact-créature, p2 : interdit
+enchantement, p2 : permis
+terrain à égalité : permis
+terrain, p2 en a plus : interdit

@@ -1,0 +1,8 @@
+coût : {1}{U} | mana exigé avec X=2 (flashback {1}{U})
+valide : oui
+exil bleu : 2
+question : Toi regarde les 2 cartes du dessus (Mountain, Swamp) et en prend jusqu'à 1 et les met dans la main ; le reste va en dessous de la bibliothèque
+Jhoira, choix : Mind Stone
+Gaea, mana : sacrifier Gaea's Touch: Add {G}{G}.
+réserve {G}×2 | au cimetière 1
+Gandalf, modes uniques : game

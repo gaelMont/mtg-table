@@ -1,0 +1,4 @@
+avant : [] exigence true
+X=0 : [] exigence false
+puis X=2 : ["p2:4"] exigence false
+puis X=1 (cumul) : ["p2:6"] exigence false
