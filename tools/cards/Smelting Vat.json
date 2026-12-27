@@ -1,0 +1,62 @@
+{
+ "name": "Smelting Vat",
+ "cost": "{4}",
+ "mv": 4,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "{1}, {T}, Sacrifice another artifact: Reveal the top eight cards of your library. Put up to two noncreature artifact cards with total mana value less than or equal to the sacrificed artifact's mana value from among them onto the battlefield, and the rest on the bottom of your library in a random order.",
+ "activations": [
+  {
+   "label": "{1}{T}, sacrifier 1 autre artefact(s) : Reveal the top eight cards of your library. Put up to two noncreature ",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "dig",
+     "who": "you",
+     "n": 8,
+     "take": 2,
+     "dest": "battlefield",
+     "rest": "bottom",
+     "randomRest": 1,
+     "filter": {
+      "types": [
+       "Artifact"
+      ],
+      "notTypes": [
+       "Creature"
+      ],
+      "owner": "you"
+     },
+     "upTo": 1,
+     "sumMvMax": {
+      "costVal": "mv"
+     }
+    }
+   ],
+   "mana": "{1}",
+   "tap": 1,
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 1,
+     "filter": {
+      "types": [
+       "Artifact"
+      ],
+      "other": 1
+     },
+     "desc": "another artifact"
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{1}{T}, sacrifier 1 autre artefact(s): Reveal the top eight cards of your library. Put up to two noncreature artifact cards with total mana value less than or equal to the sacrificed artifact's mana value from among them onto the battlefield, and the rest on the bottom of your library in a random order."
+  }
+ ],
+ "cov": "full"
+}

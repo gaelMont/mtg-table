@@ -1,0 +1,57 @@
+{
+ "name": "Songbirds' Blessing",
+ "cost": "{3}{W}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant creature\nWhenever enchanted creature attacks, reveal cards from the top of your library until you reveal an Aura card. You may put that card onto the battlefield. If you don't, put it into your hand. Put the rest on the bottom of your library in a random order.",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever enchanted creature attacks, reveal cards from the top of your library until you reveal an Aura card. You may put that card onto the battlefield. If you don't, put it into your hand. Put the rest on the bottom of your library in a random order.",
+   "on": {
+    "event": "attacks",
+    "who": {
+     "attachedToSrc": 1
+    }
+   },
+   "do": [
+    {
+     "do": "digUntil",
+     "who": "you",
+     "filter": {
+      "subtypes": [
+       "Aura"
+      ]
+     },
+     "n": 1,
+     "found": "battlefield",
+     "revealed": "library",
+     "bottomRandom": true,
+     "shuffle": false,
+     "tapped": false,
+     "remember": false,
+     "mayFound": 1,
+     "elseHand": 1
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

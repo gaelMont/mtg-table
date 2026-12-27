@@ -1,0 +1,73 @@
+{
+ "name": "Steamcore Scholar",
+ "cost": "{2}{U}",
+ "mv": 3,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Weird",
+  "Detective"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Flying, vigilance\nWhen Steamcore Scholar enters, draw two cards. Then discard two cards unless you discard an instant or sorcery card or a creature card with flying.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Vigilance"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Steamcore Scholar enters, draw two cards. Then discard two cards unless you discard an instant or sorcery card or a creature card with flying.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 2
+    },
+    {
+     "do": "discard",
+     "who": "you",
+     "n": 2,
+     "mode": "choose",
+     "orType": {
+      "any": [
+       {
+        "types": [
+         "Instant"
+        ]
+       },
+       {
+        "types": [
+         "Sorcery"
+        ]
+       },
+       {
+        "types": [
+         "Creature"
+        ],
+        "withKw": [
+         "Flying"
+        ]
+       }
+      ]
+     },
+     "orLabel": "une carte d'éphémère, de rituel ou de créature avec le vol"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}

@@ -1,0 +1,111 @@
+{
+ "name": "The Irencrag",
+ "cost": "{2}",
+ "mv": 2,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "{T}: Add {C}.\nWhenever a legendary creature you control enters, you may have The Irencrag become a legendary Equipment artifact named Everflame, Heroes' Legacy. If you do, it gains equip {3} and \"Equipped creature gets +3/+3\" and loses all other abilities.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever a legendary creature you control enters, you may have The Irencrag become a legendary Equipment artifact named Everflame, Heroes' Legacy. If you do, it gains equip {3} and \"Equipped creature gets +3/+3\" and loses all other abilities.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "you",
+     "supertypes": [
+      "Legendary"
+     ]
+    }
+   },
+   "parts": [
+    {
+     "layer": "3",
+     "op": "setName",
+     "name": "Everflame, Heroes' Legacy"
+    },
+    {
+     "layer": "4",
+     "op": "addTypes",
+     "types": [
+      "Artifact"
+     ],
+     "subtypes": [
+      "Equipment"
+     ],
+     "supertypes": [
+      "Legendary"
+     ]
+    },
+    {
+     "layer": "6",
+     "op": "removeAllAbilities"
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "static",
+      "text": "Equipped creature gets +3/+3.",
+      "effect": {
+       "affects": {
+        "attached": 1
+       },
+       "parts": [
+        {
+         "layer": "7c",
+         "op": "modPT",
+         "p": 3,
+         "t": 3
+        }
+       ]
+      }
+     }
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "activated",
+      "text": "Equip {3}",
+      "act": {
+       "label": "Équiper {3} (702.6a)",
+       "duration": "perm",
+       "parts": [],
+       "actions": [
+        {
+         "do": "attach"
+        }
+       ],
+       "target": {
+        "types": [
+         "Creature"
+        ],
+        "controller": "you"
+       },
+       "sorcery": 1,
+       "mana": "{3}"
+      }
+     }
+    }
+   ],
+   "duration": "perm",
+   "affects": {
+    "self": 1
+   },
+   "may": 1
+  },
+  {
+   "kind": "mana",
+   "text": "{T}: Add {C}."
+  }
+ ],
+ "cov": "full"
+}
