@@ -1,0 +1,45 @@
+{
+ "name": "Zndrsplt's Judgment",
+ "cost": "{4}{U}",
+ "mv": 5,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "For each player, choose friend or foe. Each friend creates a token that's a copy of a creature they control. Each foe returns a creature they control to its owner's hand.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "friendFoe"
+   },
+   {
+    "do": "copyToken",
+    "who": "friends",
+    "eachChooses": {
+     "types": [
+      "Creature"
+     ]
+    }
+   },
+   {
+    "do": "choosePerm",
+    "who": "foes",
+    "filter": {
+     "types": [
+      "Creature"
+     ]
+    },
+    "n": 1,
+    "min": 1,
+    "dest": "hand",
+    "together": 1
+   }
+  ]
+ },
+ "abilities": [],
+ "cov": "full"
+}

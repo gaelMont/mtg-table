@@ -1,0 +1,97 @@
+{
+ "name": "Zurgo and Ojutai",
+ "cost": "{2}{U}{R}{W}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Orc",
+  "Dragon"
+ ],
+ "colors": [
+  "W",
+  "U",
+  "R"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Flying, haste\nZurgo and Ojutai has hexproof as long as it entered this turn.\nWhenever one or more Dragons you control deal combat damage to a player or battle, look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. You may return one of those Dragons to its owner's hand.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "static",
+   "text": "Zurgo and Ojutai has hexproof as long as it entered this turn.",
+   "effect": {
+    "affects": {
+     "self": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "keyword",
+       "name": "Hexproof"
+      }
+     }
+    ],
+    "condition": {
+     "selfIs": {
+      "enteredTurn": 1
+     }
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever one or more Dragons you control deal combat damage to a player or battle, look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. You may return one of those Dragons to its owner's hand.",
+   "on": {
+    "event": "damagedOnce",
+    "tgt": "playerOrBattle",
+    "srcWho": {
+     "subtypes": [
+      "Dragon"
+     ],
+     "controller": "you"
+    },
+    "combat": 1
+   },
+   "do": [
+    {
+     "do": "dig",
+     "who": "you",
+     "n": 3,
+     "take": 1,
+     "dest": "hand",
+     "rest": "bottom"
+    },
+    {
+     "do": "choosePerm",
+     "who": "you",
+     "anyCtl": 1,
+     "fromEvSources": 1,
+     "filter": {
+      "subtypes": [
+       "Dragon"
+      ]
+     },
+     "n": 1,
+     "min": 0,
+     "dest": "hand"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
