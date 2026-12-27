@@ -1,19 +1,4 @@
 # éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
-2	Decree of Savagery	you may
-2	Deep-Cavern Bat	you may
-2	Devouring Greed	you may
-2	Devouring Rage	you may
-2	Didgeridoo	you may
-2	Dimensional Infiltrator	you may
-2	Disciple of the Ring	from a graveyard
-2	Doors of Durin	you may
-2	Dragon Arch	you may
-2	Dramatic Entrance	you may
-2	Dream Harvest	total mana value
-2	Ebony Fly	you may
-2	Eightfold Maze	only if
-2	Emergency Powers	you may
-2	Fall of Gil-galad	up to
 2	Fire Prophecy	you may
 2	Flash of Insight	from a graveyard
 2	Forgotten Lore	you may
