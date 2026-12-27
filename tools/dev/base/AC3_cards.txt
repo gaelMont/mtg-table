@@ -1,0 +1,21 @@
+Mathas, Fiend Seeker full
+Masterful Replication full
+Master of Ceremonies full
+Marshland Bloodcaster full
+1 marqueur(s) bounty sur Grizzly Bears. | Effet appliqué à Grizzly Bears (611.2c : l'ensemble est fixé maintenant).
+capacités accordées 1
+sans marqueur 0
+marqueur remis, capacité non rendue 0
+avant 40/0 40/0 après 42/1 40/0
+Ornithopter devient une copie de Sol Ring jusqu'à la fin du tour (707.2, 707.9, couche 1a).
+p1:Sol Ring, p1:Sol Ring, p2:Ornithopter, p1:Grizzly Bears
+choix : Master of Ceremonies : Adversaire, fais ton choix [Argent (money), Amis (friends), Secrets (secrets)]
+Adversaire choisit « Argent (money) ». | Création d'un jeton Treasure. | Création d'un jeton Treasure par Adversaire, qui le possède et le contrôle (111.2).
+p1:Treasure, p2:Treasure
+Adversaire choisit « Secrets (secrets) ». | Toi pioche 1 carte(s). | Adversaire pioche 1 carte(s). mains 1,0 -> 2,1
+Adversaire choisit « Amis (friends) ». | Création d'un jeton Citizen. | Création d'un jeton Citizen par Adversaire, qui le possède et le contrôle (111.2).
+p1:Citizen, p2:Citizen
+avant aucune
+après Marshland Bloodcaster : payer des points de vie égaux à la valeur de mana (118.9) | coût[] [{"kind":"life","n":2,"lifeMv":1}]
+avec Thalia Marshland Bloodcaster : payer des points de vie égaux à la valeur de mana (118.9) | coût[{1}] [{"kind":"life","n":1,"lifeMv":1}]
+PV 42 -> 40 pile Grizzly Bears emblèmes 0

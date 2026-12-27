@@ -1,0 +1,3 @@
+Fire : hand [Forest] library [Forest,Grizzly Bears] graveyard [] exile [Fire,Fire,Fire]
+Ice : hand [Forest] library [Forest,Grizzly Bears] graveyard [] exile [Fire,Fire,Fire]
+Forest : hand [Fire,Forest] library [Fire,Forest,Grizzly Bears] graveyard [Fire] exile []

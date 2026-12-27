@@ -1,0 +1,3 @@
+réserve {W}×2 (pour un sort d'exactement trois couleurs), {U}×2 (pour un sort d'exactement trois couleurs), {B}×2 (pour un sort d'exactement trois couleurs), {R}×2 (pour un sort d'exactement trois couleurs), {G}×2 (pour un sort d'exactement trois couleurs)
+Fire:false | Forest:false | Grizzly Bears:false | Niv-Mizzet Reborn:false | Siege Rhino:true
+mana utilisable (Rhino, ours, capacité) true false false

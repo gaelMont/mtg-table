@@ -1,0 +1,10 @@
+sans choisir les 4, coût valide : false
+Mechtitan : Grizzly Bears, Mechtitan, Wastes(e), Wastes(e), Wastes(e), Wastes(e), Wastes(e)
+jeton parti : Grizzly Bears, Memnite(e), Ornithopter(e), Smuggler's Copter(e), Steel Overseer(e), Wastes(e), Wastes(e), Wastes(e), Wastes(e), Wastes(e)
+2 blessures, source vert -> 2
+2 blessures, source artefact -> 3
+2 blessures, source rouge -> 3
+attaque :  | exil 1
+autre combat du même tour : rien
+tour adverse : rien
+mon tour : Meandering Towershell(e) | attaquants 1 phase attack

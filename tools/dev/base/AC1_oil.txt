@@ -1,0 +1,9 @@
+7 marqueurs, max 7, autre joueur null
+pioche 5 marqueurs, max 5, autre joueur null | main 1 PV 40
+pioche 3 marqueurs, max 3, autre joueur null | main 2 PV 40
+pioche 1 marqueurs, max 1, autre joueur null | main 3 PV 40
+pioche 0 marqueurs, max 0, autre joueur null | main 4 PV 40
+pioche 0 marqueurs, max 0, autre joueur null | main 5 PV 40
+nettoyage Toi a 5 cartes en main pour une taille maximale de 0 : il en défausse 5 (514.1, 402.2)
+déclenchements de défausse 5
+après : main 0 PV 35 nouveau nettoyage true

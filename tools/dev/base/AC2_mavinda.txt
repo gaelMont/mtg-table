@@ -1,0 +1,2 @@
+cible ma créature : {G} | créature adverse : {G}{8}
+après résolution : exil Giant Growth cimetière 0

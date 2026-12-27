@@ -1,0 +1,4 @@
+déclenchements 1
+candidats Grizzly Bears:false | Serra Angel:true | Isamaru, Hound of Konda:false | Hill Giant:false
+copie Serra Angel 4/3 Creature Artifact Angel Vehicle vol=true
+fin du tour Mindlink Mech 4/3 Artifact Vehicle vol=true
