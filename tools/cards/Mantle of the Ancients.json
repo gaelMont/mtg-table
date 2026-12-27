@@ -1,0 +1,138 @@
+{
+ "name": "Mantle of the Ancients",
+ "cost": "{3}{W}{W}",
+ "mv": 5,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Enchant creature you control\nWhen Mantle of the Ancients enters, return any number of target Aura and/or Equipment cards that could be attached to enchanted creature from your graveyard to the battlefield attached to enchanted creature.\nEnchanted creature gets +1/+1 for each Aura and Equipment attached to it.",
+ "enchant": {
+  "types": [
+   "Creature"
+  ],
+  "controller": "you"
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Enchant creature you control"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature gets +1/+1 for each Aura and Equipment attached to it.",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": {
+       "count": {
+        "any": [
+         {
+          "subtypes": [
+           "Aura"
+          ],
+          "attachedToF": {
+           "types": [
+            "Creature"
+           ],
+           "attachedToSrc": 1
+          }
+         },
+         {
+          "subtypes": [
+           "Equipment"
+          ],
+          "attachedToF": {
+           "types": [
+            "Creature"
+           ],
+           "attachedToSrc": 1
+          }
+         }
+        ]
+       }
+      },
+      "t": {
+       "count": {
+        "any": [
+         {
+          "subtypes": [
+           "Aura"
+          ],
+          "attachedToF": {
+           "types": [
+            "Creature"
+           ],
+           "attachedToSrc": 1
+          }
+         },
+         {
+          "subtypes": [
+           "Equipment"
+          ],
+          "attachedToF": {
+           "types": [
+            "Creature"
+           ],
+           "attachedToSrc": 1
+          }
+         }
+        ]
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When Mantle of the Ancients enters, return any number of target Aura and/or Equipment cards that could be attached to enchanted creature from your graveyard to the battlefield attached to enchanted creature.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "moveCard",
+     "dest": "battlefield",
+     "to": "target",
+     "attachSrcHost": 1
+    }
+   ],
+   "target": {
+    "zone": [
+     "graveyard"
+    ],
+    "own": "you",
+    "attachSrcHost": 1,
+    "filter": {
+     "any": [
+      {
+       "subtypes": [
+        "Aura"
+       ]
+      },
+      {
+       "subtypes": [
+        "Equipment"
+       ]
+      }
+     ]
+    }
+   },
+   "maxTargets": 99,
+   "minTargets": 0
+  }
+ ],
+ "cov": "full"
+}

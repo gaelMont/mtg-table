@@ -1,0 +1,37 @@
+{
+ "name": "Magewright's Stone",
+ "cost": "{2}",
+ "mv": 2,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "{1}, {T}: Untap target creature that has an activated ability with {T} in its cost.",
+ "activations": [
+  {
+   "label": "{1}{T} : Untap target creature that has an activated ability with {T} in its co",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "untap",
+     "to": "target"
+    }
+   ],
+   "mana": "{1}",
+   "tap": 1,
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "hasTapAbility": 1
+   }
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{1}{T}: Untap target creature that has an activated ability with {T} in its cost."
+  }
+ ],
+ "cov": "full"
+}

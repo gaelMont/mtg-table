@@ -1,0 +1,71 @@
+{
+ "name": "Magus of the Unseen",
+ "cost": "{1}{U}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Wizard"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "{1}{U}, {T}: Untap target artifact an opponent controls and gain control of it until end of turn. It gains haste until end of turn. When you lose control of the artifact, tap it.",
+ "activations": [
+  {
+   "label": "{1}{U}{T} : dégager un artefact adverse et en acquérir le contrôle",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "2",
+     "op": "setController",
+     "who": "caster"
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Haste"
+     }
+    }
+   ],
+   "actions": [
+    {
+     "do": "untap",
+     "to": "target"
+    },
+    {
+     "do": "ctlWatch",
+     "watchAff": 1,
+     "text": "When you lose control of the artifact, tap it.",
+     "then": [
+      {
+       "do": "tap",
+       "to": "remembered"
+      }
+     ]
+    }
+   ],
+   "target": {
+    "types": [
+     "Artifact"
+    ],
+    "controller": "opp"
+   },
+   "mana": "{1}{U}",
+   "tap": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{1}{U}{T}: Untap target artifact an opponent controls and gain control of it until end of turn. It gains haste until end of turn."
+  }
+ ],
+ "cov": "full"
+}

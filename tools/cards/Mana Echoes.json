@@ -1,0 +1,43 @@
+{
+ "name": "Mana Echoes",
+ "cost": "{2}{R}{R}",
+ "mv": 4,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "R"
+ ],
+ "oracle": "Whenever a creature enters, you may add an amount of {C} equal to the number of creatures you control that share a creature type with it.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever a creature enters, you may add an amount of {C} equal to the number of creatures you control that share a creature type with it.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "types": [
+      "Creature"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "addMana",
+     "fixed": "C",
+     "n": {
+      "count": {
+       "types": [
+        "Creature"
+       ],
+       "controller": "you",
+       "sharesCTEv": 1
+      }
+     }
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}
