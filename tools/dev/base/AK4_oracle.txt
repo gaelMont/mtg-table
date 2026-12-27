@@ -1,0 +1,27 @@
+  question  Une seule carte (une carte d'artefact) / 2 cartes -> 0
+Thirst for Knowledge champ [] main [Craw Wurm,Hill Giant,Grizzly Bears] cim [Sol Ring]
+  question  Une seule carte (une carte de terrain) / 2 cartes -> 0
+Compulsive Research champ [] main [Craw Wurm,Hill Giant,Grizzly Bears] cim [Forest]
+  question 0..1 Shivan Dragon -> []
+Kaalia of the Vast champ [] main [Shivan Dragon] cim []
+  question 0..1 Shivan Dragon -> []
+Elvish Piper champ [] main [Shivan Dragon] cim []
+  question 0..1 Shivan Dragon -> []
+Sneak Attack champ [] main [Shivan Dragon] cim []
+  question 0..1 Forest -> []
+Terrain Generator champ [] main [Forest] cim []
+  question 0..1 Sol Ring -> []
+Master Transmuter champ [] main [Sol Ring] cim []
+  question 0..7 Sol Ring -> []
+Ugin champ [] main [Sol Ring] cim []
+Uro normal sacrifié
+Uro escape reste
+Kroxa normal sacrifié
+Kroxa escape reste
+Phlage normal sacrifié
+Phlage escape reste
+  question 0..4 Llanowar Elves / Hill Giant / Grizzly Bears / Craw Wurm -> [1,2]
+Hulk champ [Hill Giant, Grizzly Bears] main [] cim []
+World Shaper may 1
+Hullbreaker modes choose,min 1,0
+Oblivion Sower optional 1

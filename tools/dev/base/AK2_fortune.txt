@@ -1,0 +1,8 @@
+ question : Fortune, Loyal Steed (différé) : déclenchement : Toi choisit jusqu'à 1 Creature (choisi, 6 [Hill Giant]
+normal : BF Fortune, Loyal Steed,Grizzly Bears,Hill Giant | cim.  | exil 
+ question : Fortune, Loyal Steed (différé) : déclenchement : Toi choisit jusqu'à 1 Creature (choisi, 6 [Hill Giant]
+Fortune partie : BF Grizzly Bears,Hill Giant | cim. Fortune, Loyal Steed | exil 
+ question : Fortune, Loyal Steed (différé) : déclenchement : Toi choisit jusqu'à 1 Creature (choisi, 6 [Hill Giant]
+selleur jeton : BF Fortune, Loyal Steed,Grizzly Bears | cim.  | exil 
+ question : Fortune, Loyal Steed (différé) : déclenchement : Toi choisit jusqu'à 1 Creature (choisi, 6 [Hill Giant]
+selleur contrôlé par p2 : BF Fortune, Loyal Steed,Grizzly Bears,Hill Giant | cim.  | exil 

@@ -1,0 +1,12 @@
+ question Adversaire [Hill Giant,Craw Wurm] | sur le champ 6
+ question Troisième [Air Elemental,Savannah Lions] | sur le champ 6
+ question Toi [Blood Artist,Grizzly Bears] | sur le champ 6
+reste p1:Grizzly Bears, p2:Craw Wurm, p3:Savannah Lions
+Blood Artist 3
+ question Adversaire [Hill Giant,Craw Wurm] | sur le champ 6
+ question Troisième [Air Elemental,Savannah Lions] | sur le champ 6
+ question Toi [Blood Artist,Grizzly Bears] | sur le champ 6
+reste p1:Grizzly Bears, p2:Craw Wurm, p3:Savannah Lions
+Blood Artist 3
+ question Adversaire [Craw Wurm,Hill Giant] | sur le champ 3
+reste p2:Hill Giant

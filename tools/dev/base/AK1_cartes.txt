@@ -1,0 +1,10 @@
+normal : zombies 3 dont engagés 3 ; PV + 3
+folie X=5 : zombies 5 dont engagés 5 ; PV + 5
+cibles max : 4
+cibles retenues : Grizzly Bears/p2, Shock/p2, Forest/p2, Llanowar Elves/p2
+marqueurs +1/+1 : {"+1/+1":2} ; PV + 2 ; exil p2 4 ; cimetière p1 1
+citoyens : 3
+capacités du terrain : rituel {1}, {T}: Target cre
+activation
+sur la pile : 1 ; terrain engagé true
+ours adverse (3 citoyens + 1 arrivé avant la résolution) : 6/6

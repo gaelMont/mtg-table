@@ -1,0 +1,7 @@
+ question : Fraying Line : déclenchement : Adversaire paie-t-il {2} ?
+ question : Fraying Line : déclenchement : Adversaire choisit 1 Creature qu'il contrôle (choisi, 608.2
+paie : Fraying Line(0),Gray Ogre(1),Grizzly Bears(1),Hill Giant(0) | terrains engagés 2 | exil 
+ question : Fraying Line : déclenchement : Adversaire paie-t-il {2} ?
+ne paie pas : Grizzly Bears(0) | terrains engagés 0 | exil Fraying Line,Gray Ogre,Hill Giant
+ question : Fraying Line : déclenchement : Adversaire paie-t-il {2} ?
+Line partie, ne paie pas : Grizzly Bears(0) | terrains engagés 0 | exil Gray Ogre,Hill Giant

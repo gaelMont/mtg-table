@@ -1,0 +1,7 @@
+ question : Fortified Beachhead arrive : révéler une carte ? Sinon il arrive engagé (614.1c) [Révéler Elite Vanguard ; Non (arrive engagé)]
+Soldat en main, révélé : dégagé
+ question : Fortified Beachhead arrive : révéler une carte ? Sinon il arrive engagé (614.1c) [Révéler Elite Vanguard ; Non (arrive engagé)]
+Soldat en main, refus : engagé
+sans Soldat : engagé
+Soldat contrôlé : dégagé
+Soldat adverse : engagé

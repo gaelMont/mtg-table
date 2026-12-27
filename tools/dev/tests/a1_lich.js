@@ -21,7 +21,7 @@ module.exports=async(W,h)=>{
   h.log('permanents',await perms('p1'));
   dmg(src,2);h.js(`pushPending();0`);h.log('2 dégâts : pile',h.js(`S.stack.length`),'PV',life('p1'));
   h.js(`resolveTop();0`);
-  while(h.js(`!!pick`)){const q=h.js(`pick.qs[pick.i]`);h.js(`answer(${JSON.stringify(q.opts?[q.opts[0][0]]:'yes')})`);}
+  while(h.js(`!!pick`)){const q=h.js(`pick.qs[pick.i]`);h.js(`answer(${JSON.stringify(q.opts?q.opts.slice(0,q.pickN||1).map(o=>o[0]):'yes')})`);}
   h.log(' après : ',await perms('p1'),'perdu',lost('p1'));
   const nb=h.js(`S.perms.filter(q=>q.controller==='p1'&&!q.card.token).length`);
   h.log('non-jetons restants',nb);

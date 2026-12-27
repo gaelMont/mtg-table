@@ -1,0 +1,6 @@
+normal exil -> BF: Short Sword[p1] | exil: Flickerform, Grizzly Bears, Holy Strength | cim: 
+normal étape de fin -> BF: Flickerform>Grizzly Bears[p1], Grizzly Bears[p1], Holy Strength>Grizzly Bears[p2], Short Sword[p1] | exil:  | cim: 
+Flickerform détruit exil -> BF: Short Sword[p1] | exil: Grizzly Bears, Holy Strength | cim: Flickerform
+Flickerform détruit étape de fin -> BF: Grizzly Bears[p1], Holy Strength>Grizzly Bears[p2], Short Sword[p1] | exil:  | cim: Flickerform
+jeton exil -> BF: Short Sword[p1] | exil: Flickerform, Holy Strength | cim: 
+jeton étape de fin -> BF: Short Sword[p1] | exil: Flickerform, Holy Strength | cim: 

@@ -1,0 +1,6 @@
+paie {G} | choix créature / payer {G} pour garder Grizzly Bears ? Sinon tu le sacrifies (118.12a) | BF: Grizzly Bears | cim: Flash
+refuse | choix créature / payer {G} pour garder Grizzly Bears ? Sinon tu le sacrifies (118.12a) | BF:  | cim: Flash,Grizzly Bears
+sans mana | choix créature | BF:  | cim: Flash,Grizzly Bears
+générique réduit | choix créature / payer {1}{W}{W} pour garder Serra Angel ? Sinon tu le sacrifies (118.12a) | BF: Serra Angel | cim: Flash
+coût {0} | choix créature / payer {0} pour garder Memnite ? Sinon tu le sacrifies (118.12a) | BF: Memnite | cim: Flash
+sans coût de mana | choix créature | BF:  | cim: Dryad Arbor,Flash

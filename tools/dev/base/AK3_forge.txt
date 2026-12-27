@@ -1,0 +1,8 @@
+entretien, 1re activation : timing ok, coût {0}
+ -> attaché
+2e activation : timing ok, coût {1}
+ -> attaché
+tour adverse : timing non, coût {1}
+normal choisi : attaché
+après une activation payée : timing ok, coût {1}
+activations équipement : 1

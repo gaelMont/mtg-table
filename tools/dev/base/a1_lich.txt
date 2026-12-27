@@ -3,8 +3,8 @@ Lich arrive : PV 0 perdu false
 gain de 3 PV : PV 0 cartes piochées 3
 permanents Forest,Forest,Grizzly Bears,Grizzly Bears(jeton),Lich
 2 dégâts : pile 1 PV -2
- après :  Forest,Forest,Grizzly Bears(jeton),Lich perdu false
-non-jetons restants 3
+ après :  Forest,Grizzly Bears(jeton),Lich perdu false
+non-jetons restants 2
 dégâts > permanents non-jetons : perdu true
 0 PV sans Lich : perdu true
 0 PV avec Lich : perdu false
