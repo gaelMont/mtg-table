@@ -1,0 +1,16 @@
+terrain : Keranos, God of Storms : Whenever you reveal a land card this way, draw a c
+non-terrain puis terrain : Keranos, God of Storms : Whenever you reveal a nonland card this way, Keran
+ PV adverses 37
+tour adverse : rien
+Wrath : PV 42 restent Darksteel Myr
+Kaya : déclenchements 1 cartes 2
+jeton : Grizzly Bears 2/2 Flying jeton=true
+créature adverse exilée : rien
++1 : Karn, Living Legacy, Powerstone (engagé)
+-1 (payé 2) : main 1 biblio 3 dégagés 1
+-1 (payé 0) : main 1
+-7 : emblèmes 1
+activation : Activer : Engage un artefact dégagé : 1 blessure à n'importe quelle cible (Emblème Karn, Living Legacy, zone de commandement)
+pile : Emblème Karn, Living Legacy : Engage un artefact dégagé : 1 blessure à n'importe quelle cible jeton engagé true
+PV adverses 36
+mort remplacée par l'exil (Rest in Peace) : déclenchements 1

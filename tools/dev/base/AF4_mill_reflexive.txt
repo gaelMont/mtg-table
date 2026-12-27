@@ -1,0 +1,4 @@
+bibliothèque 5 : meulées 5 réflexive 1 ours blessé ou mort true
+bibliothèque 4 : meulées 4 réflexive 0 ours blessé ou mort false
+bibliothèque 2 : meulées 2 réflexive 0 ours blessé ou mort false
+bibliothèque 0 : meulées 0 réflexive 0 ours blessé ou mort false

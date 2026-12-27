@@ -1,0 +1,8 @@
+Carte Inventee  : refusé
+Insectile Aberration  : admis
+Stomp  : admis
+Bala Ged Sanctuary {types:['Land']} : admis
+Bala Ged Recovery {types:['Land']} : refusé
+Sol Ring {notTypes:['Land','Artifact']} : refusé
+Lightning Bolt  : admis
+Fire // Ice  : refusé

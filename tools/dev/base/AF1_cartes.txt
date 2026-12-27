@@ -1,0 +1,18 @@
+Knight of the Holy Nimbus est régénéré au lieu d'être détruit : engagé, blessures retirées, retiré du combat (701.19). Knight of the Holy Nimbus est régénéré au lieu d'être détruit : engagé, blessures retirées, retiré du combat (701.19).
+blessures mortelles : 1 permanent, 0 blessure, engagé true
+sans régénération possible : Knight of the Holy Nimbus est détruit (701.8a).
+après {2} adverse : Knight of the Holy Nimbus est détruit (701.8a).
+déclenchées : 1
+réserve : {W}×2 (pour lancer un sort), {U}×1 (pour lancer un sort), {B}×1 (pour lancer un sort), {R}×1 (pour lancer un sort), {G}×1 (pour lancer un sort)
+sort : true capacité : false
+après changement d'étape : {W}×2 (pour lancer un sort), {U}×1 (pour lancer un sort), {B}×1 (pour lancer un sort), {R}×1 (pour lancer un sort), {G}×1 (pour lancer un sort)
+dépensé puis nouveau mana : {U}×1 (pour lancer un sort), {B}×1 (pour lancer un sort), {R}×1 (pour lancer un sort), {G}×1 (pour lancer un sort)
+tour suivant : vide
+choix chapitre I : Grizzly Bears | Air Elemental/Hill Giant
+cimetières : p1:Forest/Forest/Forest biblio Forest p2:Hill Giant/Island/Island/Island biblio Island
+exil : p1:Grizzly Bears* p2:Air Elemental*
+permissions : Grizzly Bears:oui, toute couleur ; Air Elemental:oui, toute couleur (adverse)
+saga partie : Grizzly Bears:oui, toute couleur ; Air Elemental:oui, toute couleur (adverse)
+réduction : -1
+Isamaru:oui ; Urborg:oui ; Thrun:oui ; Grizzly Bears:non ; Yargle:oui
+revenue au cimetière : Urborg:oui ; Thrun:oui ; Grizzly Bears:non ; Yargle:oui ; Isamaru:non

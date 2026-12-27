@@ -1,0 +1,15 @@
+détruit par soi : déclenchements 0
+créature détruite par un adversaire 0
+elle-même détruite Karmic Justice|p2
+après résolution p2 
+destructions de masse : déclenchements 2
+Kambal : en attente 2
+p1 Beast(T),Beast(T),Kambal, Profiteering Mayor PV 41/39
+deuxième fois ce tour : jetons p1 2
+Johan peut attaquer false
+ours : pas engagé true
+Johan engagé : pas engagé ? false
+loyauté 3
+Jeska : PV p2 après 2 blessures triplées 33
+hors combat 32
+jeton parti avant résolution : p1 Beast(T),Kambal, Profiteering Mayor
