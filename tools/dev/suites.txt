@@ -1,4 +1,5 @@
-Action dig : « the rest on the bottom in any order » doit laisser choisir l'ordre (Zurgo and Ojutai et autres) ; « random order » au hasard ; auditer par script.
-PRIORITAIRE : ~53 cartes full « This ability costs {N} less to activate … » sans réduction (seule Sewer Crocodile vérifiée) ; lister par script, appliquer le mécanisme d'Arm-Mounted Anchor (BA4), tester une activation complète.
-Broodcaller Scourge : ne compter que les blessures de Dragons ; suspension : lancement à la résolution plutôt que par le bouton d'exil ; recherches vers la main (hors regard) : auditer l'affichage au journal.
-Relire tools/dev/suspects_oracle.txt (suite) par paquets de 15.
+Événement « meule » (BB2) : vérifier qu'il est émis par toutes les meules (dragage, coûts, mohiamlook…), tester avec Zellix.
+Jeu de terrain via freeHand : vérifier l'arrivée engagée (etbTapped, terrains « enters tapped ») et le verso terrain modal.
+Chocobo Camp (partielle, même schéma que Yuna, BB3) : automatiser ; capacités de mana à effet (Yuna) : les intégrer au paiement automatique ou documenter.
+Licids : « perd cette capacité » seulement masquée ; vérifier l'implémentation (613, capacité réellement retirée).
+Relire tools/dev/suspects_oracle.txt (suite, après Deathcap Marionette) par paquets de 15 ; retirer les lignes traitées par BB4 (Cathartic Parting → Deathcap Marionette).
