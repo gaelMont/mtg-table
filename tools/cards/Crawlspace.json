@@ -1,0 +1,1 @@
+{"name":"Crawlspace","cost":"{3}","mv":3,"types":["Artifact"],"oracle":"No more than two creatures can attack you each combat.","abilities":[{"kind":"static","text":"No more than two creatures can attack you each combat.","rule":{"type":"maxAttackers","max":2,"against":"you"}}],"cov":"full"}
