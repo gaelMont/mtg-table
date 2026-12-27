@@ -1,0 +1,5 @@
+Jace équipé attaque : attaquants 1, bloqueurs 1
+Luxior détaché : attaquants 0, bloqueurs 1
+Jace équipé bloque : attaquants 1, bloqueurs 1
+Luxior détaché : attaquants 1, bloqueurs 0 compte du bloqueur retiré 1
+planeswalker attaqué puis équipé : retiré true, attaquant toujours là true

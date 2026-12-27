@@ -1,0 +1,16 @@
+odd : choix odd protégé VM2 false VM1 true
+even : choix even protégé VM2 true VM1 false
+p2 défausse Forest : pile 1 PV p1 40 -> 38 en main false
+p2 défausse Grizzly Bears : pile 1 PV p1 38 -> 38 en main false
+p1 défausse Forest : pile 1 PV p1 38 -> 36 en main false
+autres terrains 1 engagé false
+autres terrains 2 engagé true
+X=0 valide false
+X=3 valide true
+X=3 : 3/3 Land Creature Hydra G
+Fireball X=1 (VM 2 ) ciblage légal true
+Fireball X=2 (VM 3 ) ciblage légal false
+rien : pioche 0
+sort : pioche 1
+capacité : pioche 1
+monde (704.5k) : récent | cim p1 1

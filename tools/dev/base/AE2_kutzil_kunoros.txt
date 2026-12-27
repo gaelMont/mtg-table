@@ -1,0 +1,6 @@
+marqueurs 0 : PV p2 38 main p1 0
+marqueurs 1 : PV p2 37 main p1 1
+arrivée non
+arrivée oui
+champ p2 : Sol Ring | cimetière p2 : Grizzly Bears
+["Kunoros, Hound of Athreos empêche de lancer ce sort (« ne peut pas » l'emporte, 101.2)."]

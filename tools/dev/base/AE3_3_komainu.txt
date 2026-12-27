@@ -1,0 +1,3 @@
+en créature 1 déclencheur, provoquées : Grizzly Bears (p2), Hill Giant (p2)
+autre créature, non équipée 0 déclencheur, provoquées : 
+créature équipée 1 déclencheur, provoquées : Grizzly Bears (p2), Hill Giant (p2)

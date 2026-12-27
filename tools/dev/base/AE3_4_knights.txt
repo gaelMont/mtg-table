@@ -1,0 +1,7 @@
+arrivée, monarque p1
+sans avoir été monarque au début du tour : déclencheurs 0 40/40/40
+monarque au début du tour, p2 prend la couronne 1 42/38/40
+p3 la reprend à p2 1 44/38/38
+p3 déjà monarque 0
+toi 0 44/38/38
+p2 quitte, monarque p3

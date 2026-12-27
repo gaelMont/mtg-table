@@ -1,0 +1,2 @@
+détenu : attaque interdite, activation interdite, capacités 1
+après perte des capacités : attaque interdite, activation interdite, capacités 0

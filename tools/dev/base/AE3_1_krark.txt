@@ -1,0 +1,4 @@
+perdu pile= main=Divination cimetière=0
+gagné pile=Divination main=Island+Island cimetière=0
+gagné, sort parti pile= main=Island+Island cimetière=0
+perdu, sort parti pile= main= cimetière=0

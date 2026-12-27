@@ -1,0 +1,5 @@
+créature, révélée : questions [may,rv] sorts 1 terrains 0
+créature, non révélée : questions [may,rv] rien à jouer
+carte sans type commun : questions [may] rien à jouer
+terrain, pose libre : questions [may,rv] sorts 0 terrains 1 (jouable)
+terrain, pose déjà faite : questions [may,rv] sorts 0 terrains 1 (bouton inactif)

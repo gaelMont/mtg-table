@@ -1,0 +1,11 @@
+Delver of Secrets : admis
+Insectile Aberration : admis
+Bala Ged Recovery : admis
+Bala Ged Sanctuary : refusé
+Fire : admis
+Ice : admis
+Stomp : admis
+Fire // Ice : refusé
+Forest : refusé
+carte scindée trouvée par « Ice » : true
+recto verso trouvé par son verso : false

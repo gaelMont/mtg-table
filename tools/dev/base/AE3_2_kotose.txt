@@ -1,0 +1,4 @@
+exil Lightning Bolt,Lightning Bolt,Lightning Bolt | biblio Grizzly Bears | main 
+permission oui(toute couleur) oui(toute couleur) oui(toute couleur)
+après un sort lancé Lightning Bolt | non non
+Kotose parti non non effets 0
