@@ -1,1 +1,4 @@
-Relire tools/dev/suspects_oracle.txt (suite, à partir de Fire Prophecy) par paquets de 15.
+Flash of Insight : la question dit « jusqu'à 1 » alors que la prise est obligatoire ; corriger le libellé (et les autres « put one into your hand » obligatoires).
+Liste des suspects (185 restants) : rendement faible (BG4 : 0/25) ; ne relire qu'à faible priorité, par paquets de 30.
+Événement « searched » (recherche dans une bibliothèque) émis à un seul endroit du moteur : vérifier toutes les recherches (Wan Shi Tong, Archive Trap…).
+Wave of Vitriol : les terrains des joueurs doivent arriver simultanément (101.4), pas joueur par joueur.
