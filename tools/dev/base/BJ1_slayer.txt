@@ -1,0 +1,4 @@
+Hill Giant : déclenchements 0 présent true
+Vampire : 0 blessure, déclenchements 0 présent true
+Vampire : déclenchements 1 présent false
+Changelin : déclenchements 1 présent false

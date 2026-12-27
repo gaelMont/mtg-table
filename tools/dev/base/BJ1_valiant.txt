@@ -1,0 +1,6 @@
+sans créature : {5}{W}{W}
+un Ours : {4}{W}{W}
+deux Ours (un seul type) : {4}{W}{W}
+Ours, Vampire, Shaman : {2}{W}{W}
+créature adverse ignorée : {2}{W}{W}
+avec un changelin (plafond 5) : {W}{W}

@@ -1,0 +1,3 @@
+sans le sort : Serra Angel ne peut bloquer que 0 créature(s) en plus (509.1a)
+bloque trois attaquantes : aucun problème
+blockExtra après la fin du tour : 0

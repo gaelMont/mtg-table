@@ -1,0 +1,5 @@
+main +1 exil 1 p2 peut jouer true p1 false
+après 1 : bloqué false, après 2 : bloqué true
+N=3 rien false 2 false 3 true
+pile 1 champ  | exil p1 Grizzly Bears,Sol Ring | cim p2 Grizzly Bears,Sol Ring
+I main Ajani, Mentor of Heroes | II champ Urza Assembles the Titans,Ajani, Mentor of Heroes

@@ -1,0 +1,13 @@
+Onslaught X=0 : aucune | cimetière 1
+Onslaught X=1 : 3/3 | cimetière 2
+Onslaught X=2 : 4/4,4/4 | cimetière 3
+Vaan cast : lançables 1 payant
+  à la pile Vaan, Street Thief ability Whenever one or more Scouts, P ; Llanowar Elves spell  | att. 1
+  Trésors 0 | exil p2 0
+  marqueurs sur Vaan 1
+Vaan non : lançables 1 payant
+  Trésors Treasure | exil p2 1
+Vaan terrain : lançables 0
+  Trésors Treasure | exil p2 1
+Workshop 2 artefacts : mana C / interdit
+Workshop 3 artefacts : mana C / CC
