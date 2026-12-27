@@ -1,0 +1,6 @@
+force 0 : non
+force 3, engagée, malade : Vivi Ornitier* float=0 | {G} : non | {R} seul : Vivi Ornitier* float=2
+tour adverse : non
+île suffit : Island float=0
+après paiement : île engagée undefined réserve {} | deuxième fois : non
+Puzzlebox : Vexing Puzzlebox float=0

@@ -1,24 +1,4 @@
 # éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
-2	Mage's Attendant	unless
-2	Mana-Charged Dragon	you may
-2	March from the Tomb	total mana value
-2	Minas Tirith Garrison	you may
-2	Mind into Matter	you may
-2	Mindwrack Liege	you may
-2	Mistbreath Elder	you may
-2	Moonlight Bargain	unless
-2	Nexus of Becoming	you may
-2	Obscura Interceptor	up to
-2	One with Nature	you may
-2	Oviya, Automech Artisan	you may
-2	Patron of the Moon	up to
-2	Phantom Carriage	you may
-2	Portent of Calamity	you may
-2	Poultrygeist	you may
-2	Preeminent Captain	you may
-2	Raffine's Guidance	from a graveyard
-2	Rage Forger	you may
-2	Rally the Troops	only if
 2	Rip, Spawn Hunter	different
 2	Ruin in Their Wake	you may
 2	Sanar, Innovative First-Year	you may

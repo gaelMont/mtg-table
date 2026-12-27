@@ -1,0 +1,3 @@
+camouflée ["",2,2,"Ward {2}","Creature",""] coût ["{1}{U}","morph","{1}{U}"]
+jeton copie ["",2,2,"Ward {2}","Creature",""] face cachée false restes [false,"",1]
+retournée ["Willbender",1,2,"Morph {1}{U},","Creature","Human,Wizard"] ; copie inchangée ["",2,2,"Ward {2}","Creature",""]
