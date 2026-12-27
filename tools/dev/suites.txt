@@ -2,3 +2,4 @@ Tester Forbidden Ritual, Guidelight (refus de chercher), Flitwing hors résoluti
 Relire tools/dev/suspects_oracle.txt (suite) par paquets de 15.
 Amass : le jeton Armée doit subir les doubleurs de jetons (Doubling Season…), puis choix d'une Armée ; tester.
 False Orders : le blocage imposé doit déclencher les « chaque fois que … bloque » (cf. rulings Sorrow's Path) ; vérifier le ruling de False Orders et tester.
+Vibrance, Emptiness, Deceit, Catharsis (cycle Evoke « if {X}{X} was spent ») : réutiliser spentColorN (BE1), automatiser.
