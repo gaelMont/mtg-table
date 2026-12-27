@@ -1,4 +1,5 @@
-Otawara, Eiganjo, Takenuma, Sokenzan (cycle NEO, comme Boseiju) : canalisation « costs {1} less … for each legendary creature you control » manquante ; ajouter selfCost (AU1), tester.
-Intrude on the Mind : laisser choisir l'adversaire qui sépare les piles (au lieu du premier) ; réutiliser twoPiles from:moved (AU2).
-Modes « pas encore choisis » (AU4) : suivre sur une capacité copiée ; 903.9b lors d'un déplacement manuel.
-Relire tools/dev/suspects_oracle.txt (suite, après Grime Gorger) par paquets de 15 ; tester Flash of Insight, Forgotten Lore, Gaea's Touch, Goblin Wizard, Grime Gorger.
+Blood of the Martyr : ordre avec prévention/protection (616.1) à demander au joueur concerné ; en combat, regrouper les redirections en une seule question.
+Cartes « distribute N counters » (Glint Weaver, Wurmskin Forger…) : mettent N sur chaque cible au lieu de répartir ; lister par script, utiliser distributeCounters (AV2), tester.
+Largepox : sacrifices choisis d'avance, un permanent à plusieurs types pourrait être proposé deux fois ; choix successifs, tester.
+Choix « exact » de chooseFromZone (AV3) : vérifier que les recherches facultatives gardent « jusqu'à » / « peut ne rien trouver ».
+Relire tools/dev/suspects_oracle.txt (suite) par paquets de 15.
