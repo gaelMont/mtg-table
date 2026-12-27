@@ -1,0 +1,13 @@
++1 : Ashiok, Nightmare Muse(p1),Nightmare(p1)
+jeton attaque : exil p2 Forest,Lightning Bolt | biblio Island
+-3 : main p2 Grizzly Bears | exil p2 Forest,Lightning Bolt,Divination
+-3 sur jeton : bf Ashiok, Nightmare Muse(p1) | exil p1 Island
+-3 volé : main p1 Grizzly Bears | exil p1 Island,Forest | main p2 Grizzly Bears,Plains
+-7 : lançables Divination,Lightning Bolt
+pile Lightning Bolt(p1),Divination(p1) | reste 0
+Erasure : exil p2 Lightning Bolt | pile 0
+ p2 Bolt false | p2 Shock true | p1 Bolt true
+exil p2 -
+Erasure part : main p2 Lightning Bolt | p2 Bolt true
+Arwen 2/2 {"Indestructible":1} indes
+ après : Arwen 3/3 {"Indestructible":0,"+1/+1":1,"Lifelink":1} lien | ours 3/3 {"+1/+1":1,"Lifelink":1} indes lien

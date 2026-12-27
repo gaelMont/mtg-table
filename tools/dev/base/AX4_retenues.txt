@@ -1,0 +1,3 @@
+moveCard vers le champ retenues : 1
+choix dans le cimetière retenues : 1
+dessus de bibliothèque retenues : 1

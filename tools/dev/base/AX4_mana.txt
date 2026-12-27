@@ -1,0 +1,5 @@
+{C} avec une Montagne : sans permission false ; any color false ; any type true
+Gonti, Lord of Luxury "anyMana":"type"
+Mnemonic Betrayal "anyMana":"type"
+Light Up the Stage aucune permission
+King Narfi's Betrayal "anyMana":1

@@ -1,0 +1,4 @@
+exil p2 : Grizzly Bears face cachée vue par p1 ; bibliothèque p2 : 1
+p1 : permis (toute couleur) ; p2 : interdit
+en jeu chez p1 : true
+créature avec 1 permanent volé : false

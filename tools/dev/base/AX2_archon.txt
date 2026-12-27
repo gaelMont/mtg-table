@@ -1,0 +1,4 @@
+p1 monarque, p1 blessé : perd 0
+p1 monarque, p2 blessé : perd 3
+p2 monarque, p1 blessé : perd 3
+perte de PV directe : perd 2

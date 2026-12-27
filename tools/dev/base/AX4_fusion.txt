@@ -1,0 +1,2 @@
+{"x":{"sub":["A","Pirate"]},"y":1,"z":2}
+échec : tokens.json conflit : /x/sub

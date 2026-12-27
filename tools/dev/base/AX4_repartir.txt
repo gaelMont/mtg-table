@@ -1,0 +1,7 @@
+à la mise sur la pile : déclenchement : répartir 3 blessure(s), combien sur Craw Wurm (n°1/2) ? Reste 3 [12]
+annoncé [2,1] question restante : false
+blessures 2 1
+auto, créature de p1 : blessures 2
+auto, créature de p2 : blessures 4
+au choix : Modification d'abord : 4 blessure(s) redirigées | Redirection d'abord : 2 blessure(s)
+modification d abord : Craw Wurm (6/4) mort true ; PV p1 40

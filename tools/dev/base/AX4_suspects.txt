@@ -1,0 +1,9 @@
+Poultrygeist facultatif : true
+Rage Forger facultatif : true
+Shard of Broken Glass facultatif : true
+Raffine du cimetière [["graveyard","{2}{W}"]]
+Sawblade [multi,min,max] [true,0,1]
+Rip en main : Craw Wurm, Grizzly Bears
+Sanar exil : Lightning Bolt ; bibliothèque 3
+Sanar peut lancer : true
+Sauron exile le jeton : porteur false ; non porteur true

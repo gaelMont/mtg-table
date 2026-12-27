@@ -1,0 +1,4 @@
+sans {R} : dégagé ; réserve {}
+avec {R} : engagé+épuisé ; réserve {"R|wsp:o7.1":2}
+Mons's Goblin Raiders célérité true
+Goblin Piker célérité true

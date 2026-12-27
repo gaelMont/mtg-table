@@ -1,0 +1,10 @@
+piège sans recherche : non
+je cherche : non
+je cherche chez lui : non
+adversaire cherche : oui, coût {0} {"p1":1,"p2":1}
+1re mutation : cibles max 1
+géant true true ours false
+2e mutation : déclenchements (702.140e) 2 cibles max 2
+les deux engagés true
+PV avant : p1 37 p2 35 (gain annulé)
+PV après : p1 37 p2 30
