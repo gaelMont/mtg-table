@@ -134,21 +134,6 @@
 1	Cankerous Thirst	you may
 1	Caravan Vigil	you may
 1	Carrion Wurm	from a graveyard
-1	Everything Pizza	up to
-1	Experimental Overload	you may
-1	Flanking Licid	you may
-1	Flitwing, Lyev Detective	you may
-1	Forbidden Ritual	you may, unless
-1	Gallifrey Stands	you may
-1	Ghostly Touch	you may
-1	Gilraen, Dúnedain Protector	you may
-1	Gliding Licid	you may
-1	Goblin Flectomancer	you may
-1	Golden Wish	you may
-1	Gremlin Mine	up to
-1	Grip of Amnesia	from a graveyard
-1	Guidelight Pathmaker	you may
-1	Guild Globe	different
 1	Gurzigost	from a graveyard
 1	H.E.R.B.I.E. Scout Unit	you may
 1	Hadran, Naya Sunseeder	you may
