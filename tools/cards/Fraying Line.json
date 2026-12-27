@@ -1,0 +1,107 @@
+{
+ "name": "Fraying Line",
+ "cost": "{4}",
+ "mv": 4,
+ "types": [
+  "Artifact"
+ ],
+ "oracle": "When Fraying Line enters, put a rope counter on target creature you control.\nAt the beginning of each player's upkeep, that player may pay {2}. If they do, they put a rope counter on a creature they control. Otherwise, exile Fraying Line and each creature without a rope counter on it, then remove all rope counters from all creatures.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Fraying Line enters, put a rope counter on target creature you control.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "counters",
+     "kind": "rope",
+     "n": 1,
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "At the beginning of each player's upkeep, that player may pay {2}. If they do, they put a rope counter on a creature they control. Otherwise, exile Fraying Line and each creature without a rope counter on it, then remove all rope counters from all creatures.",
+   "on": {
+    "event": "step",
+    "step": "upkeep",
+    "whose": "each"
+   },
+   "do": [
+    {
+     "do": "unlessPay",
+     "payer": "eventPlayer",
+     "cost": "{2}",
+     "switched": 1,
+     "then": [
+      {
+       "do": "choosePerm",
+       "who": "eventPlayer",
+       "filter": {
+        "types": [
+         "Creature"
+        ]
+       },
+       "n": 1,
+       "min": 1,
+       "dest": "pick"
+      },
+      {
+       "do": "counters",
+       "kind": "rope",
+       "n": 1,
+       "to": "picked"
+      }
+     ],
+     "else": [
+      {
+       "do": "exile",
+       "to": "affected",
+       "affects": {
+        "all": 1,
+        "any": [
+         {
+          "isSelf": 1
+         },
+         {
+          "types": [
+           "Creature"
+          ],
+          "counters": {
+           "kind": "rope",
+           "op": "EQ",
+           "n": 0
+          }
+         }
+        ]
+       }
+      },
+      {
+       "do": "removeCounters",
+       "to": "affected",
+       "affects": {
+        "all": 1,
+        "types": [
+         "Creature"
+        ]
+       },
+       "ctype": "rope",
+       "n": "all"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
