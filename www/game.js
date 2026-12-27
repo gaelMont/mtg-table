@@ -128,25 +128,12 @@ function finishStart(){const fmt=S.format,life=G.preLife;const cmdF=fmt==='cmd';
 function mullAct(a){const M=G.mull;const pid=M.order[M.i];
  // Serum Powder (103.5b) : au lieu d'un mulligan, exiler toute la main puis piocher autant ; le nombre de mulligans ne change pas
  if(a==='powder'){const H=Z(pid,'hand');const n=H.length;if(M.bottom||!H.some(e=>e.card.mulliganPowder))return;Z(pid,'exile').push(...H.splice(0));const got=Z(pid,'library').splice(0,n);H.push(...got);if(got.length<n){const p=S.players.find(x=>x.id===pid);p.drewEmpty=true;}logm(`${pname(pid)} utilise Serum Powder : sa main de ${n} cartes est exilée et il en pioche ${got.length} (103.5b). Cela ne compte pas comme un mulligan.`);}
- // 103.5 : chaque joueur encore indécis déclare dans l'ordre du tour ; les mulligans déclarés sont pris ensemble à la fin du tour de table.
- // Un mulligan : remélanger, piocher sept cartes, puis en mettre aussitôt N sous la bibliothèque (N = mulligans pris, moins le gratuit 103.5c).
- if(a==='mull'){if(M.bottom||mullLeft(M.n[pid])<=0)return;(M.decl??=[]).push(pid);nextMull(`${pname(pid)} déclare un mulligan (103.5).`);}
- if(a==='keep'){if(M.bottom)return;nextMull(`${pname(pid)} garde sa main.`);}
- if(a==='bottom'){const k=M.bottom;if(M.sel.length!==k)return;const H=Z(pid,'hand');const L=Z(pid,'library');for(const id of M.sel){const i=H.findIndex(e=>e.id===id);if(i>=0)L.push(...H.splice(i,1));}
-  M.bottom=0;M.sel=[];logm(`${pname(pid)} met ${k} carte${k>1?'s':''} sous sa bibliothèque (103.5${S.players.length>2?', premier mulligan gratuit en multijoueur 103.5c':''}).`);M.i++;mullStep();}
+ if(a==='mull'){const H=Z(pid,'hand');Z(pid,'library').push(...H.splice(0));shuffleLib(pid);H.push(...Z(pid,'library').splice(0,7));M.n[pid]++;logm(`${pname(pid)} prend un mulligan (${M.n[pid]}) : il remélange sa main et pioche sept cartes (103.5).`);}
+ if(a==='keep'){const free=S.players.length>2?1:0;const k=Math.max(0,M.n[pid]-free);if(k>0){M.bottom=k;M.sel=[];}else nextMull(`${pname(pid)} garde sa main.`);}
+ if(a==='bottom'){const k=M.bottom;if(M.sel.length!==k)return;const H=Z(pid,'hand');const L=Z(pid,'library');const put=[];for(const id of M.sel){const i=H.findIndex(e=>e.id===id);if(i>=0){put.push(H[i].card.name);L.push(...H.splice(i,1));}}
+  M.bottom=0;M.sel=[];nextMull(`${pname(pid)} garde sa main et met ${k} carte${k>1?'s':''} sous sa bibliothèque (103.5${S.players.length>2?', premier mulligan gratuit en multijoueur 103.5c':''}).`);}
  render();}
-// taille de la main d'ouverture après n mulligans : à zéro, plus de mulligan possible (103.5, 103.5c)
-function mullLeft(n){return 7-Math.max(0,n-(S.players.length>2?1:0));}
 function nextMull(msg){logm(msg);const M=G.mull;M.i++;if(M.i<M.order.length){G.focus=M.order[M.i];return;}
- // tour de table terminé : tous ceux qui ont déclaré un mulligan le prennent en même temps
- const D=M.decl||[];if(D.length){for(const pid of D){const H=Z(pid,'hand');Z(pid,'library').push(...H.splice(0));shuffleLib(pid);H.push(...Z(pid,'library').splice(0,7));M.n[pid]++;logm(`${pname(pid)} prend un mulligan (${M.n[pid]}) : il remélange sa main et pioche sept cartes (103.5).`);}
-  M.order=D;M.decl=[];M.i=0;M.bottoming=1;mullStep();return;}
- endMull();}
-// après les mulligans simultanés : chacun met ses cartes en dessous, puis un nouveau tour de déclarations commence
-function mullStep(){const M=G.mull;const free=S.players.length>2?1:0;
- if(M.bottoming){for(;M.i<M.order.length;M.i++){const pid=M.order[M.i];const k=Math.max(0,M.n[pid]-free);if(k>0){M.bottom=k;M.sel=[];G.focus=pid;return;}}M.bottoming=0;M.i=0;}
- G.focus=M.order[M.i];}
-function endMull(){
  G.mull=null;G.view='table';logm(`Mulligans terminés. Les cartes à utiliser depuis la main de départ peuvent l'être maintenant (103.6). Tour 1 : ${pname(S.active)}${G.skipDraw?' ne piochera pas à ce tour (103.8a)':''}.`);
  G.focus=S.active;G.prio=S.active;enterStep('untap');G.prio=S.active;}
 
@@ -214,10 +201,10 @@ function setupHTML(){const D=decks();const st=G.setup||(G.setup={n:4,fmt:'cmd',s
  ${st.seats.slice(0,st.n).map((s,i)=>`<div class="g-seat"><input data-gs="name" data-i="${i}" value="${esc(s.name)}"><select data-gs="deck" data-i="${i}">${D.map(d=>`<option value="${d.id}" ${d.id===s.deck?'selected':''}>${esc(d.name)}</option>`).join('')}</select></div>`).join('')}
  <button class="gbtn pri big" data-g="start" ${D.length?'':'disabled'}>Mélanger et distribuer</button>
  ${G.on?'<p class="g-note">Une partie est en cours : elle sera remplacée.</p>':''}</div>`;}
-function mullHTML(){const M=G.mull;const pid=M.order[M.i];const H=Z(pid,'hand');const free=S.players.length>2?1:0;const nb=Math.max(0,M.n[pid]+1-free);const can=mullLeft(M.n[pid])>0;
+function mullHTML(){const M=G.mull;const pid=M.order[M.i];const H=Z(pid,'hand');const free=S.players.length>2?1:0;const nb=Math.max(0,M.n[pid]+1-free);
  return`<div class="g-page"><h2>Main de départ : ${esc(pname(pid))}</h2><p class="g-sub">${M.n[pid]?`Mulligan ${M.n[pid]}. `:''}${M.bottom?`Choisis ${M.bottom} carte${M.bottom>1?'s':''} à mettre sous ta bibliothèque (${M.sel.length}/${M.bottom}).`:'Garde ta main ou prends un mulligan (mulligan de Londres, 103.5).'}</p>
  <div class="g-mhand">${H.map(e=>`<button class="g-mc ${M.sel.includes(e.id)?'sel':''}" data-g="${M.bottom?'msel':'zoomh'}" data-c="${e.id}">${cardFace(e.card,null,'',`normal`)}</button>`).join('')}</div>
- <div class="g-row">${M.bottom?`<button class="gbtn pri big" data-g="mbottom" ${M.sel.length===M.bottom?'':'disabled'}>Mettre en dessous</button>`:`<button class="gbtn pri big" data-g="mkeep">Garder</button>${can?`<button class="gbtn big" data-g="mmull">Mulligan${nb?` (garder ${7-nb})`:' (gratuit)'}</button>`:''}${H.some(e=>e.card.mulliganPowder)?'<button class="gbtn big" data-g="mpowder">Serum Powder : exiler la main et repiocher</button>':''}`}</div>
+ <div class="g-row">${M.bottom?`<button class="gbtn pri big" data-g="mbottom" ${M.sel.length===M.bottom?'':'disabled'}>Mettre en dessous</button>`:`<button class="gbtn pri big" data-g="mkeep">Garder</button><button class="gbtn big" data-g="mmull">Mulligan${nb?` (garder ${7-nb})`:' (gratuit)'}</button>${H.some(e=>e.card.mulliganPowder)?'<button class="gbtn big" data-g="mpowder">Serum Powder : exiler la main et repiocher</button>':''}`}</div>
  <p class="g-note">Joueur ${M.i+1} sur ${M.order.length}. Ordre : ${M.order.map(pname).map(esc).join(', ')}.</p></div>`;}
 
 function permTile(p,small){const o=R.X.objs[p.uid];if(!o)return'';const atk=S.combat?.attackers?.[p.uid];const blk=S.combat?.blockers?.[p.uid];const cnt=Object.entries(p.counters||{}).filter(([k,v])=>v&&k!=='loyalty');
