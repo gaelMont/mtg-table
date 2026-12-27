@@ -1,0 +1,64 @@
+{
+ "name": "Alaundo the Seer",
+ "cost": "{2}{G}{U}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Shaman"
+ ],
+ "colors": [
+  "U",
+  "G"
+ ],
+ "p": 3,
+ "t": 5,
+ "oracle": "{T}:Draw a card, then exile a card from your hand and put a number of time counters on it equal to its mana value. It gains \"When the last time counter is removed from this card, if it's exiled, you may cast it without paying its mana cost. If you cast a creature spell this way, it gains haste until end of turn.\" Then remove a time counter from each other card you own in exile.",
+ "activations": [
+  {
+   "label": "{T} : pioche, exile une carte de ta main avec des marqueurs temps, puis retire un marqueur des autres",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 1
+    },
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "hand"
+     ],
+     "who": "you",
+     "filter": {},
+     "n": 1,
+     "dest": "exile"
+    },
+    {
+     "do": "timeMoved",
+     "n": "mv"
+    },
+    {
+     "do": "grantLastTimeCast"
+    },
+    {
+     "do": "tickOwnedExile"
+    }
+   ],
+   "tap": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{T}: Draw a card, then exile a card from your hand and put a number of time counters on it equal to its mana value. It gains \"When the last time counter is removed from this card, if it's exiled, you may cast it without paying its mana cost. If you cast a creature spell this way, it gains haste until end of turn.\" Then remove a time counter from each other card you own in exile."
+  }
+ ],
+ "cov": "full"
+}

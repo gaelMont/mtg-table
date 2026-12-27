@@ -1,0 +1,43 @@
+{
+ "name": "Alhammarret, High Arbiter",
+ "cost": "{5}{U}{U}",
+ "mv": 7,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Sphinx"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "Flying\nAs Alhammarret, High Arbiter enters, each opponent reveals their hand. You choose the name of a nonland card revealed this way.\nYour opponents can't cast spells with the chosen name (as long as this creature is on the battlefield).",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "other",
+   "text": "En arrivant, chaque adversaire révèle sa main ; choisis le nom d'une carte non-terrain révélée"
+  },
+  {
+   "kind": "static",
+   "text": "Your opponents can't cast spells with the chosen name (as long as this creature is on the battlefield).",
+   "rule": {
+    "type": "cantBeCast",
+    "caster": "opp",
+    "filter": {
+     "namedCard": 1
+    }
+   }
+  }
+ ],
+ "cov": "full",
+ "etbChoose": "revealName"
+}

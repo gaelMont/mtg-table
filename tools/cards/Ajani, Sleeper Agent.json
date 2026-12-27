@@ -1,0 +1,174 @@
+{
+ "name": "Ajani, Sleeper Agent",
+ "cost": "{1}{G}{G/W/P}{W}",
+ "mv": 4,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Planeswalker"
+ ],
+ "sub": [
+  "Ajani"
+ ],
+ "colors": [
+  "W",
+  "G"
+ ],
+ "loyalty": 4,
+ "oracle": "Compleated ({G/W/P} can be paid with {G}, {W}, or 2 life. If life was paid, this planeswalker enters with two fewer loyalty counters.)\n[+1]: Reveal the top card of your library. If it's a creature or planeswalker card, put it into your hand. Otherwise, you may put it on the bottom of your library.\n[-3]: Distribute three +1/+1 counters among up to three target creatures. They gain vigilance until end of turn.\n[-6]: You get an emblem with \"Whenever you cast a creature or planeswalker spell, target opponent gets two poison counters.\"",
+ "activations": [
+  {
+   "label": "+1 : Reveal the top card of your library. If it's a creature or planeswalke",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "dig",
+     "who": "you",
+     "n": 1,
+     "take": 99,
+     "dest": "hand",
+     "rest": "top",
+     "filter": {
+      "any": [
+       {
+        "types": [
+         "Creature"
+        ]
+       },
+       {
+        "types": [
+         "Planeswalker"
+        ]
+       }
+      ]
+     },
+     "remember": 1
+    },
+    {
+     "do": "if",
+     "cond": {
+      "not": {
+       "remIs": {}
+      }
+     },
+     "then": [
+      {
+       "do": "dig",
+       "who": "you",
+       "n": 1,
+       "take": 1,
+       "dest": "library",
+       "rest": "top",
+       "libPos": "bottom",
+       "upTo": 1
+      }
+     ]
+    }
+   ],
+   "loyalty": 1
+  },
+  {
+   "label": "-3 : Distribute three +1/+1 counters among up to three target creatures.",
+   "duration": "eot",
+   "parts": [
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Vigilance"
+     }
+    }
+   ],
+   "actions": [
+    {
+     "do": "distributeCounters",
+     "kind": "+1/+1",
+     "n": 3,
+     "to": "target"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ]
+   },
+   "maxTargets": 3,
+   "minTargets": 0,
+   "loyalty": -3,
+   "divided": 1
+  },
+  {
+   "label": "-6 : You get an emblem with \"Whenever you cast a creature or planeswalker s",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "effect",
+     "name": "Emblem — Ajani, Sleeper Agent",
+     "duration": "perm",
+     "statics": [],
+     "triggers": [
+      {
+       "kind": "triggered",
+       "text": "Whenever you cast a creature or planeswalker spell, target opponent gets two poison counters.",
+       "on": {
+        "event": "cast",
+        "who": "you",
+        "filter": {
+         "any": [
+          {
+           "types": [
+            "Creature"
+           ]
+          },
+          {
+           "types": [
+            "Planeswalker"
+           ]
+          }
+         ]
+        }
+       },
+       "do": [
+        {
+         "do": "playerCounter",
+         "kind": "poison",
+         "who": "targetPlayer",
+         "n": 2
+        }
+       ],
+       "target": {
+        "playersOnly": 1,
+        "oppOnly": 1
+       }
+      }
+     ],
+     "reps": []
+    }
+   ],
+   "loyalty": -6
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Compleated"
+  },
+  {
+   "kind": "activated",
+   "text": "AddCounter 1 LOYALTY: Reveal the top card of your library. If it's a creature or planeswalker card, put it into your hand. Otherwise, you may put it on the bottom of your library."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 3 LOYALTY: Distribute three +1/+1 counters among up to three target creatures."
+  },
+  {
+   "kind": "activated",
+   "text": "SubCounter 6 LOYALTY: You get an emblem with \"Whenever you cast a creature or planeswalker spell, target opponent gets two poison counters.\""
+  }
+ ],
+ "cov": "full"
+}
