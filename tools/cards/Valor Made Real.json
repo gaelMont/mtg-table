@@ -1,0 +1,35 @@
+{
+ "name": "Valor Made Real",
+ "cost": "{W}",
+ "mv": 1,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Target creature can block any number of creatures this turn.",
+ "spell": {
+  "duration": "eot",
+  "parts": [
+   {
+    "layer": "6",
+    "op": "blockExtra",
+    "n": 999
+   }
+  ],
+  "actions": [],
+  "target": {
+   "types": [
+    "Creature"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Target creature can block any number of creatures this turn."
+  }
+ ],
+ "cov": "full"
+}
