@@ -1,0 +1,18 @@
+transformation : Bound by Moonsilver
+règles : 1
+pile : 1 | Sol Ring : sacrifié | 
+attachée à : Grizzly Bears | ours transformable : Bound by Moonsilver | loup : null
+2e activation : {"ok":false,"L":[["no","Cette capacité ne s'active que une fois par tour, déjà fait (602.5b)."],["ok","Phase principale du joueur actif, pile vide : timing d'un rituel respecté (117.1a)."]]}
+canalisation, légendaires 0 : {1}{G}
+canalisation, légendaires 1 : {G}
+ pile 1 | Boseiju graveyard 
+ choix : Forest
+ p2 : Forest
+canalisation, légendaires 2 : {G}
+choix : cpl,nm
+terrain de base refusé : false | autre : true
+p1 pioche le nom : déclencheurs 0
+p2 pioche un autre nom : déclencheurs 0
+p2 pioche le nom : déclencheurs 1
+Trap : sacrifié | vie p2 30 | vie p1 40
+Adversaire révèle la carte piochée : Hill Giant (Booby Trap, 701.20a). / Adversaire révèle la carte piochée : Grizzly Bears (Booby Trap, 701.20a).

@@ -1,0 +1,4 @@
+créatures 0
+après dégagement p2 110
+1er dégagement p1 111
+2e dégagement p1 001

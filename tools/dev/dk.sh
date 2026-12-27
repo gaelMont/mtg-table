@@ -17,6 +17,7 @@ test) cd $R && timeout ${TO:-120} node $D/th.js $D/tests/$1 2>&1 | grep -v "^   
 reg) out=$R/tmp/reg; rm -rf $out; mkdir -p $out; cd $R
   for f in $D/tests/*.js; do n=$(basename $f .js); (timeout ${RTO:-400} node $D/th.js $f > $out/$n.txt 2>&1) &
     while [ $(jobs -r | wc -l) -ge ${PAR:-6} ]; do sleep 1; done; done; wait
+  for g in $out/*.txt; do [ -s "$g" ] || { n=$(basename $g .txt); echo "relance seule (sortie vide) : $n"; timeout 600 node $D/th.js $D/tests/$n.js > $g 2>&1; }; done
   python3 $D/regcmp.py $out $D/base ;;
 regbase) rm -rf $D/base; cp -r $R/tmp/reg $D/base; echo "base : $(ls $D/base | wc -l) tests" ;;
 gaps) python3 $D/gaps.py $R/tmp/cov.json "$@" ;;

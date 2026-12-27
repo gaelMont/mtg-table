@@ -1,0 +1,7 @@
+main, VM 5 ou moins : Give [0,1]
+main, VM 6 ou moins : Give [0,1,"fuse"]
+castRem VM 3 ou moins (pas de fusion depuis l'exil) : Give [0,1]
+cascade <4, Fire // Ice : rien
+cascade <5, Fire // Ice : Fire
+cascade <2, Giant Killer : Giant Killer
+créature : free | Chop Down (VM 3) : sans permission

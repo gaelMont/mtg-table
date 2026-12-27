@@ -1,0 +1,19 @@
+Aligned Hedron Network : bf p2 Grizzly Bears,Hill Giant,Sol Ring,Sol Ring | exil Colossal Dreadmaw | main Forest,Shock
+  après départ : bf p2 Colossal Dreadmaw,Grizzly Bears,Hill Giant,Sol Ring,Sol Ring | exil  | main Forest,Shock
+Banishment : bf p2 Colossal Dreadmaw,Grizzly Bears,Hill Giant | exil Sol Ring,Sol Ring | main Forest,Shock
+  après départ : bf p2 Colossal Dreadmaw,Grizzly Bears,Hill Giant,Sol Ring,Sol Ring | exil  | main Forest,Shock
+Consulate Crackdown : bf p2 Colossal Dreadmaw,Grizzly Bears,Hill Giant | exil Sol Ring,Sol Ring | main Forest,Shock
+  après départ : bf p2 Colossal Dreadmaw,Grizzly Bears,Hill Giant,Sol Ring,Sol Ring | exil  | main Forest,Shock
+Deputy of Detention : bf p2 Colossal Dreadmaw,Grizzly Bears,Hill Giant | exil Sol Ring,Sol Ring | main Forest,Shock
+  après départ : bf p2 Colossal Dreadmaw,Grizzly Bears,Hill Giant,Sol Ring,Sol Ring | exil  | main Forest,Shock
+Pinnacle Starcage : bf p2 Colossal Dreadmaw,Hill Giant | exil Grizzly Bears,Sol Ring,Sol Ring | main Forest,Shock
+  après départ : bf p2 Colossal Dreadmaw,Grizzly Bears,Hill Giant,Sol Ring,Sol Ring | exil  | main Forest,Shock
+Brain Maggot : bf p2 Colossal Dreadmaw,Grizzly Bears,Hill Giant,Sol Ring,Sol Ring | exil Shock | main Forest
+  après départ : bf p2 Colossal Dreadmaw,Grizzly Bears,Hill Giant,Sol Ring,Sol Ring | exil  | main Forest,Shock
+Intellect Devourer : bf p2 Colossal Dreadmaw,Grizzly Bears,Hill Giant,Sol Ring,Sol Ring | exil Shock | main Forest
+  après départ : bf p2 Colossal Dreadmaw,Grizzly Bears,Hill Giant,Sol Ring,Sol Ring | exil  | main Forest,Shock
+hors résolution | question : Toi : à quoi attacher Holy Strength ? (303.4f)
+   attachée à Memnite
+en résolution | question : Toi : à quoi attacher Holy Strength ? (303.4f)
+   attachée à Memnite
+retour simultané : Grizzly Bears | exil Holy Strength

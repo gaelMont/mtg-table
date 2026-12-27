@@ -1,0 +1,5 @@
+force (attaque le joueur, attaque le planeswalker) 2 2
+3 blessures, reste en jeu true
+perte de vie sans blessure, reste en jeu true
+4 blessures cumulées malgré un gain de vie, reste en jeu false
+exil true

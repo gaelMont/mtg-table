@@ -1,0 +1,6 @@
+mana {S} 3 choix : Grizzly Bears | Jace Beleren | Walking Ballista
+  en jeu Jace Beleren
+mana {S} 2 choix : Grizzly Bears | Walking Ballista
+  en jeu Grizzly Bears
+mana {S} 0 choix : aucune question
+  en jeu Walking Ballista

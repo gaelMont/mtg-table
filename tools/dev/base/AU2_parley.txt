@@ -1,0 +1,5 @@
+choix adversaire 2
+piles : cartes proposées 3
+options Pile 1 : Colossal Dreadmaw / Pile 2 : Grizzly Bears, Llanowar Elves
+champ Colossal Dreadmaw:p1:p2
+cimetières Grizzly Bears+Boneyard Parley | Llanowar Elves

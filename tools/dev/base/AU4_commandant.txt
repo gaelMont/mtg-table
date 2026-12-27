@@ -1,0 +1,8 @@
+cmd question : Grizzly Bears irait dans la main (propriétaire : Toi) : le mettre dans la zone de commandement à la place (903.9b) ?
+avant réponse : hand= ; library= ; command= ; graveyard=
+après : hand= ; library= ; command=Grizzly Bears ; graveyard=Renvoi
+stay question : Grizzly Bears irait dans la main (propriétaire : Toi) : le mettre dans la zone de commandement à la place (903.9b) ?
+avant réponse : hand= ; library= ; command= ; graveyard=
+après : hand=Grizzly Bears ; library= ; command= ; graveyard=Renvoi
+Campfire : hand= ; library= ; command=Grizzly Bears ; graveyard=Campfire
+hors résolution : hand= ; library=Grizzly Bears(?) ; command= ; graveyard=

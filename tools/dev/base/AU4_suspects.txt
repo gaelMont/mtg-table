@@ -1,0 +1,18 @@
+Dream Harvest exil p2 : Forest,Grizzly Bears,Hill Giant | biblio Serra Angel
+Fire Prophecy yes : main Hill Giant,Island | biblio Forest
+Fire Prophecy no : main Forest,Hill Giant | biblio Island
+Genesis Storm yes : bf Grizzly Bears | biblio -
+Genesis Storm no : bf - | biblio Grizzly Bears
+copies pour 2 lancers : 2
+Addenda main1 : true
+Addenda combat : false
+From Father to Son depuis hand : bf - | main Smuggler's Copter
+From Father to Son depuis graveyard : bf Smuggler's Copter | main -
+Eightfold Maze : 0 attack attaqué=1
+Gandalf modes (pris/pile) : 0/1 01/1 012/0 0123/1 0123/0
+Intimidator ce tour [0] tour suivant []
+Gil-galad III : bf Hill Giant 2,Grizzly Bears 3
+Antelope : Plains
+  après départ : Forest
+Ebony Fly no : créature false
+Ebony Fly yes : créature true
