@@ -1,0 +1,13 @@
+cibles légales : Bonesplitter, Pacifism
+résolution : Grizzly Bears, Mantle of the Ancients>Grizzly Bears, Bonesplitter>Grizzly Bears, Pacifism>Grizzly Bears | cimetière : Wild Growth, Lightning Bolt
+ours 7/5
+cibles légales : Bonesplitter, Pacifism
+Mantle partie avant la résolution : Grizzly Bears, Bonesplitter>Grizzly Bears, Pacifism>Grizzly Bears | cimetière : Wild Growth, Lightning Bolt, Mantle of the Ancients
+Fyndhorn Elves p1 réserve {} -> {"C|":3}
+Fyndhorn Elves p2 réserve {} -> {"C|":3}
+Ornithopter p1 réserve {} -> {"C|":1}
+Woodland Changeling p1 réserve {} -> {"C|":6}
+payable true
+après résolution : p1 engagé=false célérité=true différées=1
+fin du contrôle : p2 engagé=true célérité=false différées=0
+cibles : Llanowar Elves, Prodigal Sorcerer, Dryad Arbor

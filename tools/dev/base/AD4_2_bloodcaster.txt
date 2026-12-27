@@ -1,0 +1,5 @@
+permission simple : PV offerts 1 | coût permission {1}{G} | coût avec PV 0
+permission à {1} : PV offerts 0 | coût permission {1} | coût avec PV -
+permission gratuite : PV offerts 0 | coût permission 0 | coût avec PV -
+permission en PV : PV offerts 0 | coût permission 0 | coût avec PV -
+permission + taxe {8} : PV offerts 1 | coût permission {1}{G}{8} | coût avec PV {8}

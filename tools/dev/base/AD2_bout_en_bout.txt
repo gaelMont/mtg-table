@@ -1,0 +1,14 @@
+équipé : Creature 3/3 loy 3 true
+loyauté +2 en créature : Creature 5/5 loy 5
+2e fois ce tour : refusée
+Long Rest X=2 refusé | main 1 cim 2 exil  PV 10
+Long Rest X=2  | main 2 cim 0 exil Long Rest PV 10
+Long Rest X=8  | main 8 cim 0 exil Long Rest PV 40
+Long Rest X=0  | main 0 cim 1 exil Long Rest PV 10
+fin adverse sans perte : 1
+après perte : 1
+ma fin : 1
+pendant un lancement : 2 en main, mode check
+paiement auto : false
+coût : manacost
+après : main 0 cim Forest,Grizzly Bears,Lion's Eye Diamond réserve {R}×3

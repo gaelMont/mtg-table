@@ -1,0 +1,6 @@
+avant : Planeswalker [Jace] null/null loy 3
+équipé : Creature [] 3/3 loy 3
++2 marqueurs +1/+1 : Creature [] 7/7 loy 3
+sans marqueur : parti
+contrainte : refus 2+2 | ok
+[{"xPaid":1},-1,{"diffMV":1}]

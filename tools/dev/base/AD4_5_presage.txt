@@ -1,0 +1,3 @@
+créature mana colors3 true permission true
+présage mana colors3 false permission false
+sur la pile (présage) Warning Tremor R Sorcery vm 3
