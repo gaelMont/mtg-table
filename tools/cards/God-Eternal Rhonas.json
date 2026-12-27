@@ -1,0 +1,94 @@
+{
+ "name": "God-Eternal Rhonas",
+ "cost": "{3}{G}{G}",
+ "mv": 5,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Zombie",
+  "God"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 5,
+ "t": 5,
+ "oracle": "Deathtouch\nWhen God-Eternal Rhonas enters, double the power of each other creature you control until end of turn. Those creatures gain vigilance until end of turn.\nWhen God-Eternal Rhonas dies or is put into exile from the battlefield, you may put it into its owner's library third from the top.",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Deathtouch"
+  },
+  {
+   "kind": "triggered",
+   "text": "When God-Eternal Rhonas enters, double the power of each other creature you control until end of turn. Those creatures gain vigilance until end of turn.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "doublePT",
+     "p": true,
+     "t": false,
+     "duration": "eot",
+     "affects": {
+      "all": 1,
+      "types": [
+       "Creature"
+      ],
+      "controller": "you",
+      "other": 1
+     }
+    },
+    {
+     "do": "parts",
+     "duration": "eot",
+     "affects": {
+      "all": 1,
+      "types": [
+       "Creature"
+      ],
+      "controller": "you",
+      "other": 1
+     },
+     "parts": [
+      {
+       "layer": "6",
+       "op": "addAbility",
+       "ability": {
+        "kind": "keyword",
+        "name": "Vigilance"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "When God-Eternal Rhonas dies or is put into exile from the battlefield, you may put it into its owner's library third from the top.",
+   "on": {
+    "event": "leaves",
+    "who": "self",
+    "dest": [
+     "graveyard",
+     "exile"
+    ]
+   },
+   "do": [
+    {
+     "do": "library",
+     "to": "eventObj",
+     "pos": 2
+    }
+   ],
+   "may": 1
+  }
+ ],
+ "cov": "full"
+}

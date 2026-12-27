@@ -1,0 +1,38 @@
+{
+ "name": "Graven Lore",
+ "cost": "{3}{U}{U}",
+ "mv": 5,
+ "super": [
+  "Snow"
+ ],
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Scry X, where X is the amount of {S} spent to cast this spell, then draw three cards. ({S} is mana from a snow source.)",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "scry",
+    "n": {
+     "castSnow": 1
+    }
+   },
+   {
+    "do": "draw",
+    "n": 3
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Scry X, where X is the amount of {S} spent to cast this spell, then draw three cards. ({S} is mana from a snow source.)"
+  }
+ ],
+ "cov": "full"
+}
