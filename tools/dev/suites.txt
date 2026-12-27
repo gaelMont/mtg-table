@@ -1,5 +1,3 @@
-Événement « meule » (BB2) : vérifier qu'il est émis par toutes les meules (dragage, coûts, mohiamlook…), tester avec Zellix.
-Jeu de terrain via freeHand : vérifier l'arrivée engagée (etbTapped, terrains « enters tapped ») et le verso terrain modal.
-Chocobo Camp (partielle, même schéma que Yuna, BB3) : automatiser ; capacités de mana à effet (Yuna) : les intégrer au paiement automatique ou documenter.
-Licids : « perd cette capacité » seulement masquée ; vérifier l'implémentation (613, capacité réellement retirée).
-Relire tools/dev/suspects_oracle.txt (suite, après Deathcap Marionette) par paquets de 15 ; retirer les lignes traitées par BB4 (Cathartic Parting → Deathcap Marionette).
+Paiement automatique : éviter d'engager les permanents dont le sort a besoin ensuite (Wood Elemental et ses Forêts dégagées, convocation, etc.) ; priorité aux autres sources.
+Radiant Lotus, Gem Bazaar : vérifier le choix de couleur ; capacité à effet différé restant manuelle si plusieurs capacités de mana {T}.
+Relire tools/dev/suspects_oracle.txt (suite) par paquets de 15.
