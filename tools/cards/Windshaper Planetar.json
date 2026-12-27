@@ -1,0 +1,56 @@
+{
+ "name": "Windshaper Planetar",
+ "cost": "{4}{W}",
+ "mv": 5,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Angel"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 4,
+ "t": 4,
+ "oracle": "Flash\nFlying\nWhen Windshaper Planetar enters during the declare attackers step, for each attacking creature, you may reselect which player or permanent that creature is attacking. (It can't attack its controller or their permanents.)",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flash"
+  },
+  {
+   "kind": "keyword",
+   "name": "Flying"
+  },
+  {
+   "kind": "triggered",
+   "text": "When Windshaper Planetar enters during the declare attackers step, for each attacking creature, you may reselect which player or permanent that creature is attacking. (It can't attack its controller or their permanents.)",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "changeCombatant",
+     "to": "affected",
+     "may": 1
+    }
+   ],
+   "if": {
+    "inPhase": [
+     "attack"
+    ]
+   },
+   "affects": {
+    "all": {
+     "types": [
+      "Creature"
+     ],
+     "attacking": 1
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}
