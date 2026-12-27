@@ -1,0 +1,69 @@
+{
+ "name": "From Father to Son",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "W"
+ ],
+ "oracle": "Search your library for a Vehicle card, reveal it, and put it into your hand. If this spell was cast from a graveyard, put that card onto the battlefield instead. Then shuffle.\nFlashback {4}{W}{W}{W} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "if",
+    "cond": {
+     "castFromZone": "graveyard"
+    },
+    "then": [
+     {
+      "do": "chooseFromZone",
+      "from": [
+       "library"
+      ],
+      "who": "you",
+      "filter": {
+       "subtypes": [
+        "Vehicle"
+       ]
+      },
+      "n": 1,
+      "dest": "battlefield",
+      "shuffle": true
+     }
+    ],
+    "else": [
+     {
+      "do": "chooseFromZone",
+      "from": [
+       "library"
+      ],
+      "who": "you",
+      "filter": {
+       "subtypes": [
+        "Vehicle"
+       ]
+      },
+      "n": 1,
+      "dest": "hand",
+      "shuffle": true
+     }
+    ]
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Flashback {4}{W}{W}{W}"
+  },
+  {
+   "kind": "other",
+   "text": "Search your library for a Vehicle card, reveal it, and put it into your hand. If this spell was cast from a graveyard, put that card onto the battlefield instead. Then shuffle."
+  }
+ ],
+ "cov": "full"
+}
