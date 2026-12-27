@@ -1,0 +1,4 @@
+ordre p2,p3
+p2 coche (4 PV) 1
+PV p2 1 | à p3 reste 2
+PV p3 37 | main Forest | exil Island,Swamp | fini true

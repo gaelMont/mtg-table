@@ -1,0 +1,5 @@
+choix Grizzly Bears,Shock
+nom Shock
+Shock p2 true
+Bears p2 false
+main sans non-terrain : nom (aucun nom) question false

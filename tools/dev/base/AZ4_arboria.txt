@@ -1,0 +1,3 @@
+p2 renvoie sous le contrôle de p3 true
+le contrôleur cherche et met lui-même false
+question false | PV 20 | dégagé true

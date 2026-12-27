@@ -1,0 +1,9 @@
+Volcanic Spite : 1
+Wicked Guardian : 0
+Winternight Stories : {"types":["Creature"]}
+Aberrant Mind Sorcerer : 1
+"Lifetime" Pass Holder : 1
+Animus of Predation : other
+mana Altar flashbackgy true,false
+Amok I : blessures de l'elfe mort | ours blessé 1
+Brass 4/4 finalité 1 célérité [null,null,["Haste"]]

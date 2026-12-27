@@ -1,0 +1,4 @@
+choix 2 blessure(s) : meuler 4 carte(s) | 4 blessure(s) : meuler 8 carte(s)
+  répondu 2 : meulées 4 | PV 40
+choix 2 blessure(s) : meuler 4 carte(s) | 4 blessure(s) : meuler 8 carte(s)
+  répondu 4 : meulées 8 | PV 40

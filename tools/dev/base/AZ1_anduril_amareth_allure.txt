@@ -1,0 +1,28 @@
+Grizzly Bears p1 : [["engagé","-"],["engagé","-"]] pile 0
+Isamaru, Hound of Konda p1 : [["engagé","p2"],["engagé","p2"]] pile 0
+Isamaru, Hound of Konda p2 : [["engagé","-"],["engagé","-"]] pile 0
+Amareth Grizzly Bears / Llanowar Elves oui
+  Q: Amareth, the Lustrous : déclenchement : Toi révèle Llanowar Elves ? (701.20a) | Oui, révéler, Non
+  main : Llanowar Elves ; dessus : rien
+Amareth Grizzly Bears / Llanowar Elves non
+  Q: Amareth, the Lustrous : déclenchement : Toi révèle Llanowar Elves ? (701.20a) | Oui, révéler, Non
+  main : rien ; dessus : Llanowar Elves
+Amareth Grizzly Bears / Forest oui
+  main : rien ; dessus : Forest
+Amareth Sol Ring / Ornithopter oui
+  Q: Amareth, the Lustrous : déclenchement : Toi révèle Ornithopter ? (701.20a) | Oui, révéler, Non
+  main : Ornithopter ; dessus : rien
+Allure
+  Q: Allure of the Unknown : Adversaire choisit la carte à exiler parmi les cartes révélées | Grizzly Bears, Lightning Bolt
+  loop p2 true Grizzly Bears
+  main p1 : Mountain, Plains, Swamp, Island, Lightning Bolt ; exil p1 : Grizzly Bears
+  lanceur : p2 permission {"foreign":1,"why":"lançable pendant la résolution (608.2g)","free":true}
+  lancée par p2 : p2/p1
+Allure
+  loop aucune
+  main p1 : Forest, Mountain, Plains, Swamp, Island, Forest ; exil p1 : rien
+  Q: Andúril, Flame of the West : déclenchement : quel joueur, planeswalker ou bataille ce jeto | Adversaire, Jace Beleren (Adversaire)
+  Q: Andúril, Flame of the West : déclenchement : quel joueur, planeswalker ou bataille ce jeto | Adversaire, Jace Beleren (Adversaire)
+défenseurs : p2,Jace
+  Q: Amareth, the Lustrous : déclenchement : Toi révèle Llanowar Elves ? (701.20a) | Oui, révéler, Non
+parti avant résolution, main : Llanowar Elves

@@ -1,0 +1,6 @@
+main Island
+exil Llanowar Elves:0, Shock:1, Grizzly Bears:2
+en attente Llanowar Elves (dernier marqueur temps)
+exil Llanowar Elves:0 lançable, Shock:1, Grizzly Bears:2
+champ Alaundo the Seer, Llanowar Elves (célérité)
+effets Célérité jusqu'à la fin du tour/eot
