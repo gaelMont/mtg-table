@@ -43,5 +43,5 @@ module.exports=async(W,h)=>{
   const f=await h.add('Craw Wurm','battlefield','p1');const g=await h.add('Hill Giant','battlefield','p2');
   await h.add('Blood of the Martyr','hand','p1');cast('Blood of the Martyr',[[null,[]]]);
   h.js(`S.combat={attackers:{'${f}':'p2'},blockers:{'${g}':'${f}'},blocked:{'${f}':true},assign:{},hadFS:{}};S.phase='cdamage';render();topRun(()=>dealDamage(true));0`);
-  h.log('combat : question',asked());answer('y');h.log('2e',asked());answer('y');h.log('vie',life(),'blessures',dmg(f),dmg(g),'question',asked());
+  h.log('combat : question',asked());answer(h.js(`pick.qs[0].opts.map(o=>o[0])`));h.log('vie',life(),'blessures',dmg(f),dmg(g),'question',asked());
 };
