@@ -1,3 +1,2 @@
-Liste des suspects (185 restants) : rendement faible (BG4 : 0/25) ; ne relire qu'à faible priorité, par paquets de 30.
-Urza Assembles the Titans (I) : « you may reveal » proposé seulement pour un planeswalker ; vérifier l'oracle exact et corriger ; Urgent Necropsy : même créature-artefact ciblée deux fois.
-Tester Portent of Calamity, Moonlight Bargain, Mana-Charged Dragon (total payé).
+Sin (copies) : appliquer les doubleurs de jetons ; tester. Libellé de regard « Toi choisit » : accorder (« Tu choisis »).
+Relire tools/dev/suspects_oracle.txt (suite) par paquets de 20.
