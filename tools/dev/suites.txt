@@ -1,3 +1,5 @@
-616.1 : redirection facultative et redirection par marque non couvertes par le choix modification/redirection (AX4) ; tester Ruin in Their Wake.
-merge.sh + jsonmerge.py (AX4) : valider sur une vraie fusion (tokens.json modifié dans une branche).
-Relire tools/dev/suspects_oracle.txt (suite, après Sledge-Class Seedship) par paquets de 15.
+Sword-Point Diplomacy (« unless any opponent pays 3 life ») : chaque adversaire, dans l'ordre APNAP, doit pouvoir payer ; ne pas désigner d'office celui qui a le plus de PV.
+Arboria : « qui a mis le permanent sur le champ de bataille » (pas forcément son contrôleur) ; Archelos + terrain à PV : ne plus proposer le paiement si l'arrivée est dégagée.
+Angel of Suffering : ordre avec les effets qui augmentent les blessures (616.1) à demander.
+Sorcerous Spyglass : réutiliser etbChoose lookName (AY3).
+Relire tools/dev/suspects_oracle.txt (suite, à partir de Tymaret Calls the Dead) par paquets de 15.
