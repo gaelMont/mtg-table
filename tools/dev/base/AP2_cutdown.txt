@@ -1,0 +1,4 @@
+Ours 2/2 ciblable true
+Ange 4/4 ciblable false
+ours détruit true
+ours devenu 3/3 en réponse, survit true

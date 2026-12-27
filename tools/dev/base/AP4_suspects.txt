@@ -1,0 +1,12 @@
+Feast, 1 puis 2 vampires false true
+Dream Eater refus : question may true | Bears en jeu true
+Gorex : questions aucune | cartes en main 1
+Gravestorm exile false | questions z/0,em/1 | cimetière p2 Grizzly Bears | main Forest
+Gravestorm exile true | questions z/0 | cimetière p2 - | main -
+Podium sans prendre : questions g/0 | main -
+Hidden Strings questions tu,tu engagés 2
+Soulstoke sans mettre : main Air Elemental z/0
+Vengeance depuis hand | vie p2 36
+Vengeance depuis graveyard | vie p2 34
+Watchtower Forest | questions y/0,g/0 | en jeu true | dessus -
+Watchtower Grizzly Bears | questions y/0 | en jeu false | dessus Grizzly Bears

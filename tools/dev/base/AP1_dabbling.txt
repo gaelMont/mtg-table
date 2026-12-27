@@ -1,0 +1,2 @@
+cimetière 1 boucliers 1,0,0 main 1
+cimetière 2 boucliers 1,1,0 main 1

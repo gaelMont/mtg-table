@@ -1,0 +1,3 @@
+monarque p1
+monarque : 7
+pas monarque : 2

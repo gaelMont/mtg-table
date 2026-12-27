@@ -1,0 +1,5 @@
+19 : 0
+20 : 1
+pas de doublon : 1
+après contre : 1
+perdants : p2

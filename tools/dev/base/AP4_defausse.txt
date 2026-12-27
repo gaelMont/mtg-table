@@ -1,0 +1,6 @@
+ward adverse, Baloth défaussé : en jeu
+effet de p2 : en jeu
+effet de p1 : cimetière
+coût pendant un effet adverse : en jeu
+mon propre coût : cimetière
+processus adverse : en jeu

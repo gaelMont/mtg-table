@@ -1,0 +1,5 @@
+doubleur adverse ignoré : Soldier p1/p1
+ton doubleur s'applique : Soldier p1/p1 | Soldier p1/p1
+amasser : aucun
+journal amasser : true
+tour suivant : Soldier p2/p2

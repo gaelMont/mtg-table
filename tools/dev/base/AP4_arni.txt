@@ -1,0 +1,2 @@
+question may | réponse yes | F/E 7/3 | pile 0
+question may | réponse no | F/E 3/3 | pile 0
