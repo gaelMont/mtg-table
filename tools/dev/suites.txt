@@ -1,4 +1,4 @@
-PRIORITAIRE : maîtrise des sorts (« two or more instant and/or sorcery cards in your graveyard ») ignorée : Gideon's Phalanx, Dark Petition, Calculated Dismissal, Send to Sleep, Ravaging Blaze, Animist's Awakening, Kytheon's Tactics, Unholy Hunger (+ toutes les cartes Spell mastery par script) ; zoneCountF sur gy (AP1).
+À VÉRIFIER : maîtrise des sorts (Gideon's Phalanx, Dark Petition, Calculated Dismissal, Send to Sleep, Ravaging Blaze, Animist's Awakening, Kytheon's Tactics, Unholy Hunger) : AP1 les croyait fausses à cause de zoneCountF, mais la vraie zone est « graveyard » (fix 58f0770) ; tester chacune avec 2 éphémères au cimetière et corriger celles qui utilisent « gy ».
 « Cast this spell only if … » sans contrôle alors que full (Blizzard, Even the Odds, Grim Wanderer, Lure of Prey, Twice Upon a Time…) : lister par script, utiliser castCond (AP4), tester.
 Interplanar Beacon : imposer deux couleurs différentes.
 Choix imbriqués sous unlessPay (hors recherche) : vérifier qu'ils sont demandés à la résolution.
