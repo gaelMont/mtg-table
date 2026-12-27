@@ -1,0 +1,62 @@
+{
+ "name": "Crush of Tentacles",
+ "cost": "{4}{U}{U}",
+ "mv": 6,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Surge {3}{U}{U} (You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)\nReturn all nonland permanents to their owners' hands. If this spell's surge cost was paid, create an 8/8 blue Octopus creature token.",
+ "ways": [
+  {
+   "k": "surge",
+   "label": "Déferlement (702.117a) : {3}{U}{U}",
+   "mana": "{3}{U}{U}",
+   "extra": []
+  }
+ ],
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "bounce",
+    "to": "affected"
+   },
+   {
+    "do": "if",
+    "cond": {
+     "castWay": "surge"
+    },
+    "then": [
+     {
+      "do": "token",
+      "name": "tk:u_8_8_octopus",
+      "n": 1
+     }
+    ]
+   }
+  ],
+  "affects": {
+   "all": 1,
+   "notTypes": [
+    "Instant",
+    "Land",
+    "Sorcery"
+   ]
+  }
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Surge {3}{U}{U}"
+  },
+  {
+   "kind": "other",
+   "text": "Return all nonland permanents to their owners' hands. If Crush of Tentacles's surge cost was paid, create an 8/8 blue Octopus creature token."
+  }
+ ],
+ "cov": "full"
+}
