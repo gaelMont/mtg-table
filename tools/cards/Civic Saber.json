@@ -1,0 +1,58 @@
+{
+ "name": "Civic Saber",
+ "cost": "{1}",
+ "mv": 1,
+ "types": [
+  "Artifact"
+ ],
+ "sub": [
+  "Equipment"
+ ],
+ "oracle": "Equipped creature gets +1/+0 for each of its colors.\nEquip {1}",
+ "activations": [
+  {
+   "label": "Équiper {1} (702.6a)",
+   "duration": "perm",
+   "parts": [],
+   "actions": [
+    {
+     "do": "attach"
+    }
+   ],
+   "target": {
+    "types": [
+     "Creature"
+    ],
+    "controller": "you"
+   },
+   "sorcery": 1,
+   "mana": "{1}"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "Equip {1}"
+  },
+  {
+   "kind": "static",
+   "text": "Equipped creature gets +1/+0 for each of its colors.",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "7c",
+      "op": "modPT",
+      "p": {
+       "hostColors": 1
+      },
+      "t": 0
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

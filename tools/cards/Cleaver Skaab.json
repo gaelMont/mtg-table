@@ -1,0 +1,54 @@
+{
+ "name": "Cleaver Skaab",
+ "cost": "{3}{U}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Zombie",
+  "Horror"
+ ],
+ "colors": [
+  "U"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "{3}, {T}, Sacrifice another Zombie: Create two tokens that are copies of the sacrificed creature.",
+ "activations": [
+  {
+   "label": "{3}, {T}, sacrifier un autre Zombie : créer deux jetons copies de la créature sacrifiée",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "copyToken",
+     "from": "costSacrificed",
+     "n": 2
+    }
+   ],
+   "mana": "{3}",
+   "extra": [
+    {
+     "kind": "sac",
+     "n": 1,
+     "filter": {
+      "subtypes": [
+       "Zombie"
+      ],
+      "other": 1
+     },
+     "desc": "another zombie"
+    }
+   ],
+   "tap": 1
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{3}{T}, sacrifier 1 autre Zombie(s): Create two tokens that are copies of the sacrificed creature."
+  }
+ ],
+ "cov": "full"
+}
