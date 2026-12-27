@@ -1,3 +1,4 @@
 Paiement automatique : éviter d'engager les permanents dont le sort a besoin ensuite (Wood Elemental et ses Forêts dégagées, convocation, etc.) ; priorité aux autres sources.
 Radiant Lotus, Gem Bazaar : vérifier le choix de couleur ; capacité à effet différé restant manuelle si plusieurs capacités de mana {T}.
 Relire tools/dev/suspects_oracle.txt (suite) par paquets de 15.
+Rayonnement (Rally the Righteous, Leave No Trace et toutes les cartes Radiance par script) : n'affecte que la cible alors que full ; utiliser le rayonnement de BD1, tester.
