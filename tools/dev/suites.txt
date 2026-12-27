@@ -1,4 +1,5 @@
-Contamination + Mana Reflection / Damping Sphere : ordre des remplacements de mana choisi d'office (616.1) ; proposer le choix au joueur concerné, tester Damping Sphere.
-~56 cartes « you may put … from your hand onto the battlefield » forcent le choix (Lure of Prey, Gaea's Touch, Goblin Wizard…) : lister par script, rendre facultatif, tester.
-Doublons dans tools/cards (Enclave Cryptologist, Intrude on the Mind) : garder un seul fichier ; chercher d'autres doublons par script.
-Relire tools/dev/suspects_oracle.txt (suite) par paquets de 15 ; tester March of the Machines, Mox Diamond, Okk, Orcish Conscripts relus sans test.
+Capacité à coût de sacrifice activée sans choix (par script/auto) : se met en pile sans sacrifier ; vérifier aussi dans l'interface, imposer le paiement du coût (601.2h).
+Standard Bearer, Coalition Flag : même statique que Coalition Honor Guard (mustTarget, AR1) ; automatiser.
+Changement de cible (retarget) : doit déclencher les « devient la cible » (heroic, Feather…) ; vérifier et tester. Chaotic Transformation : commandant exilé (choix zone de commandement), Aura révélée (choix d'hôte).
+Serum Powder repassée partial (mulligan) : vérifier la phase de mulligan du moteur et l'automatiser.
+Relire tools/dev/suspects_oracle.txt (suite, à partir de Treasure Chest) par paquets de 15.
