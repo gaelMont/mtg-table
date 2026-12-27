@@ -1,0 +1,7 @@
+main vide : meule main  | cim Mountain | bib 7
+une carte : défausse puis pioche main Island | cim Mountain,Grizzly Bears | bib 6
+choix : Chains of Mephistopheles : Toi défausse quelle carte ? (701.9)
+main Island,Forest | cim Mountain,Grizzly Bears,Shock | bib 5
+1re pioche de l'étape : normale main Island,Forest,Plains | cim Mountain,Grizzly Bears,Shock | bib 4
+deux exemplaires, 1 carte main  | cim Mountain,Grizzly Bears,Shock,Island,Swamp | bib 3
+deux exemplaires, main vide : une seule meule main  | cim Mountain,Grizzly Bears,Shock,Island,Swamp,Mountain | bib 2

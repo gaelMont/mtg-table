@@ -1,0 +1,12 @@
+exil lié Grizzly Bears true
+Forest p2 PV 20/20
+Shock p2 PV 20/20
+Elvish Mystic p2 PV 20/18
+Dryad Arbor p1 PV 18/18
+carte partie avant résolution, PV 18/18
+Catastrophe 0 : Grizzly Bears
+Catastrophe 1 : Plains
+terrains adv 2   | bf Plains, Plains (engagé) | main Cartographer's Hawk | cim 0
+terrains adv 1   | bf Cartographer's Hawk, Plains | main - | cim 0
+terrains adv 2 (parti)  | bf Plains | main - | cim 1
+terrains adv 2  (jeton) | bf Plains, Plains (engagé) | main - | cim 0

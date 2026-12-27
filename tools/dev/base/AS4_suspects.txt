@@ -1,0 +1,5 @@
+Wrench Mind : Sol Ring / Grizzly Bears / Memnite -> hand Grizzly Bears,Memnite | graveyard Sol Ring,Wrench Mind
+Vessel, rien pris : hand  | graveyard Forest,Grizzly Bears,Island,Memnite,Vessel of Nascency
+Ashcoat of the Shadow Swarm : minimum à choisir 0
+Bonny Pall, Clearcutter : minimum à choisir 0
+Circle, meule facultative : true

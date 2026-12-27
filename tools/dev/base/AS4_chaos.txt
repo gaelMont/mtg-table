@@ -1,0 +1,3 @@
+question : Adversaire met Pacifism sur le champ de bataille : que va-t-elle enchanter (303.4f) ? | Memnite (Adversaire), Ornithopter (Adversaire), Colossal Dreadmaw (Toi)
+bataille : Memnite, Ornithopter, Colossal Dreadmaw, Pacifism sur Colossal Dreadmaw
+retour du commandant proposé : true | exil p1 : Grizzly Bears

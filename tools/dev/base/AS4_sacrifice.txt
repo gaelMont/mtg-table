@@ -1,0 +1,6 @@
+deux choix, aucun désigné : pile 0 | Viscera Seer, Grizzly Bears
+bouton désactivé : true
+même en forçant : pile 0 | Viscera Seer, Grizzly Bears
+désigné : pile 1 | Viscera Seer
+une seule possibilité, prise d'office : pile 1 | 
+sort avec sacrifice en coût additionnel, sans choix : pile 0
