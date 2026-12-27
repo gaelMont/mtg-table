@@ -134,36 +134,6 @@
 1	Cankerous Thirst	you may
 1	Caravan Vigil	you may
 1	Carrion Wurm	from a graveyard
-1	Cathartic Parting	you may
-1	Champion's Victory	only if
-1	Chaos Shrine's Black Crystal	you may
-1	Clarion Ultimatum	you may
-1	Clear the Stage	you may
-1	Cogwork Spy	you may
-1	Corrupting Licid	you may
-1	Cosmic Rebirth	you may
-1	Daggerfang Duo	you may
-1	Danse Macabre	up to
-1	Daxiver, Izzet Electromancer	you may
-1	Dead Reckoning	you may
-1	Deal Broker	you may
-1	Death Wish	you may
-1	Deathcap Marionette	you may
-1	Dee Kay, Finder of the Lost	you may
-1	Defiant Stand	only if
-1	Desert Cenote	up to
-1	Disciple of Perdition	you may
-1	Dominating Licid	you may
-1	Double Negative	up to
-1	Doubling Chant	you may
-1	Dread Tiller	you may
-1	Dune Mover	you may
-1	Earthlore	only if
-1	Eden, Seat of the Sanctum	you may
-1	Endless Horizons	you may
-1	Enraging Licid	you may
-1	Etched Slith	you may
-1	Even the Odds	only if
 1	Everything Pizza	up to
 1	Experimental Overload	you may
 1	Flanking Licid	you may
