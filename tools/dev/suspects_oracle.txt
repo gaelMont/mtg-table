@@ -1,24 +1,4 @@
 # éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
-3	Treasure Chest	you may
-3	Unpredictable Cyclone	you may
-3	Vessel of Nascency	you may
-3	Warren Instigator	you may
-3	Wrench Mind	unless
-2	Agent of Acquisitions	you may
-2	Ashcoat of the Shadow Swarm	up to
-2	Assassin's Blade	only if
-2	Belbe's Portal	you may
-2	Bonny Pall, Clearcutter	you may
-2	Briarbridge Patrol	you may
-2	Captain of the Mists	you may
-2	Circle of the Land Druid	you may
-2	Coax from the Blind Eternities	you may
-2	Cogwork Librarian	you may
-2	Command of Unsummoning	only if
-2	Component Collector	you may
-2	Confront the Assault	only if
-2	Crooked Scales	unless
-2	Deathpact Angel	from a graveyard
 2	Decree of Savagery	you may
 2	Deep-Cavern Bat	you may
 2	Devouring Greed	you may
