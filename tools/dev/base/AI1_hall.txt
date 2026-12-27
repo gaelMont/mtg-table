@@ -1,0 +1,7 @@
+Goblin Piker PV 17 engagé true
+ célérité true durées perm
+Ornithopter PV 17 engagé true
+ célérité false durées aucune
+Mind Stone PV 17 engagé true
+ célérité false durées aucune
+Goblin Piker PV 2 engagé false

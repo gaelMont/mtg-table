@@ -1,0 +1,9 @@
+dégagée artefact indestr=true aura:non équip:oui
+dégagée artefact-créature indestr=false aura:oui équip:oui
+Mind Stone p1 haste=true Guardian Beast : Adversaire ne peut pas gagner le contrôle de Mind Stone (101.2).
+Ornithopter p2 haste=true 
+engagée indestr=false aura:oui équip:oui
+Mind Stone p2 haste=true 
+redégagée, contrôle conservé p2
+aura déjà attachée reste true
+Dack -2 : contrôleur p1 loyauté 3

@@ -1,0 +1,4 @@
+capacité accordée 1 1 0
+blessures sur Grothama 6 ; ours en vie true
+Grothama parti true
+mains p1 p2 24 2

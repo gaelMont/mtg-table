@@ -1,0 +1,5 @@
+FSVig 1/2 First strike,Vigilance
+VigLif 1/2 Vigilance,Lifelink
+FSLif 1/2 First strike,Lifelink
+quatre humains 3/4 First strike,Lifelink
+choix en arrivant Initiative et vigilance | Vigilance et lien de vie | Initiative et lien de vie

@@ -1,0 +1,3 @@
+après les blessures : initiative p1, en attente p1
+après résolution : initiative p2, en attente p2
+Toi met sur la pile : Initiative (« Des créatures de Adversaire ont infligé des blessures de combat au joueur qui a l'initiative : Adversaire la prend (726.2). »). // Initiative : déclenchement se résout. Adversaire prend l'initiative (726.1). La capacité cesse d'exister (608.2n).

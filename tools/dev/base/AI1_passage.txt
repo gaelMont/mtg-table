@@ -1,0 +1,7 @@
+ ? Adversaire choisit une carte Creature (bibliothèque) pour Guided Passage -> Goblin Piker (Toi)/Grizzly Bears (Toi)
+ ? Adversaire choisit une carte Land (bibliothèque) pour Guided Passage -> Swamp (Toi)/Island (Toi)/Forest (Toi)
+ ? Adversaire choisit une carte non Creature/Land (bibliothèque) pour Guided Passage -> Mind Stone (Toi)/Shock (Toi)
+main Forest,Grizzly Bears,Shock biblio 4
+ ? Adversaire choisit une carte Creature (bibliothèque) pour Guided Passage -> Grizzly Bears (Toi)/Dryad Arbor (Toi)
+main Dryad Arbor,Forest biblio 1
+main  biblio 0

@@ -1,0 +1,6 @@
+Thief, 1re pioche de l'étape : p1:0 p2:1 trésors 0
+Thief, 2e : p1:1 p2:1 trésors 0
+Deux Thief (614.5) : p1:0 p2:1 trésors 0
+1re draguée, 2e réellement piochée la 1re : p1:0 p2:2 trésors 0 déclenchements 0
+3e : p1:0 p2:2 trésors 1 déclenchements 0
+choix 616.1 : Hullbreacher (Toi crée un jeton) / Notion Thief (Toi pioche à sa place)

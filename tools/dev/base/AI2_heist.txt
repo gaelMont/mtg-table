@@ -1,0 +1,5 @@
+effets 1
+hors combat p2 : rien
+combat p1 : rien
+combat p2 : Treasure engagé
+encore : Treasure engagé,Treasure engagé

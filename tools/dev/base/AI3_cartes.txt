@@ -1,0 +1,12 @@
+joueurs 2 marqueurs 2 pioche p1 1 tresors 
+tresors à 3 p3,p3
+ours 4/2 vig:true rhonas 5/5 vig:false
+bloqueurs 2 declares 0 Gorm the Great doit être bloquée par au moins deux créatures si possible (509.1c)
+bloqueurs 2 declares 1 Gorm the Great doit être bloquée par au moins deux créatures si possible (509.1c)
+bloqueurs 2 declares 2 ok
+bloqueurs 1 declares 0 Gorm the Great doit être bloquée par une créature si possible (509.1c)
+bloqueurs 1 declares 1 ok
+sur la pile 1 {S} dépensés 0
+neige 0 pioche 3 regard non
+sur la pile 1 {S} dépensés 3
+neige 3 pioche 3 regard Regard 3 : Toi choisit les cartes à mettre en dessous de la 

@@ -1,0 +1,6 @@
+exilée Lightning Bolt ; jouable true
+entretien adverse : effets 1
+non jouée : effets 0 ; cimetière p2 1 ; exil p2 0
+exilée Lightning Bolt ; jouable true
+entretien adverse : effets 1
+rejouée puis réexilée : effets 0 ; cimetière p2 0 ; exil p2 1
