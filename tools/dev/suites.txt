@@ -1,3 +1,4 @@
-Proliférer sur un joueur : inclure tous les types de marqueurs du joueur (radiation, ticket, expérience, énergie, poison…), 701.34a.
-Recherche « may search … then shuffle » refusée : pas de mélange (Demolition Field et toutes les recherches facultatives) ; vérifier ruling et corriger l'action générique.
-Relire tools/dev/suspects_oracle.txt (suite, à partir de Scourge of Nel Toth) par paquets de 15.
+Remplacements de pioche multiples (Eruth + multiplicateur de pioche + drawLook) : le joueur choisit l'ordre (616.1) ; tester.
+Relire tools/dev/suspects_oracle.txt (suite) par paquets de 15 ; tester Soulbright, Through the Breach, Baba Lysaga corrigés en AM4.
+Aura copiée (Estrid's Invocation) revenant d'exil sans hôte légal : reste en exil (303.4g, 614.12) au lieu d'aller au cimetière ; corriger.
+Mari, the Killing Quill (full) : exiler avec un marqueur « hit » (Etrata compte ces cartes) ; vérifier retrait du marqueur et autres marqueurs sur cartes exilées.
