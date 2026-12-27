@@ -1,0 +1,18 @@
+Smell Fear, cible 2 opp min 0
+  Vat, total maximal 1 | Gilded Lotus refusé
+Vat, sacrifié Sol Ring : en jeu Sol Ring | bibliothèque 2
+  Vat, total maximal 5 | Gilded Lotus accepté
+Vat, sacrifié Gilded Lotus : en jeu Gilded Lotus | bibliothèque 2
+Songbirds yes : en jeu true | main -
+Songbirds no : en jeu false | main Pacifism
+Songbirds sans hôte : en jeu false | main Pacifism
+Steamcore avec Shock : options Une seule carte (une carte d'éphémère, de rituel ou de créature avec le vol) / 2 cartes
+Steamcore avec Wind Drake : options Une seule carte (une carte d'éphémère, de rituel ou de créature avec le vol) / 2 cartes
+Steamcore avec Grizzly Bears : options Grizzly Bears / Island / Forest
+Thicket may 1 | Irencrag may 1
+nom Everflame, Heroes' Legacy | capacités static:Equipped creature gets +3/+3. ; activated:Equip {3}
+Summoner bénédiction 0 : jetons 2 -> 0
+Summoner bénédiction 1 : jetons 2 -> 2
+Staff question : Shock (copie) 2/2 : nouvelle cible ? (707.10c)
+Staff : copies 2 questions 1
+Sword-Point : adversaires 1 | exil Swamp | main 2 | PV 7

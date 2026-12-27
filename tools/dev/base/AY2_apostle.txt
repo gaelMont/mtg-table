@@ -1,0 +1,3 @@
+choix : AWUBRG
+qualités : artifacts
+Équipement détaché : true

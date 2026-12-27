@@ -1,0 +1,3 @@
+main montrée : true
+types proposés : Artifact,Battle,Enchantment,Instant,Kindred,Land,Planeswalker,Sorcery
+Éclair p2 : {1}{R} ; Éclair p1 : {1}{R} ; Ours : {1}{G}

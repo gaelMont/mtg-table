@@ -1,0 +1,6 @@
+p2 inactif refusé
+raison true
+p2 a mis un permanent permis
+p3 a lancé un sort permis p4 refusé
+p2 jeton seulement refusé
+planeswalker de p4 permis

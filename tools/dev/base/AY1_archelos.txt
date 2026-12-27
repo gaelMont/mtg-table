@@ -1,0 +1,4 @@
+dégagé / ours false
+mis engagé, arrive false
+guildgate (choix 616.1 à faire) true false
+engagé / elfe true

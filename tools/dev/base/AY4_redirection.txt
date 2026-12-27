@@ -1,0 +1,16 @@
+  question : Modification d'abord : 4 blessure(s) redirigées | Redirection d'abord : 2 blessure(s)
+facultative mod : PV p1 32
+  question : Modification d'abord : 4 blessure(s) redirigées | Redirection d'abord : 2 blessure(s)
+facultative redir : PV p1 36
+  question : Modification d'abord : 4 blessure(s) redirigées | Redirection d'abord : 2 blessure(s)
+marque mod : PV p2 36 ; Castigator blessé 0
+  question : Modification d'abord : 4 blessure(s) redirigées | Redirection d'abord : 2 blessure(s)
+marque redir : PV p2 38 ; Castigator blessé 0
+  choix : Toi choisit jusqu'à 1 carte(s) (Land) dans la bibliothèque et les met dans la bibliothèque -> Forest
+Ruin : Wastes 0 - | Forest en jeu non | main Forest | biblio 1
+  choix : Toi choisit jusqu'à 1 carte(s) (Land) dans la bibliothèque et les met dans la bibliothèque -> Forest
+  choix : Ruin in Their Wake : mettre la carte sur le champ de bataille ? -> yes
+Ruin : Wastes 1 y | Forest en jeu engagée | main - | biblio 1
+  choix : Toi choisit jusqu'à 1 carte(s) (Land) dans la bibliothèque et les met dans la bibliothèque -> Forest
+  choix : Ruin in Their Wake : mettre la carte sur le champ de bataille ? -> no
+Ruin : Wastes 1 n | Forest en jeu non | main Forest | biblio 1

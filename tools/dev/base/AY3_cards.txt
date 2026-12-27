@@ -1,0 +1,16 @@
+Anointed Peacekeeper arrive : main de Adversaire (vue par To
+main vue
+nom Lightning Bolt
+Bolt adverse {2}{R} | le mien {R}
+capacité {T} 2 {2}
+recyclage depuis la main {2}
+capacité de mana épargnée 0
+éphémère casualty | créature aucun
+pile Lightning Bolt + Lightning Bolt (copie) | Bears restants 0
+deuxième éphémère aucun
+avant p1 pv 40 cim 0 | p2 pv 40 cim 0
+3 sur moi p1 pv 40 cim 6 | p2 pv 40 cim 0
+2 sur adversaire p1 pv 40 cim 6 | p2 pv 38 cim 0
+4 sur moi, 3 cartes p1 pv 40 cim 9 | p2 pv 38 cim 0
+non prévenable p1 pv 39 cim 11 | p2 pv 38 cim 0
+Anhelo sacrifié 0 | pile Lightning Bolt + Lightning Bolt (copie)

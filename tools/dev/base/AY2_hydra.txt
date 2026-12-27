@@ -1,0 +1,5 @@
+X=0 : 0
+X=4 : 4
+X=5 : 10
+X=7 : 14
+mise en jeu sans être lancée : 0
