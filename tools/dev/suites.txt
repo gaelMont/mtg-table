@@ -1,5 +1,4 @@
-À VÉRIFIER : maîtrise des sorts (Gideon's Phalanx, Dark Petition, Calculated Dismissal, Send to Sleep, Ravaging Blaze, Animist's Awakening, Kytheon's Tactics, Unholy Hunger) : AP1 les croyait fausses à cause de zoneCountF, mais la vraie zone est « graveyard » (fix 58f0770) ; tester chacune avec 2 éphémères au cimetière et corriger celles qui utilisent « gy ».
-« Cast this spell only if … » sans contrôle alors que full (Blizzard, Even the Odds, Grim Wanderer, Lure of Prey, Twice Upon a Time…) : lister par script, utiliser castCond (AP4), tester.
-Interplanar Beacon : imposer deux couleurs différentes.
-Choix imbriqués sous unlessPay (hors recherche) : vérifier qu'ils sont demandés à la résolution.
-Relire tools/dev/suspects_oracle.txt (suite) par paquets de 15.
+Contamination + Mana Reflection / Damping Sphere : ordre des remplacements de mana choisi d'office (616.1) ; proposer le choix au joueur concerné, tester Damping Sphere.
+~56 cartes « you may put … from your hand onto the battlefield » forcent le choix (Lure of Prey, Gaea's Touch, Goblin Wizard…) : lister par script, rendre facultatif, tester.
+Doublons dans tools/cards (Enclave Cryptologist, Intrude on the Mind) : garder un seul fichier ; chercher d'autres doublons par script.
+Relire tools/dev/suspects_oracle.txt (suite) par paquets de 15 ; tester March of the Machines, Mox Diamond, Okk, Orcish Conscripts relus sans test.
