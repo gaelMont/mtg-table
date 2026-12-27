@@ -1,4 +1,5 @@
-PRIORITAIRE : terrains « If you control two or more other lands, ~ enters tapped » (Den of the Bugbear, Cave of the Frost Dragon, Hall of Storm Giants, Hive of the Eye Tyrant…) arrivent toujours engagés ; reprendre le remplacement conditionnel de Lair of the Hydra et vérifier par script TOUTES les cartes « enters tapped unless/if » (fastlands, checklands, slowlands…).
-Kraven's Last Hunt (« Mill five cards. When you do ») : réflexive déclenchée dès 1 carte meulée (Forge exige 5) ; trouver un ruling analogue (603.12, meule partielle) et aligner toutes les réflexives « mill N. When you do ».
-Stormcage Containment Facility (détention) et Running Is Useless (valeurs de mana différentes) : passer en full avec les mécanismes d'AE4.
-Choix d'un nom de verso (201.4) : contrôlé seulement si la carte est chargée ; utiliser l'index des noms (cards_index/search) pour valider tous les noms.
+Stormcage Containment Facility, Running Is Useless : restent partielles (Planechase/Archenemy absents du moteur) ; à vérifier : sont-elles vraiment liées à ces modes ? Sinon automatiser.
+Mana restreint (« spend only to cast spells », Klauth…) : ne doit pas payer de coûts demandés pendant une résolution ni des capacités ; vérifier le paiement auto et manuel, tester.
+Klauth : répartition des couleurs au-delà de 30 manas (surplus forcé en {W}) ; laisser choisir sans limite.
+Cartes « mill puis choisis » : appliquer le choix à la résolution (option late, AF1) à toutes les cartes concernées, par script.
+Kaya, Spirits' Justice : déclenchement « regard en arrière » si Kaya est exilée en même temps (603.10a) ; jeton exilé par redirection (Rest in Peace) doit compter ; tester -2 et +2.
