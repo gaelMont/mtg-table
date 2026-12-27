@@ -1,0 +1,108 @@
+{
+ "name": "Calamity, Galloping Inferno",
+ "cost": "{4}{R}{R}",
+ "mv": 6,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Horse",
+  "Mount"
+ ],
+ "colors": [
+  "R"
+ ],
+ "p": 4,
+ "t": 6,
+ "oracle": "Haste\nWhenever Calamity, Galloping Inferno attacks while saddled, choose a nonlegendary creature that saddled it this turn and create a tapped and attacking token that's a copy of it. Sacrifice that token at the beginning of the next end step. Repeat this process once.\nSaddle 1",
+ "activations": [
+  {
+   "label": "Selle 1 : engager des créatures non sellées de force totale 1 ou plus (702.171a)",
+   "sorcery": 1,
+   "duration": "eot",
+   "parts": [],
+   "affects": {
+    "self": 1
+   },
+   "actions": [
+    {
+     "do": "saddle"
+    }
+   ],
+   "extra": [
+    {
+     "kind": "crew",
+     "n": 1,
+     "saddle": 1
+    }
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Haste"
+  },
+  {
+   "kind": "keyword",
+   "name": "Saddle {1}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Whenever Calamity, Galloping Inferno attacks while saddled, choose a nonlegendary creature that saddled it this turn and create a tapped and attacking token that's a copy of it. Sacrifice that token at the beginning of the next end step. Repeat this process once.",
+   "on": {
+    "event": "attacks",
+    "who": {
+     "saddled": 1,
+     "isSelf": 1
+    }
+   },
+   "do": [
+    {
+     "do": "pickObj",
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "notSupertypes": [
+       "Legendary"
+      ],
+      "saddledSrc": 1
+     },
+     "n": 1
+    },
+    {
+     "do": "copyToken",
+     "to": "chosen",
+     "tapped": 1,
+     "attacking": 1,
+     "atEot": "sac"
+    },
+    {
+     "do": "pickObj",
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "notSupertypes": [
+       "Legendary"
+      ],
+      "saddledSrc": 1
+     },
+     "n": 1
+    },
+    {
+     "do": "copyToken",
+     "to": "chosen",
+     "tapped": 1,
+     "attacking": 1,
+     "atEot": "sac"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
