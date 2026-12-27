@@ -1,0 +1,35 @@
+{
+ "name": "Cut Down",
+ "cost": "{B}",
+ "mv": 1,
+ "types": [
+  "Instant"
+ ],
+ "colors": [
+  "B"
+ ],
+ "oracle": "Destroy target creature with total power and toughness 5 or less.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "destroy",
+    "to": "target"
+   }
+  ],
+  "target": {
+   "types": [
+    "Creature"
+   ],
+   "ptSumMax": 5
+  }
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Destroy target creature with total power and toughness 5 or less."
+  }
+ ],
+ "cov": "full"
+}
