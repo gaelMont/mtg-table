@@ -1,0 +1,5 @@
+tour p1 : p1 gratuit, coût [] | p2 aucune
+tour p2 : p1 aucune | p2 gratuit, coût []
+pile Grizzly Bears
+après un premier sort : p1 aucune
+nouveau tour : p1 gratuit, coût []

@@ -1,0 +1,11 @@
+catapulte coût {2} [{"kind":"exileLibTop","n":2}]
+PV 40,40 -> 39,39 ; vol blessé Wind Drake ; restants Bello, Bard of the Brambles,Gilded Lotus,Smothering Tithe,Rhystic Study,Lightning Greaves,Imprisoned in the Moon,Whirling Catapult,Wind Drake,Grizzly Bears
+sans réponse : QUESTION pl:0:p1:1 : Whims of the Fates : Toi met quels permanents dans la pile 1 ? (le reste ira dans les piles 2 et 3, une pile peut être vide)
+Toi : piles 1 [Grizzly Bears], 2 [Wind Drake], 3 [vide] ; pile 1 tirée au hasard. | Adversaire : piles 1 [Sol Ring], 2 [vide], 3 [vide] ; pile 1 tirée au hasard. | Toi sacrifie Grizzly Bears (701.21a). | Adversaire sacrifie Sol Ring (701.21a).
+champ Wind Drake
+Toi reçoit 3 marqueur(s) énergie (122.1). | Toi choisit 2. | Toi paie 2 {E}. | Toi exile sa main (1 carte(s)). | Toi pioche 2 carte(s). | Condition non remplie : cette partie de l'effet ne fait rien.
+énergie 1 mains 2,1 exil 1,0
+jouable false adverse 
+Toi reçoit 3 marqueur(s) énergie (122.1). | Toi choisit 8. | Toi paie 8 {E}. | Toi exile sa main (1 carte(s)). | Adversaire exile sa main (1 carte(s)). | Toi pioche 8 carte(s). | Adversaire pioche 8 carte(s). | Un effet durable est créé (611.2).
+énergie 0 mains 8,8 exil 1,1
+jouable true adverse false

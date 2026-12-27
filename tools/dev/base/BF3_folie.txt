@@ -1,0 +1,4 @@
+Grizzly Bears normal X=0 -> contrôleur p1
+Hill Giant normal X=0 -> contrôleur p2
+Hill Giant madness X=3 -> contrôleur p1
+Hill Giant madness X=2 -> contrôleur p2

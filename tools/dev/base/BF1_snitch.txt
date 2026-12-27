@@ -1,0 +1,4 @@
+avant : p1:40 p2:40
+1re surveillance, déclenchements 1 : p1:41 p2:39
+2e surveillance, déclenchements 0 : p1:41 p2:39
+arrivé après la 1re, déclenchements 0 : p1:41 p2:39

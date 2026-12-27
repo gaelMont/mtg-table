@@ -1,0 +1,5 @@
+force du porteur : 4
+effets : Whispersteel Dagger ["P:p2"]
+p1 créatures adverses : oui (toute couleur) / oui (toute couleur) ; éphémère : non ; son cimetière : non ; p2 : non
+pile : Llanowar Elves p1 ; second sort : non
+arrivée : p1/p2

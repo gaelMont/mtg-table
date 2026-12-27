@@ -1,0 +1,2 @@
+attaquant non bloqué | déclenchements : Attaquant, Deplace
+attaquant déjà bloqué | déclenchements : Deplace

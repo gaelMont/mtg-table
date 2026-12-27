@@ -1,0 +1,9 @@
+Vibrance Mountain,Mountain,Mountain,Mountain,Mountain -> vie 40/40 ; main p1  ; main p2 1 ; terrain/créatures Colossal Dreadmaw 6/6 d3 | Vibrance 4/4 d0
+Vibrance Forest,Forest,Forest,Forest,Forest -> vie 42/40 ; main p1 Forest ; main p2 1 ; terrain/créatures Colossal Dreadmaw 6/6 d0 | Vibrance 4/4 d0
+Emptiness Plains,Plains,Plains,Plains,Plains,Plains -> vie 40/40 ; main p1  ; main p2 1 ; terrain/créatures Colossal Dreadmaw 6/6 d0 | Emptiness 3/5 d0 | Grizzly Bears 2/2 d0
+Emptiness Swamp,Swamp,Swamp,Swamp,Swamp,Swamp -> vie 40/40 ; main p1  ; main p2 1 ; terrain/créatures Colossal Dreadmaw 3/3 d0 -1x3 | Emptiness 3/5 d0
+Deceit Island,Island,Island,Island,Island,Island -> vie 40/40 ; main p1  ; main p2 2 ; terrain/créatures Deceit 5/5 d0
+Deceit Swamp,Swamp,Swamp,Swamp,Swamp,Swamp -> vie 40/40 ; main p1  ; main p2 0 ; terrain/créatures Colossal Dreadmaw 6/6 d0 | Deceit 5/5 d0
+Catharsis Plains,Plains,Plains,Plains,Plains,Plains -> vie 40/40 ; main p1  ; main p2 1 ; terrain/créatures Colossal Dreadmaw 6/6 d0 | Catharsis 3/4 d0 | Kithkin 1/1 d0 | Kithkin 1/1 d0
+Catharsis Mountain,Mountain,Mountain,Mountain,Mountain,Mountain -> vie 40/40 ; main p1  ; main p2 1 ; terrain/créatures Colossal Dreadmaw 6/6 d0 | Catharsis 4/5 d0 hâte
+Catharsis Plains,Plains,Mountain,Mountain,Plains,Plains -> vie 40/40 ; main p1  ; main p2 1 ; terrain/créatures Colossal Dreadmaw 6/6 d0 | Catharsis 4/5 d0 hâte | Kithkin 1/1 d0 | Kithkin 1/1 d0
