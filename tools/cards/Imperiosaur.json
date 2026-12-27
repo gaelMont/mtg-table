@@ -1,0 +1,1 @@
+{"name":"Imperiosaur","cost":"{2}{G}{G}","mv":4,"types":["Creature"],"sub":["Dinosaur"],"colors":["G"],"p":5,"t":5,"oracle":"Spend only mana produced by basic lands to cast this spell.","abilities":[{"kind":"other","text":"Spend only mana produced by basic lands to cast this spell."}],"cov":"full","onlyBasicLandMana":true}
