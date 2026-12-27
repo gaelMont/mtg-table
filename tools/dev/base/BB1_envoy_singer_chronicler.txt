@@ -1,0 +1,19 @@
+Grizzly Bears 5 boucle counterPlay hand: library:Grizzly Bears graveyard: champ:Ziatora's Envoy
+ peut lancer 1
+ refus hand:Grizzly Bears library: graveyard: champ:Ziatora's Envoy
+ coût null
+ lancé Ziatora's Envoy : déclenchement,Grizzly Bears boucle true   hand: library: graveyard: champ:Ziatora's Envoy
+ fin false hand: library: graveyard: champ:Ziatora's Envoy/Grizzly Bears
+Serra Angel 4 boucle non hand:Serra Angel library: graveyard: champ:Ziatora's Envoy
+Forest 1
+ joué 1 hand: library: graveyard: champ:Ziatora's Envoy/Forest
+Bloodfell Caves 1
+ joué 1 hand: library: graveyard: champ:Ziatora's Envoy/Bloodfell Caves(E)
+terrain déjà joué false hand:Forest library: graveyard: champ:Ziatora's Envoy
+vol 1,0,0 true
+vol après départ de la Sirène 1 hand: library: graveyard:Zephyr Singer champ:Grizzly Bears(E)/Island(E)/Island(E)/Island(E)/Island(E)
+Blood Crypt choice 1 Blood Crypt arrive : payer 2 points de vie ? Sinon il arrive engagé PV 40 hand: library: graveyard: champ:Ziatora's Envoy/Blood Crypt
+p2 Grizzly Bears mains 0,0
+p2 Watchwolf mains 1,0
+p2 Watchwolf mains 1,0
+p1 Watchwolf mains 1,1

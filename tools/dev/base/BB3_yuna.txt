@@ -1,0 +1,7 @@
+différées 1 engagée true
+déclenchées 1 différées restantes 0
+déclenchées 0 différées restantes 0
+pile [["Grizzly Bears"],null,""]
+arrivée [{"p1p1":2}]
+pile 1
+Yuna [{"+1/+1":3},4,8] 

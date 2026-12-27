@@ -1,0 +1,3 @@
+Zack parti : true
+ours : 6/4 {"+1/+1":2,"shield":1} indestructible=true
+attachés à l’ours : Bonesplitter

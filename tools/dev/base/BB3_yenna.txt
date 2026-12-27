@@ -1,0 +1,6 @@
+cibles : anthem true rancor true honden en double false ours false
+Création d'un jeton copie de Glorious Anthem : il prend ses valeurs copiables (707.2). / Condition non remplie : cette partie de l'effet ne fait rien.
+anthems 2 Yenna engagée true anthem encore cible false
+question : {"__need":{"key":"au:0:o13:0","q":"Toi : que va enchanter le jeton Rancor (303.4f) ?","pickN":1,"pickMin":1,"opts":[["o10","Yenna, Redtooth Regent (Toi)"],["o11","Grizzly Bears (Toi)"]]}}
+question : {"__need":{"key":"y:1i.1:p1","q":"Regard 2 : Toi choisit les cartes à mettre en dessous de la bibliothèque (701.22a) ; les autres restent sur le dessus","pickN":2,"pickMin":0,"opts":[["c9","Island"],["c8","Island"]]}}
+auras [[false,"ours"],[true,"Yenna"]] Yenna engagée false 

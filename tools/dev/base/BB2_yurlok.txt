@@ -1,0 +1,3 @@
+réserves : p1:{B}×1 (de créature), {R}×1 (de créature), {G}×1 (de créature) p2:{B}×1 (de créature), {R}×1 (de créature), {G}×1 (de créature)
+après l’étape (un seul prélèvement malgré deux Yurlok) : p1:37 p2:37 | p1: p2:
+p2 perd 2 de plus : p1:37 p2:35
