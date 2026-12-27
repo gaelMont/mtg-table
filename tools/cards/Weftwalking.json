@@ -1,0 +1,80 @@
+{
+ "name": "Weftwalking",
+ "cost": "{4}{U}{U}",
+ "mv": 6,
+ "types": [
+  "Enchantment"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "When this enchantment enters, if you cast it, shuffle your hand and graveyard into your library, then draw seven cards.\nThe first spell each player casts during each of their turns may be cast without paying its mana cost.",
+ "abilities": [
+  {
+   "kind": "static",
+   "text": "The first spell each player casts during each of their turns may be cast without paying its mana cost.",
+   "rule": {
+    "type": "mayPlay",
+    "zone": [
+     "hand",
+     "graveyard",
+     "library",
+     "exile",
+     "command"
+    ],
+    "filter": {
+     "notTypes": [
+      "Land"
+     ]
+    },
+    "free": 1,
+    "altOnly": 1,
+    "who": "active",
+    "casterCond": {
+     "cmp": [
+      {
+       "castTurn": {
+        "controller": "you"
+       }
+      },
+      "EQ",
+      0
+     ]
+    }
+   }
+  },
+  {
+   "kind": "triggered",
+   "text": "When this enchantment enters, if you cast it, shuffle your hand and graveyard into your library, then draw seven cards.",
+   "on": {
+    "event": "etb",
+    "who": {
+     "castBy": "you",
+     "isSelf": 1
+    }
+   },
+   "do": [
+    {
+     "do": "zoneAll",
+     "from": [
+      "graveyard",
+      "hand"
+     ],
+     "who": "all",
+     "filter": {
+      "owner": "you"
+     },
+     "dest": "library",
+     "pos": "top",
+     "shuffle": 1
+    },
+    {
+     "do": "draw",
+     "who": "you",
+     "n": 7
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
