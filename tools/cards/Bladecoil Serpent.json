@@ -1,0 +1,105 @@
+{
+ "name": "Bladecoil Serpent",
+ "cost": "{X}{6}",
+ "mv": 6,
+ "types": [
+  "Artifact",
+  "Creature"
+ ],
+ "sub": [
+  "Serpent"
+ ],
+ "p": 5,
+ "t": 4,
+ "oracle": "When Bladecoil Serpent enters, for each {U}{U} spent to cast it, draw a card.\nWhen Bladecoil Serpent enters, for each {B}{B} spent to cast it, each opponent discards a card.\nWhen Bladecoil Serpent enters, for each {R}{R} spent to cast it, it gets +1/+0 and gains trample and haste until end of turn.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "When Bladecoil Serpent enters, for each {U}{U} spent to cast it, draw a card.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "draw",
+     "who": "you",
+     "n": {
+      "spentPairs": "U",
+      "prio": "UBR"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "When Bladecoil Serpent enters, for each {B}{B} spent to cast it, each opponent discards a card.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "discard",
+     "who": "opps",
+     "n": {
+      "spentPairs": "B",
+      "prio": "UBR"
+     },
+     "mode": "choose"
+    }
+   ]
+  },
+  {
+   "kind": "triggered",
+   "text": "When Bladecoil Serpent enters, for each {R}{R} spent to cast it, it gets +1/+0 and gains trample and haste until end of turn.",
+   "on": {
+    "event": "etb",
+    "who": "self"
+   },
+   "if": {
+    "cmp": [
+     {
+      "spentPairs": "R",
+      "prio": "UBR"
+     },
+     "GE",
+     1
+    ]
+   },
+   "parts": [
+    {
+     "layer": "7c",
+     "op": "modPT",
+     "p": {
+      "spentPairs": "R",
+      "prio": "UBR"
+     },
+     "t": 0,
+     "fix": 1
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Trample"
+     }
+    },
+    {
+     "layer": "6",
+     "op": "addAbility",
+     "ability": {
+      "kind": "keyword",
+      "name": "Haste"
+     }
+    }
+   ],
+   "affects": {
+    "self": 1
+   },
+   "duration": "eot"
+  }
+ ],
+ "cov": "full"
+}

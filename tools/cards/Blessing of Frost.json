@@ -1,0 +1,54 @@
+{
+ "name": "Blessing of Frost",
+ "cost": "{3}{G}",
+ "mv": 4,
+ "super": [
+  "Snow"
+ ],
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "Distribute X +1/+1 counters among any number of creatures you control, where X is the amount of {S} spent to cast this spell. Then draw a card for each creature you control with power 4 or greater.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "distributeCounters",
+    "kind": "+1/+1",
+    "n": {
+     "castSnow": 1
+    },
+    "filter": {
+     "types": [
+      "Creature"
+     ],
+     "controller": "you"
+    }
+   },
+   {
+    "do": "draw",
+    "who": "you",
+    "n": {
+     "count": {
+      "types": [
+       "Creature"
+      ],
+      "controller": "you",
+      "pMin": 4
+     }
+    }
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "Distribute X +1/+1 counters among any number of creatures you control, where X is the amount of {S} spent to cast this spell."
+  }
+ ],
+ "cov": "full"
+}
