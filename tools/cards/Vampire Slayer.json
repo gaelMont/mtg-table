@@ -1,0 +1,41 @@
+{
+ "name": "Vampire Slayer",
+ "cost": "{1}{W}",
+ "mv": 2,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Human",
+  "Soldier"
+ ],
+ "colors": [
+  "W"
+ ],
+ "p": 2,
+ "t": 2,
+ "oracle": "Whenever Vampire Slayer deals damage to a Vampire, destroy that creature.",
+ "abilities": [
+  {
+   "kind": "triggered",
+   "text": "Whenever Vampire Slayer deals damage to a Vampire, destroy that creature.",
+   "on": {
+    "event": "damage",
+    "who": "self",
+    "to": "creature",
+    "toFilter": {
+     "subtypes": [
+      "Vampire"
+     ]
+    }
+   },
+   "do": [
+    {
+     "do": "destroy",
+     "to": "evTarget"
+    }
+   ]
+  }
+ ],
+ "cov": "full"
+}
