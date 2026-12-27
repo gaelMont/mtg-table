@@ -1,0 +1,90 @@
+{
+ "name": "Zurgo, Thunder's Decree",
+ "cost": "{R}{W}{B}",
+ "mv": 3,
+ "super": [
+  "Legendary"
+ ],
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Orc",
+  "Warrior"
+ ],
+ "colors": [
+  "W",
+  "B",
+  "R"
+ ],
+ "p": 2,
+ "t": 4,
+ "oracle": "Mobilize 2 (Whenever this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.)\nDuring your end step, Warrior tokens you control have \"This token can't be sacrificed.\"",
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Mobilize {2}"
+  },
+  {
+   "kind": "triggered",
+   "text": "Mobilisation 2 : chaque fois que cette créature attaque, crée 2 jeton(s) 1/1 rouge(s) Guerrier, engagés et attaquants ; sacrifie-les au début de la prochaine étape de fin (702.181a).",
+   "on": {
+    "event": "attacks",
+    "who": "self"
+   },
+   "do": [
+    {
+     "do": "token",
+     "name": "tk:r_1_1_warrior",
+     "n": 2,
+     "tapped": 1,
+     "attacking": "choose",
+     "atEot": "sac"
+    }
+   ]
+  },
+  {
+   "kind": "static",
+   "text": "During your end step, Warrior tokens you control have \"This token can't be sacrificed.\"",
+   "effect": {
+    "affects": {
+     "all": 1,
+     "token": 1,
+     "subtypes": [
+      "Warrior"
+     ],
+     "controller": "you"
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "static",
+       "text": "Ce jeton ne peut pas être sacrifié.",
+       "rule": {
+        "type": "cantSacrifice",
+        "affects": {
+         "self": 1
+        }
+       }
+      }
+     }
+    ],
+    "condition": {
+     "all": [
+      {
+       "yourTurn": 1
+      },
+      {
+       "inPhase": [
+        "end"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "cov": "full"
+}
