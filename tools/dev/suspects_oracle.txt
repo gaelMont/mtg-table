@@ -1,19 +1,4 @@
 # éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
-4	Whirlwind Denial	unless
-4	Yavimaya Dryad	you may
-3	Ad Nauseam	you may
-3	Ancient Brass Dragon	total mana value
-3	Arni Brokenbrow	you may
-3	Atraxa, Grand Unifier	you may
-3	Battle for Bretagard	different
-3	Carrion Rats	from a graveyard
-3	Crawling Infestation	you may
-3	Dance with Calamity	total mana value, you may
-3	Dargo, the Shipwrecker	you may
-3	Deadly Brew	you may
-3	Deep Wood	only if
-3	Devious Cover-Up	you may
-3	Dragon's Approach	from a graveyard
 3	Dream Eater	you may
 3	Explosive Singularity	you may
 3	Fatestitcher	you may
