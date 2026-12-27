@@ -1,0 +1,73 @@
+{
+ "name": "Octopus Umbra",
+ "cost": "{3}{U}{U}",
+ "mv": 5,
+ "types": [
+  "Enchantment"
+ ],
+ "sub": [
+  "Aura"
+ ],
+ "colors": [
+  "U"
+ ],
+ "oracle": "Enchant creature\nEnchanted creature has base power and toughness 8/8 and has \"Whenever this creature attacks, you may tap target creature with power 8 or less.\"\nUmbra armor (If enchanted creature would be destroyed, instead remove all damage from it and destroy this Aura.)",
+ "enchant": {
+  "types": [
+   "Creature"
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "keyword",
+   "name": "Umbra armor"
+  },
+  {
+   "kind": "other",
+   "text": "Enchant Creature"
+  },
+  {
+   "kind": "static",
+   "text": "Enchanted creature has base power and toughness 8/8 and has \"Whenever this creature attacks, you may tap target creature with power 8 or less.\"",
+   "effect": {
+    "affects": {
+     "attached": 1
+    },
+    "parts": [
+     {
+      "layer": "6",
+      "op": "addAbility",
+      "ability": {
+       "kind": "triggered",
+       "text": "Whenever ~ attacks, you may tap target creature with power 8 or less.",
+       "on": {
+        "event": "attacks",
+        "who": "self"
+       },
+       "do": [
+        {
+         "do": "tap",
+         "to": "target"
+        }
+       ],
+       "target": {
+        "types": [
+         "Creature"
+        ],
+        "pMax": 8
+       },
+       "may": 1
+      }
+     },
+     {
+      "layer": "7b",
+      "op": "setPT",
+      "p": 8,
+      "t": 8
+     }
+    ]
+   }
+  }
+ ],
+ "cov": "full"
+}

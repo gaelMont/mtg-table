@@ -1,20 +1,4 @@
 # éditions | carte | motifs sans trace (tools/dev/oracle_audit.py)
-3	Interplanar Beacon	different
-3	Kairi, the Swirling Sky	total mana value
-3	Kodama of the East Tree	you may
-3	Kona, Rescue Beastie	you may
-3	March of Burgeoning Life	you may
-3	March of Otherworldly Light	you may
-3	March of Wretched Sorrow	you may
-3	Minion of the Mighty	you may
-3	Mox Diamond	you may
-3	Mythos of Brokkos	up to
-3	Nahiri's Wrath	total mana value
-3	Nessian Wilds Ravager	you may
-3	Norwood Priestess	you may
-3	Octopus Umbra	you may
-3	Okk	unless
-3	Orcish Conscripts	unless
 3	Orcus, Prince of Undeath	total mana value
 3	Plargg and Nassari	up to
 3	Puppet Strings	you may

@@ -1,0 +1,62 @@
+{
+ "name": "Norwood Priestess",
+ "cost": "{2}{G}{G}",
+ "mv": 4,
+ "types": [
+  "Creature"
+ ],
+ "sub": [
+  "Elf",
+  "Druid"
+ ],
+ "colors": [
+  "G"
+ ],
+ "p": 1,
+ "t": 1,
+ "oracle": "{T}: You may put a green creature card from your hand onto the battlefield. Activate only during your turn, before attackers are declared.",
+ "activations": [
+  {
+   "label": "{T} : You may put a green creature card from your hand onto the battlefield.",
+   "duration": "eot",
+   "parts": [],
+   "actions": [
+    {
+     "do": "chooseFromZone",
+     "from": [
+      "hand"
+     ],
+     "who": "you",
+     "filter": {
+      "types": [
+       "Creature"
+      ],
+      "colors": [
+       "G"
+      ]
+     },
+     "n": 1,
+     "dest": "battlefield",
+     "shuffle": false,
+     "optional": 1
+    }
+   ],
+   "tap": 1,
+   "yourTurn": 1,
+   "firstCombat": 1,
+   "phases": [
+    "upkeep",
+    "draw",
+    "main1",
+    "bcombat"
+   ]
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "activated",
+   "text": "{T}: You may put a green creature card from your hand onto the battlefield. Activate only during your turn, before attackers are declared."
+  }
+ ],
+ "cov": "full"
+}

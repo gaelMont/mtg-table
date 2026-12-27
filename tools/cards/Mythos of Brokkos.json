@@ -1,0 +1,70 @@
+{
+ "name": "Mythos of Brokkos",
+ "cost": "{2}{G}{G}",
+ "mv": 4,
+ "types": [
+  "Sorcery"
+ ],
+ "colors": [
+  "G"
+ ],
+ "oracle": "If {U}{B} was spent to cast this spell, search your library for a card, put that card into your graveyard, then shuffle.\nReturn up to two permanent cards from your graveyard to your hand.",
+ "spell": {
+  "duration": "eot",
+  "parts": [],
+  "actions": [
+   {
+    "do": "if",
+    "cond": {
+     "all": [
+      {
+       "manaSpent": "U"
+      },
+      {
+       "manaSpent": "B"
+      }
+     ]
+    },
+    "then": [
+     {
+      "do": "chooseFromZone",
+      "from": [
+       "library"
+      ],
+      "who": "you",
+      "filter": {},
+      "n": 1,
+      "dest": "graveyard",
+      "shuffle": true
+     }
+    ]
+   },
+   {
+    "do": "chooseFromZone",
+    "from": [
+     "graveyard"
+    ],
+    "who": "you",
+    "filter": {
+     "owner": "you",
+     "notTypes": [
+      "Instant",
+      "Sorcery"
+     ]
+    },
+    "n": 2,
+    "dest": "hand",
+    "shuffle": false,
+    "optional": 1,
+    "late": 1
+   }
+  ]
+ },
+ "abilities": [
+  {
+   "kind": "other",
+   "text": "If {U}{B} was spent to cast this spell, search your library for a card, put that card into your graveyard, then shuffle. Return up to two permanent cards from your graveyard to your hand."
+  }
+ ],
+ "cov": "full"
+}

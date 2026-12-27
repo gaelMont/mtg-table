@@ -63,7 +63,8 @@
      "dest": "battlefield",
      "shuffle": false,
      "tapped": 1,
-     "attacking": "choose"
+     "attacking": "choose",
+     "optional": 1
     }
    ]
   }
